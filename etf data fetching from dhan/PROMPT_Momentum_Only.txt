@@ -1,0 +1,141 @@
+
+================================================================================
+PROMPT: ETF MOMENTUM ENGINE (5D / 10D / 15D / 20D)
+================================================================================
+
+CONTEXT:
+Daily Close price data for 184 Indian ETFs has been fetched from Dhan API
+(2021-01-01 to 2026-08-13). Data is stored at:
+  ./dhan_etf_daily_data/etf_daily_panel.parquet
+
+Format: Pandas DataFrame
+  - Index: Date (daily business days)
+  - Columns: 184 ETF symbols (Close prices only)
+
+Also have a BB scanner signal file with columns:
+  Date, Symbol, Main_Category, Sub_Category, Marketcapname, Sector
+
+GOAL:
+Build a momentum layer using ONLY 5D / 10D / 15D / 20D returns.
+No SMA, no RSI, no volume, no trend filters — pure momentum.
+
+================================================================================
+TASK 1: CALCULATE MOMENTUM METRICS
+================================================================================
+
+For each ETF and each trading day, calculate ONLY these 7 metrics:
+
+1. MOM_5D
+   Formula: ((Close[t] - Close[t-5]) / Close[t-5]) * 100
+
+2. MOM_10D
+   Formula: ((Close[t] - Close[t-10]) / Close[t-10]) * 100
+
+3. MOM_15D
+   Formula: ((Close[t] - Close[t-15]) / Close[t-15]) * 100
+
+4. MOM_20D
+   Formula: ((Close[t] - Close[t-20]) / Close[t-20]) * 100
+
+5. COMPOSITE_MOMENTUM_SCORE
+   Formula: (MOM_5D * 0.40) + (MOM_10D * 0.30) + (MOM_15D * 0.20) + (MOM_20D * 0.10)
+   Weights: 5D=40%, 10D=30%, 15D=20%, 20D=10%
+
+6. MOM_RANK
+   Description: Rank ETFs by COMPOSITE_MOMENTUM_SCORE for each day
+   (1 = highest momentum)
+
+7. MOM_PERCENTILE
+   Formula: percentile rank of COMPOSITE_MOMENTUM_SCORE across all ETFs for that day
+   (0-100 scale. 90+ = top 10%, 10- = bottom 10%)
+
+================================================================================
+TASK 2: OUTPUT FILES
+================================================================================
+
+1. MOMENTUM_PANEL
+   Path: ./momentum_output/etf_momentum_panel.parquet
+   Columns: Date, Symbol, MOM_5D, MOM_10D, MOM_15D, MOM_20D,
+            COMPOSITE_MOMENTUM_SCORE, MOM_RANK, MOM_PERCENTILE
+
+2. LATEST_MOMENTUM_SNAPSHOT
+   Path: ./momentum_output/latest_momentum_snapshot.csv
+   Format: Latest date only, sorted by COMPOSITE_MOMENTUM_SCORE descending
+   Columns: Symbol, MOM_5D, MOM_10D, MOM_15D, MOM_20D,
+            COMPOSITE_MOMENTUM_SCORE, MOM_RANK, MOM_PERCENTILE
+
+3. MOMENTUM_HEATMAP_DATA
+   Path: ./momentum_output/momentum_heatmap.csv
+   Format: Date × ETF matrix of COMPOSITE_MOMENTUM_SCORE values
+
+================================================================================
+TASK 3: INTEGRATE WITH BB SCANNER SIGNALS
+================================================================================
+
+Input signal file: ./etf_scan_data_for_sector.csv (or equivalent)
+Columns: Date, Symbol, Main_Category, Sub_Category, Marketcapname, Sector
+
+For each (Date, Symbol) row in the signal file:
+
+1. Lookup MOM_5D, MOM_10D, MOM_15D, MOM_20D for that symbol on that date
+2. Lookup COMPOSITE_MOMENTUM_SCORE
+3. Lookup MOM_RANK and MOM_PERCENTILE
+4. Append these as new columns to the signal file
+
+Output: ./momentum_output/signals_with_momentum.csv
+Columns: Date, Symbol, Main_Category, Sub_Category, Marketcapname, Sector,
+          MOM_5D, MOM_10D, MOM_15D, MOM_20D,
+          COMPOSITE_MOMENTUM_SCORE, MOM_RANK, MOM_PERCENTILE,
+          SIGNAL_QUALITY
+
+5. SIGNAL_QUALITY classification (based ONLY on momentum):
+
+   IF COMPOSITE_MOMENTUM_SCORE > 5 AND MOM_PERCENTILE > 80:
+      SIGNAL_QUALITY = "STRONG"
+
+   ELIF COMPOSITE_MOMENTUM_SCORE > 2 AND MOM_PERCENTILE > 60:
+      SIGNAL_QUALITY = "MODERATE"
+
+   ELIF COMPOSITE_MOMENTUM_SCORE > 0:
+      SIGNAL_QUALITY = "WEAK"
+
+   ELSE:
+      SIGNAL_QUALITY = "AVOID"
+
+================================================================================
+TASK 4: SUMMARY REPORT
+================================================================================
+
+Print to console after running:
+
+1. Latest date analyzed
+2. Top 10 ETFs by COMPOSITE_MOMENTUM_SCORE today
+   (show: Symbol, Composite Score, Mom_15D, Mom_20D, Percentile)
+
+3. Signal quality distribution from scanner history:
+   Count of STRONG / MODERATE / WEAK / AVOID signals
+
+4. Average COMPOSITE_MOMENTUM_SCORE by Sub_Category (top 5 sectors)
+
+================================================================================
+IMPLEMENTATION NOTES
+================================================================================
+
+1. Use pandas vectorized operations (pct_change, rolling, rank)
+2. Handle NaN values: first 20 days will have NaN for MOM_20D — keep them
+3. Use pandas quantile for percentile calculation
+4. Save intermediate results to avoid re-computation
+5. Script should run in under 1 minute for 184 ETFs × 1400 days
+6. NO SMA calculations, NO RSI, NO volume analysis, NO trend filters
+   — this is a PURE MOMENTUM engine only
+
+================================================================================
+DELIVERABLES
+================================================================================
+
+1. Python script: momentum_engine.py
+2. Output directory: ./momentum_output/
+3. Enhanced signal file: signals_with_momentum.csv
+4. Console summary report
+
+================================================================================

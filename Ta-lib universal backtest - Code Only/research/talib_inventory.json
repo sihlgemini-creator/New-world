@@ -1,0 +1,4157 @@
+{
+  "talib_version": "0.7.1",
+  "total_functions": 161,
+  "groups": {
+    "Cycle Indicators": 5,
+    "Math Operators": 11,
+    "Math Transform": 15,
+    "Momentum Indicators": 31,
+    "Overlap Studies": 18,
+    "Pattern Recognition": 61,
+    "Price Transform": 5,
+    "Statistic Functions": 9,
+    "Volatility Indicators": 3,
+    "Volume Indicators": 3
+  },
+  "functions": [
+    {
+      "name": "ACCBANDS",
+      "display_name": "Acceleration Bands",
+      "group": "Overlap Studies",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 20
+      },
+      "output_names": [
+        "upperband",
+        "middleband",
+        "lowerband"
+      ],
+      "output_flags": {
+        "upperband": [
+          "Values represent an upper limit"
+        ],
+        "middleband": [
+          "Line"
+        ],
+        "lowerband": [
+          "Values represent a lower limit"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "ACOS",
+      "display_name": "Vector Trigonometric ACos",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": null
+    },
+    {
+      "name": "AD",
+      "display_name": "Chaikin A/D Line",
+      "group": "Volume Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close",
+          "volume"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": true,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "ADD",
+      "display_name": "Vector Arithmetic Add",
+      "group": "Math Operators",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "ADOSC",
+      "display_name": "Chaikin A/D Oscillator",
+      "group": "Volume Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close",
+          "volume"
+        ]
+      },
+      "parameters": {
+        "fastperiod": 3,
+        "slowperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": true,
+      "empirical_lookback_default": 9
+    },
+    {
+      "name": "ADX",
+      "display_name": "Average Directional Movement Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 27
+    },
+    {
+      "name": "ADXR",
+      "display_name": "Average Directional Movement Index Rating",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 40
+    },
+    {
+      "name": "APO",
+      "display_name": "Absolute Price Oscillator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "fastperiod": 12,
+        "slowperiod": 26,
+        "matype": 0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 25
+    },
+    {
+      "name": "AROON",
+      "display_name": "Aroon",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "aroondown",
+        "aroonup"
+      ],
+      "output_flags": {
+        "aroondown": [
+          "Dashed Line"
+        ],
+        "aroonup": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "AROONOSC",
+      "display_name": "Aroon Oscillator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "ASIN",
+      "display_name": "Vector Trigonometric ASin",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": null
+    },
+    {
+      "name": "ATAN",
+      "display_name": "Vector Trigonometric ATan",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "ATR",
+      "display_name": "Average True Range",
+      "group": "Volatility Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "AVGDEV",
+      "display_name": "Average Deviation",
+      "group": "Price Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "AVGPRICE",
+      "display_name": "Average Price",
+      "group": "Price Transform",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "BBANDS",
+      "display_name": "Bollinger Bands",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 5,
+        "nbdevup": 2.0,
+        "nbdevdn": 2.0,
+        "matype": 0
+      },
+      "output_names": [
+        "upperband",
+        "middleband",
+        "lowerband"
+      ],
+      "output_flags": {
+        "upperband": [
+          "Values represent an upper limit"
+        ],
+        "middleband": [
+          "Line"
+        ],
+        "lowerband": [
+          "Values represent a lower limit"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "BETA",
+      "display_name": "Beta",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {
+        "timeperiod": 5
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 5
+    },
+    {
+      "name": "BOP",
+      "display_name": "Balance Of Power",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CCI",
+      "display_name": "Commodity Channel Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "CDL2CROWS",
+      "display_name": "Two Crows",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3BLACKCROWS",
+      "display_name": "Three Black Crows",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3INSIDE",
+      "display_name": "Three Inside Up/Down",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3LINESTRIKE",
+      "display_name": "Three-Line Strike ",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3OUTSIDE",
+      "display_name": "Three Outside Up/Down",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3STARSINSOUTH",
+      "display_name": "Three Stars In The South",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDL3WHITESOLDIERS",
+      "display_name": "Three Advancing White Soldiers",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLABANDONEDBABY",
+      "display_name": "Abandoned Baby",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.3
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLADVANCEBLOCK",
+      "display_name": "Advance Block",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLBELTHOLD",
+      "display_name": "Belt-hold",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLBREAKAWAY",
+      "display_name": "Breakaway",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLCLOSINGMARUBOZU",
+      "display_name": "Closing Marubozu",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLCONCEALBABYSWALL",
+      "display_name": "Concealing Baby Swallow",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLCOUNTERATTACK",
+      "display_name": "Counterattack",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLDARKCLOUDCOVER",
+      "display_name": "Dark Cloud Cover",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.5
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLDOJI",
+      "display_name": "Doji",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLDOJISTAR",
+      "display_name": "Doji Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLDRAGONFLYDOJI",
+      "display_name": "Dragonfly Doji",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLENGULFING",
+      "display_name": "Engulfing Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLEVENINGDOJISTAR",
+      "display_name": "Evening Doji Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.3
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLEVENINGSTAR",
+      "display_name": "Evening Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.3
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLGAPSIDESIDEWHITE",
+      "display_name": "Up/Down-gap side-by-side white lines",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLGRAVESTONEDOJI",
+      "display_name": "Gravestone Doji",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHAMMER",
+      "display_name": "Hammer",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHANGINGMAN",
+      "display_name": "Hanging Man",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHARAMI",
+      "display_name": "Harami Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHARAMICROSS",
+      "display_name": "Harami Cross Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHIGHWAVE",
+      "display_name": "High-Wave Candle",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHIKKAKE",
+      "display_name": "Hikkake Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHIKKAKEMOD",
+      "display_name": "Modified Hikkake Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLHOMINGPIGEON",
+      "display_name": "Homing Pigeon",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLIDENTICAL3CROWS",
+      "display_name": "Identical Three Crows",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLINNECK",
+      "display_name": "In-Neck Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLINVERTEDHAMMER",
+      "display_name": "Inverted Hammer",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLKICKING",
+      "display_name": "Kicking",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLKICKINGBYLENGTH",
+      "display_name": "Kicking - bull/bear determined by the longer marubozu",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLLADDERBOTTOM",
+      "display_name": "Ladder Bottom",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLLONGLEGGEDDOJI",
+      "display_name": "Long Legged Doji",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLLONGLINE",
+      "display_name": "Long Line Candle",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLMARUBOZU",
+      "display_name": "Marubozu",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLMATCHINGLOW",
+      "display_name": "Matching Low",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLMATHOLD",
+      "display_name": "Mat Hold",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.5
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLMORNINGDOJISTAR",
+      "display_name": "Morning Doji Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.3
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLMORNINGSTAR",
+      "display_name": "Morning Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "penetration": 0.3
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLONNECK",
+      "display_name": "On-Neck Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLPIERCING",
+      "display_name": "Piercing Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLRICKSHAWMAN",
+      "display_name": "Rickshaw Man",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLRISEFALL3METHODS",
+      "display_name": "Rising/Falling Three Methods",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSEPARATINGLINES",
+      "display_name": "Separating Lines",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSHOOTINGSTAR",
+      "display_name": "Shooting Star",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSHORTLINE",
+      "display_name": "Short Line Candle",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSPINNINGTOP",
+      "display_name": "Spinning Top",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSTALLEDPATTERN",
+      "display_name": "Stalled Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLSTICKSANDWICH",
+      "display_name": "Stick Sandwich",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLTAKURI",
+      "display_name": "Takuri (Dragonfly Doji with very long lower shadow)",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLTASUKIGAP",
+      "display_name": "Tasuki Gap",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLTHRUSTING",
+      "display_name": "Thrusting Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLTRISTAR",
+      "display_name": "Tristar Pattern",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLUNIQUE3RIVER",
+      "display_name": "Unique 3 River",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLUPSIDEGAP2CROWS",
+      "display_name": "Upside Gap Two Crows",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CDLXSIDEGAP3METHODS",
+      "display_name": "Upside/Downside Gap Three Methods",
+      "group": "Pattern Recognition",
+      "input_names": {
+        "prices": [
+          "open",
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output is a candlestick"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CEIL",
+      "display_name": "Vector Ceil",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "CMO",
+      "display_name": "Chande Momentum Oscillator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "CORREL",
+      "display_name": "Pearson's Correlation Coefficient (r)",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "COS",
+      "display_name": "Vector Trigonometric Cos",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "COSH",
+      "display_name": "Vector Trigonometric Cosh",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "DEMA",
+      "display_name": "Double Exponential Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 58
+    },
+    {
+      "name": "DIV",
+      "display_name": "Vector Arithmetic Div",
+      "group": "Math Operators",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "DX",
+      "display_name": "Directional Movement Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "EMA",
+      "display_name": "Exponential Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input",
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "EXP",
+      "display_name": "Vector Arithmetic Exp",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "FLOOR",
+      "display_name": "Vector Floor",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "HT_DCPERIOD",
+      "display_name": "Hilbert Transform - Dominant Cycle Period",
+      "group": "Cycle Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 32
+    },
+    {
+      "name": "HT_DCPHASE",
+      "display_name": "Hilbert Transform - Dominant Cycle Phase",
+      "group": "Cycle Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 63
+    },
+    {
+      "name": "HT_PHASOR",
+      "display_name": "Hilbert Transform - Phasor Components",
+      "group": "Cycle Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "inphase",
+        "quadrature"
+      ],
+      "output_flags": {
+        "inphase": [
+          "Line"
+        ],
+        "quadrature": [
+          "Dashed Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "HT_SINE",
+      "display_name": "Hilbert Transform - SineWave",
+      "group": "Cycle Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "sine",
+        "leadsine"
+      ],
+      "output_flags": {
+        "sine": [
+          "Line"
+        ],
+        "leadsine": [
+          "Dashed Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "HT_TRENDLINE",
+      "display_name": "Hilbert Transform - Instantaneous Trendline",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input",
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 63
+    },
+    {
+      "name": "HT_TRENDMODE",
+      "display_name": "Hilbert Transform - Trend vs Cycle Mode",
+      "group": "Cycle Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "IMI",
+      "display_name": "Intraday Momentum Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "open",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "KAMA",
+      "display_name": "Kaufman Adaptive Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input",
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 30
+    },
+    {
+      "name": "LINEARREG",
+      "display_name": "Linear Regression",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "LINEARREG_ANGLE",
+      "display_name": "Linear Regression Angle",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "LINEARREG_INTERCEPT",
+      "display_name": "Linear Regression Intercept",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "LINEARREG_SLOPE",
+      "display_name": "Linear Regression Slope",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "LN",
+      "display_name": "Vector Log Natural",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "LOG10",
+      "display_name": "Vector Log10",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MA",
+      "display_name": "Moving average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30,
+        "matype": 0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "MACD",
+      "display_name": "Moving Average Convergence/Divergence",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "fastperiod": 12,
+        "slowperiod": 26,
+        "signalperiod": 9
+      },
+      "output_names": [
+        "macd",
+        "macdsignal",
+        "macdhist"
+      ],
+      "output_flags": {
+        "macd": [
+          "Line"
+        ],
+        "macdsignal": [
+          "Dashed Line"
+        ],
+        "macdhist": [
+          "Histogram"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MACDEXT",
+      "display_name": "MACD with controllable MA type",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "fastperiod": 12,
+        "fastmatype": 0,
+        "slowperiod": 26,
+        "slowmatype": 0,
+        "signalperiod": 9,
+        "signalmatype": 0
+      },
+      "output_names": [
+        "macd",
+        "macdsignal",
+        "macdhist"
+      ],
+      "output_flags": {
+        "macd": [
+          "Line"
+        ],
+        "macdsignal": [
+          "Dashed Line"
+        ],
+        "macdhist": [
+          "Histogram"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MACDFIX",
+      "display_name": "Moving Average Convergence/Divergence Fix 12/26",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "signalperiod": 9
+      },
+      "output_names": [
+        "macd",
+        "macdsignal",
+        "macdhist"
+      ],
+      "output_flags": {
+        "macd": [
+          "Line"
+        ],
+        "macdsignal": [
+          "Dashed Line"
+        ],
+        "macdhist": [
+          "Histogram"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MAMA",
+      "display_name": "MESA Adaptive Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "fastlimit": 0.5,
+        "slowlimit": 0.05
+      },
+      "output_names": [
+        "mama",
+        "fama"
+      ],
+      "output_flags": {
+        "mama": [
+          "Line"
+        ],
+        "fama": [
+          "Dashed Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input",
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MAVP",
+      "display_name": "Moving average with variable period",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close",
+        "periods": "periods"
+      },
+      "parameters": {
+        "minperiod": 2,
+        "maxperiod": 30,
+        "matype": 0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "MAX",
+      "display_name": "Highest value over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "MAXINDEX",
+      "display_name": "Index of highest value over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MEDPRICE",
+      "display_name": "Median Price",
+      "group": "Price Transform",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MFI",
+      "display_name": "Money Flow Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close",
+          "volume"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": true,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "MIDPOINT",
+      "display_name": "MidPoint over period",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "MIDPRICE",
+      "display_name": "Midpoint Price over period",
+      "group": "Overlap Studies",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "MIN",
+      "display_name": "Lowest value over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "MININDEX",
+      "display_name": "Index of lowest value over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "integer"
+      ],
+      "output_flags": {
+        "integer": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MINMAX",
+      "display_name": "Lowest and highest values over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "min",
+        "max"
+      ],
+      "output_flags": {
+        "min": [
+          "Line"
+        ],
+        "max": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MINMAXINDEX",
+      "display_name": "Indexes of lowest and highest values over a specified period",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "minidx",
+        "maxidx"
+      ],
+      "output_flags": {
+        "minidx": [
+          "Line"
+        ],
+        "maxidx": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "MINUS_DI",
+      "display_name": "Minus Directional Indicator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "MINUS_DM",
+      "display_name": "Minus Directional Movement",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "MOM",
+      "display_name": "Momentum",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 10
+    },
+    {
+      "name": "MULT",
+      "display_name": "Vector Arithmetic Mult",
+      "group": "Math Operators",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "NATR",
+      "display_name": "Normalized Average True Range",
+      "group": "Volatility Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "OBV",
+      "display_name": "On Balance Volume",
+      "group": "Volume Indicators",
+      "input_names": {
+        "price": "close",
+        "prices": [
+          "volume"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": true,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "PLUS_DI",
+      "display_name": "Plus Directional Indicator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "PLUS_DM",
+      "display_name": "Plus Directional Movement",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "PPO",
+      "display_name": "Percentage Price Oscillator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "fastperiod": 12,
+        "slowperiod": 26,
+        "matype": 0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 25
+    },
+    {
+      "name": "ROC",
+      "display_name": "Rate of change : ((price/prevPrice)-1)*100",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 10
+    },
+    {
+      "name": "ROCP",
+      "display_name": "Rate of change Percentage: (price-prevPrice)/prevPrice",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 10
+    },
+    {
+      "name": "ROCR",
+      "display_name": "Rate of change ratio: (price/prevPrice)",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 10
+    },
+    {
+      "name": "ROCR100",
+      "display_name": "Rate of change ratio 100 scale: (price/prevPrice)*100",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 10
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 10
+    },
+    {
+      "name": "RSI",
+      "display_name": "Relative Strength Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 14
+    },
+    {
+      "name": "SAR",
+      "display_name": "Parabolic SAR",
+      "group": "Overlap Studies",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "acceleration": 0.02,
+        "maximum": 0.2
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 1
+    },
+    {
+      "name": "SAREXT",
+      "display_name": "Parabolic SAR - Extended",
+      "group": "Overlap Studies",
+      "input_names": {
+        "prices": [
+          "high",
+          "low"
+        ]
+      },
+      "parameters": {
+        "startvalue": 0.0,
+        "offsetonreverse": 0.0,
+        "accelerationinitlong": 0.02,
+        "accelerationlong": 0.02,
+        "accelerationmaxlong": 0.2,
+        "accelerationinitshort": 0.02,
+        "accelerationshort": 0.02,
+        "accelerationmaxshort": 0.2
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 1
+    },
+    {
+      "name": "SIN",
+      "display_name": "Vector Trigonometric Sin",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "SINH",
+      "display_name": "Vector Trigonometric Sinh",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "SMA",
+      "display_name": "Simple Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "SQRT",
+      "display_name": "Vector Square Root",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "STDDEV",
+      "display_name": "Standard Deviation",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 5,
+        "nbdev": 1.0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 4
+    },
+    {
+      "name": "STOCH",
+      "display_name": "Stochastic",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "fastk_period": 5,
+        "slowk_period": 3,
+        "slowk_matype": 0,
+        "slowd_period": 3,
+        "slowd_matype": 0
+      },
+      "output_names": [
+        "slowk",
+        "slowd"
+      ],
+      "output_flags": {
+        "slowk": [
+          "Dashed Line"
+        ],
+        "slowd": [
+          "Dashed Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "STOCHF",
+      "display_name": "Stochastic Fast",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "fastk_period": 5,
+        "fastd_period": 3,
+        "fastd_matype": 0
+      },
+      "output_names": [
+        "fastk",
+        "fastd"
+      ],
+      "output_flags": {
+        "fastk": [
+          "Line"
+        ],
+        "fastd": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "STOCHRSI",
+      "display_name": "Stochastic Relative Strength Index",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14,
+        "fastk_period": 5,
+        "fastd_period": 3,
+        "fastd_matype": 0
+      },
+      "output_names": [
+        "fastk",
+        "fastd"
+      ],
+      "output_flags": {
+        "fastk": [
+          "Line"
+        ],
+        "fastd": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "SUB",
+      "display_name": "Vector Arithmetic Subtraction",
+      "group": "Math Operators",
+      "input_names": {
+        "price0": "high",
+        "price1": "low"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "SUM",
+      "display_name": "Summation",
+      "group": "Math Operators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "T3",
+      "display_name": "Triple Exponential Moving Average (T3)",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 5,
+        "vfactor": 0.7
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input",
+        "Function has an unstable period"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 24
+    },
+    {
+      "name": "TAN",
+      "display_name": "Vector Trigonometric Tan",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "TANH",
+      "display_name": "Vector Trigonometric Tanh",
+      "group": "Math Transform",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "TEMA",
+      "display_name": "Triple Exponential Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 87
+    },
+    {
+      "name": "TRANGE",
+      "display_name": "True Range",
+      "group": "Volatility Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 1
+    },
+    {
+      "name": "TRIMA",
+      "display_name": "Triangular Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    },
+    {
+      "name": "TRIX",
+      "display_name": "1-day Rate-Of-Change (ROC) of a Triple Smooth EMA",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 88
+    },
+    {
+      "name": "TSF",
+      "display_name": "Time Series Forecast",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "TYPPRICE",
+      "display_name": "Typical Price",
+      "group": "Price Transform",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "ULTOSC",
+      "display_name": "Ultimate Oscillator",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod1": 7,
+        "timeperiod2": 14,
+        "timeperiod3": 28
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 28
+    },
+    {
+      "name": "VAR",
+      "display_name": "Variance",
+      "group": "Statistic Functions",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 5,
+        "nbdev": 1.0
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 4
+    },
+    {
+      "name": "WCLPRICE",
+      "display_name": "Weighted Close Price",
+      "group": "Price Transform",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {},
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 0
+    },
+    {
+      "name": "WILLR",
+      "display_name": "Williams' %R",
+      "group": "Momentum Indicators",
+      "input_names": {
+        "prices": [
+          "high",
+          "low",
+          "close"
+        ]
+      },
+      "parameters": {
+        "timeperiod": 14
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [],
+      "needs_volume": false,
+      "empirical_lookback_default": 13
+    },
+    {
+      "name": "WMA",
+      "display_name": "Weighted Moving Average",
+      "group": "Overlap Studies",
+      "input_names": {
+        "price": "close"
+      },
+      "parameters": {
+        "timeperiod": 30
+      },
+      "output_names": [
+        "real"
+      ],
+      "output_flags": {
+        "real": [
+          "Line"
+        ]
+      },
+      "function_flags": [
+        "Output scale same as input"
+      ],
+      "needs_volume": false,
+      "empirical_lookback_default": 29
+    }
+  ]
+}

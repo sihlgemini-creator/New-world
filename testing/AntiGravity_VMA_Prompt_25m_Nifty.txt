@@ -1,0 +1,420 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+ANTI-GRAVITY / AI CODE EXECUTION PROMPT
+EXACT PINE SCRIPT v6 VMA CALCULATION — NIFTY 25M AUGUST 2026
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+INSTRUCTION: Execute this as a Python script. Every formula must match Pine Script v6 
+behavior EXACTLY. No shortcuts. No library functions for KAMA/VMA. Hand-code every step.
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 1: INPUT DATA REQUIREMENTS
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Load this CSV file: "nifty_25m_aug2026.csv"
+
+Required columns (exact names):
+  - bar_index (int, 0-based)
+  - datetime (string, format: "YYYY-MM-DD HH:MM")
+  - open (float)
+  - high (float)
+  - low (float)
+  - close (float)
+
+If CSV not available, use this TEST DATA (first 20 bars) to verify correctness:
+
+bar_index,datetime,open,high,low,close
+0,2026-08-03 09:15,24615.00,24635.00,24610.00,24620.00
+1,2026-08-03 09:40,24620.00,24655.00,24615.00,24650.00
+2,2026-08-03 10:05,24650.00,24690.00,24645.00,24680.00
+3,2026-08-03 10:30,24680.00,24720.00,24675.00,24710.00
+4,2026-08-03 10:55,24710.00,24750.00,24700.00,24740.00
+5,2026-08-03 11:20,24740.00,24745.00,24725.00,24735.00
+6,2026-08-03 11:45,24735.00,24738.00,24728.00,24733.00
+7,2026-08-03 12:10,24733.00,24735.00,24730.00,24733.00
+8,2026-08-03 12:35,24733.00,24736.00,24731.00,24733.00
+9,2026-08-03 13:00,24733.00,24735.00,24730.00,24732.00
+10,2026-08-03 13:25,24732.00,24734.00,24728.00,24730.00
+11,2026-08-03 13:50,24730.00,24750.00,24725.00,24745.00
+12,2026-08-03 14:15,24745.00,24760.00,24740.00,24755.00
+13,2026-08-03 14:40,24755.00,24765.00,24750.00,24760.00
+14,2026-08-03 15:05,24760.00,24770.00,24755.00,24765.00
+15,2026-08-03 15:30,24765.00,24768.00,24758.00,24762.00
+16,2026-08-04 09:15,24762.00,24780.00,24755.00,24775.00
+17,2026-08-04 09:40,24775.00,24850.00,24770.00,24820.00
+18,2026-08-04 10:05,24820.00,24830.00,24800.00,24810.00
+19,2026-08-04 10:30,24810.00,24815.00,24790.00,24800.00
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 2: EXACT PARAMETERS FROM PINE SCRIPT
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+USER-FACING VMA (Trend Line):
+  vmalength = 7
+  k = 1.0 / 7 = 0.14285714285714285
+  vmasrc = close
+
+INTERNAL MD_VMA (Micro Dot, hardcoded):
+  MD_vmalength = 4
+  MD_k = 1.0 / 4 = 0.25
+  MD_vmasrc = close
+
+MICRO DOT SUPERTREND:
+  MD_Multiplier = 1.1 (for 25m timeframe)
+  MD_Periods = 10 (for 25m timeframe)
+  MD_src = hl2 = (high + low) / 2
+
+18 SMA:
+  maMD = SMA(close, 18)
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 3: PINE SCRIPT nz() FUNCTION — EXACT BEHAVIOR
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+def nz(x):
+    """Pine Script nz() exact behavior:
+    - If x is None, NaN, or undefined → return 0.0
+    - If x is a valid number → return x as float
+    """
+    if x is None or (isinstance(x, float) and math.isnan(x)):
+        return 0.0
+    return float(x)
+
+CRITICAL: nz() ONLY wraps the immediate variable. It does NOT wrap the entire expression.
+
+CORRECT:   (1 - k) * nz(pdmS[1]) + k * pdm
+WRONG:     nz((1 - k) * pdmS[1] + k * pdm)
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 4: USER VMA CALCULATION — 12 EXACT STEPS
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+For each bar i from 0 to N-1:
+
+─── STEP 1: Raw Directional Movement ───
+    if i == 0:
+        pdm = 0.0
+        mdm = 0.0
+    else:
+        pdm = max(close[i] - close[i-1], 0.0)
+        mdm = max(close[i-1] - close[i], 0.0)
+
+─── STEP 2: Smooth DM (EMA-style with factor k) ───
+    pdmS = (1.0 - k) * nz(pdmS_prev) + k * pdm
+    mdmS = (1.0 - k) * nz(mdmS_prev) + k * mdm
+
+    Where pdmS_prev = pdmS from bar i-1 (0.0 for bar 0)
+
+─── STEP 3: Total Movement ───
+    s = pdmS + mdmS
+
+─── STEP 4: Directional Indicators ───
+    if s != 0.0:
+        pdi = pdmS / s
+        mdi = mdmS / s
+    else:
+        pdi = 0.0
+        mdi = 0.0
+
+─── STEP 5: Smooth PDI/MDI (second EMA layer) ───
+    pdiS = (1.0 - k) * nz(pdiS_prev) + k * pdi
+    mdiS = (1.0 - k) * nz(mdiS_prev) + k * mdi
+
+─── STEP 6: Efficiency Components ───
+    d = abs(pdiS - mdiS)
+    s1 = pdiS + mdiS
+
+─── STEP 7: Raw Efficiency Ratio ───
+    if s1 != 0.0:
+        eff = d / s1
+    else:
+        eff = 0.0
+
+    eff range: 0.0 (no trend) to 1.0 (perfect trend)
+
+─── STEP 8: Smooth Efficiency (iS) ───
+    iS = (1.0 - k) * nz(iS_prev) + k * eff
+
+─── STEP 9: Window High/Low over vmalength bars ───
+    window_start = max(0, i - vmalength + 1)
+    window = iS_values[window_start : i+1]
+    hhv = max(window)
+    llv = min(window)
+
+─── STEP 10: Efficiency Range ───
+    d1 = hhv - llv
+
+─── STEP 11: Normalized Volatility Index (vI) ───
+    if d1 != 0.0:
+        vI = (iS - llv) / d1
+    else:
+        vI = 0.0
+
+    vI MUST be clamped: if vI < 0: vI = 0.0; if vI > 1: vI = 1.0
+
+─── STEP 12: Final VMA ───
+    vma = (1.0 - k * vI) * nz(vma_prev) + k * vI * close[i]
+
+─── STEP 13: VMA Color State ───
+    if i == 0:
+        vmaGreen = False
+        vmaRed = False
+        vmaYellow = False
+    else:
+        vmaGreen = vma > vma_prev
+        vmaRed = vma < vma_prev
+        vmaYellow = vma == vma_prev   # EXACT floating point equality
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 5: INTERNAL MD_VMA CALCULATION (length=4)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Repeat ALL 12 steps above with:
+    MD_k = 0.25
+    MD_vmalength = 4
+
+Prefix every variable with MD_: MD_pdm, MD_pdmS, MD_pdiS, MD_iS, MD_hhv, MD_llv, MD_d1, MD_vI, MD_vma
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 6: MICRO DOT SUPERTREND CALCULATION
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+MD_src = (high + low) / 2.0
+
+For 25m timeframe:
+    MD_Multiplier = 1.1
+    MD_Periods = 10
+
+MD_atr = SMA of true_range over MD_Periods
+    true_range = max(high - low, abs(high - close[1]), abs(low - close[1]))
+
+MD_up = MD_src - MD_Multiplier * MD_atr
+MD_dn = MD_src + MD_Multiplier * MD_atr
+
+Trend flip logic (recursive with nz()):
+    if previous trend was -1 (down) and close > previous MD_dn:
+        MD_trend = 1 (up)
+    elif previous trend was 1 (up) and close < previous MD_up:
+        MD_trend = -1 (down)
+    else:
+        MD_trend = previous trend
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 7: SIGNAL CONDITIONS
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+maMD = SMA(close, 18)
+
+microUp  = (MD_vma < close) AND (close > maMD) AND (MD_trend == 1) AND NOT (MD_vma > close)
+microDown = (MD_vma > close) AND (close < maMD) AND (MD_trend == -1) AND NOT (MD_vma < close)
+
+inDateRange = True (for full dataset)
+
+buySignal  = vmaGreen AND microUp AND (not vmaYellow) AND inDateRange
+sellSignal = vmaRed AND microDown AND (not vmaYellow) AND inDateRange
+
+exitLong  = vmaYellow AND strategy.position_size > 0
+exitShort = vmaYellow AND strategy.position_size < 0
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 8: VALIDATION & TEST CASES
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+After computing, validate these EXACT expected values for the test data:
+
+Bar 0 (close=24620.00):
+    pdmS = 0.0, mdmS = 0.0, iS = 0.0, d1 = 0.0, vI = 0.0, vma = 0.0
+
+Bar 1 (close=24650.00):
+    pdm = 30.0, mdm = 0.0
+    pdmS = 4.285714, mdmS = 0.0
+    pdi = 1.0, mdi = 0.0
+    pdiS = 0.142857, mdiS = 0.0
+    eff = 1.0
+    iS = 0.142857
+    hhv = 0.142857, llv = 0.0
+    d1 = 0.142857
+    vI = 1.0
+    vma = 3521.428571
+    vmaGreen = True
+
+Bar 2 (close=24680.00):
+    pdm = 30.0
+    pdmS = 7.959184
+    pdiS = 0.265306
+    iS = 0.265306
+    hhv = 0.265306, llv = 0.0
+    d1 = 0.265306
+    vI = 1.0
+    vma = 6544.081633
+    vmaGreen = True
+
+Bar 3 (close=24710.00):
+    pdmS = 11.107872
+    pdiS = 0.370262
+    iS = 0.370262
+    hhv = 0.370262, llv = 0.0
+    d1 = 0.370262
+    vI = 1.0
+    vma = 9139.212828
+    vmaGreen = True
+
+Bar 4 (close=24740.00):
+    pdm = 30.0, mdm = 0.0
+    pdmS = 13.664796
+    pdiS = 0.460227
+    mdiS = 0.0
+    eff = 1.0
+    iS = 0.460227
+    hhv = 0.460227, llv = 0.0
+    d1 = 0.460227
+    vI = 1.0
+    vma = 11367.896694
+    vmaGreen = True
+
+Bar 5 (close=24735.00):
+    pdm = 0.0, mdm = 5.0
+    pdmS = 11.712682
+    mdmS = 0.714286
+    pdi = 0.942494, mdi = 0.057506
+    pdiS = 0.526623, mdiS = 0.008219
+    d = 0.518404, s1 = 0.534842
+    eff = 0.969265
+    iS = 0.454484
+    hhv = 0.460227, llv = 0.0
+    d1 = 0.460227
+    vI = 0.987306
+    vma = 13277.482918
+    vmaGreen = True
+
+Bar 6 (close=24733.00):
+    pdm = 0.0, mdm = 2.0
+    pdmS = 10.039442
+    mdmS = 0.918367
+    pdi = 0.916183, mdi = 0.083817
+    pdiS = 0.594891, mdiS = 0.019028
+    d = 0.575863, s1 = 0.613919
+    eff = 0.938011
+    iS = 0.523556
+    hhv = 0.523556, llv = 0.142857
+    d1 = 0.380699
+    vI = 1.0
+    vma = 14913.556838
+    vmaGreen = True
+
+Bar 7 (close=24733.00):
+    pdm = 0.0, mdm = 0.0
+    pdmS = 8.605236
+    mdmS = 0.787172
+    pdi = 0.916183, mdi = 0.083817
+    pdiS = 0.652891, mdiS = 0.028024
+    d = 0.624867, s1 = 0.680915
+    eff = 0.917656
+    iS = 0.579903
+    hhv = 0.579903, llv = 0.265306
+    d1 = 0.314597
+    vI = 1.0
+    vma = 16301.240244
+    vmaGreen = True
+
+Bar 8 (close=24733.00):
+    pdm = 0.0, mdm = 0.0
+    pdmS = 7.375917
+    mdmS = 0.674862
+    pdi = 0.916183, mdi = 0.083817
+    pdiS = 0.700478, mdiS = 0.035449
+    d = 0.665029, s1 = 0.735927
+    eff = 0.903716
+    iS = 0.626203
+    hhv = 0.626203, llv = 0.370262
+    d1 = 0.255941
+    vI = 1.0
+    vma = 17500.348780
+    vmaGreen = True
+
+Bar 9 (close=24732.00):
+    pdm = 0.0, mdm = 1.0
+    pdmS = 6.322215
+    mdmS = 0.778453
+    pdi = 0.890483, mdi = 0.109517
+    pdiS = 0.727565, mdiS = 0.046007
+    d = 0.681558, s1 = 0.773572
+    eff = 0.881054
+    iS = 0.662480
+    hhv = 0.662480, llv = 0.454484
+    d1 = 0.207996
+    vI = 1.0
+    vma = 18536.013240
+    vmaGreen = True
+
+Bar 10 (close=24730.00):
+    pdm = 0.0, mdm = 2.0
+    pdmS = 5.419041
+    mdmS = 0.895389
+    pdi = 0.858204, mdi = 0.141796
+    pdiS = 0.741256, mdiS = 0.059685
+    d = 0.681571, s1 = 0.800941
+    eff = 0.851212
+    iS = 0.688390
+    hhv = 0.688390, llv = 0.523556
+    d1 = 0.164834
+    vI = 1.0
+    vma = 19414.296960
+    vmaGreen = True
+
+IF your computed values match these EXACTLY (within 0.0001), your implementation is correct.
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 9: OUTPUT FORMAT
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Save results to "vma_output_25m_nifty_aug2026.csv" with these columns:
+
+bar_index,datetime,close,
+pdm,mdm,pdmS,mdmS,s,pdi,mdi,pdiS,mdiS,d,s1,eff,iS,hhv,llv,d1,vI,vma,
+vmaGreen,vmaRed,vmaYellow,
+MD_vma,microUp,microDown,
+buySignal,sellSignal,exitSignal
+
+Also print a summary:
+- Total bars processed
+- Bars with vmaGreen = True
+- Bars with vmaRed = True
+- Bars with vmaYellow = True
+- Buy signals count
+- Sell signals count
+- Exit signals count
+- Bars where d1 == 0 (division by zero risk)
+- Bars where vI == 0
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 10: EXECUTION CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+[ ] Read CSV or use test data
+[ ] Implement nz() exactly as specified
+[ ] Compute User VMA (length=7) step-by-step for ALL bars
+[ ] Compute MD_VMA (length=4) step-by-step for ALL bars
+[ ] Compute 18 SMA
+[ ] Compute Micro Dot Supertrend
+[ ] Compute microUp / microDown conditions
+[ ] Compute vmaGreen / vmaRed / vmaYellow
+[ ] Compute buySignal / sellSignal / exitSignal
+[ ] Validate against test cases in Part 8
+[ ] Save output CSV
+[ ] Print summary
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+DO NOT USE:
+• pandas_ta.kama()
+• talib.KAMA()
+• Any pre-built KAMA/VMA function
+• numpy vectorized operations that skip steps
+
+DO USE:
+• Pure Python loops (for i in range(n))
+• Exact formulas as written above
+• nz() wrapper on every [1] reference
+• Manual window min/max for hhv/llv
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════

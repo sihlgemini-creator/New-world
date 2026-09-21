@@ -1,0 +1,20 @@
+{
+  "INFRABEES": {
+    "symbol": "INFRABEES",
+    "actual_symbol": "INFRABEES",
+    "security_id": "20072",
+    "entry_date": "2026-08-30 11:32:48",
+    "entry_price": 968.74,
+    "quantity": 10,
+    "status": "OPEN_PAPER_POSITION"
+  },
+  "PHARMABEES": {
+    "symbol": "PHARMABEES",
+    "actual_symbol": "PHARMABEES",
+    "security_id": "4973",
+    "entry_date": "2026-08-30 11:32:48",
+    "entry_price": 27.43,
+    "quantity": 364,
+    "status": "OPEN_PAPER_POSITION"
+  }
+}

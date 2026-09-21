@@ -1,0 +1,9 @@
+{
+  "stage1b_rows": 122873,
+  "p1_min_train_trades": 150,
+  "p2_top_cells_per_indicator": 6,
+  "cells_selected": 1135,
+  "indicators_covered": 190,
+  "streams_built": 1135,
+  "streams_failed": 0
+}

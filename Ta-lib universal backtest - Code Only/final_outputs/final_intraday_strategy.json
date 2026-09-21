@@ -1,0 +1,38 @@
+{
+  "strategy_type": "intraday",
+  "track": "A",
+  "final_score": 0.7417826600985221,
+  "trigger": {
+    "name": "AROONOSC",
+    "library": "ta-lib",
+    "level": 1,
+    "params": "{\"timeperiod\": 28}",
+    "tf": 14,
+    "archetype": "rev"
+  },
+  "filters": [
+    {
+      "name": "MAVP",
+      "library": "ta-lib",
+      "level": 1,
+      "params": "{\"minperiod\": 46, \"maxperiod\": 30, \"matype\": 0}",
+      "tf": 17,
+      "archetype": "slope"
+    }
+  ],
+  "rules": {
+    "entry": "trigger signal at candle close -> enter at close-boundary 1m OPEN",
+    "filter_rule": "filter indicator's last signal direction must agree with trade direction",
+    "sl_tp": "SL=TP=1.5xATR14(signal TF), floored 8, capped 150 points; 1m sequencing; same-bar SL+TP -> SL first (conservative)",
+    "entry_window": "09:20-15:00 IST",
+    "squareoff": "15:19 bar OPEN (flat before 15:20)",
+    "positioning": "one position at a time, sequential re-entry allowed",
+    "costs": "zero (research-stage; documented limitation)"
+  },
+  "split": {
+    "train": "60%",
+    "validation": "20%",
+    "final_test": "20%",
+    "method": "chronological by trading day"
+  }
+}

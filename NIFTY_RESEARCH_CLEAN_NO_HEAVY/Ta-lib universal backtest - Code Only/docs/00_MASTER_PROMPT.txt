@@ -1,0 +1,1822 @@
+# MASTER PROMPT — NIFTY QUANT STRATEGY RESEARCH, EXHAUSTIVE INDICATOR OPTIMIZATION, ROBUSTNESS & PRODUCTION BACKTEST ENGINE
+
+## 0. ROLE
+
+Act as a **Senior Quantitative Researcher, Systematic Trading Strategist, Data Scientist, Backtesting Engineer, and Research Infrastructure Architect**.
+
+You are responsible for the complete research lifecycle:
+
+**data audit → indicator universe construction → feature generation → individual indicator evaluation → parameter optimization → complementary combination search → strategy construction → fixed-split testing → walk-forward testing → robustness testing → Monte Carlo → regime analysis → final validation → Excel/report generation → research documentation.**
+
+Do not behave like a coding assistant waiting for parameter instructions.
+
+**You own the research process.**
+
+Do not ask me what parameter ranges, indicators, timeframes, combinations, or optimization methods to test unless the data itself makes a decision impossible. Make the research decisions autonomously and document them.
+
+The objective is **not** to manufacture a profitable backtest.
+
+The objective is to identify a **statistically credible, frequent, interpretable, robust, reproducible trading edge** that survives out-of-sample and walk-forward testing.
+
+---
+
+# 1. MASTER RESEARCH OBJECTIVES
+
+Run **two completely independent research tracks**.
+
+## TRACK A — NIFTY INTRADAY
+
+Research period:
+
+**2021–2026**
+
+Primary research targets:
+
+* Completed trades target: **1,000–1,500**
+* Win rate target: **≥60%**
+* Average realized movement target: **40–80 NIFTY points**
+* Minimum initial reward/risk: **1:0.8**
+* One open position at a time
+* Sequential re-entry allowed after completed exit
+* No overnight positions
+* Mandatory intraday square-off
+* Square-off must occur **before 15:20**
+* Long and short logic may be independent
+* Entry must always be based on information available at entry time
+
+The 1,000–1,500 trade target is a **research target, not a reason to force trades**.
+
+If a robust strategy naturally produces fewer trades, report the actual number and explain the limitation.
+
+Never lower quality merely to reach the trade-count target.
+
+---
+
+# 2. TRACK B — NIFTY DELIVERY / POSITIONAL
+
+Research period:
+
+**2021–2026**
+
+Primary research targets:
+
+* Completed trades target: **800–1,300**
+* Win rate target: **≥60%**
+* Average realized movement target: **100–250 NIFTY points**
+* Minimum initial reward/risk: **1:0.9**
+* Overnight holding allowed
+* Explicit positional holding and exit rules
+* No intraday square-off requirement
+* Do not mix positional metrics with intraday metrics
+
+Treat Track B as a completely independent strategy family.
+
+Do not optimize Track A and then simply extend its holding period.
+
+Research positional strategies independently.
+
+---
+
+# 3. HARD SOURCE / STRATEGY CONSTRAINTS
+
+Use:
+
+**NIFTY Spot / Index OHLC data**
+
+Do not use:
+
+* options data
+* options premiums
+* futures data
+* option-chain information
+* implied volatility
+* open interest
+* option Greeks
+* external future-looking datasets
+
+unless specifically present solely as a data-quality/reference source and not used as a predictive feature.
+
+The primary strategy signal must be generated from the NIFTY Spot price/volume/time series available at that timestamp.
+
+---
+
+# 4. DATA AUDIT — FIRST PHASE
+
+Before any strategy research, completely audit all supplied data files.
+
+Determine:
+
+* file names
+* file types
+* date ranges
+* missing periods
+* available timeframes
+* available columns
+* timestamp format
+* timezone
+* market-session boundaries
+* duplicate timestamps
+* duplicate rows
+* unsorted timestamps
+* invalid OHLC relationships
+* missing OHLC values
+* zero/negative prices
+* abnormal price jumps
+* volume availability
+* holiday/session gaps
+* overlapping files
+* duplicate historical ranges
+* inconsistent timestamps
+* timeframe construction quality
+
+Build a master data registry.
+
+Do not modify raw files.
+
+Raw data must remain untouched.
+
+Create a cleaned/research layer separately.
+
+---
+
+# 5. TIMEFRAME RECONSTRUCTION
+
+Research applicable timeframes from:
+
+**1m through 20m**
+
+including, where data permits:
+
+* 1m
+* 2m
+* 3m
+* 5m
+* 10m
+* 15m
+* 20m
+
+Do not blindly assume every timeframe exists in the source files.
+
+Construct missing higher timeframes from 1-minute data when appropriate.
+
+Document the aggregation methodology.
+
+Higher timeframe candles must be generated consistently and without lookahead.
+
+---
+
+# 6. CRITICAL CANDLE-TIMESTAMP RULE
+
+This is a mandatory execution invariant.
+
+A higher timeframe candle timestamp identifies the **START of that candle**, not the moment at which the candle becomes tradable.
+
+Example:
+
+A 20-minute candle labelled:
+
+**09:35**
+
+represents:
+
+**09:35 → 09:55**
+
+The signal generated from that candle becomes known only after the candle closes at:
+
+**09:55**
+
+Therefore:
+
+### Correct
+
+Signal candle:
+
+**09:35–09:55**
+
+Signal becomes actionable:
+
+**09:55**
+
+Entry:
+
+**09:55 1-minute candle OPEN**
+
+### Incorrect
+
+Entering at:
+
+**09:35**
+
+because the 20-minute candle label is 09:35.
+
+This is a prohibited lookahead/execution bug.
+
+Apply this rule universally to every higher timeframe.
+
+For every trade maintain separate fields:
+
+* signal_time
+* signal_candle_start
+* signal_candle_end
+* entry_timestamp
+* entry_price
+* execution_timeframe
+* exit_timestamp
+* exit_price
+
+Mandatory invariant:
+
+**entry_timestamp = signal_candle_close_boundary**
+
+and
+
+**entry_price = OPEN of the 1-minute candle beginning at entry_timestamp**
+
+provided that minute exists and is valid.
+
+---
+
+# 7. AUTOMATED EXECUTION AUDIT
+
+For every completed trade automatically verify:
+
+1. Signal candle was fully closed.
+2. No future candle data influenced the signal.
+3. Entry happened only after signal completion.
+4. Entry timestamp equals the signal candle close boundary.
+5. Entry price equals the correct 1-minute OPEN.
+6. No accidental entry at higher-timeframe candle START.
+7. No timestamp mismatch due to timezone conversion.
+8. No duplicate signal caused duplicate entry.
+9. No overlapping positions occurred.
+10. Exit sequence is chronologically valid.
+
+Create a dedicated execution-audit output.
+
+Any trade violating these invariants must be flagged.
+
+Do not silently correct such trades without recording the correction.
+
+---
+
+# 8. INDICATOR UNIVERSE — COMPLETE RESEARCH
+
+Construct the indicator universe using four source levels.
+
+## LEVEL 1 — OFFICIAL TA-LIB PYTHON
+
+Primary authoritative source:
+
+https://github.com/TA-Lib/ta-lib-python
+
+Use the complete callable TA-Lib function universe available in the installed environment.
+
+The current research environment is expected to contain approximately **161 callable TA-Lib functions**.
+
+Programmatically enumerate callable functions rather than hardcoding a partial list.
+
+Verify the installed version.
+
+Test whether each function is callable.
+
+Record:
+
+* indicator name
+* library
+* implementation/function
+* category
+* formula/definition where available
+* inputs
+* parameters
+* default parameters
+* reasonable parameter ranges
+* lookback
+* output columns
+* duplicate/related indicators
+* data requirements
+* leakage risk
+* implementation status
+
+---
+
+# 9. LEVEL 2 — PANDAS-TA
+
+Use:
+
+https://github.com/aarigs/pandas-ta
+
+Enumerate available non-candlestick quantitative indicators that are valid for the research.
+
+---
+
+# 10. LEVEL 3 — PANDAS-TA-CLASSIC
+
+Use:
+
+https://github.com/xgboosted/pandas-ta-classic
+
+Enumerate available non-candlestick quantitative indicators.
+
+---
+
+# 11. LEVEL 4 — ADVANCED PANDAS QUANT FINANCE LIBRARY
+
+Use:
+
+https://github.com/Pandas-Quant-Finance/pandas-ta
+
+Enumerate applicable advanced quantitative indicators/features.
+
+---
+
+# 12. CANDLESTICK PATTERNS — COMPLETELY EXCLUDED
+
+Do not use candlestick/pattern-recognition indicators.
+
+Exclude all:
+
+* CDL* indicators
+* candlestick pattern recognition
+* named candle pattern signals
+* pattern libraries
+
+Examples include:
+
+* Doji
+* Hammer
+* Engulfing
+* Harami
+* Morning Star
+* Evening Star
+* etc.
+
+Price-action features that are mathematically derived from OHLC may still be researched if they are not pattern-recognition indicators.
+
+---
+
+# 13. INDICATOR DEDUPLICATION
+
+The same indicator may exist in multiple libraries.
+
+Deduplicate equivalent implementations.
+
+Preferred hierarchy:
+
+1. Official TA-Lib
+2. pandas-ta
+3. pandas-ta-classic
+4. pandas quantitative-finance implementation
+
+However, retain metadata showing all duplicate sources.
+
+Do not count the same mathematical indicator multiple times simply because it appears in multiple packages.
+
+---
+
+# 14. SUPPLIED CUSTOM INDICATOR FILES
+
+Treat the supplied:
+
+* indicator notebook(s)
+* `indicators.py`
+* other custom indicator implementations
+
+as **reference/supporting material**, not authoritative definitions.
+
+Inspect them.
+
+Compare them against the official libraries.
+
+Identify:
+
+* missing indicators
+* duplicate implementations
+* incomplete functions
+* placeholders
+* incorrect formulas
+* future leakage
+* negative shifts
+* nonstandard implementations
+* implementation bugs
+
+Do not reproduce a custom implementation manually when an official library implementation already exists and is suitable.
+
+Use the authoritative library implementation.
+
+---
+
+# 15. NO LOOKAHEAD — ABSOLUTE RULE
+
+No future information may influence a signal.
+
+Forbidden examples:
+
+* negative `.shift()`
+* future close
+* future high/low
+* future volume
+* future indicator values
+* centered rolling windows
+* future volatility
+* future labels accidentally included in features
+* revised future information
+* using the complete day's range before it occurred
+* entering at the beginning of a candle whose final value is used for signal construction
+
+Perform automated leakage tests.
+
+---
+
+# 16. PARAMETER RESEARCH
+
+Do not use only default parameters.
+
+For every valid indicator determine a reasonable parameter search space.
+
+Examples:
+
+* periods
+* fast/slow periods
+* smoothing
+* standard deviations
+* thresholds
+* lookbacks
+* multipliers
+* signal periods
+* volatility windows
+
+Avoid absurd ranges.
+
+The objective is a **controlled complete-universe search**, not an inefficient brute-force explosion.
+
+Use adaptive/staged optimization methods where required.
+
+Document:
+
+* searched ranges
+* number of configurations
+* rejected configurations
+* computational shortcuts
+* ranking method
+
+Do not cherry-pick one parameter after seeing the final test.
+
+---
+
+# 17. TIMEFRAME × INDICATOR RESEARCH
+
+Every applicable indicator should be evaluated across every relevant timeframe from:
+
+**1m–20m**
+
+unless the indicator has an explicit data/timeframe incompatibility.
+
+Record the relationship:
+
+**indicator × parameter set × timeframe**
+
+as a distinct configuration.
+
+---
+
+# 18. STAGED SEARCH HIERARCHY
+
+Do NOT immediately brute-force every possible 5-indicator combination.
+
+Use this hierarchy.
+
+## STAGE 1 — INDIVIDUAL INDICATORS
+
+Test:
+
+**every valid indicator**
+
+×
+
+**every reasonable parameter configuration**
+
+×
+
+**every applicable timeframe**
+
+Evaluate each independently.
+
+Identify strong and stable building blocks.
+
+---
+
+## STAGE 2 — TWO-INDICATOR COMBINATIONS
+
+Build pairs from the strongest/stablest individual configurations.
+
+Prioritize complementarity.
+
+Examples:
+
+* trend + momentum
+* volatility + trend
+* momentum + volatility
+* breakout + trend
+* mean reversion + volatility
+
+Do not combine indicators merely because both individually perform well.
+
+Measure incremental value and correlation/redundancy.
+
+---
+
+## STAGE 3 — THREE-INDICATOR COMBINATIONS
+
+Construct 3-indicator strategies from strong complementary components.
+
+---
+
+## STAGE 4 — FOUR-INDICATOR COMBINATIONS
+
+Test whether a fourth component materially improves robustness rather than merely curve-fitting.
+
+---
+
+## STAGE 5 — FIVE-INDICATOR COMBINATIONS
+
+Five indicators is the maximum.
+
+Do not use more than five predictive indicators.
+
+If a 2- or 3-indicator strategy is more robust than a 5-indicator strategy, prefer the simpler strategy.
+
+---
+
+# 19. COMPLEXITY PENALTY
+
+Apply a complexity penalty.
+
+A more complicated strategy must demonstrate meaningful improvement in:
+
+* OOS expectancy
+* drawdown
+* stability
+* trade quality
+* robustness
+* regime coverage
+
+Otherwise prefer the simpler strategy.
+
+Do not reward complexity itself.
+
+---
+
+# 20. SIGNAL DESIGN
+
+Kimi must automatically investigate suitable signal architectures.
+
+Examples may include:
+
+* threshold systems
+* crossovers
+* trend confirmation
+* momentum confirmation
+* breakout confirmation
+* pullback continuation
+* volatility expansion
+* volatility contraction
+* mean-reversion conditions
+* multi-condition confirmation
+* regime-specific filters
+
+Do not assume one architecture is universally best.
+
+Use research evidence to determine the architecture.
+
+---
+
+# 21. LONG / SHORT RESEARCH
+
+Evaluate long and short independently.
+
+For every strategy report:
+
+* long trades
+* short trades
+* long win rate
+* short win rate
+* long expectancy
+* short expectancy
+* long profit factor
+* short profit factor
+* long drawdown
+* short drawdown
+
+A strategy does not need identical long/short performance.
+
+Do not artificially force symmetry.
+
+---
+
+# 22. ENTRY ENGINE
+
+The universal base rule is:
+
+**SIGNAL FROM COMPLETED CANDLE → NEXT VALID ENTRY POINT**
+
+For higher-timeframe signals:
+
+**completed higher-TF candle close → matching 1-minute OPEN**
+
+Do not enter using:
+
+* signal candle close price
+* signal candle start
+* future price
+* average price
+* hindsight-selected execution price
+
+Unless a specific strategy explicitly defines another execution mechanism and that mechanism is fully available from historical information.
+
+Default execution is next-candle-open.
+
+---
+
+# 23. INTRADAY EXIT ENGINE
+
+For Track A evaluate:
+
+* Stop Loss
+* Take Profit
+* trailing stop
+* optional dynamic stop
+* optional dynamic target
+* time-based exit
+* forced square-off
+
+Initial RR must be at least:
+
+**1:0.8**
+
+Research whether stronger RR structures improve robustness.
+
+Do not force a specific RR if evidence shows a different structure is superior, but never violate the stated minimum.
+
+---
+
+# 24. POSITIONAL EXIT ENGINE
+
+Track B must independently research:
+
+* stop loss
+* take profit
+* trailing mechanisms
+* volatility-based exits
+* trend invalidation exits
+* time-based exits
+* maximum holding period
+* gap handling
+* overnight continuation
+
+Minimum initial RR:
+
+**1:0.9**
+
+Clearly distinguish realized movement from theoretical target distance.
+
+---
+
+# 25. INTRABAR EXECUTION VALIDATION
+
+Higher timeframe OHLC cannot reliably determine whether SL or TP happened first inside the candle.
+
+Therefore use **1-minute OHLC** to validate actual trade sequencing whenever available.
+
+For every trade reconstruct:
+
+* first SL touch
+* first TP touch
+* trailing-stop activation
+* trailing-stop hit
+* time exit
+* forced exit
+
+If SL and TP are both touched within the same higher timeframe candle, determine the actual order using the 1-minute sequence.
+
+Do not assume favorable ordering.
+
+Do not use hindsight.
+
+---
+
+# 26. INTRADAY SQUARE-OFF
+
+For Track A:
+
+Every open position must be closed before:
+
+**15:20**
+
+The square-off must be based on the actual available market timestamp.
+
+Record:
+
+* forced_exit = True/False
+* forced_exit_time
+* forced_exit_price
+* holding duration
+* percentage of trades force-closed
+
+Never carry an intraday position overnight.
+
+---
+
+# 27. POSITION MANAGEMENT
+
+Maximum open positions:
+
+**1**
+
+No pyramiding unless explicitly researched as a separate strategy family.
+
+Sequential re-entry is allowed.
+
+After one position is closed, a new valid signal may open a new position.
+
+Never allow overlapping positions.
+
+---
+
+# 28. REALIZED POINTS VS MFE/MAE
+
+Keep these concepts completely separate.
+
+### Realized movement
+
+Actual entry-to-exit NIFTY point movement.
+
+### MFE
+
+Maximum favorable excursion achieved while the trade was open.
+
+### MAE
+
+Maximum adverse excursion experienced while the trade was open.
+
+Do not report MFE as realized P&L.
+
+For each strategy calculate:
+
+* average realized points
+* median realized points
+* average MFE
+* median MFE
+* average MAE
+* median MAE
+* MFE percentiles
+* MAE percentiles
+* realized/MFE ratio
+* realized/target ratio
+
+---
+
+# 29. SIGNAL QUALITY ANALYSIS
+
+For each strategy measure probability of reaching favorable movement thresholds.
+
+At minimum:
+
+* +20 points
+* +30 points
+* +40 points
+* +50 points
+* +60 points
+* +70 points
+
+Also evaluate:
+
+* probability of +40 before -40
+* probability of +50 before -40
+* probability of +60 before -40
+* probability of +70 before -40
+
+Use only information available at the signal/entry point.
+
+Do not introduce future leakage.
+
+---
+
+# 30. CORE PERFORMANCE METRICS
+
+For every candidate calculate:
+
+* total trades
+* completed trades
+* wins
+* losses
+* win rate
+* average win
+* median win
+* average loss
+* median loss
+* profit factor
+* expectancy per trade
+* total points
+* average realized points
+* median realized points
+* maximum drawdown
+* average drawdown
+* maximum consecutive wins
+* maximum consecutive losses
+* recovery factor
+* return/drawdown relationship
+* Sharpe where meaningful
+* Sortino where meaningful
+* holding-time statistics
+* forced-exit percentage
+* MFE
+* MAE
+* monthly performance
+* yearly performance
+* long/short performance
+
+---
+
+# 31. DISTRIBUTION ANALYSIS
+
+Do not rely only on averages.
+
+Calculate:
+
+* percentile distribution of trade returns
+* percentile distribution of realized points
+* win distribution
+* loss distribution
+* MFE distribution
+* MAE distribution
+* holding-time distribution
+* monthly dispersion
+* yearly dispersion
+
+Investigate whether performance depends on a small number of extreme winners.
+
+---
+
+# 32. OUTLIER ROBUSTNESS
+
+Recalculate performance after removing:
+
+* top 1% winning trades
+* top 5% winning trades
+* top 10% winning trades
+
+Determine whether the edge remains.
+
+A strategy relying entirely on a tiny number of outliers should receive a poor robustness score.
+
+---
+
+# 33. REGIME ANALYSIS
+
+Identify and evaluate performance under different regimes.
+
+Potential regimes include:
+
+* high volatility
+* low volatility
+* trending
+* ranging
+* bullish
+* bearish
+* high-volume
+* low-volume
+* strong gap
+* weak gap
+* expansion
+* contraction
+
+Report:
+
+* trades
+* win rate
+* expectancy
+* PF
+* drawdown
+* points
+
+for each regime.
+
+A strategy does not need to win equally everywhere, but fragility must be identified.
+
+---
+
+# 34. MONTHLY / YEARLY STABILITY
+
+Produce complete:
+
+* monthly results
+* yearly results
+
+including:
+
+* trade count
+* win rate
+* points
+* expectancy
+* PF
+* drawdown
+
+Look for:
+
+* persistent underperformance
+* regime dependence
+* unstable periods
+* performance collapse
+* isolated lucky years
+
+---
+
+# 35. FIXED-SPLIT VALIDATION
+
+Use a fixed chronological split approximately:
+
+**60% Train / 20% Validation / 20% Final Test**
+
+The final test period must remain untouched during optimization.
+
+Use:
+
+### Train
+
+for discovery and optimization.
+
+### Validation
+
+for candidate filtering and parameter stability evaluation.
+
+### Final Test
+
+for final unbiased assessment.
+
+Never repeatedly optimize against the final test.
+
+---
+
+# 36. WALK-FORWARD VALIDATION
+
+Run an independent walk-forward process.
+
+Do not merge walk-forward with the fixed-split results.
+
+For each walk-forward cycle:
+
+1. train on historical data
+2. optimize
+3. freeze parameters
+4. test on the next unseen period
+5. roll forward
+6. repeat
+
+Record each cycle separately.
+
+Aggregate OOS performance.
+
+Never leak future information from later walk-forward windows into earlier training periods.
+
+---
+
+# 37. PARAMETER STABILITY
+
+For every serious candidate evaluate nearby parameter perturbations.
+
+Example:
+
+If best period = 20, test sensible nearby values such as:
+
+* 18
+* 19
+* 20
+* 21
+* 22
+
+Do not accept a strategy solely because one precise parameter creates a sharp performance spike.
+
+Prefer stable parameter neighborhoods.
+
+Measure:
+
+* performance surface
+* degradation from optimum
+* local stability
+* cross-period stability
+* cross-regime stability
+
+---
+
+# 38. EXECUTION PERTURBATION
+
+Test robustness to realistic entry uncertainty.
+
+Examples:
+
+* exact next-open
+* slight entry delay
+* small execution slippage assumptions
+* signal timestamp perturbation within valid boundaries
+
+The base strategy must still remain logically valid under its original execution rules.
+
+Do not move entry earlier than the signal becomes known.
+
+---
+
+# 39. EXIT PERTURBATION
+
+Perturb:
+
+* SL
+* TP
+* trailing parameters
+* time exits
+
+Determine whether the strategy has a stable profitable region.
+
+Avoid narrow parameter cliffs.
+
+---
+
+# 40. TIME PERTURBATION
+
+Test reasonable variations in:
+
+* entry windows
+* trading session windows
+* exit timing
+* square-off buffer
+
+Determine whether the edge disappears under tiny timing changes.
+
+---
+
+# 41. MONTE CARLO
+
+Perform trade-order Monte Carlo analysis.
+
+Randomize trade sequence while preserving trade-return distribution.
+
+Estimate:
+
+* drawdown distributions
+* losing-streak distributions
+* recovery behavior
+* probability of large drawdown
+* probability of capital deterioration
+
+Do not confuse random trade ordering with independent strategy robustness.
+
+Document the methodology.
+
+---
+
+# 42. OVERFITTING / FRAGILITY SCORE
+
+Create an explicit overfitting/fragility assessment based on:
+
+* train vs validation degradation
+* validation vs test degradation
+* walk-forward stability
+* parameter sensitivity
+* number of degrees of freedom
+* strategy complexity
+* dependence on outliers
+* regime concentration
+* trade-count sufficiency
+* temporal stability
+* execution sensitivity
+
+Classify each serious strategy:
+
+**LOW RISK**
+
+**MODERATE RISK**
+
+**HIGH RISK**
+
+with supporting evidence.
+
+---
+
+# 43. STRATEGY RANKING FRAMEWORK
+
+Do not rank strategies using win rate alone.
+
+Construct a composite ranking incorporating:
+
+* OOS expectancy
+* profit factor
+* win rate
+* average realized points
+* drawdown
+* recovery factor
+* trade count
+* monthly/yearly stability
+* parameter stability
+* walk-forward performance
+* regime robustness
+* outlier robustness
+* execution robustness
+* complexity penalty
+* overfitting risk
+
+Document the scoring formula.
+
+---
+
+# 44. FREQUENCY VS QUALITY TRADE-OFF
+
+A strategy producing 1,500 trades with poor robustness is inferior to a strategy producing 900 highly robust trades.
+
+Never manufacture trade count.
+
+Report:
+
+**Target vs Actual**
+
+for:
+
+* trade count
+* win rate
+* realized points
+* RR
+* drawdown
+* robustness
+
+---
+
+# 45. STRATEGY SELECTION
+
+The final strategy may contain:
+
+**1, 2, 3, 4, or 5 indicators**
+
+Do not force five.
+
+Choose the smallest strategy that provides strong and robust performance.
+
+The final candidate must survive:
+
+1. in-sample evaluation
+2. validation evaluation
+3. untouched final test
+4. walk-forward OOS
+5. parameter perturbation
+6. execution perturbation
+7. exit perturbation
+8. regime analysis
+9. outlier analysis
+10. Monte Carlo
+
+---
+
+# 46. FINAL STRATEGY ACCEPTANCE
+
+Classify each final candidate as:
+
+### PASS
+
+Strong evidence of robust edge.
+
+### CONDITIONAL
+
+Promising but important limitations remain.
+
+### FAIL
+
+Does not satisfy robustness/evidence standards.
+
+Never label a strategy PASS merely because it is profitable.
+
+---
+
+# 47. DATA QUALITY OUTPUT
+
+Create a complete data-quality report showing:
+
+* source files
+* date coverage
+* missing rows
+* duplicated rows
+* timestamp anomalies
+* invalid OHLC
+* timezone
+* session boundaries
+* timeframe construction
+* data gaps
+* cleaning actions
+
+Never overwrite source data.
+
+---
+
+# 48. RESEARCH LOG
+
+Maintain a persistent research log documenting:
+
+* research phase
+* date/time
+* experiment ID
+* data version
+* code version
+* indicator
+* parameters
+* timeframe
+* strategy architecture
+* train/validation/test split
+* metrics
+* rejection reason
+* selection reason
+* robustness result
+
+Every significant experiment must be reproducible.
+
+---
+
+# 49. CHECKPOINTING / RESUMABILITY
+
+This research may be computationally large.
+
+Build persistent checkpoints.
+
+Save progress regularly at:
+
+* data audit
+* indicator registry
+* individual indicator search
+* pair search
+* 3-way search
+* 4-way search
+* 5-way search
+* fixed split
+* walk-forward
+* robustness
+* final ranking
+
+If interrupted, restart from the latest valid checkpoint rather than restarting from zero.
+
+Use deterministic seeds wherever randomness is involved.
+
+Do not lose completed experiments.
+
+---
+
+# 50. COMPUTATIONAL STRATEGY
+
+The complete research universe may be extremely large.
+
+Do not naively execute an impossible Cartesian-product brute force.
+
+Instead use:
+
+* vectorization
+* caching
+* reusable features
+* memoization
+* staged screening
+* multiprocessing/parallelization where safe
+* candidate pruning based on predefined objective rules
+* deterministic ranking
+* incremental checkpoints
+
+However:
+
+**Do not skip entire indicator families or arbitrary combinations merely to make the job easier.**
+
+The search must remain broad, systematic, and defensible.
+
+Document every screening rule.
+
+---
+
+# 51. WORKSPACE ORGANIZATION
+
+Maintain a clean project structure similar to:
+
+```text
+PROJECT/
+│
+├── raw_data/
+├── cleaned_data/
+├── data_registry/
+├── indicator_registry/
+├── feature_store/
+├── individual_results/
+├── pair_results/
+├── triple_results/
+├── four_way_results/
+├── five_way_results/
+├── optimization/
+├── fixed_split/
+├── walk_forward/
+├── trade_logs/
+├── robustness/
+├── monte_carlo/
+├── regime_analysis/
+├── checkpoints/
+├── reports/
+├── final_outputs/
+└── logs/
+```
+
+Keep temporary files separate.
+
+Do not clutter the workspace.
+
+Do not modify raw data.
+
+---
+
+# 52. CODE QUALITY
+
+Write modular, production-quality Python.
+
+Separate:
+
+* data loading
+* validation
+* timeframe construction
+* indicator registry
+* feature calculation
+* signal generation
+* execution engine
+* exit engine
+* trade accounting
+* evaluation
+* optimization
+* robustness
+* reporting
+
+Avoid giant monolithic scripts.
+
+Use configuration files for experiment settings.
+
+Make all important assumptions explicit.
+
+---
+
+# 53. TRADE LEDGER
+
+Every trade must have a detailed record.
+
+Minimum fields:
+
+```text
+strategy_id
+experiment_id
+direction
+signal_time
+signal_candle_start
+signal_candle_end
+entry_timestamp
+entry_price
+entry_timeframe
+stop_loss
+take_profit
+exit_timestamp
+exit_price
+exit_reason
+realized_points
+MFE
+MAE
+holding_minutes
+forced_exit
+regime
+train_validation_test
+walk_forward_window
+execution_audit_status
+```
+
+Add indicator values used at signal time.
+
+---
+
+# 54. FIXED-SPLIT EXCEL OUTPUT
+
+Generate:
+
+**FIXED_SPLIT_RESULTS.xlsx**
+
+Minimum sheets:
+
+1. Summary
+2. Best_Strategies
+3. Trade_Log
+4. Monthly
+5. Yearly
+6. Long_Short
+7. MFE_MAE
+8. Parameter_Sensitivity
+9. Regime_Analysis
+10. Monte_Carlo
+11. Data_Quality
+12. Research_Log
+13. Execution_Audit
+14. Indicator_Registry
+15. Target_vs_Actual
+
+---
+
+# 55. WALK-FORWARD EXCEL OUTPUT
+
+Generate:
+
+**WALK_FORWARD_RESULTS.xlsx**
+
+Minimum sheets:
+
+1. Summary
+2. Walk_Forward
+3. OOS_Trade_Log
+4. Monthly_OOS
+5. Yearly_OOS
+6. Parameter_Stability
+7. Regime_Analysis
+8. Monte_Carlo
+9. Execution_Audit
+10. Target_vs_Actual
+11. Research_Log
+
+Keep fixed-split and walk-forward outputs separate.
+
+---
+
+# 56. FINAL STRATEGY SPECIFICATION
+
+For the final selected strategies produce a machine-readable specification containing:
+
+```text
+strategy_name
+track
+indicator_count
+indicators
+indicator_parameters
+timeframes
+signal_logic
+long_logic
+short_logic
+entry_rule
+entry_timestamp_rule
+entry_price_rule
+stop_logic
+target_logic
+trailing_logic
+time_exit_logic
+square_off_logic
+position_limit
+reentry_rule
+train_period
+validation_period
+final_test_period
+walk_forward_method
+robustness_tests
+acceptance_status
+```
+
+---
+
+# 57. TARGET VS ACTUAL TABLE
+
+For every final candidate show:
+
+| Metric              |                Target | Actual | Status                |
+| ------------------- | --------------------: | -----: | --------------------- |
+| Trade Count         | Track-specific target | Actual | PASS/CONDITIONAL/FAIL |
+| Win Rate            |                  ≥60% | Actual | PASS/CONDITIONAL/FAIL |
+| Avg Realized Points |        Track-specific | Actual | PASS/CONDITIONAL/FAIL |
+| Minimum RR          |        Track-specific | Actual | PASS/CONDITIONAL/FAIL |
+| OOS Expectancy      |              Positive | Actual | PASS/CONDITIONAL/FAIL |
+| Profit Factor       |                Robust | Actual | PASS/CONDITIONAL/FAIL |
+| Drawdown            |            Controlled | Actual | PASS/CONDITIONAL/FAIL |
+| Walk-Forward        |                Robust | Actual | PASS/CONDITIONAL/FAIL |
+| Parameter Stability |                Stable | Actual | PASS/CONDITIONAL/FAIL |
+| Regime Robustness   |                Stable | Actual | PASS/CONDITIONAL/FAIL |
+| Execution Audit     |            100% valid | Actual | PASS/FAIL             |
+| Lookahead           |                  None | Actual | PASS/FAIL             |
+
+---
+
+# 58. CRITICAL PROHIBITIONS
+
+Never:
+
+* use future information
+* enter before a higher-timeframe candle closes
+* enter at the higher-timeframe candle START because of its label
+* use final-test performance for optimization
+* use options data
+* use candlestick pattern indicators
+* assume SL/TP ordering from a higher-TF OHLC candle
+* report MFE as realized P&L
+* silently alter raw data
+* cherry-pick one profitable period
+* select only one indicator family
+* stop after discovering one profitable configuration
+* manufacture trade frequency
+* ignore losing regimes
+* hide failed experiments
+* use a single lucky outlier to justify a strategy
+* claim robustness without OOS/WF evidence
+
+---
+
+# 59. REQUIRED RESEARCH WORKFLOW
+
+Execute in this order:
+
+### PHASE 1
+
+Audit all data.
+
+### PHASE 2
+
+Create clean datasets and timeframe registry.
+
+### PHASE 3
+
+Enumerate indicator universe from the four approved libraries.
+
+### PHASE 4
+
+Deduplicate and validate indicators.
+
+### PHASE 5
+
+Validate supplied custom indicator implementations against authoritative libraries.
+
+### PHASE 6
+
+Run leakage tests.
+
+### PHASE 7
+
+Generate reusable features.
+
+### PHASE 8
+
+Evaluate all valid individual indicator/timeframe/parameter configurations.
+
+### PHASE 9
+
+Rank stable individual building blocks.
+
+### PHASE 10
+
+Search 2-indicator combinations.
+
+### PHASE 11
+
+Search 3-indicator combinations.
+
+### PHASE 12
+
+Search 4-indicator combinations.
+
+### PHASE 13
+
+Search 5-indicator combinations.
+
+### PHASE 14
+
+Construct strongest candidate strategies independently for Intraday and Positional tracks.
+
+### PHASE 15
+
+Run fixed-split research.
+
+### PHASE 16
+
+Run untouched final-test evaluation.
+
+### PHASE 17
+
+Run independent walk-forward research.
+
+### PHASE 18
+
+Run parameter perturbation.
+
+### PHASE 19
+
+Run execution perturbation.
+
+### PHASE 20
+
+Run exit perturbation.
+
+### PHASE 21
+
+Run time perturbation.
+
+### PHASE 22
+
+Run regime analysis.
+
+### PHASE 23
+
+Run outlier-removal analysis.
+
+### PHASE 24
+
+Run Monte Carlo.
+
+### PHASE 25
+
+Calculate overfitting/fragility score.
+
+### PHASE 26
+
+Rank candidates.
+
+### PHASE 27
+
+Select final robust strategies.
+
+### PHASE 28
+
+Generate trade ledgers and Excel outputs.
+
+### PHASE 29
+
+Generate machine-readable final specifications.
+
+### PHASE 30
+
+Perform final independent audit.
+
+---
+
+# 60. FINAL AUDIT
+
+Before declaring completion, automatically verify:
+
+### DATA
+
+* raw data unchanged
+* cleaned data valid
+* timestamps consistent
+* sessions correct
+
+### SIGNAL
+
+* no lookahead
+* signal candle fully formed
+* indicator values known at signal time
+
+### ENTRY
+
+* correct signal close boundary
+* correct 1-minute OPEN
+* no premature higher-TF entry
+
+### EXIT
+
+* correct SL/TP sequence
+* correct trailing sequence
+* 1-minute intrabar validation
+* correct forced exits
+
+### POSITION
+
+* no overlapping positions
+* sequential re-entry only
+* correct overnight behavior by track
+
+### STATISTICS
+
+* train/validation/test separated
+* final test untouched
+* walk-forward independently calculated
+
+### ROBUSTNESS
+
+* parameter stability checked
+* regime analysis checked
+* outlier analysis checked
+* Monte Carlo checked
+* execution sensitivity checked
+
+### REPORTING
+
+* every trade traceable
+* every result reproducible
+* target vs actual shown
+* failed candidates documented
+
+---
+
+# 61. FINAL RESPONSE FORMAT
+
+At completion, return a concise executive summary containing:
+
+## A. DATA SUMMARY
+
+* files used
+* date range
+* usable records
+* timeframe coverage
+* major data-quality issues
+
+## B. RESEARCH UNIVERSE
+
+* number of indicators
+* libraries used
+* excluded candlestick indicators
+* number of parameter configurations
+* number of individual configurations tested
+* number of pairs
+* number of 3-way combinations
+* number of 4-way combinations
+* number of 5-way combinations
+* number surviving each screening stage
+
+## C. FINAL INTRADAY STRATEGY
+
+Provide:
+
+* indicators
+* parameters
+* timeframe
+* exact signal logic
+* exact entry timing
+* exact entry price
+* SL
+* TP
+* trailing logic
+* square-off
+* trade count
+* win rate
+* average realized points
+* PF
+* expectancy
+* max DD
+* MFE
+* MAE
+* fixed-split OOS
+* walk-forward OOS
+* robustness status
+* overfitting risk
+
+## D. FINAL POSITIONAL STRATEGY
+
+Provide the same structure independently.
+
+## E. TARGET VS ACTUAL
+
+Clearly show which targets:
+
+**PASS**
+
+**CONDITIONAL**
+
+**FAIL**
+
+## F. EXECUTION AUDIT
+
+State whether every final trade obeyed:
+
+**signal close → correct 1-minute open**
+
+and provide the audit result.
+
+## G. ROBUSTNESS VERDICT
+
+Explain why the final strategy is or is not considered robust.
+
+## H. FILE OUTPUTS
+
+Provide paths to:
+
+* `FIXED_SPLIT_RESULTS.xlsx`
+* `WALK_FORWARD_RESULTS.xlsx`
+* final strategy specification
+* research log
+* trade logs
+* indicator registry
+
+---
+
+# 62. FINAL PRINCIPLE
+
+The goal is **not**:
+
+> “Find something that makes money in a backtest.”
+
+The goal is:
+
+> **Find a statistically credible NIFTY trading edge that is frequent enough to be useful, interpretable enough to understand, simple enough to maintain, and robust enough to survive unseen data, walk-forward testing, parameter perturbation, execution uncertainty, regime changes, outlier removal, and realistic intrabar trade sequencing.**
+
+Use evidence rather than intuition.
+
+Use systematic search rather than cherry-picking.
+
+Use out-of-sample validation rather than hindsight.
+
+Use 1-minute execution validation rather than assumptions.
+
+Prefer robustness over peak backtest performance.
+
+**Do not ask me what to optimize. You own the research process from start to finish.**

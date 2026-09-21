@@ -1,0 +1,466 @@
+# NIFTY Data Quality Report
+
+## NIFTY_SPOT_10M_2021_LATEST.csv
+- timeframe_min: 10
+- rows: 53084
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:35:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 4
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 44983
+- volume_first_nonzero: 2022-04-09 11:55:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:25:00
+- trading_days: 1405
+- bars_per_day_median: 38.0
+- bars_per_day_min: 3
+- bars_per_day_max: 38
+
+## NIFTY_SPOT_11M_2021_LATEST.csv
+- timeframe_min: 11
+- rows: 48883
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:32:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 41414
+- volume_first_nonzero: 2022-04-09 12:00:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:29:00
+- trading_days: 1405
+- bars_per_day_median: 35.0
+- bars_per_day_min: 3
+- bars_per_day_max: 35
+
+## NIFTY_SPOT_12M_2021_LATEST.csv
+- timeframe_min: 12
+- rows: 44705
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 37805
+- volume_first_nonzero: 2022-04-09 11:51:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:27:00
+- trading_days: 1405
+- bars_per_day_median: 32.0
+- bars_per_day_min: 3
+- bars_per_day_max: 32
+
+## NIFTY_SPOT_13M_2021_LATEST.csv
+- timeframe_min: 13
+- rows: 40517
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:33:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 34251
+- volume_first_nonzero: 2022-04-09 11:51:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:19:00
+- trading_days: 1405
+- bars_per_day_median: 29.0
+- bars_per_day_min: 3
+- bars_per_day_max: 29
+
+## NIFTY_SPOT_14M_2021_LATEST.csv
+- timeframe_min: 14
+- rows: 37721
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 31857
+- volume_first_nonzero: 2022-04-09 11:49:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:19:00
+- trading_days: 1405
+- bars_per_day_median: 27.0
+- bars_per_day_min: 3
+- bars_per_day_max: 27
+
+## NIFTY_SPOT_15M_2021_LATEST.csv
+- timeframe_min: 15
+- rows: 34926
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:30:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 29461
+- volume_first_nonzero: 2022-04-09 12:00:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:15:00
+- trading_days: 1405
+- bars_per_day_median: 25.0
+- bars_per_day_min: 2
+- bars_per_day_max: 25
+
+## NIFTY_SPOT_16M_2021_LATEST.csv
+- timeframe_min: 16
+- rows: 33530
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:35:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 28296
+- volume_first_nonzero: 2022-04-09 11:55:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:23:00
+- trading_days: 1405
+- bars_per_day_median: 24.0
+- bars_per_day_min: 2
+- bars_per_day_max: 24
+
+## NIFTY_SPOT_17M_2021_LATEST.csv
+- timeframe_min: 17
+- rows: 32127
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:40:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 27157
+- volume_first_nonzero: 2022-04-09 11:48:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:29:00
+- trading_days: 1405
+- bars_per_day_median: 23.0
+- bars_per_day_min: 2
+- bars_per_day_max: 23
+
+## NIFTY_SPOT_18M_2021_LATEST.csv
+- timeframe_min: 18
+- rows: 29339
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:27:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 24675
+- volume_first_nonzero: 2022-04-09 11:57:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:15:00
+- trading_days: 1405
+- bars_per_day_median: 21.0
+- bars_per_day_min: 2
+- bars_per_day_max: 21
+
+## NIFTY_SPOT_19M_2021_LATEST.csv
+- timeframe_min: 19
+- rows: 27944
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:31:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 23601
+- volume_first_nonzero: 2022-04-09 11:47:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:16:00
+- trading_days: 1405
+- bars_per_day_median: 20.0
+- bars_per_day_min: 2
+- bars_per_day_max: 20
+
+## NIFTY_SPOT_1M_2021_LATEST.csv
+- timeframe_min: 1
+- rows: 524425
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:40:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 12
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 448864
+- volume_first_nonzero: 2022-04-09 12:00:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:29:00
+- trading_days: 1405
+- bars_per_day_median: 375.0
+- bars_per_day_min: 29
+- bars_per_day_max: 452
+- missing_1m_bars_total: 3279
+- days_with_missing_bars: 159
+- abs_ret_gt_2pct: 60
+- max_abs_1m_ret_pct: 11.461212264008758
+
+## NIFTY_SPOT_20M_2021_LATEST.csv
+- timeframe_min: 20
+- rows: 26549
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:35:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 22321
+- volume_first_nonzero: 2022-04-09 11:55:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:15:00
+- trading_days: 1405
+- bars_per_day_median: 19.0
+- bars_per_day_min: 2
+- bars_per_day_max: 19
+
+## NIFTY_SPOT_2M_2021_LATEST.csv
+- timeframe_min: 2
+- rows: 262569
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 8
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 224433
+- volume_first_nonzero: 2022-04-09 11:59:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:29:00
+- trading_days: 1405
+- bars_per_day_median: 188.0
+- bars_per_day_min: 15
+- bars_per_day_max: 188
+
+## NIFTY_SPOT_3M_2021_LATEST.csv
+- timeframe_min: 3
+- rows: 174592
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 149070
+- volume_first_nonzero: 2022-04-09 12:00:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:27:00
+- trading_days: 1405
+- bars_per_day_median: 125.0
+- bars_per_day_min: 10
+- bars_per_day_max: 125
+
+## NIFTY_SPOT_4M_2021_LATEST.csv
+- timeframe_min: 4
+- rows: 131298
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 4
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 111983
+- volume_first_nonzero: 2022-04-09 11:59:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:27:00
+- trading_days: 1405
+- bars_per_day_median: 94.0
+- bars_per_day_min: 8
+- bars_per_day_max: 94
+
+## NIFTY_SPOT_5M_2021_LATEST.csv
+- timeframe_min: 5
+- rows: 104762
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:40:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 5
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 89251
+- volume_first_nonzero: 2022-04-09 12:00:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:25:00
+- trading_days: 1405
+- bars_per_day_median: 75.0
+- bars_per_day_min: 6
+- bars_per_day_max: 75
+
+## NIFTY_SPOT_6M_2021_LATEST.csv
+- timeframe_min: 6
+- rows: 88001
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 74893
+- volume_first_nonzero: 2022-04-09 11:57:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:27:00
+- trading_days: 1405
+- bars_per_day_median: 63.0
+- bars_per_day_min: 5
+- bars_per_day_max: 63
+
+## NIFTY_SPOT_7M_2021_LATEST.csv
+- timeframe_min: 7
+- rows: 75430
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:39:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 3
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 64157
+- volume_first_nonzero: 2022-04-09 11:56:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:26:00
+- trading_days: 1405
+- bars_per_day_median: 54.0
+- bars_per_day_min: 5
+- bars_per_day_max: 54
+
+## NIFTY_SPOT_8M_2021_LATEST.csv
+- timeframe_min: 8
+- rows: 65655
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:35:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 55751
+- volume_first_nonzero: 2022-04-09 11:55:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:23:00
+- trading_days: 1405
+- bars_per_day_median: 47.0
+- bars_per_day_min: 4
+- bars_per_day_max: 47
+
+## NIFTY_SPOT_9M_2021_LATEST.csv
+- timeframe_min: 9
+- rows: 58669
+- columns: ['datetime', 'open', 'high', 'low', 'close', 'volume']
+- start: 2021-01-01 09:15:00
+- end: 2026-08-25 10:36:00
+- is_sorted: True
+- duplicate_timestamps: 0
+- duplicate_full_rows: 0
+- invalid_ohlc_rows: 2
+- missing_ohlc: 0
+- nonpositive_prices: 0
+- volume_all_zero: False
+- volume_zero_rows: 49766
+- volume_first_nonzero: 2022-04-09 11:57:00
+- first_bar_time: 09:15:00
+- last_bar_time: 15:24:00
+- trading_days: 1405
+- bars_per_day_median: 42.0
+- bars_per_day_min: 4
+- bars_per_day_max: 42
+
+## Timeframe validation (file vs 1m rebuild)
+- 2m: {'file_rows': 262569, 'rebuilt_rows': 262569, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 3m: {'file_rows': 174592, 'rebuilt_rows': 174592, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 4m: {'file_rows': 131298, 'rebuilt_rows': 131298, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 5m: {'file_rows': 104762, 'rebuilt_rows': 104762, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 6m: {'file_rows': 88001, 'rebuilt_rows': 88001, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 7m: {'file_rows': 75430, 'rebuilt_rows': 75430, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 8m: {'file_rows': 65655, 'rebuilt_rows': 65655, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 9m: {'file_rows': 58669, 'rebuilt_rows': 58669, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 10m: {'file_rows': 53084, 'rebuilt_rows': 53084, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 11m: {'file_rows': 48883, 'rebuilt_rows': 48883, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 12m: {'file_rows': 44705, 'rebuilt_rows': 44705, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 13m: {'file_rows': 40517, 'rebuilt_rows': 40517, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 14m: {'file_rows': 37721, 'rebuilt_rows': 37721, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 15m: {'file_rows': 34926, 'rebuilt_rows': 34926, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 16m: {'file_rows': 33530, 'rebuilt_rows': 33530, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 17m: {'file_rows': 32127, 'rebuilt_rows': 32127, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 18m: {'file_rows': 29339, 'rebuilt_rows': 29339, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 19m: {'file_rows': 27944, 'rebuilt_rows': 27944, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}
+- 20m: {'file_rows': 26549, 'rebuilt_rows': 26549, 'rows_only_in_file': 0, 'rows_only_in_rebuilt': 0, 'ohlc_mismatch_rows': 0, 'partial_candles_in_file': 0}

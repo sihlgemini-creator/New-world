@@ -1,0 +1,1754 @@
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-01-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+  (none eligible)
+
+New Portfolio:
+
+Removed: (none)
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-02-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+  (none eligible)
+
+New Portfolio:
+
+Removed: (none)
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-03-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+  (none eligible)
+
+New Portfolio:
+
+Removed: (none)
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-04-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS              9.15%
+2. INFY              8.71%
+3. ASIANPAINT        8.42%
+4. PIDILITIND        8.36%
+5. APOLLOHOSP        7.02%
+6. SOLARINDS         2.37%
+
+New Portfolio:
+  OFSS
+  INFY
+  ASIANPAINT
+  PIDILITIND
+  APOLLOHOSP
+
+Removed: (none)
+Added: APOLLOHOSP, ASIANPAINT, INFY, OFSS, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-05-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER       13.95%
+2. OFSS              8.95%
+3. APOLLOHOSP        8.51%
+4. ASIANPAINT        2.37%
+5. PIDILITIND        1.73%
+6. INFY              0.02%
+
+New Portfolio:
+  ADANIPOWER
+  OFSS
+  APOLLOHOSP
+  ASIANPAINT
+  PIDILITIND
+
+Removed: INFY
+Added: ADANIPOWER
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-06-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. JSWSTEEL         10.92%
+2. PIDILITIND       10.16%
+3. ASIANPAINT        9.91%
+4. EICHERMOT         9.21%
+5. HINDALCO          6.68%
+6. APOLLOHOSP        5.25%
+7. OFSS              3.34%
+8. INFY              1.66%
+
+New Portfolio:
+  JSWSTEEL
+  PIDILITIND
+  ASIANPAINT
+  EICHERMOT
+  HINDALCO
+
+Removed: ADANIPOWER, APOLLOHOSP, OFSS
+Added: EICHERMOT, HINDALCO, JSWSTEEL
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-07-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP       11.91%
+2. PIDILITIND       11.72%
+3. SOLARINDS        10.87%
+4. INFY              9.61%
+5. ASIANPAINT        6.05%
+6. OFSS              3.74%
+7. EICHERMOT         3.52%
+8. HINDALCO          2.26%
+
+New Portfolio:
+  APOLLOHOSP
+  PIDILITIND
+  SOLARINDS
+  INFY
+  ASIANPAINT
+
+Removed: EICHERMOT, HINDALCO, JSWSTEEL
+Added: APOLLOHOSP, INFY, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-08-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP       13.10%
+2. HINDALCO         11.66%
+3. SOLARINDS         9.55%
+4. INFY              7.82%
+5. JSWSTEEL          7.59%
+6. EICHERMOT         2.63%
+7. PIDILITIND        1.38%
+
+New Portfolio:
+  APOLLOHOSP
+  HINDALCO
+  SOLARINDS
+  INFY
+  JSWSTEEL
+
+Removed: ASIANPAINT, PIDILITIND
+Added: HINDALCO, JSWSTEEL
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-09-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS             11.15%
+2. HINDALCO         10.28%
+3. ASIANPAINT        9.33%
+4. EICHERMOT         6.70%
+5. INFY              4.19%
+6. PIDILITIND        3.59%
+7. SOLARINDS         3.29%
+
+New Portfolio:
+  OFSS
+  HINDALCO
+  ASIANPAINT
+  EICHERMOT
+  INFY
+
+Removed: APOLLOHOSP, JSWSTEEL, SOLARINDS
+Added: ASIANPAINT, EICHERMOT, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-10-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER        9.14%
+2. PIDILITIND        6.06%
+3. HINDALCO          4.75%
+4. EICHERMOT         3.82%
+5. ASIANPAINT        3.70%
+6. OFSS              2.87%
+
+New Portfolio:
+  ADANIPOWER
+  PIDILITIND
+  HINDALCO
+  EICHERMOT
+  ASIANPAINT
+
+Removed: INFY, OFSS
+Added: ADANIPOWER, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-11-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS        14.95%
+2. ADANIPOWER        1.72%
+3. INFY              1.62%
+4. JSWSTEEL          1.06%
+5. PIDILITIND        0.11%
+
+New Portfolio:
+  SOLARINDS
+  ADANIPOWER
+  INFY
+  JSWSTEEL
+  PIDILITIND
+
+Removed: ASIANPAINT, EICHERMOT, HINDALCO
+Added: INFY, JSWSTEEL, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2021-12-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP       12.15%
+2. SOLARINDS        10.17%
+
+New Portfolio:
+  APOLLOHOSP
+  SOLARINDS
+
+Removed: ADANIPOWER, INFY, JSWSTEEL, PIDILITIND
+Added: APOLLOHOSP
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-01-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. PIDILITIND       14.41%
+2. ASIANPAINT       10.79%
+3. EICHERMOT        10.37%
+4. HINDALCO          8.66%
+5. INFY              2.35%
+6. JSWSTEEL          1.58%
+
+New Portfolio:
+  PIDILITIND
+  ASIANPAINT
+  EICHERMOT
+  HINDALCO
+  INFY
+
+Removed: APOLLOHOSP, SOLARINDS
+Added: ASIANPAINT, EICHERMOT, HINDALCO, INFY, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-02-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         10.69%
+2. ADANIPOWER        6.91%
+3. EICHERMOT         0.05%
+
+New Portfolio:
+  HINDALCO
+  ADANIPOWER
+  EICHERMOT
+
+Removed: ASIANPAINT, INFY, PIDILITIND
+Added: ADANIPOWER
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-03-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         14.79%
+2. ADANIPOWER        5.65%
+3. APOLLOHOSP        0.29%
+
+New Portfolio:
+  HINDALCO
+  ADANIPOWER
+  APOLLOHOSP
+
+Removed: EICHERMOT
+Added: APOLLOHOSP
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-04-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. JSWSTEEL          9.65%
+2. OFSS              4.69%
+3. PIDILITIND        2.96%
+4. HINDALCO          2.79%
+5. ASIANPAINT        1.96%
+6. INFY              1.47%
+7. EICHERMOT         0.75%
+
+New Portfolio:
+  JSWSTEEL
+  OFSS
+  PIDILITIND
+  HINDALCO
+  ASIANPAINT
+
+Removed: ADANIPOWER, APOLLOHOSP
+Added: ASIANPAINT, JSWSTEEL, OFSS, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-05-09
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS        10.69%
+2. OFSS              1.16%
+
+New Portfolio:
+  SOLARINDS
+  OFSS
+
+Removed: ASIANPAINT, HINDALCO, JSWSTEEL, PIDILITIND
+Added: SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-06-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER       11.40%
+2. EICHERMOT         2.90%
+
+New Portfolio:
+  ADANIPOWER
+  EICHERMOT
+
+Removed: OFSS, SOLARINDS
+Added: ADANIPOWER, EICHERMOT
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-07-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT         9.93%
+2. APOLLOHOSP        3.49%
+3. PIDILITIND        2.90%
+4. INFY              0.90%
+5. ASIANPAINT        0.42%
+
+New Portfolio:
+  EICHERMOT
+  APOLLOHOSP
+  PIDILITIND
+  INFY
+  ASIANPAINT
+
+Removed: ADANIPOWER
+Added: APOLLOHOSP, ASIANPAINT, INFY, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-08-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. JSWSTEEL         14.77%
+2. SOLARINDS        14.32%
+3. APOLLOHOSP       12.01%
+4. HINDALCO         10.73%
+5. INFY              8.83%
+6. EICHERMOT         7.29%
+7. OFSS              6.22%
+
+New Portfolio:
+  JSWSTEEL
+  SOLARINDS
+  APOLLOHOSP
+  HINDALCO
+  INFY
+
+Removed: ASIANPAINT, EICHERMOT, PIDILITIND
+Added: HINDALCO, JSWSTEEL, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-09-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. PIDILITIND       13.40%
+2. JSWSTEEL          9.94%
+3. HINDALCO          9.74%
+4. EICHERMOT         7.88%
+5. ASIANPAINT        6.78%
+6. APOLLOHOSP        6.12%
+
+New Portfolio:
+  PIDILITIND
+  JSWSTEEL
+  HINDALCO
+  EICHERMOT
+  ASIANPAINT
+
+Removed: APOLLOHOSP, INFY, SOLARINDS
+Added: ASIANPAINT, EICHERMOT, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-10-10
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT         3.57%
+2. JSWSTEEL          0.62%
+3. APOLLOHOSP        0.13%
+
+New Portfolio:
+  EICHERMOT
+  JSWSTEEL
+  APOLLOHOSP
+
+Removed: ASIANPAINT, HINDALCO, PIDILITIND
+Added: APOLLOHOSP
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-11-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS         9.21%
+2. JSWSTEEL          7.13%
+3. HINDALCO          6.80%
+4. EICHERMOT         5.29%
+5. INFY              2.93%
+6. OFSS              0.12%
+
+New Portfolio:
+  SOLARINDS
+  JSWSTEEL
+  HINDALCO
+  EICHERMOT
+  INFY
+
+Removed: APOLLOHOSP
+Added: HINDALCO, INFY, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2022-12-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         11.10%
+2. JSWSTEEL          8.22%
+3. APOLLOHOSP        5.80%
+4. INFY              5.23%
+5. PIDILITIND        3.56%
+6. OFSS              3.27%
+7. SOLARINDS         1.98%
+8. ASIANPAINT        1.36%
+
+New Portfolio:
+  HINDALCO
+  JSWSTEEL
+  APOLLOHOSP
+  INFY
+  PIDILITIND
+
+Removed: EICHERMOT, SOLARINDS
+Added: APOLLOHOSP, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-01-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS         7.87%
+2. HINDALCO          3.10%
+
+New Portfolio:
+  SOLARINDS
+  HINDALCO
+
+Removed: APOLLOHOSP, INFY, JSWSTEEL, PIDILITIND
+Added: SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-02-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS              3.50%
+2. INFY              1.30%
+3. EICHERMOT         0.65%
+
+New Portfolio:
+  OFSS
+  INFY
+  EICHERMOT
+
+Removed: HINDALCO, SOLARINDS
+Added: EICHERMOT, INFY, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-03-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS              4.14%
+
+New Portfolio:
+  OFSS
+
+Removed: EICHERMOT, INFY
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-04-11
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER        5.10%
+2. OFSS              3.17%
+3. JSWSTEEL          2.75%
+4. PIDILITIND        1.03%
+
+New Portfolio:
+  ADANIPOWER
+  OFSS
+  JSWSTEEL
+  PIDILITIND
+
+Removed: (none)
+Added: ADANIPOWER, JSWSTEEL, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-05-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS             12.52%
+2. EICHERMOT         8.48%
+3. HINDALCO          7.20%
+4. ASIANPAINT        6.44%
+5. APOLLOHOSP        5.58%
+6. JSWSTEEL          5.36%
+7. PIDILITIND        3.94%
+
+New Portfolio:
+  OFSS
+  EICHERMOT
+  HINDALCO
+  ASIANPAINT
+  APOLLOHOSP
+
+Removed: ADANIPOWER, JSWSTEEL, PIDILITIND
+Added: APOLLOHOSP, ASIANPAINT, EICHERMOT, HINDALCO
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-06-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP       11.79%
+2. EICHERMOT        11.24%
+3. ASIANPAINT        8.31%
+4. PIDILITIND        7.54%
+5. OFSS              3.89%
+6. JSWSTEEL          3.34%
+7. SOLARINDS         2.60%
+8. HINDALCO          1.22%
+
+New Portfolio:
+  APOLLOHOSP
+  EICHERMOT
+  ASIANPAINT
+  PIDILITIND
+  OFSS
+
+Removed: HINDALCO
+Added: PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-07-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. JSWSTEEL          7.08%
+2. APOLLOHOSP        6.82%
+3. ASIANPAINT        5.09%
+4. OFSS              3.57%
+5. INFY              3.16%
+6. PIDILITIND        1.21%
+7. HINDALCO          0.45%
+
+New Portfolio:
+  JSWSTEEL
+  APOLLOHOSP
+  ASIANPAINT
+  OFSS
+  INFY
+
+Removed: EICHERMOT, PIDILITIND
+Added: INFY, JSWSTEEL
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-08-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO          7.97%
+2. ADANIPOWER        6.59%
+3. JSWSTEEL          5.16%
+4. INFY              4.46%
+5. OFSS              4.03%
+6. SOLARINDS         2.70%
+7. ASIANPAINT        0.29%
+
+New Portfolio:
+  HINDALCO
+  ADANIPOWER
+  JSWSTEEL
+  INFY
+  OFSS
+
+Removed: APOLLOHOSP, ASIANPAINT
+Added: ADANIPOWER, HINDALCO
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-09-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS        11.90%
+2. OFSS              8.32%
+3. HINDALCO          5.84%
+4. INFY              5.53%
+5. JSWSTEEL          2.53%
+6. EICHERMOT         1.34%
+
+New Portfolio:
+  SOLARINDS
+  OFSS
+  HINDALCO
+  INFY
+  JSWSTEEL
+
+Removed: ADANIPOWER
+Added: SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-10-09
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER        2.98%
+2. INFY              2.92%
+3. EICHERMOT         1.76%
+4. APOLLOHOSP        0.97%
+5. HINDALCO          0.55%
+6. OFSS              0.54%
+
+New Portfolio:
+  ADANIPOWER
+  INFY
+  EICHERMOT
+  APOLLOHOSP
+  HINDALCO
+
+Removed: JSWSTEEL, OFSS, SOLARINDS
+Added: ADANIPOWER, APOLLOHOSP, EICHERMOT
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-11-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER        7.52%
+2. APOLLOHOSP        2.94%
+3. EICHERMOT         2.75%
+4. HINDALCO          2.20%
+
+New Portfolio:
+  ADANIPOWER
+  APOLLOHOSP
+  EICHERMOT
+  HINDALCO
+
+Removed: INFY
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2023-12-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT        13.55%
+2. SOLARINDS         9.81%
+3. JSWSTEEL          6.38%
+4. HINDALCO          6.09%
+5. APOLLOHOSP        5.54%
+6. PIDILITIND        5.53%
+7. ASIANPAINT        4.26%
+8. INFY              2.62%
+9. OFSS              2.11%
+
+New Portfolio:
+  EICHERMOT
+  SOLARINDS
+  JSWSTEEL
+  HINDALCO
+  APOLLOHOSP
+
+Removed: ADANIPOWER
+Added: JSWSTEEL, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-01-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         11.94%
+2. OFSS              8.22%
+3. PIDILITIND        6.91%
+4. APOLLOHOSP        6.49%
+5. ASIANPAINT        5.24%
+6. SOLARINDS         5.19%
+7. INFY              4.88%
+8. JSWSTEEL          3.25%
+9. EICHERMOT         1.41%
+
+New Portfolio:
+  HINDALCO
+  OFSS
+  PIDILITIND
+  APOLLOHOSP
+  ASIANPAINT
+
+Removed: EICHERMOT, JSWSTEEL, SOLARINDS
+Added: ASIANPAINT, OFSS, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-02-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. INFY              8.27%
+2. ADANIPOWER        8.09%
+3. APOLLOHOSP        6.59%
+4. HINDALCO          5.20%
+5. SOLARINDS         3.81%
+6. PIDILITIND        2.19%
+7. JSWSTEEL          0.68%
+8. EICHERMOT         0.47%
+
+New Portfolio:
+  INFY
+  ADANIPOWER
+  APOLLOHOSP
+  HINDALCO
+  SOLARINDS
+
+Removed: ASIANPAINT, OFSS, PIDILITIND
+Added: ADANIPOWER, INFY, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-03-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS         5.89%
+2. PIDILITIND        5.42%
+3. ADANIPOWER        4.97%
+
+New Portfolio:
+  SOLARINDS
+  PIDILITIND
+  ADANIPOWER
+
+Removed: APOLLOHOSP, HINDALCO, INFY
+Added: PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-04-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER       12.54%
+2. OFSS             12.21%
+3. PIDILITIND        8.37%
+4. HINDALCO          4.86%
+5. EICHERMOT         4.58%
+6. JSWSTEEL          4.43%
+7. APOLLOHOSP        1.00%
+
+New Portfolio:
+  ADANIPOWER
+  OFSS
+  PIDILITIND
+  HINDALCO
+  EICHERMOT
+
+Removed: SOLARINDS
+Added: EICHERMOT, HINDALCO, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-05-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT        12.02%
+2. HINDALCO         11.07%
+3. SOLARINDS         5.16%
+4. JSWSTEEL          2.59%
+5. ADANIPOWER        1.27%
+
+New Portfolio:
+  EICHERMOT
+  HINDALCO
+  SOLARINDS
+  JSWSTEEL
+  ADANIPOWER
+
+Removed: OFSS, PIDILITIND
+Added: JSWSTEEL, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-06-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO          7.25%
+2. OFSS              6.38%
+3. EICHERMOT         6.11%
+4. INFY              5.78%
+5. PIDILITIND        4.71%
+6. JSWSTEEL          4.09%
+7. SOLARINDS         4.04%
+8. ASIANPAINT        2.16%
+
+New Portfolio:
+  HINDALCO
+  OFSS
+  EICHERMOT
+  INFY
+  PIDILITIND
+
+Removed: ADANIPOWER, JSWSTEEL, SOLARINDS
+Added: INFY, OFSS, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-07-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. INFY             11.29%
+2. JSWSTEEL          5.59%
+3. APOLLOHOSP        4.92%
+4. HINDALCO          4.43%
+5. ADANIPOWER        2.94%
+6. PIDILITIND        1.83%
+7. ASIANPAINT        1.75%
+8. EICHERMOT         0.51%
+
+New Portfolio:
+  INFY
+  JSWSTEEL
+  APOLLOHOSP
+  HINDALCO
+  ADANIPOWER
+
+Removed: EICHERMOT, OFSS, PIDILITIND
+Added: ADANIPOWER, APOLLOHOSP, JSWSTEEL
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-08-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. INFY              9.94%
+2. APOLLOHOSP        7.07%
+3. ASIANPAINT        5.40%
+4. OFSS              2.79%
+5. PIDILITIND        1.12%
+
+New Portfolio:
+  INFY
+  APOLLOHOSP
+  ASIANPAINT
+  OFSS
+  PIDILITIND
+
+Removed: ADANIPOWER, HINDALCO, JSWSTEEL
+Added: ASIANPAINT, OFSS, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-09-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ASIANPAINT        7.80%
+2. INFY              5.94%
+3. APOLLOHOSP        5.13%
+4. PIDILITIND        3.49%
+5. SOLARINDS         1.65%
+6. JSWSTEEL          1.26%
+7. OFSS              1.23%
+
+New Portfolio:
+  ASIANPAINT
+  INFY
+  APOLLOHOSP
+  PIDILITIND
+  SOLARINDS
+
+Removed: OFSS
+Added: SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-10-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO          6.12%
+2. JSWSTEEL          5.50%
+3. SOLARINDS         4.41%
+4. INFY              3.47%
+5. OFSS              1.17%
+6. APOLLOHOSP        1.00%
+7. PIDILITIND        0.13%
+
+New Portfolio:
+  HINDALCO
+  JSWSTEEL
+  SOLARINDS
+  INFY
+  OFSS
+
+Removed: APOLLOHOSP, ASIANPAINT, PIDILITIND
+Added: HINDALCO, JSWSTEEL, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-11-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP        6.08%
+2. JSWSTEEL          1.53%
+3. EICHERMOT         1.18%
+4. OFSS              1.15%
+
+New Portfolio:
+  APOLLOHOSP
+  JSWSTEEL
+  EICHERMOT
+  OFSS
+
+Removed: HINDALCO, INFY, SOLARINDS
+Added: APOLLOHOSP, EICHERMOT
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2024-12-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS              9.65%
+2. APOLLOHOSP        3.16%
+3. INFY              2.50%
+4. JSWSTEEL          2.19%
+5. EICHERMOT         1.16%
+6. SOLARINDS         1.13%
+7. PIDILITIND        0.81%
+
+New Portfolio:
+  OFSS
+  APOLLOHOSP
+  INFY
+  JSWSTEEL
+  EICHERMOT
+
+Removed: (none)
+Added: INFY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-01-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT         6.36%
+2. APOLLOHOSP        4.30%
+3. INFY              2.27%
+4. OFSS              1.79%
+
+New Portfolio:
+  EICHERMOT
+  APOLLOHOSP
+  INFY
+  OFSS
+
+Removed: JSWSTEEL
+Added: (none)
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-02-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT         6.65%
+2. JSWSTEEL          0.95%
+3. INFY              0.37%
+
+New Portfolio:
+  EICHERMOT
+  JSWSTEEL
+  INFY
+
+Removed: APOLLOHOSP, OFSS
+Added: JSWSTEEL
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-03-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         13.80%
+2. JSWSTEEL          7.43%
+3. SOLARINDS         1.67%
+4. EICHERMOT         0.78%
+5. ASIANPAINT        0.41%
+6. ADANIPOWER        0.01%
+
+New Portfolio:
+  HINDALCO
+  JSWSTEEL
+  SOLARINDS
+  EICHERMOT
+  ASIANPAINT
+
+Removed: INFY
+Added: ASIANPAINT, HINDALCO, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-04-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS         9.55%
+2. ASIANPAINT        3.25%
+3. APOLLOHOSP        3.11%
+4. PIDILITIND        1.45%
+5. ADANIPOWER        1.26%
+
+New Portfolio:
+  SOLARINDS
+  ASIANPAINT
+  APOLLOHOSP
+  PIDILITIND
+  ADANIPOWER
+
+Removed: EICHERMOT, HINDALCO, JSWSTEEL
+Added: ADANIPOWER, APOLLOHOSP, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-05-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP        3.71%
+2. PIDILITIND        3.34%
+3. OFSS              2.20%
+4. EICHERMOT         1.88%
+5. ADANIPOWER        0.13%
+
+New Portfolio:
+  APOLLOHOSP
+  PIDILITIND
+  OFSS
+  EICHERMOT
+  ADANIPOWER
+
+Removed: ASIANPAINT, SOLARINDS
+Added: EICHERMOT, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-06-06
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS              6.42%
+2. ADANIPOWER        2.81%
+3. INFY              2.64%
+4. PIDILITIND        1.82%
+5. HINDALCO          1.81%
+6. APOLLOHOSP        0.69%
+
+New Portfolio:
+  OFSS
+  ADANIPOWER
+  INFY
+  PIDILITIND
+  HINDALCO
+
+Removed: APOLLOHOSP, EICHERMOT
+Added: HINDALCO, INFY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-07-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. APOLLOHOSP        8.23%
+2. ADANIPOWER        7.41%
+3. SOLARINDS         7.19%
+4. HINDALCO          5.89%
+5. ASIANPAINT        5.43%
+6. EICHERMOT         3.90%
+7. JSWSTEEL          3.75%
+8. INFY              3.21%
+9. OFSS              2.01%
+10. PIDILITIND        1.17%
+
+New Portfolio:
+  APOLLOHOSP
+  ADANIPOWER
+  SOLARINDS
+  HINDALCO
+  ASIANPAINT
+
+Removed: INFY, OFSS, PIDILITIND
+Added: APOLLOHOSP, ASIANPAINT, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-08-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ASIANPAINT        6.73%
+2. JSWSTEEL          4.16%
+3. EICHERMOT         2.89%
+4. HINDALCO          2.34%
+5. PIDILITIND        1.53%
+6. ADANIPOWER        0.39%
+
+New Portfolio:
+  ASIANPAINT
+  JSWSTEEL
+  EICHERMOT
+  HINDALCO
+  PIDILITIND
+
+Removed: ADANIPOWER, APOLLOHOSP, SOLARINDS
+Added: EICHERMOT, JSWSTEEL, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-09-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT        14.27%
+2. SIEMENS_ENERGY    8.68%
+3. HINDALCO          7.23%
+4. ASIANPAINT        5.13%
+5. APOLLOHOSP        4.17%
+6. ADANIPOWER        2.84%
+7. JSWSTEEL          2.63%
+8. PIDILITIND        2.23%
+
+New Portfolio:
+  EICHERMOT
+  SIEMENS_ENERGY
+  HINDALCO
+  ASIANPAINT
+  APOLLOHOSP
+
+Removed: JSWSTEEL, PIDILITIND
+Added: APOLLOHOSP, SIEMENS_ENERGY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-10-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. EICHERMOT         8.91%
+2. HINDALCO          6.15%
+3. OFSS              5.63%
+4. JSWSTEEL          5.50%
+5. INFY              0.98%
+6. APOLLOHOSP        0.32%
+7. SIEMENS_ENERGY    0.14%
+
+New Portfolio:
+  EICHERMOT
+  HINDALCO
+  OFSS
+  JSWSTEEL
+  INFY
+
+Removed: APOLLOHOSP, ASIANPAINT, SIEMENS_ENERGY
+Added: INFY, JSWSTEEL, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-11-10
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ASIANPAINT        7.17%
+2. JSWSTEEL          3.93%
+3. ADANIPOWER        2.90%
+4. HINDALCO          1.90%
+5. INFY              1.72%
+6. EICHERMOT         0.33%
+
+New Portfolio:
+  ASIANPAINT
+  JSWSTEEL
+  ADANIPOWER
+  HINDALCO
+  INFY
+
+Removed: EICHERMOT, OFSS
+Added: ADANIPOWER, ASIANPAINT
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2025-12-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ASIANPAINT       13.76%
+2. INFY              7.26%
+3. HINDALCO          3.65%
+4. EICHERMOT         3.33%
+5. JSWSTEEL          0.08%
+
+New Portfolio:
+  ASIANPAINT
+  INFY
+  HINDALCO
+  EICHERMOT
+  JSWSTEEL
+
+Removed: ADANIPOWER
+Added: EICHERMOT
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-01-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. HINDALCO         12.28%
+2. EICHERMOT         6.59%
+3. INFY              4.31%
+4. JSWSTEEL          3.70%
+5. PIDILITIND        2.98%
+6. SOLARINDS         2.16%
+7. APOLLOHOSP        1.84%
+8. ASIANPAINT        0.98%
+
+New Portfolio:
+  HINDALCO
+  EICHERMOT
+  INFY
+  JSWSTEEL
+  PIDILITIND
+
+Removed: ASIANPAINT
+Added: PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-02-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER        7.54%
+2. JSWSTEEL          7.24%
+3. BILLIONBRAINS     6.67%
+4. HINDALCO          5.14%
+5. SOLARINDS         4.64%
+6. APOLLOHOSP        0.32%
+7. PIDILITIND        0.29%
+
+New Portfolio:
+  ADANIPOWER
+  JSWSTEEL
+  BILLIONBRAINS
+  HINDALCO
+  SOLARINDS
+
+Removed: EICHERMOT, INFY, PIDILITIND
+Added: ADANIPOWER, BILLIONBRAINS, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-03-09
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS        13.19%
+2. SIEMENS_ENERGY   10.66%
+3. APOLLOHOSP        6.56%
+4. HINDALCO          1.32%
+
+New Portfolio:
+  SOLARINDS
+  SIEMENS_ENERGY
+  APOLLOHOSP
+  HINDALCO
+
+Removed: ADANIPOWER, BILLIONBRAINS, JSWSTEEL
+Added: APOLLOHOSP, SIEMENS_ENERGY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-04-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. BILLIONBRAINS     9.73%
+2. OFSS              2.86%
+3. HINDALCO          2.27%
+4. SOLARINDS         1.25%
+
+New Portfolio:
+  BILLIONBRAINS
+  OFSS
+  HINDALCO
+  SOLARINDS
+
+Removed: APOLLOHOSP, SIEMENS_ENERGY
+Added: BILLIONBRAINS, OFSS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-05-08
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. BILLIONBRAINS    13.48%
+2. SOLARINDS        13.04%
+3. ASIANPAINT       10.91%
+4. SIEMENS_ENERGY    8.76%
+5. HINDALCO          8.06%
+6. PIDILITIND        6.54%
+7. APOLLOHOSP        6.32%
+8. JSWSTEEL          5.27%
+9. EICHERMOT         1.13%
+
+New Portfolio:
+  BILLIONBRAINS
+  SOLARINDS
+  ASIANPAINT
+  SIEMENS_ENERGY
+  HINDALCO
+
+Removed: OFSS
+Added: ASIANPAINT, SIEMENS_ENERGY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-06-05
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. ADANIPOWER       13.82%
+2. ASIANPAINT        8.82%
+3. HINDALCO          6.35%
+4. APOLLOHOSP        6.31%
+5. PIDILITIND        5.39%
+6. JSWSTEEL          3.30%
+7. BILLIONBRAINS     2.58%
+
+New Portfolio:
+  ADANIPOWER
+  ASIANPAINT
+  HINDALCO
+  APOLLOHOSP
+  PIDILITIND
+
+Removed: BILLIONBRAINS, SIEMENS_ENERGY, SOLARINDS
+Added: ADANIPOWER, APOLLOHOSP, PIDILITIND
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-07-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS             12.87%
+2. PIDILITIND        8.48%
+3. APOLLOHOSP        6.97%
+4. SOLARINDS         4.93%
+5. EICHERMOT         3.94%
+6. ASIANPAINT        3.75%
+
+New Portfolio:
+  OFSS
+  PIDILITIND
+  APOLLOHOSP
+  SOLARINDS
+  EICHERMOT
+
+Removed: ADANIPOWER, ASIANPAINT, HINDALCO
+Added: EICHERMOT, OFSS, SOLARINDS
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-08-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. OFSS             10.21%
+2. EICHERMOT         7.03%
+3. INFY              5.94%
+4. HINDALCO          5.87%
+5. PIDILITIND        5.63%
+6. SIEMENS_ENERGY    4.41%
+7. APOLLOHOSP        3.13%
+8. JSWSTEEL          2.84%
+9. SOLARINDS         2.41%
+10. ASIANPAINT        1.22%
+
+New Portfolio:
+  OFSS
+  EICHERMOT
+  INFY
+  HINDALCO
+  PIDILITIND
+
+Removed: APOLLOHOSP, SOLARINDS
+Added: HINDALCO, INFY
+
+==================================================
+PORTFOLIO REBALANCE
+Date: 2026-09-07
+==================================================
+Total Capital: Rs.100,000
+Maximum Stocks: 5
+Allocation/Stock: Rs.20,000
+
+Eligible Ranking:
+1. SOLARINDS        14.62%
+2. OFSS              2.52%
+3. JSWSTEEL          2.18%
+4. HINDALCO          0.86%
+
+New Portfolio:
+  SOLARINDS
+  OFSS
+  JSWSTEEL
+  HINDALCO
+
+Removed: EICHERMOT, INFY, PIDILITIND
+Added: JSWSTEEL, SOLARINDS
+
+Trade log written to trades_log.csv (252 signal(s))
+Rebalance log written to rebalance_log.csv (69 rebalances)
+
+======================================================================
+BACKTEST SUMMARY (portfolio layer active: top-5 of universe,
+Rs.20,000 per stock, monthly rebalance)
+======================================================================
+Total Trades        : 252
+Winning Trades      : 112
+Losing Trades       : 140
+Win Rate            : 44.44%
+Total P&L           : Rs.-7,344.58  (-7.34% of Rs.100,000 capital)
+Average Trade P&L   : Rs.-29.15
+Average Winner      : Rs.282.18
+Average Loser       : Rs.-278.20
+Profit Factor       : 0.81
+Maximum Drawdown    : Rs.10,739.02
+Capital Deployed    : max Rs.20,000 per trade
+
+Signals skipped (stock not in active portfolio): 289
+
+STOCK-WISE PERFORMANCE
+----------------------------------------------------------------------
+         Stock  Trades  Wins  Losses  WinRate%  TotalP&L
+    ADANIPOWER      22    15       7     68.18   2884.44
+    APOLLOHOSP      29    17      12     58.62   -639.65
+    ASIANPAINT      22    10      12     45.45    675.25
+ BILLIONBRAINS       2     1       1     50.00    860.30
+     EICHERMOT      25     9      16     36.00  -2339.70
+      HINDALCO      26    11      15     42.31  -1583.85
+          INFY      22     8      14     36.36  -3296.75
+      JSWSTEEL      24     9      15     37.50   -819.20
+          OFSS      26    11      15     42.31   1089.85
+    PIDILITIND      29    12      17     41.38  -1548.92
+SIEMENS_ENERGY       3     1       2     33.33   -405.00
+     SOLARINDS      22     8      14     36.36  -2221.35

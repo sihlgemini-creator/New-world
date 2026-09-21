@@ -1,0 +1,207 @@
+One more mandatory requirement: the research engine must perform **systematic combination research from 1 indicator up to a maximum of 5 indicators per strategy**.
+
+Do NOT stop at individual indicators or 2-indicator pairs.
+
+The engine must automatically investigate:
+
+### 1-INDICATOR
+
+A
+
+### 2-INDICATOR
+
+A + B
+
+### 3-INDICATOR
+
+A + B + C
+
+### 4-INDICATOR
+
+A + B + C + D
+
+### 5-INDICATOR
+
+A + B + C + D + E
+
+Use the complete approved indicator universe from:
+
+**Level 1 = Official TA-Lib**
+**Level 2 = Pandas-TA**
+**Level 3 = Pandas-TA-Classic**
+**Level 4 = Advanced quantitative Pandas-TA features**
+
+with:
+
+**NO candlestick/pattern-recognition indicators**
+**NO duplicates**
+**NO leakage-invalid indicators**
+
+## IMPORTANT — YOU MUST RUN THIS YOURSELF
+
+I do NOT want to manually tell you:
+
+* which indicator to test
+* which parameter to test
+* which pair to test
+* which 3-indicator combination to test
+* which 4-indicator combination to test
+* which 5-indicator combination to test
+
+You must design and execute the research pipeline yourself.
+
+The engine should automatically:
+
+1. inventory the complete universe
+2. test individual indicators
+3. identify the strongest/stable candidates
+4. construct candidate pairs
+5. construct 3-way combinations
+6. construct 4-way combinations
+7. construct 5-way combinations
+8. optimize parameters for each candidate class
+9. rank candidates
+10. eliminate weak/unstable combinations
+11. carry the strongest candidates forward
+12. run full backtests
+13. run fixed-split OOS
+14. run independent walk-forward OOS
+15. run robustness testing
+16. select final intraday and positional strategies
+
+## CONTROLLED SEARCH — DO NOT BLINDLY BRUTE FORCE
+
+Do NOT blindly generate millions/billions of combinations.
+
+Use a staged search:
+
+**Stage A**
+All individual indicators/settings
+
+↓
+
+**Stage B**
+Strong/stable individual candidates
+
+↓
+
+**Stage C**
+Best complementary pairs
+
+↓
+
+**Stage D**
+Best 3-indicator combinations
+
+↓
+
+**Stage E**
+Best 4-indicator combinations
+
+↓
+
+**Stage F**
+Best 5-indicator combinations
+
+At each stage, eliminate combinations that fail objective filters such as:
+
+* insufficient trade count
+* poor expectancy
+* poor profit factor
+* excessive drawdown
+* unstable parameters
+* poor validation performance
+* excessive complexity
+* weak MFE profile
+* poor OOS performance
+
+Then carry only the strongest candidates to the next stage.
+
+## PARAMETER TESTING
+
+For every indicator inside every tested combination:
+
+* test reasonable parameter ranges
+* jointly test relevant parameters
+* test thresholds/crossovers/settings
+* test applicable timeframes
+* preserve the exact parameter configuration
+* test nearby parameter perturbations after optimization
+
+Do not assume defaults are optimal.
+
+## DO NOT USE A SINGLE-TEST SHORTCUT
+
+Do not take:
+
+"best individual indicator"
+
+and immediately declare it the strategy.
+
+The research must explicitly determine whether adding additional independent/complementary indicators improves:
+
+* OOS expectancy
+* win rate
+* profit factor
+* average NIFTY points
+* MFE
+* drawdown
+* robustness
+* consistency
+
+If a 2/3/4/5-indicator strategy does NOT materially improve robust OOS performance over a simpler version, prefer the simpler version.
+
+## MAXIMUM COMBINATION SIZE
+
+Maximum strategy complexity for this research:
+
+**5 indicators**
+
+Do not create 6+ indicator strategies.
+
+## FINAL DECISION MUST BE DATA-DRIVEN
+
+The engine itself must determine whether the final strategy should contain:
+
+1 indicator
+or
+2
+or
+3
+or
+4
+or
+5
+
+based on robust out-of-sample evidence.
+
+Do not assume that "more indicators = better."
+
+The final strategy is the **smallest combination that provides strong and stable predictive improvement**.
+
+## FULL AUTONOMOUS EXECUTION
+
+Once the required NIFTY data is available, proceed autonomously through the complete research pipeline.
+
+Do not repeatedly stop and ask me which combination to test.
+
+You should decide the next valid research step yourself according to the research framework.
+
+Maintain persistent checkpoints containing:
+
+* indicators tested
+* parameter ranges tested
+* combinations tested
+* candidates retained
+* candidates rejected
+* reasons for rejection
+* fixed-split results
+* walk-forward results
+* robustness results
+* remaining search space
+
+If the computation is large, use efficient parallel processing where safe and continue from checkpoints after interruption.
+
+The objective is to finish the **entire 1-to-5 indicator systematic search**, then identify the best robust intraday and positional strategy.
+
+Do not manufacture results just to satisfy the target metrics.

@@ -1,0 +1,43 @@
+# Windows and System
+$RECYCLE.BIN/
+System Volume Information/
+~$*
+*.tmp
+*.tmp.*
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+playwright_user_data/
+yf_cache/
+
+# Databases and heavy binary storage (GitHub blocks files > 100MB)
+*.db
+*.duckdb
+*.sqlite
+*.sqlite3
+*.parquet
+*.log
+
+# Large Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Massive raw tick dumps and heavy sweeps (>50MB)
+option data/20*
+*checkpoint*.json
+*results_full_history*
+*DEPTH_5_RESULTS.csv*
+*DISCOVERY_ALL_STRATEGIES.csv*
+*NIFTY_ALL_LARGE_MOVE_STRATEGIES.csv*
+*NIFTY_SPOT_5M_2021_LATEST.csv*
+*phase_a_all_individual_results.csv*
+PHASE_1_OPTIMIZATION/
+PHASE_2_FINAL/

@@ -1,0 +1,331 @@
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+EXCEL VMA FORMULA BUILDER PROMPT
+Create Excel with LIVE FORMULAS matching Pine Script v6 VMA calculation
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+OBJECTIVE: Take the Python-calculated CSV data and build an Excel file where 
+EVERY intermediate value is computed by Excel FORMULAS (not hardcoded values),
+so user can change close prices and see VMA recalculate automatically.
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 1: EXCEL SHEET STRUCTURE
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Sheet Name: "VMA_Calc"
+
+Columns (A to U):
+
+A: bar_index
+B: datetime
+C: close
+D: pdm
+E: mdm
+F: pdmS
+G: mdmS
+H: s
+I: pdi
+J: mdi
+K: pdiS
+L: mdiS
+M: d
+N: s1
+O: eff
+P: iS
+Q: hhv
+R: llv
+S: d1
+T: vI
+U: vma
+V: vmaGreen
+W: vmaRed
+X: vmaYellow
+
+Row 1: Headers
+Row 2: Parameters (k=1/7, vmalength=7)
+Row 3 onwards: Data (Bar 0, Bar 1, Bar 2...)
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 2: EXCEL FORMULAS (Row 3 = Bar 0)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Assume:
+- Close prices in Column C
+- k = 1/7 stored in cell $Z$1
+- vmalength = 7 stored in cell $Z$2
+
+BAR 0 (Row 3):
+
+D3 (pdm):     =MAX(C3-0,0)           → 0  [no previous close]
+E3 (mdm):     =MAX(0-C3,0)           → 0  [no previous close]
+F3 (pdmS):    =(1-$Z$1)*0+$Z$1*D3    → 0  [nz(na)=0]
+G3 (mdmS):    =(1-$Z$1)*0+$Z$1*E3    → 0
+H3 (s):       =F3+G3                  → 0
+I3 (pdi):     =IF(H3=0,0,F3/H3)      → 0
+J3 (mdi):     =IF(H3=0,0,G3/H3)      → 0
+K3 (pdiS):    =(1-$Z$1)*0+$Z$1*I3    → 0
+L3 (mdiS):    =(1-$Z$1)*0+$Z$1*J3    → 0
+M3 (d):       =ABS(K3-L3)            → 0
+N3 (s1):      =K3+L3                  → 0
+O3 (eff):     =IF(N3=0,0,M3/N3)      → 0
+P3 (iS):      =(1-$Z$1)*0+$Z$1*O3    → 0
+Q3 (hhv):     =MAX(P3)               → 0  [window=1 bar]
+R3 (llv):     =MIN(P3)               → 0
+S3 (d1):      =Q3-R3                  → 0
+T3 (vI):      =IF(S3=0,0,(P3-R3)/S3) → 0
+U3 (vma):     =(1-$Z$1*T3)*0+$Z$1*T3*C3  → 0  [nz(na)=0]
+V3 (vmaG):    =FALSE                  → FALSE
+W3 (vmaR):    =FALSE                  → FALSE
+X3 (vmaY):    =FALSE                  → FALSE
+
+BAR 1 (Row 4):
+
+D4 (pdm):     =MAX(C4-C3,0)
+E4 (mdm):     =MAX(C3-C4,0)
+F4 (pdmS):    =(1-$Z$1)*F3+$Z$1*D4
+G4 (mdmS):    =(1-$Z$1)*G3+$Z$1*E4
+H4 (s):       =F4+G4
+I4 (pdi):     =IF(H4=0,0,F4/H4)
+J4 (mdi):     =IF(H4=0,0,G4/H4)
+K4 (pdiS):    =(1-$Z$1)*K3+$Z$1*I4
+L4 (mdiS):    =(1-$Z$1)*L3+$Z$1*J4
+M4 (d):       =ABS(K4-L4)
+N4 (s1):      =K4+L4
+O4 (eff):     =IF(N4=0,0,M4/N4)
+P4 (iS):      =(1-$Z$1)*P3+$Z$1*O4
+Q4 (hhv):     =MAX(P3:P4)            [window = 2 bars]
+R4 (llv):     =MIN(P3:P4)
+S4 (d1):      =Q4-R4
+T4 (vI):      =IF(S4=0,0,(P4-R4)/S4)
+U4 (vma):     =(1-$Z$1*T4)*U3+$Z$1*T4*C4
+V4 (vmaG):    =U4>U3
+W4 (vmaR):    =U4<U3
+X4 (vmaY):    =U4=U3
+
+BAR 2 (Row 5):
+
+Q5 (hhv):     =MAX(P3:P5)            [window = 3 bars]
+R5 (llv):     =MIN(P3:P5)
+
+BAR 6 (Row 9) - First full 7-bar window:
+
+Q9 (hhv):     =MAX(P3:P9)            [window = 7 bars]
+R9 (llv):     =MIN(P3:P9)
+
+BAR 7 onwards (Row 10+):
+
+Q10 (hhv):    =MAX(P4:P10)           [sliding window of 7]
+R10 (llv):    =MIN(P4:P10)
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 3: DYNAMIC WINDOW FORMULA (For hhv/llv)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+Instead of hardcoding ranges, use OFFSET for dynamic window:
+
+For Bar i (Row = i+3):
+
+Q formula (hhv):
+=MAX(OFFSET(P3,0,0,MIN($Z$2,ROW()-2),1))
+
+Or simpler - use INDEX:
+=MAX(P3:INDEX(P:P,ROW()))
+
+But for sliding window (last 7 bars including current):
+
+For Row N (Bar = N-3):
+Window start row = MAX(3, N-6)
+Window end row = N
+
+Q formula:
+=MAX(INDIRECT("P"&MAX(3,ROW()-6)&":P"&ROW()))
+
+R formula:
+=MIN(INDIRECT("P"&MAX(3,ROW()-6)&":P"&ROW()))
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 4: COMPLETE FORMULA REFERENCE TABLE
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+| Column | Header | Excel Formula (Row 3 = Bar 0) | Excel Formula (Row 4+ = Bar 1+) |
+|--------|--------|-------------------------------|--------------------------------|
+| A | bar_index | 0 | =A3+1 |
+| B | datetime | [paste from CSV] | [paste from CSV] |
+| C | close | [paste from CSV] | [paste from CSV] |
+| D | pdm | =MAX(C3-0,0) | =MAX(C4-C3,0) |
+| E | mdm | =MAX(0-C3,0) | =MAX(C3-C4,0) |
+| F | pdmS | =(1-$Z$1)*0+$Z$1*D3 | =(1-$Z$1)*F3+$Z$1*D4 |
+| G | mdmS | =(1-$Z$1)*0+$Z$1*E3 | =(1-$Z$1)*G3+$Z$1*E4 |
+| H | s | =F3+G3 | =F4+G4 |
+| I | pdi | =IF(H3=0,0,F3/H3) | =IF(H4=0,0,F4/H4) |
+| J | mdi | =IF(H3=0,0,G3/H3) | =IF(H4=0,0,G4/H4) |
+| K | pdiS | =(1-$Z$1)*0+$Z$1*I3 | =(1-$Z$1)*K3+$Z$1*I4 |
+| L | mdiS | =(1-$Z$1)*0+$Z$1*J3 | =(1-$Z$1)*L3+$Z$1*J4 |
+| M | d | =ABS(K3-L3) | =ABS(K4-L4) |
+| N | s1 | =K3+L3 | =K4+L4 |
+| O | eff | =IF(N3=0,0,M3/N3) | =IF(N4=0,0,M4/N4) |
+| P | iS | =(1-$Z$1)*0+$Z$1*O3 | =(1-$Z$1)*P3+$Z$1*O4 |
+| Q | hhv | =MAX(P3) | =MAX(P3:P4) [expand to 7 bars] |
+| R | llv | =MIN(P3) | =MIN(P3:P4) [expand to 7 bars] |
+| S | d1 | =Q3-R3 | =Q4-R4 |
+| T | vI | =IF(S3=0,0,(P3-R3)/S3) | =IF(S4=0,0,(P4-R4)/S4) |
+| U | vma | =(1-$Z$1*T3)*0+$Z$1*T3*C3 | =(1-$Z$1*T4)*U3+$Z$1*T4*C4 |
+| V | vmaGreen | FALSE | =U4>U3 |
+| W | vmaRed | FALSE | =U4<U3 |
+| X | vmaYellow | FALSE | =U4=U3 |
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 5: HOW TO BUILD THE EXCEL FILE
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Create new Excel file
+STEP 2: In cell Z1, enter: =1/7
+STEP 3: In cell Z2, enter: 7
+STEP 4: Paste bar_index, datetime, close from CSV into columns A, B, C
+STEP 5: In D3, enter formula: =MAX(C3-0,0)
+STEP 6: In E3, enter formula: =MAX(0-C3,0)
+STEP 7: In F3, enter formula: =(1-$Z$1)*0+$Z$1*D3
+STEP 8: In G3, enter formula: =(1-$Z$1)*0+$Z$1*E3
+STEP 9: In H3, enter formula: =F3+G3
+STEP 10: In I3, enter formula: =IF(H3=0,0,F3/H3)
+STEP 11: In J3, enter formula: =IF(H3=0,0,G3/H3)
+STEP 12: In K3, enter formula: =(1-$Z$1)*0+$Z$1*I3
+STEP 13: In L3, enter formula: =(1-$Z$1)*0+$Z$1*J3
+STEP 14: In M3, enter formula: =ABS(K3-L3)
+STEP 15: In N3, enter formula: =K3+L3
+STEP 16: In O3, enter formula: =IF(N3=0,0,M3/N3)
+STEP 17: In P3, enter formula: =(1-$Z$1)*0+$Z$1*O3
+STEP 18: In Q3, enter formula: =MAX(P3)
+STEP 19: In R3, enter formula: =MIN(P3)
+STEP 20: In S3, enter formula: =Q3-R3
+STEP 21: In T3, enter formula: =IF(S3=0,0,(P3-R3)/S3)
+STEP 22: In U3, enter formula: =(1-$Z$1*T3)*0+$Z$1*T3*C3
+STEP 23: In V3, enter FALSE
+STEP 24: In W3, enter FALSE
+STEP 25: In X3, enter FALSE
+
+STEP 26: Select D3:X3, copy down to all data rows
+STEP 27: For hhv/llv (Q and R), adjust MAX/MIN range to last 7 bars:
+        - Bar 0: P3
+        - Bar 1: P3:P4
+        - Bar 2: P3:P5
+        - Bar 3: P3:P6
+        - Bar 4: P3:P7
+        - Bar 5: P3:P8
+        - Bar 6: P3:P9
+        - Bar 7+: P4:P10, P5:P11, etc. (sliding window)
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 6: FORMULA EXPLANATION (How Each Works)
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+─── pdm (Positive Directional Movement) ───
+Formula: =MAX(C3-C2,0)
+Meaning: Price kitna upar gaya? Agar neeche gaya toh 0.
+Example: Close=24650, Prev=24620 → MAX(30,0)=30
+
+─── mdm (Negative Directional Movement) ───
+Formula: =MAX(C2-C3,0)
+Meaning: Price kitna neeche gaya? Agar upar gaya toh 0.
+Example: Close=24650, Prev=24620 → MAX(-30,0)=0
+
+─── pdmS (Smoothed pdm) ───
+Formula: =(1-k)*pdmS_prev + k*pdm
+Meaning: EMA-style smoothing. 85.7% old value + 14.3% new value.
+k = 1/7 = 0.142857
+
+─── s (Total Movement) ───
+Formula: =pdmS + mdmS
+Meaning: Total smoothed up+down movement
+
+─── pdi (Positive Directional Indicator) ───
+Formula: =IF(s=0,0,pdmS/s)
+Meaning: % of total movement that is UPWARD
+Example: pdmS=11.1, s=11.1 → 100% upward
+
+─── pdiS (Smoothed pdi) ───
+Formula: =(1-k)*pdiS_prev + k*pdi
+Meaning: Double smoothing to remove noise
+
+─── d (Directional Difference) ───
+Formula: =ABS(pdiS - mdiS)
+Meaning: Kitna UP dominate kar raha hai DOWN se
+
+─── s1 (Total Directional Strength) ───
+Formula: =pdiS + mdiS
+Meaning: Combined up+down strength
+
+─── eff (Efficiency Ratio) ───
+Formula: =IF(s1=0,0,d/s1)
+Meaning: 0 = no trend, 1 = perfect trend
+
+─── iS (Index of Smoothness) ───
+Formula: =(1-k)*iS_prev + k*eff
+Meaning: Smoothed efficiency. Market ka "trend strength" 0-1 scale pe.
+
+─── hhv (Highest High of iS) ───
+Formula: =MAX(P3:P9) [last 7 bars]
+Meaning: Recent maximum efficiency
+
+─── llv (Lowest Low of iS) ───
+Formula: =MIN(P3:P9) [last 7 bars]
+Meaning: Recent minimum efficiency
+
+─── d1 (Efficiency Range) ───
+Formula: =hhv - llv
+Meaning: Kitna vary karta hai efficiency? 0 = flat, >0 = varying
+
+─── vI (Volatility Index) ───
+Formula: =IF(d1=0,0,(iS-llv)/d1)
+Meaning: Current efficiency ko 0-1 pe normalize kiya:
+  - vI=1 → iS at maximum (strong trend)
+  - vI=0 → iS at minimum (dead flat)
+
+─── vma (Final Adaptive Moving Average) ───
+Formula: =(1-k*vI)*vma_prev + k*vI*close
+Meaning: Adaptive EMA. vI=1 → fast (price ke paas), vI=0 → flat.
+
+─── vmaGreen ───
+Formula: =vma > vma_prev
+Meaning: VMA upar ja rahi hai → bullish
+
+─── vmaRed ───
+Formula: =vma < vma_prev
+Meaning: VMA neeche ja rahi hai → bearish
+
+─── vmaYellow ───
+Formula: =vma = vma_prev
+Meaning: VMA bilkul same hai → flat/sideways → EXIT signal
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+PART 7: VERIFICATION CHECKLIST
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+After building Excel, verify these exact values for Bar 1:
+
+Close = 24568.4
+pdm = 14.0
+mdm = 0.0
+pdmS = 2.0
+mdmS = 0.0
+s = 2.0
+pdi = 1.0
+mdi = 0.0
+pdiS = 0.142857
+mdiS = 0.0
+d = 0.142857
+s1 = 0.142857
+eff = 1.0
+iS = 0.142857
+hhv = 0.142857
+llv = 0.0
+d1 = 0.142857
+vI = 1.0
+vma = 3509.771429
+vmaGreen = TRUE
+vmaRed = FALSE
+vmaYellow = FALSE
+
+If these match, your Excel is correct!
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════

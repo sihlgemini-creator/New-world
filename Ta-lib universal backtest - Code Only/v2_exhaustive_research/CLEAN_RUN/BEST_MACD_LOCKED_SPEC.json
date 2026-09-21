@@ -1,0 +1,38 @@
+{
+  "indicator": "MACD",
+  "config_id": "MACD_f16_s26_sig13_tf20m_hist0_pos_rr2.0_pure_trail_075R_075x",
+  "fast": 16,
+  "slow": 26,
+  "signal": 13,
+  "timeframe": "20m",
+  "signal_archetype": "hist0",
+  "track": "positional",
+  "sl_type": "atr14",
+  "sl_value": 1.0,
+  "rr_ratio": 2.0,
+  "trail_mode": "pure_trail_075R_075x",
+  "selection_metric": "Train Expectancy x Profit Factor x Win Rate x DD penalty",
+  "train_metrics": {
+    "trades": 93,
+    "win_rate": 0.7097,
+    "net_pnl": 4711.78
+  },
+  "validation_metrics": {
+    "trades": 24,
+    "win_rate": 0.625,
+    "net_pnl": 60.21
+  },
+  "test_metrics_oos": {
+    "trades": 39,
+    "win_rate": 0.5641,
+    "net_pnl": -125.74
+  },
+  "full_period_metrics": {
+    "trades": 156,
+    "win_rate": 0.6603,
+    "profit_factor": 2.64,
+    "net_pnl": 4646.25,
+    "avg_pnl": 29.78,
+    "max_dd": 456.0
+  }
+}

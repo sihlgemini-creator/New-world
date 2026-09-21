@@ -1,0 +1,1110 @@
+I want a **NEW SECOND-GENERATION RESEARCH ENGINE** built from scratch to correct the limitations identified in the research audit.
+
+Do NOT modify, overwrite, delete, or invalidate the old research outputs.
+
+The existing research is now a **frozen benchmark/reference dataset**.
+
+Create a completely separate new codebase and research pipeline, then run the new research from the beginning.
+
+---
+
+# 1. PRESERVE ALL OLD WORK
+
+Everything from the previous research must remain untouched.
+
+Do NOT overwrite:
+
+* old Python scripts
+* old notebooks
+* old parquet files
+* old checkpoints
+* old Excel files
+* old JSON strategy files
+* old trade logs
+* old reports
+* old audit files
+
+Create a new isolated project directory, for example:
+
+```text
+D:\Ta-lib universal backtest\v2_exhaustive_research\
+```
+
+or an equivalent clearly separated directory.
+
+The old project must remain available as:
+
+```text
+V1 / ORIGINAL RESEARCH
+```
+
+The new project must be:
+
+```text
+V2 / SECOND-GENERATION RESEARCH
+```
+
+---
+
+# 2. PURPOSE OF V2
+
+The purpose of V2 is specifically to fix the shortcomings identified in the previous audit.
+
+The previous audit established:
+
+* Stage 1 parameter coverage was only ~1.4% of the theoretical grid.
+* Stage 2 parameter coverage used representative/top cells rather than the full joint parameter space.
+* Stage 3–5 used beam search width 300.
+* Stage 3–5 therefore were NOT exhaustive.
+* Sequential/multi-bar confirmation was not tested.
+* MAVP had an inverted-boundary implementation issue.
+* Realized-point targets were not achieved under the 800-trade constraint.
+
+V2 must address these issues systematically.
+
+---
+
+# 3. DO NOT CHEAT THE SEARCH BY USING BEAM-300
+
+The previous:
+
+```text
+beam width = 300
+```
+
+method is NOT acceptable as the primary combination search methodology.
+
+Do not simply repeat:
+
+```text
+top 300 triples
+→ top 300 quadruples
+→ top 300 five-way
+```
+
+because that can eliminate combinations that are mediocre at one stage but become excellent when an additional indicator/exit/trailing component is added.
+
+V2 must use a substantially broader search methodology.
+
+---
+
+# 4. FULL PARAMETER-SPACE RESEARCH
+
+For every validated active indicator, determine its actual valid parameter space.
+
+The engine must explicitly generate and record:
+
+```text
+indicator
+parameter combinations
+thresholds
+timeframes
+signal architectures
+```
+
+Do not use only top-6 cells per indicator.
+
+Do not use only individually-best parameters.
+
+Do not use default parameters only.
+
+Joint optimization must be genuine.
+
+---
+
+# 5. PARAMETER SEARCH MUST BE INDICATOR-SPECIFIC
+
+For every indicator, create a documented parameter specification:
+
+```text
+indicator_name
+parameter_name
+minimum
+maximum
+step
+valid_constraints
+threshold_range
+default
+reason_for_range
+```
+
+Example:
+
+```text
+SMA:
+period 1–100
+
+RSI:
+period range
+lower threshold range
+upper threshold range
+
+MACD:
+fast range
+slow range
+signal range
+fast < slow
+
+ATR:
+period
+multiplier range
+```
+
+Do this for the complete active universe.
+
+Do not assume one generic parameter range fits every indicator.
+
+---
+
+# 6. MULTIPLE INSTANCES OF THE SAME INDICATOR
+
+Where mathematically meaningful, allow multiple instances.
+
+Examples:
+
+```text
+SMA(10) + SMA(20)
+
+EMA(9) + EMA(21)
+
+RSI(5) + RSI(14)
+
+ATR(10) + ATR(30)
+```
+
+Use indicator-specific logical constraints.
+
+Do not silently prohibit same-indicator combinations.
+
+---
+
+# 7. COMPLETE TIMEFRAME RESEARCH
+
+For Intraday:
+
+Test every valid timeframe from:
+
+**1m through 20m**
+
+including nonstandard timeframes.
+
+For every multi-indicator architecture, allow:
+
+```text
+indicator A → timeframe X
+indicator B → timeframe Y
+indicator C → timeframe Z
+```
+
+where causally valid.
+
+Do not require all indicators to share one timeframe.
+
+---
+
+# 8. CAUSAL TIMESTAMP RULE
+
+This rule remains absolute.
+
+Example:
+
+```text
+09:35–09:55 higher-TF candle
+```
+
+signal known:
+
+```text
+09:55
+```
+
+entry:
+
+```text
+09:55 1-minute OPEN
+```
+
+Never use:
+
+```text
+09:35 OPEN
+```
+
+for a signal that depends on the full 09:35–09:55 candle.
+
+Every new V2 candidate must pass automated timestamp/execution auditing.
+
+---
+
+# 9. BUILD A REAL COMBINATION SEARCH ENGINE
+
+Do not manually choose combinations.
+
+The V2 engine itself must generate candidate structures.
+
+Research:
+
+```text
+1 indicator
+2 indicators
+3 indicators
+4 indicators
+5 indicators
+```
+
+using the complete validated indicator universe.
+
+The goal is to maximize coverage without pretending that an impossible raw Cartesian product has been fully enumerated.
+
+---
+
+# 10. IMPORTANT — HANDLE MASSIVE SEARCH SPACE INTELLIGENTLY
+
+I understand that a literal:
+
+```text
+196 indicators
+× all parameters
+× all timeframes
+× all architectures
+× 5-way combinations
+```
+
+can become computationally enormous.
+
+Do NOT respond by reducing the research to a tiny arbitrary shortlist.
+
+Instead build a technically rigorous search architecture using combinations of:
+
+* vectorized feature generation
+* Numba
+* multiprocessing/parallelization
+* cached indicators
+* reusable feature matrices
+* parameter batching
+* symmetry reduction
+* mathematically equivalent configuration removal
+* redundant-indicator removal where demonstrably equivalent
+* distributed/chunked execution
+* persistent checkpoints
+* staged validation
+* statistically defensible pruning
+* sequential testing / successive halving where appropriate
+* independent evaluation pools
+
+But every reduction must be:
+
+**predefined + quantitative + logged + reproducible.**
+
+---
+
+# 11. IMPORTANT — DO NOT PRUNE A CANDIDATE MERELY BECAUSE ITS STANDALONE SCORE IS LOW
+
+A weak standalone indicator may become valuable in combination.
+
+Therefore distinguish:
+
+```text
+standalone performance
+```
+
+from:
+
+```text
+incremental combination value
+```
+
+Do not eliminate an indicator solely because it had poor standalone PF/WR.
+
+Use only defensible exclusions such as:
+
+* invalid
+* leakage
+* insufficient data
+* numerically unstable
+* mathematically duplicated
+* no valid signal observations
+* explicit pre-registered statistical filter
+
+---
+
+# 12. PAIR RESEARCH
+
+At the structural level, research the full valid pair universe.
+
+For each pair:
+
+```text
+A + B
+```
+
+research:
+
+```text
+A parameters
+B parameters
+A timeframe
+B timeframe
+signal architecture
+long/short
+```
+
+Do not just use individually-best parameter cells.
+
+Perform genuine joint optimization.
+
+---
+
+# 13. THREE-WAY RESEARCH
+
+Do not rely only on beam-300.
+
+Use a broader candidate-generation system capable of discovering:
+
+```text
+A + B + C
+```
+
+where a candidate can be strong because of **joint interaction**, not because each component was individually strong.
+
+Use scalable staged search, but preserve broad structural coverage.
+
+Report exact:
+
+```text
+candidate universe
+generated
+evaluated
+pruned
+retained
+```
+
+---
+
+# 14. FOUR-WAY RESEARCH
+
+Same principle:
+
+```text
+A + B + C + D
+```
+
+Use broad interaction-aware search.
+
+Do not automatically restrict to the previous 300 candidates.
+
+---
+
+# 15. FIVE-WAY RESEARCH
+
+Same principle:
+
+```text
+A + B + C + D + E
+```
+
+Five predictive indicators is the maximum.
+
+Do not assume five is superior.
+
+The final winner may have 1, 2, 3, 4 or 5 indicators.
+
+---
+
+# 16. ENTRY AND EXIT MUST BE OPTIMIZED INDEPENDENTLY
+
+V2 must explicitly model:
+
+```text
+ENTRY ENGINE
+```
+
+and:
+
+```text
+EXIT ENGINE
+```
+
+as separate optimization components.
+
+Entry may use:
+
+```text
+A + B
+```
+
+while exit may use:
+
+```text
+C + D
+```
+
+and trailing:
+
+```text
+ATR / volatility / swing / indicator
+```
+
+.
+
+Do not force the same indicators to control entry and exit.
+
+---
+
+# 17. DIFFERENT TIMEFRAMES FOR ENTRY AND EXIT
+
+Allow:
+
+```text
+Entry TF != Exit TF
+```
+
+Examples:
+
+```text
+20m entry + 5m exit
+15m entry + 3m exit
+10m entry + 1m trailing
+19m filter + 5m trigger + 1m execution
+```
+
+subject to causality.
+
+Test the full valid architecture space rather than manually selecting one example.
+
+---
+
+# 18. SIGNAL ARCHITECTURE EXPANSION
+
+The previous research did not test sequential/multi-bar confirmation.
+
+V2 must now include valid architectures such as:
+
+### Same-bar confirmation
+
+```text
+A AND B
+```
+
+### Filter + trigger
+
+```text
+A = regime/trend filter
+B = trigger
+```
+
+### Sequential confirmation
+
+```text
+A becomes true
+→ B confirms within N bars
+→ entry
+```
+
+### Multi-bar persistence
+
+```text
+A remains true for N bars
+```
+
+### Cross / zero-cross structures
+
+where mathematically meaningful.
+
+### Threshold combinations
+
+where meaningful.
+
+### Reversal / continuation
+
+where applicable.
+
+Every architecture must obey the no-lookahead rule.
+
+---
+
+# 19. EXIT ENGINE RESEARCH
+
+Research:
+
+```text
+fixed SL + fixed TP
+
+fixed SL + trailing
+
+dynamic SL + fixed TP
+
+dynamic SL + trailing
+
+break-even + trailing
+
+indicator reversal exit
+
+indicator reversal + trailing
+
+time-based exit
+
+volatility exit
+
+target + runner
+
+partial target + trailing
+
+other logically valid exit structures
+```
+
+---
+
+# 20. FLEXIBLE RR
+
+Research:
+
+**1:1 through 1:3**
+
+Do not fix one RR.
+
+The system must discover the most robust RR region.
+
+Report:
+
+```text
+RR
+WR
+trade count
+avg realized points
+expectancy
+PF
+DD
+OOS
+WF
+```
+
+---
+
+# 21. TRAILING RESEARCH
+
+Trailing must be a proper research dimension, not an afterthought.
+
+Research:
+
+* ATR trailing
+* volatility trailing
+* swing trailing
+* indicator trailing
+* percentage/point trailing
+* break-even activation
+* step trailing
+* dynamic trailing
+* hybrid target + trail
+
+Optimize the trailing parameters jointly with the strategy where computationally feasible.
+
+Measure incremental effect:
+
+```text
+without trailing
+vs
+with trailing
+```
+
+on:
+
+* WR
+* expectancy
+* avg realized points
+* PF
+* DD
+* MFE capture
+* robustness
+
+---
+
+# 22. INTRADAY HARD REQUIREMENTS
+
+Final Intraday candidates must satisfy:
+
+```text
+>=800 completed trades
+>=60% WR
+initial RR >=1:1
+```
+
+Target:
+
+```text
+800–1,500+ trades
+40–80 average realized points
+```
+
+Do not lower the 800-trade benchmark.
+
+Do not manufacture trades.
+
+One position at a time.
+
+Sequential re-entry allowed.
+
+No overnight holding.
+
+Square-off before 15:20.
+
+---
+
+# 23. POSITIONAL HARD REQUIREMENTS
+
+Final Positional candidates must satisfy:
+
+```text
+>=800 completed trades
+>65% WR
+initial RR >=1:1
+maximum holding = 4 trading days
+```
+
+Target:
+
+```text
+800–1,300+ trades
+100–300 average realized points
+```
+
+Do not lower the 800-trade benchmark.
+
+Do not manufacture frequency.
+
+---
+
+# 24. POINT OBJECTIVE MUST BE EXPLICITLY OPTIMIZED
+
+Do not simply say:
+
+> “No 800-trade strategy reaches 40–80 points.”
+
+The new engine must actively investigate whether better exit architectures, trailing, multi-timeframe exits, and entry/exit separation can improve realized points while preserving the hard trade-count and WR requirements.
+
+Produce a:
+
+**Trade Count × Win Rate × Realized Points frontier**
+
+for both tracks.
+
+---
+
+# 25. DO NOT USE TRAIN PERFORMANCE AS THE FINAL ANSWER
+
+Use:
+
+```text
+Train
+→ Validation
+→ untouched Final Test
+→ Walk-Forward OOS
+→ robustness
+```
+
+Final-test data must remain untouched during optimization.
+
+---
+
+# 26. ROBUSTNESS
+
+For final candidates perform:
+
+* parameter perturbation
+* timeframe perturbation
+* RR perturbation
+* SL perturbation
+* TP perturbation
+* trailing perturbation
+* entry delay
+* execution perturbation
+* regime analysis
+* outlier removal
+* Monte Carlo
+* walk-forward
+
+---
+
+# 27. MAVP MUST BE FIXED IN V2
+
+The old inverted MAVP configuration must NOT be reused blindly.
+
+Implement correct MAVP parameter semantics.
+
+Require:
+
+```text
+minperiod <= maxperiod
+```
+
+when the library definition requires that relationship.
+
+Then separately compare:
+
+```text
+clean MAVP
+vs
+SMA equivalents
+vs
+EMA equivalents
+```
+
+to determine whether any adaptive-MA edge is genuine.
+
+Do not label an effectively fixed/clamped MA as adaptive MAVP.
+
+---
+
+# 28. OLD RESULTS = BENCHMARK ONLY
+
+The V1 results must remain available for comparison.
+
+Create a benchmark table:
+
+```text
+V1 winner
+V2 candidate
+trade count
+WR
+avg points
+PF
+expectancy
+DD
+test WR
+WF WR
+robustness
+```
+
+Do not overwrite V1.
+
+---
+
+# 29. REQUIRED V2 DATA / LOGGING
+
+Every candidate must have a unique experiment ID.
+
+Store:
+
+```text
+experiment_id
+strategy_type
+entry_indicators
+entry_parameters
+entry_timeframes
+exit_indicators
+exit_parameters
+exit_timeframes
+signal_architecture
+RR
+SL
+TP
+trailing
+trade_count
+WR
+PF
+expectancy
+realized_points
+MFE
+MAE
+DD
+OOS
+WF
+robustness
+pruning_status
+pruning_reason
+```
+
+---
+
+# 30. SEARCH COVERAGE REPORT
+
+This is mandatory.
+
+For every stage:
+
+```text
+theoretical structural universe
+generated candidates
+evaluated candidates
+pruned candidates
+retained candidates
+```
+
+For parameter search:
+
+```text
+possible parameter cells
+generated cells
+evaluated cells
+```
+
+For every pruning rule:
+
+```text
+rule
+threshold
+number removed
+number remaining
+reason
+```
+
+Do not hide any shortlist.
+
+---
+
+# 31. NO FAKE “EXHAUSTIVE” CLAIM
+
+Do not call V2 exhaustive unless the logged evidence actually supports that statement.
+
+If mathematically impossible to enumerate everything, explicitly call it:
+
+**coverage-optimized systematic search**
+
+and report the actual coverage.
+
+Never mislabel a beam/sample search as exhaustive.
+
+---
+
+# 32. CODE REQUIREMENT
+
+Write a completely new modular V2 codebase.
+
+Example structure:
+
+```text
+V2/
+├── config/
+├── data/
+├── registry/
+├── features/
+├── search/
+│   ├── stage1/
+│   ├── pairs/
+│   ├── triples/
+│   ├── four_way/
+│   └── five_way/
+├── entry_engine/
+├── exit_engine/
+├── trailing/
+├── backtest/
+├── optimization/
+├── validation/
+├── robustness/
+├── walk_forward/
+├── reports/
+├── checkpoints/
+├── logs/
+└── final_outputs/
+```
+
+The V1 directory must remain untouched.
+
+---
+
+# 33. CHECKPOINTING
+
+The V2 engine must be resumable.
+
+Checkpoint:
+
+* data preparation
+* indicator generation
+* Stage 1
+* pairs
+* triples
+* 4-way
+* 5-way
+* exit search
+* trailing
+* fixed split
+* WF
+* robustness
+* final ranking
+
+If interrupted, resume from the latest checkpoint.
+
+Do not restart completed work.
+
+---
+
+# 34. FINAL DELIVERABLES
+
+Produce:
+
+```text
+V2_FIXED_SPLIT_RESULTS.xlsx
+V2_WALK_FORWARD_RESULTS.xlsx
+V2_RESEARCH_AUDIT.xlsx
+V2_INTRADAY_FINAL.json
+V2_POSITIONAL_FINAL.json
+V2_TRADE_LOGS/
+V2_RESEARCH_LOG/
+V2_COVERAGE_REPORT/
+```
+
+The final Excel must include:
+
+* Summary
+* Top Intraday
+* Top Positional
+* Stage 1 coverage
+* Pair coverage
+* Triple coverage
+* 4-way coverage
+* 5-way coverage
+* Parameter coverage
+* Entry/Exit architecture
+* Trailing analysis
+* Trade Count vs Points frontier
+* Monthly
+* Yearly
+* Regime
+* MFE/MAE
+* OOS
+* Walk-Forward
+* Monte Carlo
+* Robustness
+* Execution Audit
+* Pruning Audit
+* V1 vs V2 comparison
+
+---
+
+# 35. FINAL SELECTION
+
+Do not select the winner from TRAIN.
+
+For Intraday:
+
+**hard filters first:**
+
+```text
+>=800 trades
+>=60% WR
+RR >=1:1
+```
+
+Then optimize for:
+
+```text
+realized points
+expectancy
+PF
+DD
+OOS
+WF
+robustness
+```
+
+For Positional:
+
+**hard filters first:**
+
+```text
+>=800 trades
+>65% WR
+RR >=1:1
+max hold <=4 days
+```
+
+Then optimize for:
+
+```text
+realized points
+expectancy
+PF
+DD
+OOS
+WF
+robustness
+```
+
+---
+
+# 36. FINAL OUTPUT MUST BE AN EVIDENCE PACKAGE
+
+At the end, do NOT simply say:
+
+> “Winner = XYZ.”
+
+Provide:
+
+```text
+SEARCH COVERAGE
+→
+CANDIDATE FUNNEL
+→
+TOP CANDIDATES
+→
+TARGET VS ACTUAL
+→
+OOS
+→
+WF
+→
+ROBUSTNESS
+→
+EXECUTION AUDIT
+→
+V1 VS V2
+→
+FINAL WINNER
+```
+
+For each final winner state clearly:
+
+```text
+PASS
+CONDITIONAL
+FAIL
+```
+
+---
+
+# 37. AUTONOMOUS EXECUTION
+
+You are authorized to make all research decisions yourself.
+
+Do not ask me:
+
+* which indicators to combine
+* which parameters to use
+* which timeframe to use
+* which exit to use
+* which trailing mechanism to use
+* which RR to use
+
+You must discover these through the research process.
+
+---
+
+# 38. FINAL INSTRUCTION
+
+Build the V2 engine from scratch.
+
+Preserve all V1 outputs.
+
+Do not overwrite V1.
+
+Do not reuse the V1 beam-300 methodology as the primary search mechanism.
+
+Do not reuse the 1.4% Stage-1 parameter sampling as the final methodology.
+
+Do not stop after finding one profitable strategy.
+
+Do not stop after finding 60% WR.
+
+Do not reduce the 800-trade benchmark.
+
+Do not manufacture trades.
+
+Run the new research properly from beginning to end.
+
+The purpose of V2 is to determine whether a genuinely stronger strategy exists when the missing parameter coverage, deeper combination search, independent entry/exit optimization, cross-timeframe architecture, dynamic exits, and trailing mechanisms are researched systematically.
+
+**Old results = frozen benchmark.**
+
+**New V2 results = fresh independent research.**
+
+Proceed autonomously and return the complete evidence package only after the V2 research pipeline is finished.

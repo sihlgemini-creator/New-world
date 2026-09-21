@@ -1,0 +1,13 @@
+{
+  "indicators_enumerated": 565,
+  "indicators_active": 196,
+  "stage1_config_rows": 122873,
+  "stage1_cells_selected": 1135,
+  "stage2_pair_structures": 18141,
+  "stage2_pair_evals": 1720341,
+  "stage3_evals": 169200,
+  "stage4_evals": 168300,
+  "stage5_evals": 167400,
+  "finalists": 52,
+  "winner_id": 7
+}

@@ -1,0 +1,173 @@
+Cycle FEB2023: expiry=2023-02-23 (Thu), entry_date=2023-01-27 (Fri), exit_date=2023-02-23 (Thu)
+  9:45 spot=17741.85, ATM=17750, target=18282.50 | 9:59:59 selected 18300 CE @ 126.10 | 10:00 OPEN SELL 18300 CE @ 126.10 | NAKED (no hedge) | first 3% OTM candidate 18300 premium=126.10; selected 18300 CE premium=126.10 <= 130.0
+  EXIT on 2023-02-23 15:15 spot=17560.75 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle MAR2023: expiry=2023-03-29 (Wed), entry_date=2023-02-24 (Fri), exit_date=2023-03-29 (Wed)
+  9:45 spot=17546.00, ATM=17550, target=18076.50 | 9:59:59 selected 18100 CE @ 70.40 | 10:00 OPEN SELL 18100 CE @ 70.40 | NAKED (no hedge) | first 3% OTM candidate 18100 premium=70.40; selected 18100 CE premium=70.40 <= 130.0
+  EXIT on 2023-03-29 15:15 spot=17024.70 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle APR2023: expiry=2023-04-27 (Thu), entry_date=2023-03-31 (Fri), exit_date=2023-04-27 (Thu)
+  9:45 spot=17261.55, ATM=17250, target=17767.50 | 9:59:59 selected 17800 CE @ 49.30 | 10:00 OPEN SELL 17800 CE @ 49.20 | NAKED (no hedge) | first 3% OTM candidate 17800 premium=49.30; selected 17800 CE premium=49.30 <= 130.0
+  EXIT on 2023-04-27 15:15 spot=17835.85 short @ 112.00 (expiry-day 15:15 close)
+
+Cycle MAY2023: expiry=2023-05-25 (Thu), entry_date=2023-04-28 (Fri), exit_date=2023-05-25 (Thu)
+  9:45 spot=17912.75, ATM=17900, target=18437.00 | 9:59:59 selected 18450 CE @ 40.70 | 10:00 OPEN SELL 18450 CE @ 40.00 | NAKED (no hedge) | first 3% OTM candidate 18450 premium=40.70; selected 18450 CE premium=40.70 <= 130.0
+  EXIT on 2023-05-25 15:15 spot=18277.05 short @ 0.05 (expiry-day 15:15 close)
+
+Could not find suitable CE at entry: no CE strikes available for expiry
+
+Cycle JUL2023: expiry=2023-07-27 (Thu), entry_date=2023-06-30 (Fri), exit_date=2023-07-27 (Thu)
+  SKIP entry on 2023-06-30: VIX=10.98 outside [11.0, 20.0]
+
+Cycle AUG2023: expiry=2023-08-31 (Thu), entry_date=2023-07-28 (Fri), exit_date=2023-08-31 (Thu)
+  SKIP entry on 2023-07-28: VIX=10.53 outside [11.0, 20.0]
+
+Cycle SEP2023: expiry=2023-09-28 (Thu), entry_date=2023-09-01 (Fri), exit_date=2023-09-28 (Thu)
+  9:45 spot=19309.20, ATM=19300, target=19879.00 | 9:59:59 selected 19900 CE @ 37.65 | 10:00 OPEN SELL 19900 CE @ 37.45 | NAKED (no hedge) | first 3% OTM candidate 19900 premium=37.65; selected 19900 CE premium=37.65 <= 130.0
+  ATM TRIGGER on 2023-09-11 spot=19927.30 >= 19900: BUYBACK short CE @ 215.05 at 10:00 open
+  RE-ENTRY on 2023-09-12: 9:45 spot=19970.20, ATM=19950, target=20548.50 | 9:59:59 selected 20550 CE @ 24.10 | 10:00 OPEN SELL 20550 CE @ 24.10 | NAKED (no hedge) | first 3% OTM candidate 20550 premium=24.10; selected 20550 CE premium=24.10 <= 130.0
+  EXIT on 2023-09-28 15:15 spot=19680.80 short @ 0.05 (expiry-day 15:15 close)
+
+Could not find suitable CE at entry: no CE strikes available for expiry
+
+Cycle NOV2023: expiry=2023-11-30 (Thu), entry_date=2023-10-27 (Fri), exit_date=2023-11-30 (Thu)
+  9:45 spot=19003.90, ATM=19000, target=19570.00 | 9:59:59 selected 19600 CE @ 60.80 | 10:00 OPEN SELL 19600 CE @ 60.95 | NAKED (no hedge) | first 3% OTM candidate 19600 premium=60.80; selected 19600 CE premium=60.80 <= 130.0
+  ATM TRIGGER on 2023-11-15 spot=19633.30 >= 19600: BUYBACK short CE @ 203.00 at 10:00 open
+  RE-ENTRY on 2023-11-16: 9:45 spot=19694.30, ATM=19700, target=20291.00 | 9:59:59 selected 20300 CE @ 8.50 | 10:00 OPEN SELL 20300 CE @ 8.40 | NAKED (no hedge) | first 3% OTM candidate 20300 premium=8.50; selected 20300 CE premium=8.50 <= 130.0
+  EXIT on 2023-11-30 15:15 spot=20047.10 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle DEC2023: expiry=2023-12-28 (Thu), entry_date=2023-12-01 (Fri), exit_date=2023-12-28 (Thu)
+  9:45 spot=20254.45, ATM=20250, target=20857.50 | 9:59:59 selected 20900 CE @ 51.35 | 10:00 OPEN SELL 20900 CE @ 51.35 | NAKED (no hedge) | first 3% OTM candidate 20900 premium=51.35; selected 20900 CE premium=51.35 <= 130.0
+  ATM TRIGGER on 2023-12-06 spot=20928.65 >= 20900: BUYBACK short CE @ 318.00 at 10:00 open
+  RE-ENTRY on 2023-12-07: 9:45 spot=20875.55, ATM=20900, target=21527.00 | 9:59:59 selected 21550 CE @ 41.05 | 10:00 OPEN SELL 21550 CE @ 41.05 | NAKED (no hedge) | first 3% OTM candidate 21550 premium=41.05; selected 21550 CE premium=41.05 <= 130.0
+  ATM TRIGGER on 2023-12-20 spot=21569.05 >= 21550: BUYBACK short CE @ 208.00 at 10:00 open
+  RE-ENTRY on 2023-12-21: 9:45 spot=21070.15, ATM=21050, target=21681.50 | 9:59:59 selected 21700 CE @ 17.00 | 10:00 OPEN SELL 21700 CE @ 17.00 | NAKED (no hedge) | first 3% OTM candidate 21700 premium=17.00; selected 21700 CE premium=17.00 <= 130.0
+  EXIT on 2023-12-28 15:15 spot=21739.80 short @ 74.35 (expiry-day 15:15 close)
+
+Cycle JAN2024: expiry=2024-01-25 (Thu), entry_date=2023-12-29 (Fri), exit_date=2024-01-25 (Thu)
+  9:45 spot=21724.65, ATM=21700, target=22351.00 | 9:59:59 selected 22450 CE @ 119.00 | 10:00 OPEN SELL 22450 CE @ 118.50 | NAKED (no hedge) | first 3% OTM candidate 22400 premium=132.50; selected 22450 CE premium=119.00 <= 130.0
+  EXIT on 2024-01-25 15:15 spot=21373.65 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle FEB2024: expiry=2024-02-29 (Thu), entry_date=2024-01-29 (Mon), exit_date=2024-02-29 (Thu)
+  9:45 spot=21580.60, ATM=21600, target=22248.00 | 9:59:59 selected 22400 CE @ 119.25 | 10:00 OPEN SELL 22400 CE @ 119.25 | NAKED (no hedge) | first 3% OTM candidate 22250 premium=157.00; selected 22400 CE premium=119.25 <= 130.0
+  EXIT on 2024-02-29 15:15 spot=22015.25 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle MAR2024: expiry=2024-03-28 (Thu), entry_date=2024-03-01 (Fri), exit_date=2024-03-28 (Thu)
+  9:45 spot=22176.50, ATM=22200, target=22866.00 | 9:59:59 selected 22900 CE @ 104.70 | 10:00 OPEN SELL 22900 CE @ 104.70 | NAKED (no hedge) | first 3% OTM candidate 22900 premium=104.70; selected 22900 CE premium=104.70 <= 130.0
+  EXIT on 2024-03-28 15:15 spot=22299.50 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle APR2024: expiry=2024-04-25 (Thu), entry_date=2024-04-01 (Mon), exit_date=2024-04-25 (Thu)
+  9:45 spot=22520.05, ATM=22500, target=23175.00 | 9:59:59 selected 23200 CE @ 70.50 | 10:00 OPEN SELL 23200 CE @ 70.60 | NAKED (no hedge) | first 3% OTM candidate 23200 premium=70.50; selected 23200 CE premium=70.50 <= 130.0
+  EXIT on 2024-04-25 15:15 spot=22401.35 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle MAY2024: expiry=2024-05-30 (Thu), entry_date=2024-04-26 (Fri), exit_date=2024-05-30 (Thu)
+  SKIP entry on 2024-04-26: VIX=10.9 outside [11.0, 20.0]
+
+Cycle JUN2024: expiry=2024-06-27 (Thu), entry_date=2024-05-31 (Fri), exit_date=2024-06-27 (Thu)
+  SKIP entry on 2024-05-31: VIX=22.66 outside [11.0, 20.0]
+
+Cycle JUL2024: expiry=2024-07-25 (Thu), entry_date=2024-06-28 (Fri), exit_date=2024-07-25 (Thu)
+  9:45 spot=24135.65, ATM=24150, target=24874.50 | 9:59:59 selected 24900 CE @ 88.10 | 10:00 OPEN SELL 24900 CE @ 88.10 | NAKED (no hedge) | first 3% OTM candidate 24900 premium=88.10; selected 24900 CE premium=88.10 <= 130.0
+  EXIT on 2024-07-25 15:15 spot=24274.65 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle AUG2024: expiry=2024-08-29 (Thu), entry_date=2024-07-26 (Fri), exit_date=2024-08-29 (Thu)
+  9:45 spot=24548.85, ATM=24550, target=25286.50 | 9:59:59 selected 25300 CE @ 93.15 | 10:00 OPEN SELL 25300 CE @ 93.15 | NAKED (no hedge) | first 3% OTM candidate 25300 premium=93.15; selected 25300 CE premium=93.15 <= 130.0
+  EXIT on 2024-08-29 15:15 spot=25098.00 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle SEP2024: expiry=2024-09-26 (Thu), entry_date=2024-08-30 (Fri), exit_date=2024-09-26 (Thu)
+  9:45 spot=25225.35, ATM=25250, target=26007.50 | 9:59:59 selected 26050 CE @ 60.50 | 10:00 OPEN SELL 26050 CE @ 60.20 | NAKED (no hedge) | first 3% OTM candidate 26050 premium=60.50; selected 26050 CE premium=60.50 <= 130.0
+  EXIT on 2024-09-26 15:15 spot=26045.95 short @ 163.65 (expiry-day 15:15 close)
+
+Cycle OCT2024: expiry=2024-10-31 (Thu), entry_date=2024-09-27 (Fri), exit_date=2024-10-31 (Thu)
+  9:45 spot=26260.75, ATM=26250, target=27037.50 | 9:59:59 selected 27050 CE @ 87.15 | 10:00 OPEN SELL 27050 CE @ 87.30 | NAKED (no hedge) | first 3% OTM candidate 27050 premium=87.15; selected 27050 CE premium=87.15 <= 130.0
+  EXIT on 2024-10-31 15:15 spot=24295.05 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle NOV2024: expiry=2024-11-28 (Thu), entry_date=2024-11-04 (Mon), exit_date=2024-11-28 (Thu)
+  9:45 spot=24063.95, ATM=24050, target=24771.50 | 9:59:59 selected 24850 CE @ 124.90 | 10:00 OPEN SELL 24850 CE @ 124.90 | NAKED (no hedge) | first 3% OTM candidate 24800 premium=138.40; selected 24850 CE premium=124.90 <= 130.0
+  EXIT on 2024-11-28 15:15 spot=24311.40 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle DEC2024: expiry=2024-12-26 (Thu), entry_date=2024-11-29 (Fri), exit_date=2024-12-26 (Thu)
+  9:45 spot=24063.30, ATM=24050, target=24771.50 | 9:59:59 selected 24800 CE @ 125.85 | 10:00 OPEN SELL 24800 CE @ 125.35 | NAKED (no hedge) | first 3% OTM candidate 24800 premium=125.85; selected 24800 CE premium=125.85 <= 130.0
+  EXIT on 2024-12-26 15:15 spot=23802.20 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle JAN2025: expiry=2025-01-30 (Thu), entry_date=2024-12-27 (Fri), exit_date=2025-01-30 (Thu)
+  9:45 spot=23918.40, ATM=23900, target=24617.00 | 9:59:59 selected 24750 CE @ 126.50 | 10:00 OPEN SELL 24750 CE @ 126.50 | NAKED (no hedge) | first 3% OTM candidate 24650 premium=154.95; selected 24750 CE premium=126.50 <= 130.0
+  EXIT on 2025-01-30 15:15 spot=23230.50 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle FEB2025: expiry=2025-02-27 (Thu), entry_date=2025-01-31 (Fri), exit_date=2025-02-27 (Thu)
+  9:45 spot=23389.50, ATM=23400, target=24102.00 | 9:59:59 selected 24350 CE @ 120.25 | 10:00 OPEN SELL 24350 CE @ 120.25 | NAKED (no hedge) | first 3% OTM candidate 24150 premium=172.95; selected 24350 CE premium=120.25 <= 130.0
+  EXIT on 2025-02-27 15:15 spot=22538.40 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle MAR2025: expiry=2025-03-27 (Thu), entry_date=2025-02-28 (Fri), exit_date=2025-03-27 (Thu)
+  9:45 spot=22235.35, ATM=22250, target=22917.50 | 9:59:59 selected 22950 CE @ 97.95 | 10:00 OPEN SELL 22950 CE @ 98.40 | NAKED (no hedge) | first 3% OTM candidate 22950 premium=97.95; selected 22950 CE premium=97.95 <= 130.0
+  ATM TRIGGER on 2025-03-20 spot=23025.70 >= 22950: BUYBACK short CE @ 214.45 at 10:00 open
+  RE-ENTRY on 2025-03-21: 9:45 spot=23263.95, ATM=23250, target=23947.50 | 9:59:59 selected 23950 CE @ 4.50 | 10:00 OPEN SELL 23950 CE @ 4.50 | NAKED (no hedge) | first 3% OTM candidate 23950 premium=4.50; selected 23950 CE premium=4.50 <= 130.0
+  EXIT on 2025-03-27 15:15 spot=23585.45 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle APR2025: expiry=2025-04-24 (Thu), entry_date=2025-03-28 (Fri), exit_date=2025-04-24 (Thu)
+  9:45 spot=23556.80, ATM=23550, target=24256.50 | 9:59:59 selected 24300 CE @ 82.30 | 10:00 OPEN SELL 24300 CE @ 82.30 | NAKED (no hedge) | first 3% OTM candidate 24300 premium=82.30; selected 24300 CE premium=82.30 <= 130.0
+  ATM TRIGGER on 2025-04-23 spot=24305.90 >= 24300: BUYBACK short CE @ 79.85 at 10:00 open
+
+Cycle MAY2025: expiry=2025-05-29 (Thu), entry_date=2025-04-25 (Fri), exit_date=2025-05-29 (Thu)
+  9:45 spot=24080.30, ATM=24100, target=24823.00 | 9:59:59 selected 25050 CE @ 129.00 | 10:00 OPEN SELL 25050 CE @ 129.00 | NAKED (no hedge) | first 3% OTM candidate 24850 premium=180.05; selected 25050 CE premium=129.00 <= 130.0
+  ATM TRIGGER on 2025-05-26 spot=25061.95 >= 25050: BUYBACK short CE @ 227.25 at 10:00 open
+  RE-ENTRY on 2025-05-27: 9:45 spot=24760.40, ATM=24750, target=25492.50 | 9:59:59 selected 25500 CE @ 20.65 | 10:00 OPEN SELL 25500 CE @ 20.65 | NAKED (no hedge) | first 3% OTM candidate 25500 premium=20.65; selected 25500 CE premium=20.65 <= 130.0
+  EXIT on 2025-05-29 15:15 spot=24804.05 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle JUN2025: expiry=2025-06-26 (Thu), entry_date=2025-05-30 (Fri), exit_date=2025-06-26 (Thu)
+  9:45 spot=24807.55, ATM=24800, target=25544.00 | 9:59:59 selected 25650 CE @ 129.00 | 10:00 OPEN SELL 25650 CE @ 132.45 | NAKED (no hedge) | first 3% OTM candidate 25550 premium=155.75; selected 25650 CE premium=129.00 <= 130.0
+  EXIT on 2025-06-26 15:15 spot=25418.10 short @ 0.15 (expiry-day 15:15 close)
+
+Cycle JUL2025: expiry=2025-07-31 (Thu), entry_date=2025-06-27 (Fri), exit_date=2025-07-31 (Thu)
+  9:45 spot=25545.35, ATM=25550, target=26316.50 | 9:59:59 selected 26350 CE @ 115.00 | 10:00 OPEN SELL 26350 CE @ 112.35 | NAKED (no hedge) | first 3% OTM candidate 26350 premium=115.00; selected 26350 CE premium=115.00 <= 130.0
+  EXIT on 2025-07-31 15:15 spot=24694.10 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle AUG2025: expiry=2025-08-28 (Thu), entry_date=2025-08-01 (Fri), exit_date=2025-08-28 (Thu)
+  9:45 spot=24696.90, ATM=24700, target=25441.00 | 9:59:59 selected 25450 CE @ 67.15 | 10:00 OPEN SELL 25450 CE @ 67.15 | NAKED (no hedge) | first 3% OTM candidate 25450 premium=67.15; selected 25450 CE premium=67.15 <= 130.0
+  EXIT on 2025-08-28 15:15 spot=24592.45 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle SEP2025: expiry=2025-09-30 (Tue), entry_date=2025-08-29 (Fri), exit_date=2025-09-30 (Tue)
+  9:45 spot=24491.90, ATM=24500, target=25235.00 | 9:59:59 selected 25250 CE @ 91.75 | 10:00 OPEN SELL 25250 CE @ 91.75 | NAKED (no hedge) | first 3% OTM candidate 25250 premium=91.75; selected 25250 CE premium=91.75 <= 130.0
+  ATM TRIGGER on 2025-09-17 spot=25320.05 >= 25250: BUYBACK short CE @ 264.70 at 10:00 open
+  2025-09-18: VIX=10.0 outside [11.0, 20.0], skipping re-entry
+  2025-09-19: VIX=10.13 outside [11.0, 20.0], skipping re-entry
+  2025-09-22: VIX=10.48 outside [11.0, 20.0], skipping re-entry
+  2025-09-23: VIX=10.73 outside [11.0, 20.0], skipping re-entry
+  2025-09-24: VIX=10.76 outside [11.0, 20.0], skipping re-entry
+  2025-09-25: VIX=10.53 outside [11.0, 20.0], skipping re-entry
+  RE-ENTRY on 2025-09-26: 9:45 spot=24816.30, ATM=24800, target=25544.00 | 9:59:59 selected 25550 CE @ 2.90 | 10:00 OPEN SELL 25550 CE @ 2.95 | NAKED (no hedge) | first 3% OTM candidate 25550 premium=2.90; selected 25550 CE premium=2.90 <= 130.0
+  EXIT on 2025-09-30 15:15 spot=24659.95 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle OCT2025: expiry=2025-10-28 (Tue), entry_date=2025-10-01 (Wed), exit_date=2025-10-28 (Tue)
+  SKIP entry on 2025-10-01: VIX=10.92 outside [11.0, 20.0]
+
+Cycle NOV2025: expiry=2025-11-25 (Tue), entry_date=2025-10-29 (Wed), exit_date=2025-11-25 (Tue)
+  9:45 spot=25983.70, ATM=26000, target=26780.00 | 9:59:59 selected 26800 CE @ 80.25 | 10:00 OPEN SELL 26800 CE @ 80.30 | NAKED (no hedge) | first 3% OTM candidate 26800 premium=80.25; selected 26800 CE premium=80.25 <= 130.0
+  EXIT on 2025-11-25 15:15 spot=25988.40 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle DEC2025: expiry=2025-12-30 (Tue), entry_date=2025-11-26 (Wed), exit_date=2025-12-30 (Tue)
+  9:45 spot=26077.45, ATM=26100, target=26883.00 | 9:59:59 selected 26900 CE @ 96.95 | 10:00 OPEN SELL 26900 CE @ 96.95 | NAKED (no hedge) | first 3% OTM candidate 26900 premium=96.95; selected 26900 CE premium=96.95 <= 130.0
+  EXIT on 2025-12-30 15:15 spot=25935.70 short @ 0.05 (expiry-day 15:15 close)
+
+Cycle JAN2026: expiry=2026-01-27 (Tue), entry_date=2025-12-31 (Wed), exit_date=2026-01-27 (Tue)
+  SKIP entry on 2025-12-31: VIX=9.52 outside [11.0, 20.0]
+
+Cycle FEB2026: expiry=2026-02-24 (Tue), entry_date=2026-01-28 (Wed), exit_date=2026-02-24 (Tue)
+  9:45 spot=25303.70, ATM=25300, target=26059.00 | 9:59:59 selected 26100 CE @ 121.50 | 10:00 OPEN SELL 26100 CE @ 122.00 | NAKED (no hedge) | first 3% OTM candidate 26100 premium=121.50; selected 26100 CE premium=121.50 <= 130.0
+  EXIT on 2026-02-24 15:15 spot=25516.35 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle MAR2026: expiry=2026-03-30 (Mon), entry_date=2026-02-25 (Wed), exit_date=2026-03-30 (Mon)
+  9:45 spot=25600.60, ATM=25600, target=26368.00 | 9:59:59 selected 26400 CE @ 89.35 | 10:00 OPEN SELL 26400 CE @ 89.45 | NAKED (no hedge) | first 3% OTM candidate 26400 premium=89.35; selected 26400 CE premium=89.35 <= 130.0
+  EXIT on 2026-03-30 15:15 spot=22615.30 short @ 0.10 (expiry-day 15:15 close)
+
+Cycle APR2026: expiry=2026-04-28 (Tue), entry_date=2026-04-01 (Wed), exit_date=2026-04-28 (Tue)
+  SKIP entry on 2026-04-01: VIX=25.13 outside [11.0, 20.0]
+
+Cycle MAY2026: expiry=2026-05-26 (Tue), entry_date=2026-04-29 (Wed), exit_date=2026-05-26 (Tue)
+  SKIP entry on 2026-04-29: VIX=N/A outside [11.0, 20.0]
+
+Cycle JUN2026: expiry=2026-06-30 (Tue), entry_date=2026-05-27 (Wed), exit_date=2026-06-30 (Tue)
+  SKIP entry on 2026-05-27: VIX=N/A outside [11.0, 20.0]
+
+Cycle JUL2026: expiry=2026-07-09 (Thu), entry_date=2026-07-01 (Wed), exit_date=2026-07-09 (Thu)
+  SKIP entry on 2026-07-01: VIX=N/A outside [11.0, 20.0]

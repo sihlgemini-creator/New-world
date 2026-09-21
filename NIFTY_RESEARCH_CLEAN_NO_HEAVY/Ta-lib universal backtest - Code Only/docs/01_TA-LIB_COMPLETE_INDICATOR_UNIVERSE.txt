@@ -1,0 +1,377 @@
+# TA-LIB COMPLETE INDICATOR UNIVERSE — MANDATORY
+
+Use the official TA-Lib Python repository as the **complete technical-indicator research universe**:
+
+https://github.com/ta-lib/ta-lib-python
+
+Do NOT limit the research to my two supplied indicator files.
+
+The two supplied indicator-code files are additional inputs/reference implementations, but the research engine must integrate and expose the **full TA-Lib indicator/function universe available in the selected TA-Lib version**.
+
+TA-Lib currently provides 150+ technical-analysis functions, including trend, momentum, volatility, volume, mathematical-transform/statistical functions, and candlestick pattern recognition.
+
+## 1. COMPLETE INVENTORY
+
+Before strategy research begins:
+
+1. Inspect the installed/selected TA-Lib version.
+2. Enumerate every available TA-Lib function.
+3. Build a machine-readable inventory containing:
+
+   * function name
+   * category
+   * inputs
+   * outputs
+   * all configurable parameters
+   * default values
+   * valid/reasonable parameter ranges
+   * required lookback
+   * compatible OHLCV inputs
+4. Cross-check this inventory against:
+
+   * my two supplied indicator-code files
+   * my existing/main strategy code
+
+Do not silently omit indicators.
+
+If a TA-Lib function cannot logically be used on NIFTY Spot OHLC/volume data, document the reason for exclusion.
+
+## 2. TEST EVERY INDICATOR
+
+Every usable TA-Lib indicator must enter the research pipeline.
+
+Do not only test popular indicators such as:
+
+RSI, MACD, EMA, SMA, ADX, ATR, Bollinger Bands, Stochastic, etc.
+
+Test the **complete valid TA-Lib universe**, including less commonly used functions.
+
+Candlestick pattern-recognition functions must also be evaluated where they are mathematically and operationally appropriate.
+
+## 3. TEST PARAMETERS — NOT ONLY DEFAULT SETTINGS
+
+Do NOT use TA-Lib default parameters as the final research configuration.
+
+For every parameterized indicator:
+
+1. Identify all configurable parameters.
+2. Define economically reasonable search ranges.
+3. Test multiple parameter values.
+4. Record the complete parameter configuration used for each candidate.
+5. Measure performance across the parameter surface.
+6. Test nearby parameter values around the best-performing region.
+7. Detect isolated parameter peaks.
+
+Example:
+
+```text
+RSI
+timeperiod = 5 ... 60
+
+EMA/SMA
+timeperiod = reasonable range based on timeframe
+
+ATR
+timeperiod = reasonable range
+
+ADX
+timeperiod = reasonable range
+```
+
+Do NOT use absurdly large search spaces merely to produce a profitable historical result.
+
+The objective is **parameter robustness**, not maximum in-sample profit.
+
+## 4. TEST EVERY VALID TIMEFRAME
+
+For each usable indicator, evaluate the applicable signal timeframes from:
+
+1m
+2m
+3m
+4m
+5m
+6m
+7m
+8m
+9m
+10m
+11m
+12m
+13m
+14m
+15m
+16m
+17m
+18m
+19m
+20m
+
+Only use timeframes that can be constructed correctly from the supplied data.
+
+The candle construction and timestamp alignment must be independently validated.
+
+## 5. TEST INDIVIDUAL INDICATORS FIRST
+
+For every indicator:
+
+1. Test LONG signal variants.
+2. Test SHORT signal variants.
+3. Test reasonable threshold/crossover conditions.
+4. Test parameter variations.
+5. Test applicable timeframes.
+6. Record trade statistics.
+
+Do not assume the default interpretation of an indicator is optimal.
+
+Example:
+
+RSI may be tested for:
+
+* threshold crossings
+* trend filters
+* momentum continuation
+* oversold/overbought reversal
+* slope/change
+* regime-specific behavior
+
+But only retain economically defensible constructions.
+
+## 6. THEN TEST CONTROLLED COMBINATIONS
+
+After individual-indicator research, test combinations across complementary families.
+
+At minimum investigate:
+
+Trend
++
+Momentum
+
+Trend
++
+Volatility
+
+Trend
++
+Momentum
++
+Volatility
+
+Trend
++
+Breakout
+
+Momentum
++
+Breakout
+
+Trend
++
+Regime
+
+Momentum
++
+Regime
+
+Price Action
++
+Trend
+
+Price Action
++
+Momentum
+
+Trend
++
+Momentum
++
+Regime
+
+Do NOT blindly brute-force millions of combinations.
+
+Use controlled combinatorial research and penalize multiple-testing/complexity.
+
+## 7. INDICATOR PARAMETERS MUST BE OPTIMIZED JOINTLY
+
+For candidate combinations, optimize the parameters of all participating indicators.
+
+Example:
+
+```text
+EMA fast period
+EMA slow period
+RSI period
+RSI threshold
+ATR period
+ATR multiplier
+```
+
+Test the joint parameter space in a controlled manner.
+
+Do not optimize one parameter while silently leaving other parameters at arbitrary defaults.
+
+## 8. COMPLETE TRACEABILITY
+
+For every candidate strategy store:
+
+```text
+Indicator 1
+Indicator 1 parameters
+
+Indicator 2
+Indicator 2 parameters
+
+Indicator 3
+Indicator 3 parameters
+
+Signal timeframe
+
+Long condition
+
+Short condition
+
+Entry timing
+
+Entry price
+
+SL
+
+TP
+
+Trailing parameters
+
+Exit parameters
+```
+
+The final strategy must be fully reproducible from the stored configuration.
+
+## 9. TA-LIB LOOKBACK / WARM-UP
+
+Respect each TA-Lib function's actual lookback requirement.
+
+Do not generate signals during invalid warm-up periods.
+
+TA-Lib functions can have function-specific lookback requirements, and these must be respected rather than assuming the raw `timeperiod` equals the full required observation count.
+
+The exact warm-up period used for every final strategy must be recorded.
+
+## 10. NO-LOOKAHEAD REQUIREMENT STILL OVERRIDES EVERYTHING
+
+Using the complete TA-Lib universe does NOT permit future information.
+
+Every indicator value used for a signal must be computable using only information available at the signal-generation time.
+
+No:
+
+* future candles
+* future OHLC
+* future indicator values
+* future normalized values
+* future regime information
+* future daily statistics
+
+The signal candle must fully close before the signal becomes actionable.
+
+Then execute according to the previously defined rule:
+
+```text
+Signal candle closes
+        ↓
+Signal becomes known
+        ↓
+Next 1-minute candle OPEN
+        ↓
+Execution
+```
+
+Example:
+
+```text
+20-minute signal candle:
+09:35–09:55
+
+Signal available:
+09:55
+
+Entry:
+09:55 1-minute OPEN
+```
+
+NEVER:
+
+```text
+09:35 candle timestamp
+→ 09:35 OPEN entry
+```
+
+## 11. DO NOT SELECT BASED ON ONE METRIC
+
+A TA-Lib indicator/combination is NOT considered successful simply because it has:
+
+* high win rate
+* high total profit
+* high trade count
+
+Evaluate jointly:
+
+* win rate
+* average win
+* average loss
+* expectancy
+* profit factor
+* total points
+* average points/trade
+* drawdown
+* MFE
+* MAE
+* trade count
+* OOS performance
+* walk-forward performance
+* parameter stability
+* regime stability
+* execution robustness
+* complexity
+* overfitting risk
+
+## 12. FINAL RESEARCH OBJECTIVE
+
+Search the **entire valid TA-Lib indicator universe**, across the permitted timeframes and reasonable parameter ranges, and then test controlled indicator combinations.
+
+The final strategy must be selected only after:
+
+1. broad indicator discovery
+2. parameter research
+3. controlled combination testing
+4. train/validation filtering
+5. parameter sensitivity
+6. MFE/MAE analysis
+7. final untouched OOS testing
+8. walk-forward testing
+9. Monte Carlo analysis
+10. regime analysis
+11. overfitting analysis
+12. complexity assessment
+
+Do not stop after finding the first strategy that achieves the target metrics.
+
+Do not manufacture a passing result.
+
+The goal is to identify the **strongest statistically credible and robust strategy supported by the data**.
+
+## 13. REQUIRED RESEARCH REPORT
+
+Include an indicator-level research table containing at minimum:
+
+| Indicator | Category | Timeframe | Parameters | Long Tested | Short Tested | Trades | Win Rate | Avg Points | PF | Expectancy | Max DD | OOS Result | Robustness | Decision |
+
+Also include a combination-level table:
+
+| Combination | Parameters | Timeframe | Trades | Win Rate | Avg Points | PF | Expectancy | Max DD | OOS | Walk Forward | Robustness | Complexity | Decision |
+
+This must make it possible to determine:
+
+* which individual indicators actually contained useful information
+* which parameter regions were stable
+* which combinations worked
+* which combinations overfit
+* which final strategy survived OOS and walk-forward testing

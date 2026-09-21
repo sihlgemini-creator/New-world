@@ -1,0 +1,190 @@
+ALGORITHMIC STRATEGY DRAFT — INTERNAL DOCUMENT
+CONFIDENTIAL — FOR AUTHORIZED PERSONNEL ONLY
+
+1. STRATEGY IDENTITY
+Field
+Details
+Strategy Name
+NIFTY 50 Multi-Timeframe Credit Spread System
+Internal Code
+STGY-01 / BULL-BEAR-DERV
+Version
+v1.1
+Category
+Options Credit Spread / Directional Momentum
+Primary Instrument
+NIFTY 50 Index Options (CE/PE)
+Author / Owner
+Pruthvi raj Chavan
+Date
+August 3026
+Status
+Draft — Pending Quant Review &amp; Backtest
+Capital Allocation
+₹4,00,000 (Base)
+Market Hours
+9:15 AM – 3:30 PM IST
+
+2. STRATEGY PHILOSOPHY &amp; HYPOTHESIS
+Core Belief
+“NIFTY 50 directional momentum, when confirmed across multiple timeframes and filtered through proprietary intensity models, produces high-probability credit spread entries with defined risk.”
+Edge Sources
+Multi-Timeframe Confluence: 30-minute signal generation + 10-minute Supertrend confirmation (current + 2 candles) reduces false breakouts.
+Option Greeks Timing: Waiting for spread compression (Δ &lt; 10 points over 1 hour) captures optimal premium decay entry.
+Quantitative Filtering: Hawkeye Intensity Model filters noise before capital deployment.
+Dynamic Position Sizing: Kelly-based rolling win-rate sizing adapts exposure to recent edge strength.
+
+3. SIGNAL GENERATION ENGINE
+3.1 Primary Signal — 30-Minute Timeframe
+Parameter
+Specification
+Timeframe
+30 Minutes
+Instrument
+NIFTY 50 Spot / Futures
+Signal Type
+BUY (Bullish) / SELL (Bearish)
+Technical Parameters
+Advanced multi-indicator confluence on 30m chart
+Signal Logic (30-Minute):
+IF [Advanced Technical Confluence on 30m] == BULLISH    → GENERATE PRIMARY BUY SIGNAL    → HOLD SIGNAL FOR VALIDATIONIF [Advanced Technical Confluence on 30m] == BEARISH    → GENERATE PRIMARY SELL SIGNAL    → HOLD SIGNAL FOR VALIDATION
+
+4. MULTI-TIMEFRAME CONFIRMATION LAYER
+4.1 Second Validation — 10-Minute Supertrend
+Parameter
+Specification
+Timeframe
+10 Minutes
+Indicator
+Supertrend
+ATR Period
+10
+Multiplier (Factor)
+3.0
+Settings
+Supertrend(10, 3)
+Confirmation Window
+Current 10m candle + 2 additional 10m candles (30 minutes total)
+Validation Logic:
+ON 30m Signal Fire:    Start 10m Confirmation Window (Current Candle + 2 More Candles)    FOR each 10m candle in window:        IF 30m Signal == BUY            AND 10m Supertrend Color == GREEN            → CONFIRMATION PASS            → ROUTE TO OPTION LEG DECIDER            → STOP CHECKING        IF 30m Signal == SELL            AND 10m Supertrend Color == RED            → CONFIRMATION PASS            → ROUTE TO OPTION LEG DECIDER            → STOP CHECKING    IF 2 candles elapsed AND no confirmation        → CONFIRMATION FAIL        → DISCARD SIGNAL
+Purpose: The 10m Supertrend acts as a trend-alignment filter with a 30-minute window. It ensures the primary 30m signal is not fighting against the immediate shorter-term trend, while allowing 2 candles of flexibility for confirmation.
+
+5. OPTION LEG DECIDER
+Once the dual-timeframe signal is confirmed, the system transitions from spot/futures signal to options execution logic.
+5.1 Delta Selection — Credit Spread Construction
+Leg
+Delta Target
+Purpose
+Short Leg (Sold)
+0.50 Δ
+Primary premium collection; OTM enough for buffer
+Long Leg (Bought)
+0.25 Δ
+Risk cap; far OTM protection
+Spread Construction:
+IF Signal Side == BULLISH (BUY)    → Construct PUT Credit Spread (Sell Put @ 0.50Δ, Buy Put @ 0.25Δ)IF Signal Side == BEARISH (SELL)    → Construct CALL Credit Spread (Sell Call @ 0.50Δ, Buy Call @ 0.25Δ)
+5.2 Spread Compression Wait — The 1-Hour Rule
+Parameter
+Value
+Initial Spread Value
+Example: 43.00
+Trigger Threshold
+Spread must close below 10 points from initial value
+Target Spread Value
+43.00 – 3.00 = 40 (or lower)
+Wait Duration
+Maximum 1 Hour
+Open Trigger
+When spread closes ≤ 39.60
+Logic:
+ON Signal Confirmation:    Record Initial_Spread_Value    Set Target_Spread = Initial_Spread_Value - 10.00    Start 1-Hour TimerLOOP every 1 minute:    IF Current_Spread_Close ≤ Target_Spread        → CONFIRM OPTION SIGNAL        → PROCEED TO PREMIUM &amp; STRIKE CHECK    ELSE IF 1 Hour Elapsed        → CANCEL SIGNAL        → RESET
+Rationale: Waiting for spread compression captures the moment when implied volatility contraction or directional momentum reduces the spread cost, improving the risk-reward of the credit spread entry.
+5.3 Premium &amp; Strike Gap Validation
+First, select the **&lt;=85 option premium Strike **, whether it is a **Put or Call**.
+The allowed spread range is **37– 45 points**.
+1. Start by selecting the **first strike below the 85-price option**.
+2. From that strike, initially select a strike **200 points away** and calculate the spread.
+3. If the resulting spread is **between 37 and 45**, the selection is valid.
+4. If the spread is **above 45** (for example, 50), then  move to the **next higher available strike (one step up from the initially selected strike)** and use that instead. For example, if 83 is selected but its premium is not suitable, then skip it and choose the next valid higher premium strike like 75, and from there again apply the **200-point distance rule**.
+5. If the spread is **below 37**, then instead of using a 200-point distance, increase the distance to **250 points** and check the spread again.
+So the system dynamically adjusts the strike based on the spread:
+* **Spread 37–45 → Accept**
+* **Spread &gt;45 → Move one strike lower**
+* **Spread &lt;37 → Increase distance from 200 to 250 points**
+6. QUANTITATIVE FILTER — HAWKEYE INTENSITY MODEL
+The Hawkeye Intensity Model is the final gatekeeper before capital deployment. It runs two parallel filter sets depending on the trade classification.
+6.1 Strategy 1 Filter (Standard Trades)
+Parameter
+Condition
+Logic
+Intensity Score
+∈ {0, 1, 2, 3,4,5,6}
+Discrete scoring; must be ≤ 6
+Hawkeye Intensity
+&gt; 3.9
+Must exceed threshold
+Normal Intensity
+&gt; 0.28
+Baseline momentum confirmation
+Gate Logic:
+IF Intensity_Score ∈ {0, 1, 2, 3,4,5,6}    AND Hawkeye_Intensity &gt; 3.9    AND Normal_Intensity &gt; 0.28    → PASS TO POSITION SIZINGELSE    → REJECT TRADE
+6.2 Bull / Bear Trades Filter 
+Parameter
+Condition
+Logic
+
+
+
+Hawkeye Intensity
+7.5 to 10.0
+Must fall within this band
+Gate Logic:
+    AND 7.5 ≤ Hawkeye_Intensity ≤ 10.0    → PASS TO POSITION SIZING (Bull/Bear Mode)ELSE    → REJECT TRADE
+
+7. POSITION SIZING — KELLY / ROLLING WIN RATE MODEL
+Position sizing is dynamic and derived from the last 15 trades’ rolling win rate. This adapts exposure to the strategy’s current edge.
+7.1 Rolling Win Rate Calculation
+Rolling_Win_Rate = (Wins in Last 15 Trades) / 15
+7.2 Quantity Mapping (Base Capital: ₹5,00,000)
+Rolling Win Rate
+Quantity (Lots/Qty)
+Exposure Logic
+&gt; 0.60 (50%+)
+565
+High confidence — full deployment
+0.37 – 0.60
+265
+Moderate confidence — reduced exposure
+&lt; 0.35 (35%-)
+125
+Low confidence — defensive sizing
+Sizing Logic:
+Calculate Rolling_Win_Rate(Last_25_Trades)IF Rolling_Win_Rate &gt; 0.60    → Fire_Qty = 565ELSE IF 0.37 ≤ Rolling_Win_Rate ≤ 0.60    → Fire_Qty = 265ELSE IF Rolling_Win_Rate &lt; 0.35    → Fire_Qty = 125Apply to Order:    LOT_SIZE = 1 NIFTY Lot (or as per strike liquidity)    TOTAL_QTY = Fire_Qty (in units)
+
+8. EXECUTION &amp; ORDER FLOW
+8.1 Complete Signal-to-Execution Pipeline
+┌─────────────────────────────────────────────────────────────────┐│  STEP 1: SIGNAL GENERATION (30m NIFTY 50)                       ││  → Advanced Technical Parameters fire BUY/SELL signal           │└──────────────────────────┬───────────────────────────────────  ─┘                           │                           ▼┌─────────────────────────────────────────────────────────────────┐│  STEP 2: MULTI-TIMEFRAME CONFIRMATION (10m Supertrend 10,3)     ││  → Check current 10m candle + 2 additional candles (30 min)     ││  → PASS / FAIL                                                  │└──────────────────────────┬──────────────────────────────────  ──┘                           │                           ▼┌─────────────────────────────────────────────────────────────────┐│  STEP 3: OPTION LEG DECIDER                                     ││  → Find 0.50Δ (Short) and 0.25Δ (Long) strikes                  ││  → Wait 1 hour for spread to compress below -3 points           ││  → Validate: Premium &lt; 85 AND Strike Gap ∈ [300, 250]           ││  → PASS / FAIL                                                  │└──────────────────────────┬────────────────────────────────  ────┘                           │                           ▼┌─────────────────────────────────────────────────────────────────┐│  STEP 4: HAWKEYE INTENSITY FILTER                               ││  → STGY 1: Score≤6, Hawk&gt;3.9, Normal&gt;0.28                       ││  → BULL/BEAR: Score∈{0,1,2,3}, Hawk∈[8, 10]                   ││  → PASS / REJECT                                                │└──────────────────────────┬────────────────────────────────── ─ ─┘                           │                           ▼┌─────────────────────────────────────────────────────────────────┐│  STEP 5: POSITION SIZING (Kelly / Rolling Win Rate)             ││  → Calculate last 25 trades win rate                            ││  → Map to qty: 565 / 265/ 125                                  │└──────────────────────────┬──────────────────────────────  ──────┘                           │                           ▼┌─────────────────────────────────────────────────────────────────┐│  STEP 6: ORDER FIRE TO NSE                                      ││  → Credit Spread Order (Short + Long Leg)                       ││  → MIS / NRML as per holding intent                             │└─────────────────────────────────────────────────────────────────┘
+8.2 Spread Target, Profit Target &amp; Stop Loss
+Parameter
+Value
+Description
+Spread Target
+0.30%
+Target profit on the credit spread (exit when 0.40% profit achieved)
+Profit Target
+0.30%
+Overall trade profit target on Credit spread
+
+Stop Loss
+0.35%
+Hard stop loss on deployed credit spread
+
+Exit Logic:
+ON POSITION OPEN:    Set Profit_Target = Entry_Premium × 0.30%    Set Stop_Loss = Entry_Premium × 0.35%    LOOP every 1 minute:        IF Current_P&amp;L ≥ Profit_Target            → EXIT SPREAD            → BOOK PROFIT        IF Current_P&amp;L ≤ -Stop_Loss            → EXIT SPREAD            → BOOK LOSS        IF Time &gt;= 15:15 (MIS)            → EXIT SPREAD            → SQUARE OFF
+
+
+
+
+
+
+

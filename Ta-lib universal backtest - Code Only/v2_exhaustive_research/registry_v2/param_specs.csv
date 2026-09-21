@@ -1,0 +1,241 @@
+indicator,parameter,min,max,step,kind,reason
+ACCBANDS,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+AD,(none),,,,no params,parameterless indicator
+ADOSC,fastperiod,3,17,2,numeric,explicit registry finite-grid values
+ADOSC,slowperiod,13,50,8,numeric,explicit registry finite-grid values
+ADX,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ADXR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+APO,fastperiod,3,17,2,numeric,explicit registry finite-grid values
+APO,slowperiod,13,50,8,numeric,explicit registry finite-grid values
+APO,matype,0,2,1,enum,TA-Lib MA type enum (categorical)
+AROON,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+AROONOSC,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ATR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+BBANDS,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+BBANDS,nbdevup,1.5,3.0,0.5,numeric,explicit registry finite-grid values
+BBANDS,nbdevdn,1.5,3.0,0.5,numeric,explicit registry finite-grid values
+BBANDS,matype,0,2,1,enum,TA-Lib MA type enum (categorical)
+BETA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+BOP,(none),,,,no params,parameterless indicator
+CCI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+CMO,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+CORREL,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+DEMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+DX,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+EMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+HT_DCPERIOD,(none),,,,no params,parameterless indicator
+HT_DCPHASE,(none),,,,no params,parameterless indicator
+HT_PHASOR,(none),,,,no params,parameterless indicator
+HT_SINE,(none),,,,no params,parameterless indicator
+HT_TRENDLINE,(none),,,,no params,parameterless indicator
+HT_TRENDMODE,(none),,,,no params,parameterless indicator
+IMI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+KAMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+LINEARREG,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+LINEARREG_ANGLE,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+LINEARREG_INTERCEPT,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+LINEARREG_SLOPE,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MA,matype,0,2,1,enum,TA-Lib MA type enum (categorical)
+MACD,fastperiod,3,17,2,numeric,explicit registry finite-grid values
+MACD,slowperiod,13,50,8,numeric,explicit registry finite-grid values
+MACD,signalperiod,3,14,2,numeric,explicit registry finite-grid values
+MACDEXT,fastperiod,3,17,2,numeric,explicit registry finite-grid values
+MACDEXT,fastmatype,0,0,0,numeric,explicit registry finite-grid values
+MACDEXT,slowperiod,13,50,8,numeric,explicit registry finite-grid values
+MACDEXT,slowmatype,0,0,0,numeric,explicit registry finite-grid values
+MACDEXT,signalperiod,3,14,2,numeric,explicit registry finite-grid values
+MACDEXT,signalmatype,0,0,0,numeric,explicit registry finite-grid values
+MACDFIX,signalperiod,3,14,2,numeric,explicit registry finite-grid values
+MAMA,fastlimit,0.25,1.0,0.25,numeric,explicit registry finite-grid values
+MAMA,slowlimit,0.025,0.1,0.025,numeric,explicit registry finite-grid values
+MAVP,minperiod,2,4,2,numeric,explicit registry finite-grid values
+MAVP,maxperiod,15,60,15,numeric,explicit registry finite-grid values
+MAVP,matype,0,2,1,enum,TA-Lib MA type enum (categorical)
+MFI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MIDPOINT,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MIDPRICE,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MINUS_DI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MINUS_DM,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+MOM,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+NATR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+OBV,(none),,,,no params,parameterless indicator
+PLUS_DI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+PLUS_DM,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+PPO,fastperiod,3,17,2,numeric,explicit registry finite-grid values
+PPO,slowperiod,13,50,8,numeric,explicit registry finite-grid values
+PPO,matype,0,2,1,enum,TA-Lib MA type enum (categorical)
+ROC,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ROCP,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ROCR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ROCR100,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+RSI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+SAR,acceleration,0.01,0.04,0.01,numeric,explicit registry finite-grid values
+SAR,maximum,0.1,0.3,0.1,numeric,explicit registry finite-grid values
+SAREXT,startvalue,0.0,0.0,0,numeric,explicit registry finite-grid values
+SAREXT,offsetonreverse,0.0,0.0,0,numeric,explicit registry finite-grid values
+SAREXT,accelerationinitlong,0.01,0.04,0.01,numeric,explicit registry finite-grid values
+SAREXT,accelerationlong,0.01,0.04,0.01,numeric,explicit registry finite-grid values
+SAREXT,accelerationmaxlong,0.1,0.4,0.1,numeric,explicit registry finite-grid values
+SAREXT,accelerationinitshort,0.01,0.04,0.01,numeric,explicit registry finite-grid values
+SAREXT,accelerationshort,0.01,0.04,0.01,numeric,explicit registry finite-grid values
+SAREXT,accelerationmaxshort,0.1,0.4,0.1,numeric,explicit registry finite-grid values
+SMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+STDDEV,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+STDDEV,nbdev,1.5,3.0,0.5,numeric,explicit registry finite-grid values
+STOCH,fastk_period,2,10,3,numeric,explicit registry finite-grid values
+STOCH,slowk_period,2,6,1,numeric,explicit registry finite-grid values
+STOCH,slowk_matype,0,0,0,numeric,explicit registry finite-grid values
+STOCH,slowd_period,2,6,1,numeric,explicit registry finite-grid values
+STOCH,slowd_matype,0,0,0,numeric,explicit registry finite-grid values
+STOCHF,fastk_period,2,10,3,numeric,explicit registry finite-grid values
+STOCHF,fastd_period,2,6,1,numeric,explicit registry finite-grid values
+STOCHF,fastd_matype,0,0,0,numeric,explicit registry finite-grid values
+STOCHRSI,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+STOCHRSI,fastk_period,2,10,3,numeric,explicit registry finite-grid values
+STOCHRSI,fastd_period,2,6,1,numeric,explicit registry finite-grid values
+STOCHRSI,fastd_matype,0,0,0,numeric,explicit registry finite-grid values
+T3,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+T3,vfactor,0.1,0.5,0.1,numeric,explicit registry finite-grid values
+TEMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+TRANGE,(none),,,,no params,parameterless indicator
+TRIMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+TRIX,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+TSF,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+ULTOSC,timeperiod1,4,14,3,numeric,explicit registry finite-grid values
+ULTOSC,timeperiod2,7,28,7,numeric,explicit registry finite-grid values
+ULTOSC,timeperiod3,14,56,14,numeric,explicit registry finite-grid values
+VAR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+VAR,nbdev,1.5,3.0,0.5,numeric,explicit registry finite-grid values
+WILLR,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+WMA,timeperiod,5,50,3,numeric,explicit registry finite-grid values
+aberration,(none),,,,no params,parameterless indicator
+alma,(none),,,,no params,parameterless indicator
+amat,(none),,,,no params,parameterless indicator
+ao,(none),,,,no params,parameterless indicator
+aobv,(none),,,,no params,parameterless indicator
+bias,(none),,,,no params,parameterless indicator
+brar,(none),,,,no params,parameterless indicator
+cfo,(none),,,,no params,parameterless indicator
+cg,(none),,,,no params,parameterless indicator
+chop,(none),,,,no params,parameterless indicator
+cksp,(none),,,,no params,parameterless indicator
+cmf,(none),,,,no params,parameterless indicator
+coppock,(none),,,,no params,parameterless indicator
+cti,(none),,,,no params,parameterless indicator
+decay,(none),,,,no params,parameterless indicator
+decreasing,(none),,,,no params,parameterless indicator
+dm,(none),,,,no params,parameterless indicator
+donchian,(none),,,,no params,parameterless indicator
+ebsw,(none),,,,no params,parameterless indicator
+efi,(none),,,,no params,parameterless indicator
+entropy,(none),,,,no params,parameterless indicator
+eom,(none),,,,no params,parameterless indicator
+er,(none),,,,no params,parameterless indicator
+eri,(none),,,,no params,parameterless indicator
+fisher,(none),,,,no params,parameterless indicator
+fwma,(none),,,,no params,parameterless indicator
+hilo,(none),,,,no params,parameterless indicator
+hl2,(none),,,,no params,parameterless indicator
+hlc3,(none),,,,no params,parameterless indicator
+hma,(none),,,,no params,parameterless indicator
+hwc,(none),,,,no params,parameterless indicator
+hwma,(none),,,,no params,parameterless indicator
+increasing,(none),,,,no params,parameterless indicator
+inertia,(none),,,,no params,parameterless indicator
+jma,(none),,,,no params,parameterless indicator
+kc,(none),,,,no params,parameterless indicator
+kdj,(none),,,,no params,parameterless indicator
+kst,(none),,,,no params,parameterless indicator
+kurtosis,(none),,,,no params,parameterless indicator
+kvo,(none),,,,no params,parameterless indicator
+linreg,(none),,,,no params,parameterless indicator
+log_return,cumulative,False,False,0,numeric,explicit registry finite-grid values
+log_return,percent,False,False,0,numeric,explicit registry finite-grid values
+mad,(none),,,,no params,parameterless indicator
+massi,(none),,,,no params,parameterless indicator
+mcgd,(none),,,,no params,parameterless indicator
+median,(none),,,,no params,parameterless indicator
+nvi,signed,True,True,0,numeric,explicit registry finite-grid values
+ohlc4,(none),,,,no params,parameterless indicator
+pdist,(none),,,,no params,parameterless indicator
+percent_return,cumulative,False,False,0,numeric,explicit registry finite-grid values
+percent_return,percent,False,False,0,numeric,explicit registry finite-grid values
+pgo,(none),,,,no params,parameterless indicator
+psar,(none),,,,no params,parameterless indicator
+psl,(none),,,,no params,parameterless indicator
+pvi,signed,True,True,0,numeric,explicit registry finite-grid values
+pvo,(none),,,,no params,parameterless indicator
+pvol,(none),,,,no params,parameterless indicator
+pvr,(none),,,,no params,parameterless indicator
+pvt,(none),,,,no params,parameterless indicator
+pwma,(none),,,,no params,parameterless indicator
+qqe,(none),,,,no params,parameterless indicator
+qstick,(none),,,,no params,parameterless indicator
+quantile,(none),,,,no params,parameterless indicator
+rma,(none),,,,no params,parameterless indicator
+rsx,(none),,,,no params,parameterless indicator
+rvgi,(none),,,,no params,parameterless indicator
+rvi,(none),,,,no params,parameterless indicator
+sinwma,(none),,,,no params,parameterless indicator
+skew,(none),,,,no params,parameterless indicator
+slope,(none),,,,no params,parameterless indicator
+smi,(none),,,,no params,parameterless indicator
+squeeze,(none),,,,no params,parameterless indicator
+squeeze_pro,(none),,,,no params,parameterless indicator
+ssf,(none),,,,no params,parameterless indicator
+stc,(none),,,,no params,parameterless indicator
+stdev,(none),,,,no params,parameterless indicator
+supertrend,(none),,,,no params,parameterless indicator
+swma,(none),,,,no params,parameterless indicator
+thermo,(none),,,,no params,parameterless indicator
+true_range,(none),,,,no params,parameterless indicator
+tsi,(none),,,,no params,parameterless indicator
+tsignals,(none),,,,no params,parameterless indicator
+ui,(none),,,,no params,parameterless indicator
+uo,(none),,,,no params,parameterless indicator
+variance,(none),,,,no params,parameterless indicator
+vhf,(none),,,,no params,parameterless indicator
+vidya,(none),,,,no params,parameterless indicator
+vortex,(none),,,,no params,parameterless indicator
+vwap,(none),,,,no params,parameterless indicator
+vwma,(none),,,,no params,parameterless indicator
+wcp,(none),,,,no params,parameterless indicator
+zlma,(none),,,,no params,parameterless indicator
+zscore,(none),,,,no params,parameterless indicator
+ce,(none),,,,no params,parameterless indicator
+cpr,width_analysis,True,True,0,numeric,explicit registry finite-grid values
+cpr,price_position,True,True,0,numeric,explicit registry finite-grid values
+cpr,virgin_cpr,False,False,0,numeric,explicit registry finite-grid values
+cvi,(none),,,,no params,parameterless indicator
+drawdown,(none),,,,no params,parameterless indicator
+dsp,(none),,,,no params,parameterless indicator
+edecay,(none),,,,no params,parameterless indicator
+emv,(none),,,,no params,parameterless indicator
+fosc,(none),,,,no params,parameterless indicator
+hvol,(none),,,,no params,parameterless indicator
+lag,(none),,,,no params,parameterless indicator
+linregangle,(none),,,,no params,parameterless indicator
+linregintercept,(none),,,,no params,parameterless indicator
+linregslope,(none),,,,no params,parameterless indicator
+lrsi,(none),,,,no params,parameterless indicator
+marketfi,(none),,,,no params,parameterless indicator
+md,(none),,,,no params,parameterless indicator
+mmar,(none),,,,no params,parameterless indicator
+msw,(none),,,,no params,parameterless indicator
+npabs,(none),,,,no params,parameterless indicator
+npround,(none),,,,no params,parameterless indicator
+pmax,(none),,,,no params,parameterless indicator
+po,(none),,,,no params,parameterless indicator
+rainbow,(none),,,,no params,parameterless indicator
+rolling_max,(none),,,,no params,parameterless indicator
+rolling_min,(none),,,,no params,parameterless indicator
+rolling_sum,(none),,,,no params,parameterless indicator
+smc_sweep,(none),,,,no params,parameterless indicator
+stderr,(none),,,,no params,parameterless indicator
+trixh,(none),,,,no params,parameterless indicator
+ttm_trend,(none),,,,no params,parameterless indicator
+vfi,(none),,,,no params,parameterless indicator
+vosc,(none),,,,no params,parameterless indicator
+vwmacd,(none),,,,no params,parameterless indicator
+wad,(none),,,,no params,parameterless indicator

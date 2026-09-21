@@ -1,0 +1,162 @@
+name,group,params,outputs,needs_volume,lookback_default
+ACCBANDS,Overlap Studies,"{""timeperiod"": 20}","upperband,middleband,lowerband",False,0.0
+ACOS,Math Transform,{},real,False,
+AD,Volume Indicators,{},real,True,0.0
+ADD,Math Operators,{},real,False,0.0
+ADOSC,Volume Indicators,"{""fastperiod"": 3, ""slowperiod"": 10}",real,True,9.0
+ADX,Momentum Indicators,"{""timeperiod"": 14}",real,False,27.0
+ADXR,Momentum Indicators,"{""timeperiod"": 14}",real,False,40.0
+APO,Momentum Indicators,"{""fastperiod"": 12, ""slowperiod"": 26, ""matype"": 0}",real,False,25.0
+AROON,Momentum Indicators,"{""timeperiod"": 14}","aroondown,aroonup",False,0.0
+AROONOSC,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+ASIN,Math Transform,{},real,False,
+ATAN,Math Transform,{},real,False,0.0
+ATR,Volatility Indicators,"{""timeperiod"": 14}",real,False,14.0
+AVGDEV,Price Transform,"{""timeperiod"": 14}",real,False,13.0
+AVGPRICE,Price Transform,{},real,False,0.0
+BBANDS,Overlap Studies,"{""timeperiod"": 5, ""nbdevup"": 2.0, ""nbdevdn"": 2.0, ""matype"": 0}","upperband,middleband,lowerband",False,0.0
+BETA,Statistic Functions,"{""timeperiod"": 5}",real,False,5.0
+BOP,Momentum Indicators,{},real,False,0.0
+CCI,Momentum Indicators,"{""timeperiod"": 14}",real,False,13.0
+CDL2CROWS,Pattern Recognition,{},integer,False,0.0
+CDL3BLACKCROWS,Pattern Recognition,{},integer,False,0.0
+CDL3INSIDE,Pattern Recognition,{},integer,False,0.0
+CDL3LINESTRIKE,Pattern Recognition,{},integer,False,0.0
+CDL3OUTSIDE,Pattern Recognition,{},integer,False,0.0
+CDL3STARSINSOUTH,Pattern Recognition,{},integer,False,0.0
+CDL3WHITESOLDIERS,Pattern Recognition,{},integer,False,0.0
+CDLABANDONEDBABY,Pattern Recognition,"{""penetration"": 0.3}",integer,False,0.0
+CDLADVANCEBLOCK,Pattern Recognition,{},integer,False,0.0
+CDLBELTHOLD,Pattern Recognition,{},integer,False,0.0
+CDLBREAKAWAY,Pattern Recognition,{},integer,False,0.0
+CDLCLOSINGMARUBOZU,Pattern Recognition,{},integer,False,0.0
+CDLCONCEALBABYSWALL,Pattern Recognition,{},integer,False,0.0
+CDLCOUNTERATTACK,Pattern Recognition,{},integer,False,0.0
+CDLDARKCLOUDCOVER,Pattern Recognition,"{""penetration"": 0.5}",integer,False,0.0
+CDLDOJI,Pattern Recognition,{},integer,False,0.0
+CDLDOJISTAR,Pattern Recognition,{},integer,False,0.0
+CDLDRAGONFLYDOJI,Pattern Recognition,{},integer,False,0.0
+CDLENGULFING,Pattern Recognition,{},integer,False,0.0
+CDLEVENINGDOJISTAR,Pattern Recognition,"{""penetration"": 0.3}",integer,False,0.0
+CDLEVENINGSTAR,Pattern Recognition,"{""penetration"": 0.3}",integer,False,0.0
+CDLGAPSIDESIDEWHITE,Pattern Recognition,{},integer,False,0.0
+CDLGRAVESTONEDOJI,Pattern Recognition,{},integer,False,0.0
+CDLHAMMER,Pattern Recognition,{},integer,False,0.0
+CDLHANGINGMAN,Pattern Recognition,{},integer,False,0.0
+CDLHARAMI,Pattern Recognition,{},integer,False,0.0
+CDLHARAMICROSS,Pattern Recognition,{},integer,False,0.0
+CDLHIGHWAVE,Pattern Recognition,{},integer,False,0.0
+CDLHIKKAKE,Pattern Recognition,{},integer,False,0.0
+CDLHIKKAKEMOD,Pattern Recognition,{},integer,False,0.0
+CDLHOMINGPIGEON,Pattern Recognition,{},integer,False,0.0
+CDLIDENTICAL3CROWS,Pattern Recognition,{},integer,False,0.0
+CDLINNECK,Pattern Recognition,{},integer,False,0.0
+CDLINVERTEDHAMMER,Pattern Recognition,{},integer,False,0.0
+CDLKICKING,Pattern Recognition,{},integer,False,0.0
+CDLKICKINGBYLENGTH,Pattern Recognition,{},integer,False,0.0
+CDLLADDERBOTTOM,Pattern Recognition,{},integer,False,0.0
+CDLLONGLEGGEDDOJI,Pattern Recognition,{},integer,False,0.0
+CDLLONGLINE,Pattern Recognition,{},integer,False,0.0
+CDLMARUBOZU,Pattern Recognition,{},integer,False,0.0
+CDLMATCHINGLOW,Pattern Recognition,{},integer,False,0.0
+CDLMATHOLD,Pattern Recognition,"{""penetration"": 0.5}",integer,False,0.0
+CDLMORNINGDOJISTAR,Pattern Recognition,"{""penetration"": 0.3}",integer,False,0.0
+CDLMORNINGSTAR,Pattern Recognition,"{""penetration"": 0.3}",integer,False,0.0
+CDLONNECK,Pattern Recognition,{},integer,False,0.0
+CDLPIERCING,Pattern Recognition,{},integer,False,0.0
+CDLRICKSHAWMAN,Pattern Recognition,{},integer,False,0.0
+CDLRISEFALL3METHODS,Pattern Recognition,{},integer,False,0.0
+CDLSEPARATINGLINES,Pattern Recognition,{},integer,False,0.0
+CDLSHOOTINGSTAR,Pattern Recognition,{},integer,False,0.0
+CDLSHORTLINE,Pattern Recognition,{},integer,False,0.0
+CDLSPINNINGTOP,Pattern Recognition,{},integer,False,0.0
+CDLSTALLEDPATTERN,Pattern Recognition,{},integer,False,0.0
+CDLSTICKSANDWICH,Pattern Recognition,{},integer,False,0.0
+CDLTAKURI,Pattern Recognition,{},integer,False,0.0
+CDLTASUKIGAP,Pattern Recognition,{},integer,False,0.0
+CDLTHRUSTING,Pattern Recognition,{},integer,False,0.0
+CDLTRISTAR,Pattern Recognition,{},integer,False,0.0
+CDLUNIQUE3RIVER,Pattern Recognition,{},integer,False,0.0
+CDLUPSIDEGAP2CROWS,Pattern Recognition,{},integer,False,0.0
+CDLXSIDEGAP3METHODS,Pattern Recognition,{},integer,False,0.0
+CEIL,Math Transform,{},real,False,0.0
+CMO,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+CORREL,Statistic Functions,"{""timeperiod"": 30}",real,False,29.0
+COS,Math Transform,{},real,False,0.0
+COSH,Math Transform,{},real,False,0.0
+DEMA,Overlap Studies,"{""timeperiod"": 30}",real,False,58.0
+DIV,Math Operators,{},real,False,0.0
+DX,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+EMA,Overlap Studies,"{""timeperiod"": 30}",real,False,29.0
+EXP,Math Transform,{},real,False,0.0
+FLOOR,Math Transform,{},real,False,0.0
+HT_DCPERIOD,Cycle Indicators,{},real,False,32.0
+HT_DCPHASE,Cycle Indicators,{},real,False,63.0
+HT_PHASOR,Cycle Indicators,{},"inphase,quadrature",False,0.0
+HT_SINE,Cycle Indicators,{},"sine,leadsine",False,0.0
+HT_TRENDLINE,Overlap Studies,{},real,False,63.0
+HT_TRENDMODE,Cycle Indicators,{},integer,False,0.0
+IMI,Momentum Indicators,"{""timeperiod"": 14}",real,False,13.0
+KAMA,Overlap Studies,"{""timeperiod"": 30}",real,False,30.0
+LINEARREG,Statistic Functions,"{""timeperiod"": 14}",real,False,13.0
+LINEARREG_ANGLE,Statistic Functions,"{""timeperiod"": 14}",real,False,13.0
+LINEARREG_INTERCEPT,Statistic Functions,"{""timeperiod"": 14}",real,False,13.0
+LINEARREG_SLOPE,Statistic Functions,"{""timeperiod"": 14}",real,False,13.0
+LN,Math Transform,{},real,False,0.0
+LOG10,Math Transform,{},real,False,0.0
+MA,Overlap Studies,"{""timeperiod"": 30, ""matype"": 0}",real,False,29.0
+MACD,Momentum Indicators,"{""fastperiod"": 12, ""slowperiod"": 26, ""signalperiod"": 9}","macd,macdsignal,macdhist",False,0.0
+MACDEXT,Momentum Indicators,"{""fastperiod"": 12, ""fastmatype"": 0, ""slowperiod"": 26, ""slowmatype"": 0, ""signalperiod"": 9, ""signalmatype"": 0}","macd,macdsignal,macdhist",False,0.0
+MACDFIX,Momentum Indicators,"{""signalperiod"": 9}","macd,macdsignal,macdhist",False,0.0
+MAMA,Overlap Studies,"{""fastlimit"": 0.5, ""slowlimit"": 0.05}","mama,fama",False,0.0
+MAVP,Overlap Studies,"{""minperiod"": 2, ""maxperiod"": 30, ""matype"": 0}",real,False,29.0
+MAX,Math Operators,"{""timeperiod"": 30}",real,False,29.0
+MAXINDEX,Math Operators,"{""timeperiod"": 30}",integer,False,0.0
+MEDPRICE,Price Transform,{},real,False,0.0
+MFI,Momentum Indicators,"{""timeperiod"": 14}",real,True,14.0
+MIDPOINT,Overlap Studies,"{""timeperiod"": 14}",real,False,13.0
+MIDPRICE,Overlap Studies,"{""timeperiod"": 14}",real,False,13.0
+MIN,Math Operators,"{""timeperiod"": 30}",real,False,29.0
+MININDEX,Math Operators,"{""timeperiod"": 30}",integer,False,0.0
+MINMAX,Math Operators,"{""timeperiod"": 30}","min,max",False,0.0
+MINMAXINDEX,Math Operators,"{""timeperiod"": 30}","minidx,maxidx",False,0.0
+MINUS_DI,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+MINUS_DM,Momentum Indicators,"{""timeperiod"": 14}",real,False,13.0
+MOM,Momentum Indicators,"{""timeperiod"": 10}",real,False,10.0
+MULT,Math Operators,{},real,False,0.0
+NATR,Volatility Indicators,"{""timeperiod"": 14}",real,False,14.0
+OBV,Volume Indicators,{},real,True,0.0
+PLUS_DI,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+PLUS_DM,Momentum Indicators,"{""timeperiod"": 14}",real,False,13.0
+PPO,Momentum Indicators,"{""fastperiod"": 12, ""slowperiod"": 26, ""matype"": 0}",real,False,25.0
+ROC,Momentum Indicators,"{""timeperiod"": 10}",real,False,10.0
+ROCP,Momentum Indicators,"{""timeperiod"": 10}",real,False,10.0
+ROCR,Momentum Indicators,"{""timeperiod"": 10}",real,False,10.0
+ROCR100,Momentum Indicators,"{""timeperiod"": 10}",real,False,10.0
+RSI,Momentum Indicators,"{""timeperiod"": 14}",real,False,14.0
+SAR,Overlap Studies,"{""acceleration"": 0.02, ""maximum"": 0.2}",real,False,1.0
+SAREXT,Overlap Studies,"{""startvalue"": 0.0, ""offsetonreverse"": 0.0, ""accelerationinitlong"": 0.02, ""accelerationlong"": 0.02, ""accelerationmaxlong"": 0.2, ""accelerationinitshort"": 0.02, ""accelerationshort"": 0.02, ""accelerationmaxshort"": 0.2}",real,False,1.0
+SIN,Math Transform,{},real,False,0.0
+SINH,Math Transform,{},real,False,0.0
+SMA,Overlap Studies,"{""timeperiod"": 30}",real,False,29.0
+SQRT,Math Transform,{},real,False,0.0
+STDDEV,Statistic Functions,"{""timeperiod"": 5, ""nbdev"": 1.0}",real,False,4.0
+STOCH,Momentum Indicators,"{""fastk_period"": 5, ""slowk_period"": 3, ""slowk_matype"": 0, ""slowd_period"": 3, ""slowd_matype"": 0}","slowk,slowd",False,0.0
+STOCHF,Momentum Indicators,"{""fastk_period"": 5, ""fastd_period"": 3, ""fastd_matype"": 0}","fastk,fastd",False,0.0
+STOCHRSI,Momentum Indicators,"{""timeperiod"": 14, ""fastk_period"": 5, ""fastd_period"": 3, ""fastd_matype"": 0}","fastk,fastd",False,0.0
+SUB,Math Operators,{},real,False,0.0
+SUM,Math Operators,"{""timeperiod"": 30}",real,False,29.0
+T3,Overlap Studies,"{""timeperiod"": 5, ""vfactor"": 0.7}",real,False,24.0
+TAN,Math Transform,{},real,False,0.0
+TANH,Math Transform,{},real,False,0.0
+TEMA,Overlap Studies,"{""timeperiod"": 30}",real,False,87.0
+TRANGE,Volatility Indicators,{},real,False,1.0
+TRIMA,Overlap Studies,"{""timeperiod"": 30}",real,False,29.0
+TRIX,Momentum Indicators,"{""timeperiod"": 30}",real,False,88.0
+TSF,Statistic Functions,"{""timeperiod"": 14}",real,False,13.0
+TYPPRICE,Price Transform,{},real,False,0.0
+ULTOSC,Momentum Indicators,"{""timeperiod1"": 7, ""timeperiod2"": 14, ""timeperiod3"": 28}",real,False,28.0
+VAR,Statistic Functions,"{""timeperiod"": 5, ""nbdev"": 1.0}",real,False,4.0
+WCLPRICE,Price Transform,{},real,False,0.0
+WILLR,Momentum Indicators,"{""timeperiod"": 14}",real,False,13.0
+WMA,Overlap Studies,"{""timeperiod"": 30}",real,False,29.0

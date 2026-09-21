@@ -1,0 +1,5 @@
+period,net_profit,cagr,win_rate,expectancy,profit_factor,max_drawdown_pct,return_dd_ratio,sharpe_ratio,trade_count,expiry_count,expiry_win_rate,avg_pnl_per_expiry
+TRAIN (2021-2023),2279.88,29.19,83.01,4.99,1.66,3.61,27.1,8.86,457,153,83.01,14.9
+VALIDATION (2024-2025),443.41,10.6,65.71,1.39,1.14,14.58,1.46,1.53,318,105,65.71,4.22
+OOS (2026 Jan-Jul),216.41,25.03,68.0,2.71,1.32,3.16,3.04,4.59,80,25,68.0,8.66
+FULL (2021-2026),2939.7,18.02,75.27,3.44,1.41,6.97,9.66,4.78,855,283,75.27,10.39

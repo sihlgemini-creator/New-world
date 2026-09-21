@@ -1,0 +1,291 @@
+Add one more mandatory research layer to the engine.
+
+I want a **4-level indicator universe**, and **candlestick/pattern-recognition indicators must be completely excluded**.
+
+## LEVEL 1 — OFFICIAL TA-LIB
+
+Use the official TA-Lib Python package as the primary/base indicator universe.
+
+Reference:
+
+https://github.com/TA-Lib/ta-lib-python
+
+You already inventoried 161 callable TA-Lib functions. Use the complete applicable universe.
+
+For every applicable TA-Lib indicator:
+
+* test all relevant parameters/settings
+* test reasonable parameter ranges
+* test all applicable 1m–20m timeframes
+* test LONG and SHORT behaviour
+* verify warm-up/lookback
+* perform leakage checks
+
+**Exclude all candlestick/pattern-recognition functions from the research.**
+
+## LEVEL 2 — PANDAS-TA
+
+Add indicators that are not already represented by Level 1.
+
+Reference:
+
+https://github.com/aarigs/pandas-ta
+
+Use this as an additional technical-indicator universe.
+
+Do NOT duplicate indicators already present in official TA-Lib unless there is a materially different implementation/feature that is explicitly worth testing.
+
+Focus on non-candlestick indicators and features such as additional:
+
+* trend
+* momentum
+* volatility
+* volume
+* statistics
+* moving-average variants
+* price/flow features
+
+Examples include HMA, Coppock, QStick, Acceleration Bands, Volume Profile, Z-Score and other non-candle indicators available in the package.
+
+## LEVEL 3 — PANDAS-TA-CLASSIC
+
+Reference:
+
+https://github.com/xgboosted/pandas-ta-classic
+
+Use it as another additional indicator source.
+
+Again:
+
+**NO CANDLESTICK/PATTERN INDICATORS.**
+
+Only add genuinely new/non-duplicate indicators or materially different implementations.
+
+Pay particular attention to advanced indicators/features such as:
+
+* ALMA
+* Choppiness Index
+* Chande Kroll Stop
+* Correlation Trend Indicator
+* Fisher Transform
+* VIDYA
+* ZLEMA
+* other advanced trend/volatility/momentum/regime indicators available in the library.
+
+## LEVEL 4 — ADVANCED QUANTITATIVE FEATURES
+
+Reference:
+
+https://github.com/Pandas-Quant-Finance/pandas-ta
+
+Use the package as an additional quantitative-feature universe.
+
+Focus on advanced non-candlestick features such as:
+
+* Hurst volatility
+* Garman-Klass/Yang-Zhang style volatility measures where available
+* volatility estimators
+* VHF
+* VIDYA
+* Fisher
+* KVO
+* ZLEMA
+* VOSC
+* market/statistical features
+* Z-score
+* volatility-ratio features
+* other quantitative/statistical transforms
+
+Only include features that can be computed without future data.
+
+## DEDUPLICATION
+
+Create one master indicator registry:
+
+LEVEL 1
++
+LEVEL 2
++
+LEVEL 3
++
+LEVEL 4
+
+Before testing, detect duplicates/near-duplicates.
+
+For every indicator record:
+
+* source library
+* function name
+* category
+* formula/definition
+* inputs
+* parameters
+* defaults
+* reasonable parameter range
+* lookback
+* output
+* duplicate/related indicators
+* leakage status
+
+If the same indicator exists in multiple libraries, prefer:
+
+**Official TA-Lib implementation first.**
+
+Keep another implementation only when it provides a genuinely different method or additional configurable behaviour.
+
+## IMPLEMENTATION RULE
+
+Do NOT manually recreate these indicators with custom Pandas formulas when the source library already provides the indicator.
+
+Use the library's actual implementation:
+
+`talib.<FUNCTION>()`
+
+or
+
+the actual documented function from the corresponding advanced library.
+
+The research engine should modify **parameters/settings**, not rewrite the mathematical indicator itself.
+
+## RESEARCH ORDER
+
+The search must happen in this order:
+
+### Stage 1
+
+Test individual indicators from the complete Level 1–4 universe.
+
+### Stage 2
+
+Rank the strongest individual indicators/configurations.
+
+### Stage 3
+
+Build controlled pairs:
+
+A + B
+
+using complementary indicators.
+
+Examples:
+
+Trend + Momentum
+Trend + Volatility
+Trend + Regime
+Momentum + Volatility
+Trend + Breakout
+Statistical + Trend
+Volatility + Momentum
+etc.
+
+### Stage 4
+
+Build controlled 3-indicator combinations from the strongest pairs.
+
+### Stage 5
+
+Optimize the participating indicator parameters jointly.
+
+### Stage 6
+
+Shortlist the strongest candidates.
+
+### Stage 7
+
+Run the complete strategy backtests:
+
+* fixed train/validation/final test
+* independent walk-forward
+
+### Stage 8
+
+Run robustness:
+
+* parameter perturbation
+* execution perturbation
+* MFE/MAE
+* regime analysis
+* Monte Carlo
+* outlier dependency
+* overfitting
+* complexity penalty
+
+## IMPORTANT
+
+Do NOT test only default settings.
+
+Do NOT stop at the first profitable indicator.
+
+Do NOT choose the strategy based only on win rate.
+
+Do NOT choose the strategy based only on total profit.
+
+The full search process must identify:
+
+**Best individual indicators → Best parameter regions → Best pairs → Best 3-way combinations → Robust finalists → Final intraday strategy + final positional strategy**
+
+## INTRADAY TARGET
+
+Research independently for:
+
+* 2021–2026
+* 1000–1500 trades target
+* 40–80 average realized NIFTY points target
+* 60%+ win rate target
+* minimum 1:0.8 RR
+* NIFTY Spot
+* one open position
+* sequential re-entry allowed
+* square-off before 15:20
+
+## POSITIONAL TARGET
+
+Research independently for:
+
+* 2021–2026
+* 800–1300 trades target
+* 100–250 average realized NIFTY points target
+* 60%+ win rate target
+* minimum 1:0.9 RR
+* overnight holding allowed
+
+## CRITICAL EXECUTION RULE
+
+For every higher timeframe:
+
+signal candle must fully close first.
+
+Example:
+
+20m candle = 09:35–09:55
+
+Signal available = 09:55
+
+Entry = 09:55 1-minute OPEN
+
+Never use 09:35 OPEN.
+
+Automatically audit every trade to verify this rule.
+
+## FINAL MASTER UNIVERSE
+
+The final indicator universe must therefore be:
+
+OFFICIAL TA-LIB
++
+PANDAS-TA
++
+PANDAS-TA-CLASSIC
++
+ADVANCED PANDAS-TA QUANT FEATURES
+---------------------------------
+
+## ALL CANDLESTICK/PATTERN INDICATORS
+
+## DUPLICATES
+
+LEAKAGE-INVALID FEATURES
+
+Maintain checkpoints and persistent research logs throughout the long-running search.
+
+Do not rush the research. The goal is to systematically search the permitted universe and find the strongest statistically credible combination, not the fastest profitable backtest.

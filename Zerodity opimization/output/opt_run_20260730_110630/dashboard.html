@@ -1,0 +1,233 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hierarchical Strategy Optimization Dashboard</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+        <style>
+            .glass-card {
+                background: rgba(30, 41, 59, 0.6);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.08);
+            }
+        </style>
+    </head>
+    <body class="bg-slate-950 text-white min-h-screen font-sans">
+        <header class="border-b border-slate-800 p-6 bg-slate-900/60 sticky top-0 z-50 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+                <div>
+                    <h1 class="text-3xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-400 via-teal-300 to-emerald-400 bg-clip-text text-transparent">
+                        Hierarchical Options Strategy Optimizer
+                    </h1>
+                    <p class="text-slate-400 text-sm mt-1">Run ID: <span class="text-teal-400 font-mono">opt_run_20260730_110630</span> | Focus: Multi-Stage Strategy Refinement</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <label for="strat-selector" class="text-sm font-semibold text-slate-300">Select Strategy:</label>
+                    <select id="strat-selector" onchange="switchStrategy(this.value)" class="bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <option value="0">Rank 1 (S2_0 | CAGR: 265.67% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="1">Rank 2 (S5_C1_4 | CAGR: 173.51% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="2">Rank 3 (S1_0 | CAGR: 110.06% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="3">Rank 4 (S5_C1_2 | CAGR: 91.87% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="4">Rank 5 (S5_C1_3 | CAGR: 69.23% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="5">Rank 6 (S3_0 | CAGR: 69.13% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="6">Rank 7 (S4_0 | CAGR: 69.13% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="7">Rank 8 (S5_C1_1 | CAGR: 68.81% | DD: 0.0% | Sharpe: 0.0)</option>
+<option value="8">Rank 9 (S5_C1_0 | CAGR: -43.04% | DD: 0.0% | Sharpe: 0.0)</option>
+
+                    </select>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-7xl mx-auto p-6 space-y-8">
+            <!-- Summary Metric Grid -->
+            <section class="grid grid-cols-2 lg:grid-cols-6 gap-4">
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">CAGR</span>
+                    <span id="metric-cagr" class="text-2xl font-bold text-emerald-400 mt-2">0.0%</span>
+                </div>
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">Max Drawdown</span>
+                    <span id="metric-dd" class="text-2xl font-bold text-rose-400 mt-2">0.0%</span>
+                </div>
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">Sharpe Ratio</span>
+                    <span id="metric-sharpe" class="text-2xl font-bold text-blue-400 mt-2">0.0</span>
+                </div>
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">Profit Factor</span>
+                    <span id="metric-pf" class="text-2xl font-bold text-purple-400 mt-2">0.0</span>
+                </div>
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">Trades count</span>
+                    <span id="metric-trades" class="text-2xl font-bold text-amber-400 mt-2">0</span>
+                </div>
+                <div class="glass-card p-5 rounded-2xl flex flex-col justify-between">
+                    <span class="text-xs font-semibold text-slate-400 uppercase">Optimized Stage</span>
+                    <span id="metric-stage" class="text-2xl font-bold text-teal-400 mt-2">Stage 0</span>
+                </div>
+            </section>
+
+            <!-- Detailed Performance Metrics Block -->
+            <section class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+                <!-- Detailed KPIs Table -->
+                <div class="glass-card p-6 rounded-2xl lg:col-span-2 space-y-4">
+                    <h3 class="text-lg font-bold text-slate-200 border-b border-slate-800 pb-3">Strategy Performance Breakdown</h3>
+                    <div class="grid grid-cols-2 gap-x-6 gap-y-3 text-sm">
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Net Profit (Points)</span>
+                            <span id="detail-profit" class="font-semibold text-slate-200">0</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Win Rate</span>
+                            <span id="detail-winrate" class="font-semibold text-slate-200">0.0%</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Wins / Losses</span>
+                            <span id="detail-winloss" class="font-semibold text-slate-200">0 / 0</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Risk-Reward Ratio</span>
+                            <span id="detail-rr" class="font-semibold text-slate-200">0.0</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Expectancy (Points)</span>
+                            <span id="detail-expectancy" class="font-semibold text-slate-200">0.0</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Avg Winner / Loser</span>
+                            <span id="detail-avgwl" class="font-semibold text-slate-200">0.0 / 0.0</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Recovery Time</span>
+                            <span id="detail-recovery" class="font-semibold text-slate-200">0 days</span>
+                        </div>
+                        <div class="flex justify-between border-b border-slate-800/50 py-1">
+                            <span class="text-slate-400">Curve Smoothness (R²)</span>
+                            <span id="detail-smoothness" class="font-semibold text-slate-200">0.0</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Selected Strategy Parameters -->
+                <div class="glass-card p-6 rounded-2xl lg:col-span-2 space-y-4">
+                    <h3 class="text-lg font-bold text-slate-200 border-b border-slate-800 pb-3">Optimal Parameters</h3>
+                    <div class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm font-mono" id="params-container">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Charting Section -->
+            <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="glass-card p-6 rounded-2xl">
+                    <div>                            <div id="bb694443-480e-4c34-a743-2477760cb4b0" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("bb694443-480e-4c34-a743-2477760cb4b0")) {                    Plotly.newPlot(                        "bb694443-480e-4c34-a743-2477760cb4b0",                        [{"mode":"lines","name":"Rank 1 (S2_0)","x":["2024-01-04"],"y":[2026.1],"type":"scatter"},{"mode":"lines","name":"Rank 2 (S5_C1_4)","x":["2024-01-04"],"y":[2020.225],"type":"scatter"},{"mode":"lines","name":"Rank 3 (S1_0)","x":["2024-01-04"],"y":[2014.9],"type":"scatter"},{"mode":"lines","name":"Rank 4 (S5_C1_2)","x":["2024-01-04"],"y":[2013.075],"type":"scatter"},{"mode":"lines","name":"Rank 5 (S5_C1_3)","x":["2024-01-04"],"y":[2010.55],"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"dark"},"paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"title":{"text":"Equity Growth (Top 5 Strategies)"},"xaxis":{"title":{"text":"Date"}},"yaxis":{"title":{"text":"Equity (Points)"}},"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)"},                        {"responsive": true}                    )                };            </script>        </div>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div>                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="https://cdn.plot.ly/plotly-3.4.0.min.js" integrity="sha256-KEmPoupLpFyGMyGAiOsiNDbKDKAvxXAn/W+oQa0ZAfk=" crossorigin="anonymous"></script>                <div id="32128827-f5fb-4cfa-84f6-24797acf9b63" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("32128827-f5fb-4cfa-84f6-24797acf9b63")) {                    Plotly.newPlot(                        "32128827-f5fb-4cfa-84f6-24797acf9b63",                        [{"marker":{"opacity":0.7,"size":7},"mode":"markers","name":"Stage 1 Trials","x":{"dtype":"f8","bdata":"AAAAAAAAAAA="},"y":{"dtype":"f8","bdata":"pHA9CteDW0A="},"type":"scatter"},{"marker":{"opacity":0.7,"size":7},"mode":"markers","name":"Stage 2 Trials","x":{"dtype":"f8","bdata":"AAAAAAAAAAA="},"y":{"dtype":"f8","bdata":"H4XrUbiacEA="},"type":"scatter"},{"marker":{"opacity":0.7,"size":7},"mode":"markers","name":"Stage 3 Trials","x":{"dtype":"f8","bdata":"AAAAAAAAAAA="},"y":{"dtype":"f8","bdata":"uB6F61FIUUA="},"type":"scatter"},{"marker":{"opacity":0.7,"size":7},"mode":"markers","name":"Stage 4 Trials","x":{"dtype":"f8","bdata":"AAAAAAAAAAA="},"y":{"dtype":"f8","bdata":"uB6F61FIUUA="},"type":"scatter"},{"marker":{"opacity":0.7,"size":7},"mode":"markers","name":"Stage 5 Trials","x":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="},"y":{"dtype":"f8","bdata":"uB6F61GwZUBI4XoUrvdWQB+F61G4TlFApHA9CtczUUCF61G4HoVFwA=="},"type":"scatter"},{"marker":{"color":"#10B981","line":{"color":"white","width":1.5},"size":11},"mode":"markers+text","name":"Top 20 Best","text":["R1","R2","R3","R4","R5","R6","R7","R8","R9"],"textposition":"top center","x":{"dtype":"f8","bdata":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"},"y":{"dtype":"f8","bdata":"H4XrUbiacEC4HoXrUbBlQKRwPQrXg1tASOF6FK73VkAfhetRuE5RQLgehetRSFFAuB6F61FIUUCkcD0K1zNRQIXrUbgehUXA"},"type":"scatter"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"dark"},"paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"title":{"text":"Pareto Frontier (CAGR vs Max Drawdown %)"},"xaxis":{"title":{"text":"Max Drawdown (%)"}},"yaxis":{"title":{"text":"CAGR (%)"}},"plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)"},                        {"responsive": true}                    )                };            </script>        </div>
+                </div>
+            </section>
+
+            <!-- Sensitivity Chart -->
+            <section class="glass-card p-6 rounded-2xl">
+                <div>                            <div id="fe4ef739-666c-41cb-9466-fb897a2bb1fd" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("fe4ef739-666c-41cb-9466-fb897a2bb1fd")) {                    Plotly.newPlot(                        "fe4ef739-666c-41cb-9466-fb897a2bb1fd",                        [{"marker":{"color":"#3B82F6"},"name":"CAGR Importance","x":[],"y":[],"type":"bar"},{"marker":{"color":"#EF4444"},"name":"Drawdown Importance","x":[],"y":[],"type":"bar"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"#f2f5fa"},"error_y":{"color":"#f2f5fa"},"marker":{"line":{"color":"rgb(17,17,17)","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"baxis":{"endlinecolor":"#A2B1C6","gridcolor":"#506784","linecolor":"#506784","minorgridcolor":"#506784","startlinecolor":"#A2B1C6"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"histogram2d"}],"histogram":[{"marker":{"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":0,"ticks":""},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":0,"ticks":""}},"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattergeo"}],"scattergl":[{"marker":{"line":{"color":"#283442"}},"type":"scattergl"}],"scattermapbox":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermapbox"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterpolar"}],"scatter":[{"marker":{"line":{"color":"#283442"}},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":0,"ticks":""}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":0,"ticks":""},"colorscale":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"#506784"},"line":{"color":"rgb(17,17,17)"}},"header":{"fill":{"color":"#2a3f5f"},"line":{"color":"rgb(17,17,17)"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowcolor":"#f2f5fa","arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":0,"ticks":""}},"colorscale":{"diverging":[[0,"#8e0152"],[0.1,"#c51b7d"],[0.2,"#de77ae"],[0.3,"#f1b6da"],[0.4,"#fde0ef"],[0.5,"#f7f7f7"],[0.6,"#e6f5d0"],[0.7,"#b8e186"],[0.8,"#7fbc41"],[0.9,"#4d9221"],[1,"#276419"]],"sequential":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]],"sequentialminus":[[0.0,"#0d0887"],[0.1111111111111111,"#46039f"],[0.2222222222222222,"#7201a8"],[0.3333333333333333,"#9c179e"],[0.4444444444444444,"#bd3786"],[0.5555555555555556,"#d8576b"],[0.6666666666666666,"#ed7953"],[0.7777777777777778,"#fb9f3a"],[0.8888888888888888,"#fdca26"],[1.0,"#f0f921"]]},"colorway":["#636efa","#EF553B","#00cc96","#ab63fa","#FFA15A","#19d3f3","#FF6692","#B6E880","#FF97FF","#FECB52"],"font":{"color":"#f2f5fa"},"geo":{"bgcolor":"rgb(17,17,17)","lakecolor":"rgb(17,17,17)","landcolor":"rgb(17,17,17)","showlakes":true,"showland":true,"subunitcolor":"#506784"},"hoverlabel":{"align":"left"},"hovermode":"closest","mapbox":{"style":"dark"},"paper_bgcolor":"rgb(17,17,17)","plot_bgcolor":"rgb(17,17,17)","polar":{"angularaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","radialaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"scene":{"xaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"yaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"},"zaxis":{"backgroundcolor":"rgb(17,17,17)","gridcolor":"#506784","gridwidth":2,"linecolor":"#506784","showbackground":true,"ticks":"","zerolinecolor":"#C8D4E3"}},"shapedefaults":{"line":{"color":"#f2f5fa"}},"sliderdefaults":{"bgcolor":"#C8D4E3","bordercolor":"rgb(17,17,17)","borderwidth":1,"tickwidth":0},"ternary":{"aaxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"baxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""},"bgcolor":"rgb(17,17,17)","caxis":{"gridcolor":"#506784","linecolor":"#506784","ticks":""}},"title":{"x":0.05},"updatemenudefaults":{"bgcolor":"#506784","borderwidth":0},"xaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2},"yaxis":{"automargin":true,"gridcolor":"#283442","linecolor":"#506784","ticks":"","title":{"standoff":15},"zerolinecolor":"#283442","zerolinewidth":2}}},"title":{"text":"Parameter Sensitivity & Feature Importance"},"xaxis":{"title":{"text":"Parameter"}},"yaxis":{"title":{"text":"Normalized Importance"}},"barmode":"group","plot_bgcolor":"rgba(0,0,0,0)","paper_bgcolor":"rgba(0,0,0,0)"},                        {"responsive": true}                    )                };            </script>        </div>
+            </section>
+
+            <!-- Complete Trial Distribution table -->
+            <section class="glass-card p-6 rounded-2xl">
+                <h3 class="text-lg font-bold text-slate-200 mb-4">Top 20 Hierarchical Candidate Comparison</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm text-slate-300">
+                        <thead class="bg-slate-900 text-slate-400 uppercase text-xs">
+                            <tr>
+                                <th class="p-3">Rank</th>
+                                <th class="p-3">Trial ID</th>
+                                <th class="p-3">Stage</th>
+                                <th class="p-3">IS CAGR (%)</th>
+                                <th class="p-3">IS Max DD (%)</th>
+                                <th class="p-3">IS Sharpe</th>
+                                <th class="p-3">Profit Factor</th>
+                                <th class="p-3">Win Rate (%)</th>
+                                <th class="p-3">Trade Count</th>
+                                <th class="p-3">Smoothness (R²)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800" id="ranking-table-body">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <script>
+            const strats = [{"rank": 1, "trial_id": "S2_0", "stage": 2, "cagr": 265.67, "max_dd": 0.0, "sharpe": 0.0, "profit": 26.1, "trades": 4, "win_trades": 3, "loss_trades": 1, "pf": 2.45, "win_rate": 75.0, "expectancy": 6.52, "avg_winner": 14.7, "avg_loser": -18.0, "rr_ratio": 0.82, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 30, "main_sl": 18, "main_target": 40, "main_momentum": 6, "main_reentry_type": "OFF", "main_reentry_limit": 0, "lazy_premium": 45, "lazy_sl": 25, "lazy_target": 12, "lazy_momentum": 1, "lazy_reentry_type": "RE ASAP", "lazy_reentry_limit": 1, "portfolio_sl": "OFF", "portfolio_target": "OFF", "strike_selection": "Closest Premium", "execution_price": "Close", "session_close": "Force Close", "profit_trigger": 20, "lock_profit": 5}}, {"rank": 2, "trial_id": "S5_C1_4", "stage": 5, "cagr": 173.51, "max_dd": 0.0, "sharpe": 0.0, "profit": 20.23, "trades": 2, "win_trades": 2, "loss_trades": 0, "pf": 20.23, "win_rate": 100.0, "expectancy": 10.11, "avg_winner": 10.11, "avg_loser": 0.0, "rr_ratio": 0.0, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 26, "main_sl": 12, "main_target": 60, "main_momentum": 6, "main_reentry_limit": 0, "lazy_premium": 45, "lazy_sl": 25, "lazy_target": 15, "lazy_momentum": 1, "lazy_reentry_limit": 1, "portfolio_sl": "OFF", "portfolio_target": "\u20b91000", "strike_selection": "Nearest ATM", "execution_price": "Weighted Price", "session_close": "Hold Position", "profit_trigger": 125, "lock_profit": 30, "main_reentry_type": "OFF", "lazy_reentry_type": "RE ASAP"}}, {"rank": 3, "trial_id": "S1_0", "stage": 1, "cagr": 110.06, "max_dd": 0.0, "sharpe": 0.0, "profit": 14.9, "trades": 3, "win_trades": 2, "loss_trades": 1, "pf": 1.83, "win_rate": 66.67, "expectancy": 4.97, "avg_winner": 16.45, "avg_loser": -18.0, "rr_ratio": 0.91, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 30, "main_sl": 18, "main_target": 40, "main_momentum": 6, "main_reentry_type": "OFF", "main_reentry_limit": 0, "lazy_premium": 20, "lazy_sl": 15, "lazy_target": 20, "lazy_momentum": 2, "lazy_reentry_type": "OFF", "lazy_reentry_limit": 0, "portfolio_sl": "OFF", "portfolio_target": "OFF", "strike_selection": "Closest Premium", "execution_price": "Close", "session_close": "Force Close", "profit_trigger": 20, "lock_profit": 5}}, {"rank": 4, "trial_id": "S5_C1_2", "stage": 5, "cagr": 91.87, "max_dd": 0.0, "sharpe": 0.0, "profit": 13.08, "trades": 2, "win_trades": 2, "loss_trades": 0, "pf": 13.08, "win_rate": 100.0, "expectancy": 6.54, "avg_winner": 6.54, "avg_loser": 0.0, "rr_ratio": 0.0, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 28, "main_sl": 15, "main_target": 30, "main_momentum": 8, "main_reentry_limit": 1, "lazy_premium": 35, "lazy_sl": 18, "lazy_target": 10, "lazy_momentum": 2, "lazy_reentry_limit": 2, "portfolio_sl": "OFF", "portfolio_target": "\u20b9500", "strike_selection": "Far OTM", "execution_price": "Weighted Price", "session_close": "Hold Position", "profit_trigger": 75, "lock_profit": 60, "main_reentry_type": "OFF", "lazy_reentry_type": "RE ASAP"}}, {"rank": 5, "trial_id": "S5_C1_3", "stage": 5, "cagr": 69.23, "max_dd": 0.0, "sharpe": 0.0, "profit": 10.55, "trades": 2, "win_trades": 2, "loss_trades": 0, "pf": 10.55, "win_rate": 100.0, "expectancy": 5.28, "avg_winner": 5.28, "avg_loser": 0.0, "rr_ratio": 0.0, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 26, "main_sl": 12, "main_target": 30, "main_momentum": 10, "main_reentry_limit": 0, "lazy_premium": 50, "lazy_sl": 20, "lazy_target": 18, "lazy_momentum": 1, "lazy_reentry_limit": 1, "portfolio_sl": "\u20b9500", "portfolio_target": "\u20b9500", "strike_selection": "Nearest ATM", "execution_price": "Typical Price", "session_close": "Force Close", "profit_trigger": 75, "lock_profit": 40, "main_reentry_type": "OFF", "lazy_reentry_type": "RE ASAP"}}, {"rank": 6, "trial_id": "S3_0", "stage": 3, "cagr": 69.13, "max_dd": 0.0, "sharpe": 0.0, "profit": 10.54, "trades": 2, "win_trades": 1, "loss_trades": 1, "pf": 5.84, "win_rate": 50.0, "expectancy": 5.27, "avg_winner": 12.71, "avg_loser": -2.17, "rr_ratio": 5.86, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 30, "main_sl": 18, "main_target": 40, "main_momentum": 6, "main_reentry_type": "OFF", "main_reentry_limit": 0, "lazy_premium": 45, "lazy_sl": 25, "lazy_target": 12, "lazy_momentum": 1, "lazy_reentry_type": "RE ASAP", "lazy_reentry_limit": 1, "portfolio_sl": "\u20b9500", "portfolio_target": "\u20b9500", "strike_selection": "Nearest ATM", "execution_price": "Weighted Price", "session_close": "Force Close", "profit_trigger": 20, "lock_profit": 5}}, {"rank": 7, "trial_id": "S4_0", "stage": 4, "cagr": 69.13, "max_dd": 0.0, "sharpe": 0.0, "profit": 10.54, "trades": 2, "win_trades": 1, "loss_trades": 1, "pf": 5.84, "win_rate": 50.0, "expectancy": 5.27, "avg_winner": 12.71, "avg_loser": -2.17, "rr_ratio": 5.86, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 30, "main_sl": 18, "main_target": 40, "main_momentum": 6, "main_reentry_type": "OFF", "main_reentry_limit": 0, "lazy_premium": 45, "lazy_sl": 25, "lazy_target": 12, "lazy_momentum": 1, "lazy_reentry_type": "RE ASAP", "lazy_reentry_limit": 1, "portfolio_sl": "\u20b9500", "portfolio_target": "\u20b9500", "strike_selection": "Nearest ATM", "execution_price": "Weighted Price", "session_close": "Force Close", "profit_trigger": 125, "lock_profit": 50}}, {"rank": 8, "trial_id": "S5_C1_1", "stage": 5, "cagr": 68.81, "max_dd": 0.0, "sharpe": 0.0, "profit": 10.5, "trades": 2, "win_trades": 1, "loss_trades": 1, "pf": 5.7, "win_rate": 50.0, "expectancy": 5.25, "avg_winner": 12.73, "avg_loser": -2.23, "rr_ratio": 5.71, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 32, "main_sl": 12, "main_target": 40, "main_momentum": 5, "main_reentry_limit": 1, "lazy_premium": 45, "lazy_sl": 25, "lazy_target": 8, "lazy_momentum": 2, "lazy_reentry_limit": 1, "portfolio_sl": "\u20b9500", "portfolio_target": "\u20b9500", "strike_selection": "Higher Strike", "execution_price": "Typical Price", "session_close": "Hold Position", "profit_trigger": 125, "lock_profit": 75, "main_reentry_type": "OFF", "lazy_reentry_type": "RE ASAP"}}, {"rank": 9, "trial_id": "S5_C1_0", "stage": 5, "cagr": -43.04, "max_dd": 0.0, "sharpe": 0.0, "profit": -11.22, "trades": 2, "win_trades": 1, "loss_trades": 1, "pf": 0.35, "win_rate": 50.0, "expectancy": -5.61, "avg_winner": 5.99, "avg_loser": -17.21, "rr_ratio": 0.35, "recovery_days": 0, "smoothness": 1.0, "params": {"main_premium": 28, "main_sl": 18, "main_target": 30, "main_momentum": 6, "main_reentry_limit": 0, "lazy_premium": 50, "lazy_sl": 25, "lazy_target": 18, "lazy_momentum": 0, "lazy_reentry_limit": 2, "portfolio_sl": "\u20b9500", "portfolio_target": "OFF", "strike_selection": "Far OTM", "execution_price": "Weighted Price", "session_close": "Force Close", "profit_trigger": 75, "lock_profit": 60, "main_reentry_type": "OFF", "lazy_reentry_type": "RE ASAP"}}];
+            
+            function switchStrategy(val) {
+                const idx = parseInt(val);
+                const strat = strats[idx];
+                
+                // Update text metrics
+                document.getElementById("metric-cagr").innerText = strat.cagr.toFixed(2) + "%";
+                document.getElementById("metric-dd").innerText = strat.max_dd.toFixed(2) + "%";
+                document.getElementById("metric-sharpe").innerText = strat.sharpe.toFixed(2);
+                document.getElementById("metric-pf").innerText = strat.pf.toFixed(2);
+                document.getElementById("metric-trades").innerText = strat.trades;
+                document.getElementById("metric-stage").innerText = "Stage " + strat.stage;
+                
+                // Update detail table
+                document.getElementById("detail-profit").innerText = strat.profit.toFixed(2);
+                document.getElementById("detail-winrate").innerText = strat.win_rate.toFixed(2) + "%";
+                document.getElementById("detail-winloss").innerText = strat.win_trades + " / " + strat.loss_trades;
+                document.getElementById("detail-rr").innerText = strat.rr_ratio.toFixed(2);
+                document.getElementById("detail-expectancy").innerText = strat.expectancy.toFixed(2);
+                document.getElementById("detail-avgwl").innerText = strat.avg_winner.toFixed(2) + " / " + strat.avg_loser.toFixed(2);
+                document.getElementById("detail-recovery").innerText = strat.recovery_days + " days";
+                document.getElementById("detail-smoothness").innerText = strat.smoothness.toFixed(2);
+                
+                // Update params
+                const container = document.getElementById("params-container");
+                container.innerHTML = "";
+                for (const [k, v] of Object.entries(strat.params)) {
+                    const label = k.replace(/_/g, " ").replace(/\w/g, c => c.toUpperCase());
+                    container.innerHTML += `
+                        <div class="flex justify-between py-1 border-b border-slate-800/50">
+                            <span class="text-slate-400 font-sans text-xs">${label}</span>
+                            <span class="text-teal-400 font-bold font-mono text-xs">${v}</span>
+                        </div>
+                    `;
+                }
+            }
+
+            function populateTable() {
+                const tbody = document.getElementById("ranking-table-body");
+                tbody.innerHTML = "";
+                strats.forEach((strat, idx) => {
+                    tbody.innerHTML += `
+                        <tr class="hover:bg-slate-900/60 cursor-pointer" onclick="document.getElementById('strat-selector').value = '${idx}'; switchStrategy('${idx}');">
+                            <td class="p-3 font-bold text-teal-400">${strat.rank}</td>
+                            <td class="p-3 font-mono">${strat.trial_id}</td>
+                            <td class="p-3">Stage ${strat.stage}</td>
+                            <td class="p-3 font-semibold text-slate-100">${strat.cagr.toFixed(2)}%</td>
+                            <td class="p-3 text-rose-400">${strat.max_dd.toFixed(2)}%</td>
+                            <td class="p-3">${strat.sharpe.toFixed(2)}</td>
+                            <td class="p-3">${strat.pf.toFixed(2)}</td>
+                            <td class="p-3">${strat.win_rate.toFixed(2)}%</td>
+                            <td class="p-3 font-mono">${strat.trades}</td>
+                            <td class="p-3">${strat.smoothness.toFixed(2)}</td>
+                        </tr>
+                    `;
+                });
+            }
+
+            // Initial setup
+            switchStrategy("0");
+            populateTable();
+        </script>
+    </body>
+    </html>
+    

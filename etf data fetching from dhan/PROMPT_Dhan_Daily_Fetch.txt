@@ -1,0 +1,124 @@
+
+================================================================================
+PROMPT: FETCH DAILY HISTORICAL ETF DATA FROM DHAN API
+================================================================================
+
+TASK:
+Fetch daily OHLCV (Open, High, Low, Close, Volume) data for 184 Indian ETFs 
+from the Dhan API, covering the period January 1, 2021 to August 13, 2026.
+
+================================================================================
+REQUIREMENTS
+================================================================================
+
+1. DATA SOURCE: Dhan API (https://dhan.co/api)
+   - Use the official dhanhq Python SDK or direct REST API
+   - Endpoint: POST /charts/historical or dhan.historical_daily_data()
+
+2. API CREDENTIALS (user will provide):
+   - Client ID
+   - Access Token (JWT)
+
+3. SECURITY ID MAPPING (CRITICAL):
+   Dhan uses numeric Security IDs, not trading symbols.
+
+   BEFORE fetching any data, you MUST:
+   a. Download Dhan's master security instrument list (CSV)
+   b. Filter for ETFs on NSE_EQ segment
+   c. Map each TradingSymbol -> SecurityId
+   d. Save as: dhan_etf_security_map.json
+
+   Example format:
+   {
+     "NIFTYBEES": {"id": "10086", "segment": "NSE_EQ"},
+     "SETFNIF50": {"id": "10780", "segment": "NSE_EQ"},
+     ...
+   }
+
+4. ETF SYMBOLS TO FETCH (184 total):
+
+EVINDIA, GROWWEV, NEXT30ADD, EVIETF, SBINEQWETF, SNXT30BEES, CHEMICAL, 
+GROWWRAIL, PSUBANK, PSUBNKBEES, PSUBNKIETF, BANKPSU, SBIBPB, CPSEETF, 
+FMCGIETF, OILIETF, MOINFRA, GROWWPOWER, MOENERGY, MOREALTY, MODEFENCE, 
+GROWWDEFNC, CONSUMER, GROWWRLTY, AXISHCETF, HEALTHIETF, HEALTHY, HEALTHADD, 
+MOHEALTH, ITBEES, ITIETF, SBIETFIT, IT, HDFCNIFIT, ITBETA, ITADD, ICICIB22, 
+ABSLPSE, MOPSE, NPBET, SBIETFPB, PVTBANKADD, NEXT50BETA, BANKBETA, BNKETFAXIS, 
+HDFCPVTBAN, BANKADD, BANKETF, BBNPNBETF, EBANKNIFTY, MOCAPITAL, MANUFGBEES, 
+GROWWCAPM, INFRABEES, INFRAIETF, BSE500IETF, MONIFTY500, TOP100CASE, HDFCSENSEX, 
+BSLSENETFG, IVZINNIFTY, AUTOBEES, SENSEXAXIS, SENSEXADD, SENSEXETF, ELM250, 
+SML100CASE, ESENSEX, TOP20, CONSUMBEES, PHARMABEES, CONSUMAXIS, CONSUMIETF, 
+SBIETFCON, CONS, SILVERIETF, SILVER, SILVERBEES, HDFCSILVER, SILVERAXIS, 
+SILVER1, SILVERBETA, SILVERAG, ESILVER, TATSILV, SILVERADD, SBISILVER, SILVERCASE, 
+SILVER360, MOSILVER, SILVERBND, NEXT50ADD, MAFANG, LIQUIDIETF, MON100, MONQ50, 
+ITADD, METALIETF, METAL, GROWWMETAL, MOGSEC, SMALLCAP, MIDSMALL, MIDSELIETF, 
+GROWWDEFNC, EMULTIMQ, SELECTIPO, GROWWNET, INTERNET, AONETMMQ50, DIVIDEND, 
+JUNIORBEES, ABSLNN50ET, SNXT50BETA, NIFTY100EQLWGT, AUTOIETF, HDFCNEXT50, 
+MULTICAP, ECAPINSURE, EQUAL200, EVIETF, MONEXT50, SNXT30BEES, GROWWNXT50, 
+GROWWRLTY, NIF100IETF, NIF100BEES, SENSEXBETA, LICNETFN50, LICNETFSEN, LICNFNHGP, 
+SENSEXIETF, SHARIABEES, NIFTYBEES, SETFNIF50, IDFNIFTYET, INFRABEES, AXISNIFTY, 
+QNIFTY, BSLNIFTY, NETF, PVTBANIETF, NPBET, ABSLBANETF, SBIETFPB, BNKETFAXIS, 
+ESG, BFSI, MOHEALTH, HDFCGROWTH, HDFCPVTBAN, HDFCBSE500, HDFCNIFTY, NIFTYETF, 
+NIFTYIETF, NIFTYBETF, GROWWNET, INTERNET, NIFTYCASE, TOP20, ABSLMSCIN, MOTOUR, 
+MANUFGBEES, MONIFTY100, CHEMICAL, MOSERVICE, ESENSEX, IVZINNIFTY, TOP15IETF, 
+HEALTHCARE, FMCGIETF, OILIETF, SILVER360, MOSILVER, SETFGOLD, GOLDETF, UNIONGOLD, 
+AONEGOLD, GOLDBEES, GOLDBETA, BSLGOLDETF, GOLD1, QGOLDHALF, GOLDAXIS, HDFCGOLD, 
+GOLDIETF, IVZINGOLD, GOLDADD, EGOLD, BBNPPGOLD, GOLDCASE, GROWWGOLD, MODEFENCE, 
+GROWWDEFNC, GOLD360, MOGOLD, CHOICEGOLD, AONETMMQ50, GOLDBND, TWCGOLDETF, 
+LICMFGOLD, PSUBANK, HDFCBSE500, PSUBNKIETF, BANKETF, PSUBANKADD, HDFCPSUBK, 
+BANKNIFTY1, BANKPSU, SBIBPB, BBNPNBETF, MOTOUR, JUNIORBEES, SETFNN50, NEXT50IETF, 
+NEXT50, TNIDETF, FINIETF, COMMOIETF, CONSUMER, SELECTIPO, SML100CASE, FLEXIADD, 
+DIVIDEND, HDFCGROWTH, GROWWSC250, GROWWMC150, MID150, MID150BEES, MID150CASE, 
+MIDCAP, MIDCAPBETA, MIDCAPETF, MIDCAPIETF, MIDSMALL, MOSMALL250, SMALLADD, MOM100, 
+MOM30IETF, MOM50, MOMENTUM, MOMENTUM30, MOMENTUM50, MOMIDMTM, MOMOMENTUM, 
+HDFCMOMENT, GROWWMOM50, ALPHA, ALPHAETF, MOALPHA50, ALPL30IETF, LOWVOL, LOWVOL1, 
+LOWVOLIETF, HDFCLOWVOL, GROWWLOVOL, MOLOWVOL, NV20, NV20BEES, NV20IETF, HDFCVALUE, 
+MOVALUE, VALUEAXIS, QUALITY30, QUAL30IETF, NIFTYQLITY, SBIETFQLTY, MOQUALITY, 
+HDFCSML250, HDFCMID150, LICNMID100, MAHKTECH, HNGSNGBEES, MASPTOP50, MAFANG, 
+MON100, MONQ50, MSCIINDIA, MSCIADD, ABSLMSCIN, ABSLPSE, CPSEETF, ICICIB22, MOPSE, 
+EBBETF0430, BBETF0432, GILT10BETA, GILT5YBEES, SETF10GILT, GSEC10ABSL, GSEC10IETF, 
+GSEC10YEAR, MOGSEC, LTGILTBEES, LTGILTCASE, LICNETFGSC, LIQUID, LIQUIDIETF, 
+LIQUIDSBI, ABSLLIQUID, ABGSEC, AUTOIETF, AUTOBEES, HDFCNEXT50, EVIETF, CONS, 
+NIFTYDIVOPPS50, DIVOPPBEES, TOP10ADD, TOP15IETF, GROWWRAIL, GROWWPOWER, GROWWCAPM, 
+GROWWNET, GROWWRLTY, GROWWDEFNC, GROWWNXT50, GROWWSC250, GROWWMC150, GROWWMOM50, 
+GROWWMETAL, GROWWLOVOL, GROWWGOLD
+
+5. DATE RANGE:
+   From: 2021-01-01
+   To:   2026-08-13
+   Timeframe: DAILY (1 day candles)
+
+6. OUTPUT FORMAT:
+   - Individual files per ETF: {SYMBOL}_daily.csv and {SYMBOL}_daily.parquet
+   - Combined panel: etf_daily_panel.parquet (all Close prices in one file)
+   - Directory: ./dhan_etf_daily_data/
+
+7. RESUME CAPABILITY:
+   - Track progress in dhan_daily_progress.json
+   - If interrupted, re-running should skip already-fetched symbols
+   - Log all activity to dhan_daily_fetch.log
+
+8. RATE LIMITING:
+   - Delay 0.4-0.5 seconds between API calls
+   - Retry up to 3 times on failure with exponential backoff
+
+9. ERROR HANDLING:
+   - Skip symbols not found in security map (log as failed)
+   - Skip symbols returning empty data (log as failed)
+   - Continue with remaining symbols
+
+10. VALIDATION:
+    - After fetching, verify each file has data for the requested date range
+    - Report any symbols with missing/gapped data
+    - Build combined panel only from successfully fetched symbols
+
+================================================================================
+DELIVERABLES
+================================================================================
+
+1. Python script: dhan_etf_daily_fetcher.py
+2. Helper script: build_security_map.py (to create security ID mapping)
+3. Output directory: dhan_etf_daily_data/ with all ETF daily data
+4. Progress file: dhan_daily_progress.json
+5. Log file: dhan_daily_fetch.log
+
+================================================================================

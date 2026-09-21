@@ -1,0 +1,592 @@
+Symbol,Status,Reason,Processed_TFs
+AADHARHFC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABCAPITAL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+360ONE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABBOTINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AAVAS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+3MINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AARTIIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABDL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABLBL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABSLAMC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ACC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIENT.NS_15,SKIPPED,New 5m CSV data not found,0
+ADANIENT.NS_30,SKIPPED,New 5m CSV data not found,0
+ADANIENT.NS_60,SKIPPED,New 5m CSV data not found,0
+ABFRL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ABREL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ACMESOLAR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ACE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ACUTAAS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIGREEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIPORTS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIENSOL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AEGISVOPAK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ADANIPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AEGISLOG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AKZOINDIA,SKIPPED,New 5m CSV data not found,0
+AFCONS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AGARWALEYE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AIIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AFFLE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AKUMS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AIAENG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ALKEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AJANTPHARM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ALKYLAMINE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ALOKINDS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AMBUJACEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ANANDRATHI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AMBER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ANTHEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ANANTRAJ,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ANGELONE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AREM,SKIPPED,New 5m CSV data not found,0
+ANURAS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APARINDS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APLLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APLAPOLLO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APOLLOTYRE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASAHIINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APTUS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+APOLLOHOSP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASIANPAINT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASTERDM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASHOKLEY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASTRAL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ASTRAZEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AXISBANK.NS_15,SKIPPED,New 5m CSV data not found,0
+AXISBANK.NS_30,SKIPPED,New 5m CSV data not found,0
+AXISBANK.NS_60,SKIPPED,New 5m CSV data not found,0
+ATHERENERG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ATGL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ATUL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AUBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AWL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJFINANCE.NS_15,SKIPPED,New 5m CSV data not found,0
+BAJFINANCE.NS_30,SKIPPED,New 5m CSV data not found,0
+BAJFINANCE.NS_60,SKIPPED,New 5m CSV data not found,0
+AUROPHARMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+AXISBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJAJ-AUTO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJAJFINSV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJAJHFL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJAJHLDNG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAJFINANCE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BASF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BALRAMCHIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BALKRISIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BANDHANBNK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BANKINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BANKBARODA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BATAINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BAYERCROP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BDL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BHARTIARTL.NS_15,SKIPPED,New 5m CSV data not found,0
+BHARTIARTL.NS_30,SKIPPED,New 5m CSV data not found,0
+BHARTIARTL.NS_60,SKIPPED,New 5m CSV data not found,0
+BELRISE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BBTC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BEML,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BERGEPAINT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BHARATFORG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BHARTIHEXA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BHARTIARTL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BIKAJI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BHEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BLS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BIOCON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BLUEDART,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BLUEJET,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BLUESTARCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BOSCHLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BPCL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BRIGADE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BRITANNIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BSE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+BSOFT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CAMPUS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CAMS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CANHLIFE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CANBK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CANFINHOME,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CAPLIPOINT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CARBORUNIV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CARTRADE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CASTROLIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CCL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CDSL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CEATLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CEMPRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CERA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CENTURYPLY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CENTRALBK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CESC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CGCL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CHALET,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CGPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CHAMBLFERT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COALINDIA.NS_15,SKIPPED,New 5m CSV data not found,0
+COALINDIA.NS_30,SKIPPED,New 5m CSV data not found,0
+COALINDIA.NS_60,SKIPPED,New 5m CSV data not found,0
+CHOICEIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CHENNPETRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CHOLAFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CHOLAHLDNG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CIPLA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CLEAN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COALINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COCHINSHIP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COHANCE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COFORGE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COLPAL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CONCOR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CONCORDBIO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CPPLUS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+COROMANDEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CRAFTSMAN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CREDITACC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CRISIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CROMPTON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CUB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CUMMINSIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+CYIENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DABUR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DALBHARAT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DATAPATTNS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DBREALTY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DCMSHRIRAM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DEEPAKFERT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DEEPAKNTR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DELHIVERY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DEVYANI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DIVISLAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DIXON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DMART,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DLF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DOMS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+DRREDDY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ECLERX,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EICHERMOT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EIDPARRY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EIHOTEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ELECON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ELGIEQUIP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EMCURE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EMAMILTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EMMVEE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ENDURANCE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ENRIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ENGINERSIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ERIS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ESCORTS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ETERNAL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+EXIDEIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FACT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FEDERALBNK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FINCABLES,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FIRSTCRY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FINPIPE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FIVESTAR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FLUOROCHEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FORCEMOT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FORTIS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+FSL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GAIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GABRIEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GALLANTT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GESHIP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GICRE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GILLETTE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GLAND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GLAXO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GLENMARK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GMRAIRPORT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GMDCLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODFRYPHLP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODIGIT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODREJAGRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODREJCP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODREJIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GODREJPROP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GPIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GRASIM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GVTD,SKIPPED,New 5m CSV data not found,0
+GRAPHITE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GRANULES,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GROWW,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GRAVITA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GSPL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HCLTECH.NS_15,SKIPPED,New 5m CSV data not found,0
+HCLTECH.NS_30,SKIPPED,New 5m CSV data not found,0
+HCLTECH.NS_60,SKIPPED,New 5m CSV data not found,0
+GRSE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+GUJGASLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HAL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HDFCBANK.NS_15,SKIPPED,New 5m CSV data not found,0
+HDFCBANK.NS_30,SKIPPED,New 5m CSV data not found,0
+HDFCBANK.NS_60,SKIPPED,New 5m CSV data not found,0
+HAPPSTMNDS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HAVELLS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HBLENGINE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HCLTECH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HDBFS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HDFCAMC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HDFCBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HDFCLIFE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HEXT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HINDUNILVR.NS_15,SKIPPED,New 5m CSV data not found,0
+HINDUNILVR.NS_30,SKIPPED,New 5m CSV data not found,0
+HINDUNILVR.NS_60,SKIPPED,New 5m CSV data not found,0
+HEG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HEROMOTOCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HFCL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HINDALCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HINDCOPPER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HOMEFIRST,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HINDUNILVR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HONASA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HINDZINC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ICICIBANK.NS_15,SKIPPED,New 5m CSV data not found,0
+ICICIBANK.NS_30,SKIPPED,New 5m CSV data not found,0
+ICICIBANK.NS_60,SKIPPED,New 5m CSV data not found,0
+HINDPETRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HONAUT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HSCL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HUDCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ICICIAMC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+HYUNDAI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ICICIGI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ICICIBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ICICIPRULI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IDBI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IDEA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IDFCFIRSTB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IEX,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IFCI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IGIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IGL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IIFL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IKS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDGN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDIACEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INFY.NS_15,SKIPPED,New 5m CSV data not found,0
+INFY.NS_30,SKIPPED,New 5m CSV data not found,0
+INFY.NS_60,SKIPPED,New 5m CSV data not found,0
+INDHOTEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDIANB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDIAMART,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDIGO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDUSINDBK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INDUSTOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INFY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INOXINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INOXWIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+INTELLECT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IOB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IOC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ITC.NS_15,SKIPPED,New 5m CSV data not found,0
+ITC.NS_30,SKIPPED,New 5m CSV data not found,0
+ITC.NS_60,SKIPPED,New 5m CSV data not found,0
+IPCALAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IRB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IRCON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IREDA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IRCTC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+IRFC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ITCHOTELS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ITC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JKBANK,SKIPPED,New 5m CSV data not found,0
+ITI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JAINREC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JBCHEPHARM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JBMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JINDALSAW,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JINDALSTEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JIOFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JKCEMENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JMFINANCIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JKTYRE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JSWCEMENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JSL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JPPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JSWENERGY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JSWINFRA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JSWSTEEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JUBLINGREA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JUBLFOOD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JWL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JUBLPHARMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JYOTHYLAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+JYOTICNC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KAJARIACER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KALYANKJIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KAYNES,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KARURVYSYA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KOTAKBANK.NS_15,SKIPPED,New 5m CSV data not found,0
+KOTAKBANK.NS_30,SKIPPED,New 5m CSV data not found,0
+KOTAKBANK.NS_60,SKIPPED,New 5m CSV data not found,0
+KEI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KFINTECH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KEC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KIMS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KIRLOSBROS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KIRLOSENG,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KOTAKBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KPIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KPITTECH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KSB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+KPRMILL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LALPATHLAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LATENTVIEW,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LEMONTREE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LENSKART,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LAURUSLABS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LT.NS_15,SKIPPED,New 5m CSV data not found,0
+LT.NS_30,SKIPPED,New 5m CSV data not found,0
+LT.NS_60,SKIPPED,New 5m CSV data not found,0
+LGEINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LICI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LTIM,SKIPPED,New 5m CSV data not found,0
+LICHSGFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LINDEINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LLOYDSME,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+M&M.NS_15,SKIPPED,New 5m CSV data not found,0
+M&M.NS_30,SKIPPED,New 5m CSV data not found,0
+M&M.NS_60,SKIPPED,New 5m CSV data not found,0
+LODHA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LTF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LTFOODS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LTM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LTTS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+LUPIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MAHABANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MAHSCOOTER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MARUTI.NS_15,SKIPPED,New 5m CSV data not found,0
+MARUTI.NS_30,SKIPPED,New 5m CSV data not found,0
+MARUTI.NS_60,SKIPPED,New 5m CSV data not found,0
+MAHSEAMLES,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MANAPPURAM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MANKIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MANYAVAR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MAPMYINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MARICO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MAXHEALTH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MARUTI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MAZDOCK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MM,SKIPPED,New 5m CSV data not found,0
+MMFIN,SKIPPED,New 5m CSV data not found,0
+MEDANTA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MCX,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MEESHO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+METROPOLIS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MFSL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MGL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MINDACORP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MOTHERSON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MMTC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MOTILALOFS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MPHASIS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MRF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MRPL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MSUMI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+MUTHOOTFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NAM-INDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NAUKRI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NATCOPHARM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NATIONALUM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NAVA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NAVINFLUOR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NBCC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NCC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NETWEB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NESTLEIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NEULANDLAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NEWGEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NHPC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NIVABUPA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NIACL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NLCINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NMDC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NSLNISP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NTPCGREEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NTPC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NUVAMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NUVOCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+NYKAA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+OBEROIRLTY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+OFSS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+OLAELEC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+OLECTRA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+OIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ONESOURCE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ONGC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PAGEIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PATANJALI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PARADEEP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PCBL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PAYTM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PERSISTENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PETRONET,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PGHH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PGEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PFC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PFIZER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PHOENIXLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PIDILITIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PINELABS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PIIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PIRAMALFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PNB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PNBHOUSING,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POLYCAB,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POLICYBZR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POLYMED,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POONAWALLA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POWERGRID,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+POWERINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PPLPHARMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PREMIERENE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PRAJIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PRESTIGE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PVRINOX,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PTCIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+PWL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RAILTEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RADICO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RELIANCE.NS_15,SKIPPED,New 5m CSV data not found,0
+RELIANCE.NS_30,SKIPPED,New 5m CSV data not found,0
+RELIANCE.NS_60,SKIPPED,New 5m CSV data not found,0
+RAINBOW,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RAMCOCEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RBLBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RCF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RECLTD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+REDINGTON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RHIM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RELIANCE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RITES,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RKFORGE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RRKABEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SAGILITY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+RVNL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SAILIFE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SAIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SAMMAANCAP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SBIN.NS_15,SKIPPED,New 5m CSV data not found,0
+SBIN.NS_30,SKIPPED,New 5m CSV data not found,0
+SBIN.NS_60,SKIPPED,New 5m CSV data not found,0
+SAPPHIRE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SARDAEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SAREGAMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SBFC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SBICARD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SBILIFE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SCHAEFFLER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SBIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SCHNEIDER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SCI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SHREECEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SHYAMMETL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SHRIRAMFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SIEMENS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SIGNATURE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SJVN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SOLARINDS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SOBHA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SONACOMS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SONATSOFTW,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUNPHARMA.NS_15,SKIPPED,New 5m CSV data not found,0
+SUNPHARMA.NS_30,SKIPPED,New 5m CSV data not found,0
+SUNPHARMA.NS_60,SKIPPED,New 5m CSV data not found,0
+SPLPETRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+STARHEALTH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SRF,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUMICHEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUNDRMFAST,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUNDARMFIN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUNPHARMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUNTV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUPREMEIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SUZLON,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SWANCORP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SWIGGY,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SYRMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+SYNGENE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATACAP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TARIL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATACHEM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATACOMM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATACONSUM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TCS.NS_15,SKIPPED,New 5m CSV data not found,0
+TCS.NS_30,SKIPPED,New 5m CSV data not found,0
+TCS.NS_60,SKIPPED,New 5m CSV data not found,0
+TATAELXSI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATAINVEST,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATAPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATATECH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TATASTEEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TBOTEK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TCS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TECHM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TECHNOE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TEGA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TENNIND,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+THELEELA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TEJASNET,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+THERMAX,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TIINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TIMKEN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TITAGARH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TITAN,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TMCV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TMPV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TORNTPHARM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TRAVELFOOD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TORNTPOWER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TRENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TRIDENT,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TRITURBINE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TRIVENI,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TTML,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+TVSMOTOR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UBL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UCOBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ULTRACEMCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UNIONBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UNITDSPR,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UNOMINDA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+URBANCO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+USHAMART,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UPL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+UTIAMC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VBL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VENTIVE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VEDL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VGUARD,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VMM,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VIJAYA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WIPRO.NS_15,SKIPPED,New 5m CSV data not found,0
+WIPRO.NS_30,SKIPPED,New 5m CSV data not found,0
+WIPRO.NS_60,SKIPPED,New 5m CSV data not found,0
+VOLTAS,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+VTL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WAAREEENER,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WELCORP,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WELSPUNLIV,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WHIRLPOOL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WIPRO,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+WOCKPHARMA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+YESBANK,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZENSARTECH,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZEEL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZFCVINDIA,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZENTEC,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZYDUSLIFE,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17
+ZYDUSWELL,SUCCESS,"Merged TFs: 5m, 8m, 10m, 15m, 20m, 25m, 30m, 40m, 45m, 75m, 90m, 105m, 150m, 1h, 2h, 3h, 4h",17

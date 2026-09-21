@@ -1,0 +1,54 @@
+{
+  "track": "positional",
+  "entry": {
+    "indicator": "MAVP",
+    "params": {
+      "minperiod": 50,
+      "maxperiod": 30,
+      "matype": 0
+    },
+    "timeframe_min": 16,
+    "archetype": "slope",
+    "library": "ta-lib"
+  },
+  "exit_architecture": {
+    "mode": "trail",
+    "rr_tp_cap": 3.0,
+    "trail_activation_R": 1.0,
+    "trail_distance_mult_of_SL": 1.0,
+    "sl_basis": "ATR-based per-entry stop distance (points)"
+  },
+  "execution": {
+    "entry": "signal candle close -> next 1m bar OPEN",
+    "entries_after": "09:19",
+    "entry_cutoff": null,
+    "square_off": null,
+    "max_hold": "4 trading days (1500 1m bars)",
+    "same_bar_sl_tp": "SL first (conservative)",
+    "costs": "zero (documented research-stage limitation)",
+    "one_position_at_a_time": true
+  },
+  "metrics_full_period": {
+    "trades": 946,
+    "win_rate": 0.686046511627907,
+    "avg_points": 52.28979181923094,
+    "profit_factor": 3.6544730001297854,
+    "max_drawdown_points": 550.4261972071108,
+    "expectancy_points": 52.28979181923094
+  },
+  "validation": {
+    "train_win_rate": 0.6758620689655173,
+    "val_win_rate": 0.6810810810810811,
+    "test_win_rate": 0.7252747252747253,
+    "mc_dd_p95": 637.8275832424525,
+    "top5pct_trade_share": 0.32116374935346115
+  },
+  "entry_filter": {
+    "indicator": "psl",
+    "params": {},
+    "timeframe_min": 18,
+    "archetype": "rev",
+    "library": "pandas-ta"
+  },
+  "entry_architecture": "filt_ab"
+}

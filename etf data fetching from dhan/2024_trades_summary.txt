@@ -1,0 +1,30 @@
+======================================================================
+2024 TRADES SUMMARY
+======================================================================
+
+Below is the count of trades generated starting from January 1, 2024 
+across all the weekly SMA 30 testing configurations.
+
+Combined Baskets (11 ETFs)
+----------------------------------------------------------------------
+combined_11_etfs_basket_weekly_sma30_trades.csv            : 28 trades
+combined_11_etfs_weekly_sma30_2021_2026_trades.csv         : 28 trades
+combined_11_etfs_weekly_sma30_50pct_vol_2021_2026_trades   : 14 trades
+combined_11_etfs_weekly_sma30_dynamic_portfolio_trades     : 14 trades
+
+Index Baskets
+----------------------------------------------------------------------
+index_basket_weekly_sma30_trades.csv                       : 16 trades
+index_basket_weekly_sma30_2021_2026_trades.csv             : 16 trades
+index_basket_weekly_sma30_50pct_vol_2021_2026_trades.csv   : 7 trades
+index_basket_weekly_sma30_dynamic_portfolio_trades.csv     : 7 trades
+
+Sectoral Baskets
+----------------------------------------------------------------------
+sectoral_basket_weekly_sma30_trades.csv                    : 19 trades
+sectoral_basket_weekly_sma30_dynamic_portfolio_trades.csv  : 10 trades
+
+======================================================================
+Path to the CSV files:
+e:\etf data fetching from dhan\weekly_sma_30_testing\
+======================================================================

@@ -1,0 +1,22 @@
+
+================================================================================
+PRE-BACKTEST EXAMPLE CYCLES
+================================================================================
+Cycle FEB2023: expiry=2023-02-23 (Thu), entry_date=2023-01-27 (Fri), exit_date=2023-02-20 (Mon)
+  9:45 spot=17741.85, ATM=17750, target=18282.50 | 9:59:59 selected 18300 CE @ 126.10 | 10:00 OPEN SELL 18300 CE @ 126.10 | BUY hedge 18700 CE @ 42.00 | first 3% OTM candidate 18300 premium=126.10; selected 18300 CE premium=126.10 <= 130.0
+  -> Daily 9:45 spot check: if sold CE is ATM, buy back short CE + sell hedge at 10:00 open; next day select new short CE + new hedge at 9:59:59/10:00 open.
+--------------------------------------------------------------------------------
+Cycle MAR2023: expiry=2023-03-29 (Wed), entry_date=2023-02-24 (Fri), exit_date=2023-03-24 (Fri)
+  9:45 spot=17546.00, ATM=17550, target=18076.50 | 9:59:59 selected 18100 CE @ 70.40 | 10:00 OPEN SELL 18100 CE @ 70.40 | BUY hedge 18500 CE @ 18.40 | first 3% OTM candidate 18100 premium=70.40; selected 18100 CE premium=70.40 <= 130.0
+  -> Daily 9:45 spot check: if sold CE is ATM, buy back short CE + sell hedge at 10:00 open; next day select new short CE + new hedge at 9:59:59/10:00 open.
+--------------------------------------------------------------------------------
+Cycle APR2023: expiry=2023-04-27 (Thu), entry_date=2023-03-31 (Fri), exit_date=2023-04-24 (Mon)
+  9:45 spot=17261.55, ATM=17250, target=17767.50 | 9:59:59 selected 17800 CE @ 49.30 | 10:00 OPEN SELL 17800 CE @ 49.20 | BUY hedge 18200 CE @ 13.70 | first 3% OTM candidate 17800 premium=49.30; selected 17800 CE premium=49.30 <= 130.0
+  -> Daily 9:45 spot check: if sold CE is ATM, buy back short CE + sell hedge at 10:00 open; next day select new short CE + new hedge at 9:59:59/10:00 open.
+--------------------------------------------------------------------------------
+Cycle MAY2023: expiry=2023-05-25 (Thu), entry_date=2023-04-28 (Fri), exit_date=2023-05-22 (Mon)
+  9:45 spot=17912.75, ATM=17900, target=18437.00 | 9:59:59 selected 18450 CE @ 40.70 | 10:00 OPEN SELL 18450 CE @ 40.00 | BUY hedge 18850 CE @ 8.80 | first 3% OTM candidate 18450 premium=40.70; selected 18450 CE premium=40.70 <= 130.0
+  -> Daily 9:45 spot check: if sold CE is ATM, buy back short CE + sell hedge at 10:00 open; next day select new short CE + new hedge at 9:59:59/10:00 open.
+--------------------------------------------------------------------------------
+Could not find suitable CE at entry: no CE strikes available for expiry
+--------------------------------------------------------------------------------

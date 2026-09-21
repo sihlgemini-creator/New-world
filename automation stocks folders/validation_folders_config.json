@@ -1,0 +1,16 @@
+{
+  "data_source": "duckdb",
+  "parquet_dir": "e:/automation stocks folders/new data",
+  "duckdb_path": "e:/automation stocks folders/new data/5m.db",
+  "start_date": "2021-01-01",
+  "timeframes": ["5m"],
+  "symbols": "ALL",
+  "allow_weekends": false,
+  "parquet_dir_mapping": {
+    "5m": "5m_final"
+  },
+  "duckdb_schema_mapping": {
+    "5m": "main"
+  },
+  "output_dir": "e:/automation stocks folders/market_data/reports"
+}

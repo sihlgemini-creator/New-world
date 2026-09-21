@@ -1,0 +1,20 @@
+{
+  "raw_file": "e:\\NIFTY_RESEARCH_CLEAN_NO_HEAVY\\Nifty Offline with OI.csv",
+  "total_raw_rows": 839664,
+  "nat_timestamps_dropped": 0,
+  "duplicate_timestamps_removed": 0,
+  "ohlc_anomalies_rectified": 463,
+  "canonical_2021_rows": 526203,
+  "canonical_start_timestamp": "2021-01-01 09:15:00",
+  "canonical_end_timestamp": "2026-09-04 15:39:00",
+  "canonical_trading_days": 1404,
+  "canonical_zero_oi_bars": 0,
+  "canonical_min_oi": 140950,
+  "canonical_max_oi": 22380865,
+  "canonical_median_oi": 11676200.0,
+  "canonical_zero_vol_bars": 78,
+  "canonical_median_vol": 12500.0,
+  "warmup_rows": 538314,
+  "warmup_start_timestamp": "2020-11-06 09:15:00",
+  "elapsed_seconds": 87.53
+}

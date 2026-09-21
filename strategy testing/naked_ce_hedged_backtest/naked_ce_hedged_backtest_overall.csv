@@ -1,0 +1,19 @@
+Metric,Value
+Total Net P&L,11295.581999999991
+Total Gross P&L,15164.5
+Total CE Trades,45.0
+Total ATM Rolls,6.0
+Total Monthly Cycles,39.0
+Average Monthly P&L,289.63030769230744
+Average Yearly P&L,2823.895499999998
+Average Trade P&L,251.01293333333314
+Win Rate %,71.11111111111111
+Profit Factor,1.1248360761318261
+Max Drawdown,27673.177000000003
+Sharpe Ratio (monthly),0.16182354406658803
+Sortino Ratio (monthly),0.17353975095344135
+Average Winning Trade,3180.59053125
+Average Losing Trade,-6960.255
+Max Consecutive Wins,7.0
+Max Consecutive Losses,3.0
+Average Rolls per Cycle,0.15384615384615385

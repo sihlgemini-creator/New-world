@@ -1,0 +1,7 @@
+Surge Threshold,Volume Filter Condition,Total Valid Signals,Total Backtest Trades,Final Account Equity (INR),Total Return (%),Win Rate (%),Profit Factor,Avg Holding Period (Days)
++0%,Volume > SMA15 * 1.00,2232,250,594251.15,137.7,41.6,2.42,28.5
++10%,Volume > SMA15 * 1.10,1816,242,560847.96,124.34,40.5,2.27,28.6
++20%,Volume > SMA15 * 1.20,1459,227,546427.53,118.57,42.7,2.27,29.6
++30%,Volume > SMA15 * 1.30,1185,211,540738.89,116.3,43.6,2.33,30.9
++40%,Volume > SMA15 * 1.40,979,204,538027.79,115.21,43.6,2.29,30.8
++50%,Volume > SMA15 * 1.50,813,196,557355.55,122.94,42.9,2.45,31.5

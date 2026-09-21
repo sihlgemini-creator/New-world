@@ -1,0 +1,6 @@
+# The monitor bot core is pure stdlib — no runtime dependencies.
+# For tests:
+pytest>=8.0.0
+
+# Later, for the real broker adapter:
+# fyers-apiv3

@@ -1,0 +1,6 @@
+trial_id,cagr,max_drawdown_pct,sharpe_ratio,net_profit,trade_count,profit_factor,passed_acceptance,main_premium,main_sl,main_target,main_momentum,main_reentry_type,main_reentry_limit,lazy_premium,lazy_sl,lazy_target,lazy_momentum,lazy_reentry_type,strike_selection,execution_price,portfolio_sl,portfolio_target,profit_trigger,lock_profit,session_close,lazy_reentry_limit
+0,60.08,4.7,3.5,73.45,32,1.38,False,26,20,60,15,RE ASAP,2,12,15,30,3,OFF,Far OTM,High,₹1500,₹5000,150,25,BTST,0
+1,-0.03,0.92,-0.02,-0.05,11,1.0,False,10,12,20,4,OFF,0,30,8,8,8,OFF,Custom Selection Policy,High,₹2000,₹2000,60,60,BTST,0
+2,63.69,0.0,550.09,77.0,10,77.0,False,14,22,70,8,RE MOMENTUM,4,35,12,35,3,RE ASAP,Custom Selection Policy,Low,₹3500,₹2500,15,60,Roll Position,3
+3,44.83,1.17,9.33,57.6,10,2.93,False,25,35,80,2,RE ASAP,2,18,20,5,5,OFF,Far OTM,Close,₹1000,₹1000,100,15,Roll Position,0
+4,55.8,1.04,9.52,69.15,11,3.54,False,18,5,90,5,OFF,0,28,8,35,10,RE MOMENTUM,Lower Strike,Low,₹1000,₹2500,5,3,Hold Position,2

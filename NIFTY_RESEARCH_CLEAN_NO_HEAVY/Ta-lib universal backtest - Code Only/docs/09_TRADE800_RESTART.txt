@@ -1,0 +1,1073 @@
+The current final strategy is statistically interesting, but **327 trades are not sufficient for my objective**.
+
+I now want you to perform a new, stricter research cycle with **800 COMPLETED TRADES AS A HARD MINIMUM BENCHMARK**.
+
+Do NOT present a strategy with 300–500 trades as the final winner merely because it has a high win rate.
+
+A strategy below the required trade-count benchmark must be clearly classified as **FAIL for final selection**, regardless of how attractive its WR/PF looks.
+
+I want you to search specifically for **high-frequency, high-win-rate, robust strategies**.
+
+Do not simply modify the current AROONOSC + MAVP strategy. Restart the candidate search with the full validated indicator universe and allow the engine to discover a better structure.
+
+---
+
+# PART A — INTRADAY STRATEGY
+
+## PRIMARY OBJECTIVE
+
+Research a NIFTY Intraday strategy for 2021–2026 with:
+
+### HARD MINIMUM
+
+**≥800 completed trades**
+
+This is a minimum benchmark for final acceptance.
+
+Preferred range:
+
+**800–1,500+ completed trades**
+
+More trades are acceptable if the strategy remains statistically robust and does not manufacture signals.
+
+### WIN RATE
+
+Primary objective:
+
+**60%+**
+
+The search should actively seek the highest robust win rate possible while maintaining the required trade count.
+
+Do NOT sacrifice 800+ trades simply to obtain a spectacular 70%+ WR with only 100–300 trades.
+
+A 60–65% strategy with 1,000+ valid trades may be more useful than a 75% strategy with 200 trades.
+
+---
+
+# 1. REWARD/RISK MUST BE FLEXIBLE
+
+Do NOT force a single fixed RR.
+
+Allow the research engine to investigate:
+
+**1:1 minimum → up to 1:3**
+
+Examples:
+
+* 1:1
+* 1:1.1
+* 1:1.2
+* 1:1.3
+* 1:1.5
+* 1:1.75
+* 1:2
+* 1:2.25
+* 1:2.5
+* 1:3
+
+and other sensible increments if computationally justified.
+
+The final strategy must have:
+
+**initial RR >= 1:1**
+
+but the research should determine whether the most robust structure is closer to:
+
+* 1:1
+* 1:1.5
+* 1:2
+* 1:2.5
+* 1:3
+
+Do not assume higher RR is automatically better.
+
+Optimize for the combination of:
+
+**win rate + trade count + expectancy + realized points + drawdown + robustness.**
+
+---
+
+# 2. TRAILING STOPS ARE ALLOWED AND SHOULD BE ACTIVELY RESEARCHED
+
+Do NOT restrict the strategy to fixed SL/TP.
+
+Research trailing mechanisms such as:
+
+* ATR-based trailing
+* percentage/point trailing
+* volatility trailing
+* swing-based trailing
+* indicator-based trailing
+* break-even activation
+* partial target + trailing remainder where logically valid
+* step trailing
+* dynamic trailing
+* time-dependent trailing
+
+The engine must determine whether trailing materially improves:
+
+* realized points
+* expectancy
+* drawdown
+* win rate
+* risk/reward
+* MFE capture
+* robustness
+
+Do not add trailing simply because it sounds useful.
+
+It must prove incremental value through backtesting.
+
+---
+
+# 3. ENTRY AND EXIT INDICATORS DO NOT HAVE TO BE THE SAME
+
+This is a critical requirement.
+
+Do NOT force:
+
+```text
+Entry Indicator = Exit Indicator
+```
+
+A strategy may use:
+
+```text
+Indicator A + Indicator B
+→ Entry
+```
+
+and:
+
+```text
+Indicator C + Indicator D
+→ Exit
+```
+
+Example:
+
+```text
+Trend + Momentum
+→ Entry
+
+Volatility + Trend reversal
+→ Exit
+```
+
+or:
+
+```text
+EMA + RSI
+→ Entry
+
+ATR trailing + ADX deterioration
+→ Exit
+```
+
+The research engine must be allowed to discover this structure.
+
+---
+
+# 4. DIFFERENT TIMEFRAMES FOR ENTRY AND EXIT ARE ALLOWED
+
+Do NOT force entry and exit to use the same timeframe.
+
+Research structures such as:
+
+```text
+20m Entry
++
+5m Exit
+```
+
+```text
+15m Entry
++
+3m Exit
+```
+
+```text
+10m Entry
++
+1m Trailing
+```
+
+```text
+19m Trend Filter
++
+5m Entry Trigger
++
+1m Exit Validation
+```
+
+and other causally valid combinations.
+
+The engine itself should determine whether multi-timeframe entry/exit architecture improves robustness and performance.
+
+---
+
+# 5. ENTRY ARCHITECTURE SEARCH
+
+The strategy can use:
+
+* one indicator
+* two indicators
+* three indicators
+* four indicators
+* five indicators
+
+for entry.
+
+Do not force the entire strategy to use the same number of indicators for exits.
+
+For example:
+
+```text
+2 indicators for entry
++
+1 indicator for exit
++
+ATR trailing
+```
+
+is valid.
+
+Another strategy might be:
+
+```text
+3 indicators for entry
++
+2 indicators for exit
++
+dynamic trailing
+```
+
+also valid.
+
+The final architecture must remain interpretable and within the five-indicator predictive complexity limit unless there is a compelling technical reason otherwise.
+
+---
+
+# 6. FULL INDICATOR UNIVERSE MUST BE USED
+
+Use the complete validated active indicator universe from the previous research.
+
+Current validated universe:
+
+**196 active quantitative indicators**
+
+after deduplication and exclusions.
+
+Do NOT only test:
+
+* AROONOSC
+* MAVP
+* SMA
+* RSI
+* MACD
+* ADX
+
+or a manually selected shortlist.
+
+Every valid indicator must have the opportunity to participate.
+
+---
+
+# 7. FULL PARAMETER SEARCH
+
+Every indicator must receive an indicator-specific reasonable parameter search.
+
+Example:
+
+```text
+SMA:
+1–100 or justified equivalent range
+
+RSI:
+multiple periods + thresholds
+
+MACD:
+multiple fast/slow/signal combinations
+
+ATR:
+multiple periods + trailing/SL multipliers
+
+ADX:
+multiple periods + thresholds
+
+etc.
+```
+
+Apply this methodology to **all 196 active indicators**.
+
+Do not paste together default parameters.
+
+Do not use only the best standalone parameter.
+
+When indicators are combined, perform **joint optimization**.
+
+---
+
+# 8. HIGH-FREQUENCY SEARCH BIAS
+
+Because 800 completed trades is now a hard benchmark, explicitly search for architectures that naturally produce frequent signals.
+
+Investigate:
+
+* shorter timeframes
+* shorter indicator periods
+* more responsive triggers
+* high-frequency confirmation systems
+* fast trend/momentum combinations
+* intraday breakout/reversal structures
+* dynamic exits that allow capital recycling
+* shorter average holding periods
+
+However:
+
+**DO NOT artificially increase trade count.**
+
+Never:
+
+* duplicate signals
+* create multiple trades from one signal
+* overlap positions
+* loosen rules solely to create trades
+* enter before a signal becomes valid
+* split one trade into multiple trades
+* manufacture signals
+
+The 800+ trades must be genuine independent completed trades.
+
+---
+
+# 9. TIMEFRAME SEARCH
+
+For intraday research, actively investigate the full available short timeframe universe:
+
+**1m–20m**
+
+Do not assume the best timeframe is 15m or 20m.
+
+The engine should be free to discover that the best high-frequency strategy uses:
+
+* 1m
+* 2m
+* 3m
+* 5m
+* 10m
+* 12m
+* 15m
+* 19m
+* 20m
+
+or another valid reconstructed timeframe.
+
+---
+
+# 10. CANDLE TIMING RULE REMAINS ABSOLUTE
+
+A higher-timeframe candle timestamp represents its START.
+
+Example:
+
+```text
+09:35–09:55 20m candle
+```
+
+Signal becomes known:
+
+```text
+09:55
+```
+
+Entry:
+
+```text
+09:55 1m OPEN
+```
+
+Never enter at:
+
+```text
+09:35
+```
+
+This rule applies to every indicator, timeframe and strategy architecture.
+
+All entry timestamps must be automatically audited.
+
+---
+
+# 11. DYNAMIC EXIT ENGINE
+
+Do not assume:
+
+```text
+Entry
+→ fixed SL
+→ fixed TP
+```
+
+is the only possible architecture.
+
+Research:
+
+```text
+Entry
+→ fixed SL
+→ fixed TP
+
+Entry
+→ fixed SL
+→ trailing
+
+Entry
+→ dynamic SL
+→ dynamic TP
+
+Entry
+→ volatility-based SL
+→ trailing
+
+Entry
+→ break-even
+→ trailing
+
+Entry
+→ indicator reversal exit
+
+Entry
+→ indicator reversal
+→ trailing backup
+
+Entry
+→ time-based exit
+→ dynamic trailing
+```
+
+and other sensible architectures.
+
+---
+
+# 12. MFE/REALIZED MOVEMENT MUST BE SEPARATE
+
+For every trade calculate:
+
+* realized points
+* MFE
+* MAE
+* MFE capture ratio
+
+Do not confuse:
+
+```text
+MFE = maximum favorable movement
+```
+
+with:
+
+```text
+realized P&L = actual exit-to-entry movement
+```
+
+Use MFE analysis to determine whether trailing or exit logic is leaving substantial profits uncaptured.
+
+---
+
+# PART B — DELIVERY / POSITIONAL STRATEGY
+
+I ALSO WANT A COMPLETELY SEPARATE NIFTY DELIVERY/POSITIONAL STRATEGY.
+
+Do not simply reuse the Intraday strategy.
+
+Conduct a separate research process.
+
+---
+
+# 13. POSITIONAL TRADE COUNT
+
+Hard minimum:
+
+**≥800 completed trades**
+
+Preferred:
+
+**800–1,300+ trades**
+
+Again:
+
+**below 800 = FAIL for final positional selection.**
+
+Do not give me a 200–400 trade positional strategy as the final answer simply because its WR is high.
+
+---
+
+# 14. POSITIONAL WIN RATE
+
+Primary objective:
+
+**>65% win rate**
+
+This is a stronger requirement than Intraday.
+
+Search specifically for the highest robust win rate possible while maintaining:
+
+**800+ completed trades.**
+
+Do not optimize for WR alone.
+
+A 66–68% strategy with 900 valid trades may be preferable to a 75% strategy with 150 trades.
+
+---
+
+# 15. POSITIONAL HOLDING PERIOD
+
+Maximum holding period:
+
+**4 trading days**
+
+A trade may be held:
+
+* 1 day
+* 2 days
+* 3 days
+* 4 days
+
+but must not exceed four trading days unless the predefined exit occurs earlier.
+
+Research whether optimal exits naturally occur sooner.
+
+Do not force every trade to remain open for four days.
+
+---
+
+# 16. POSITIONAL POINT OBJECTIVE
+
+Target realized favorable movement:
+
+**approximately 100–300 NIFTY points**
+
+Do not assume one fixed target.
+
+Search across the relevant range.
+
+The final strategy should identify the most robust relationship between:
+
+* win rate
+* realized points
+* RR
+* holding period
+* drawdown
+* trade frequency
+
+---
+
+# 17. POSITIONAL RR
+
+Same flexible RR framework:
+
+**minimum 1:1**
+
+up to:
+
+**1:3**
+
+Test multiple SL/TP/trailing structures.
+
+The optimal RR is to be discovered through research.
+
+Do not automatically choose 1:3.
+
+---
+
+# 18. POSITIONAL TRAILING
+
+Trailing is explicitly allowed.
+
+Research:
+
+* ATR trailing
+* swing trailing
+* indicator-based trailing
+* break-even
+* dynamic trailing
+* volatility trailing
+* target + trailing hybrid
+* time-dependent trailing
+
+The maximum holding period remains four trading days.
+
+---
+
+# 19. POSITIONAL ENTRY/EXIT INDICATOR SEPARATION
+
+Entry and exit indicators can be completely different.
+
+Example:
+
+```text
+Trend + Momentum
+→ Entry
+
+Volatility + Trend deterioration
+→ Exit
+```
+
+or:
+
+```text
+Breakout
+→ Entry
+
+ATR + trailing
+→ Exit
+```
+
+or:
+
+```text
+3-indicator entry
++
+2-indicator exit
+```
+
+The engine must test these architectures.
+
+---
+
+# 20. POSITIONAL TIMEFRAME SEPARATION
+
+Entry and exit timeframes may differ.
+
+Example:
+
+```text
+Daily / multi-day entry
++
+lower timeframe exit
+```
+
+or other causally valid structures.
+
+Do not force one timeframe for the complete trade lifecycle.
+
+---
+
+# 21. POSITIONAL SIGNAL MUST REMAIN CAUSAL
+
+No future information.
+
+No future daily OHLC.
+
+No future close used to determine an earlier entry.
+
+Every signal must be available at the exact decision timestamp.
+
+Gap behavior must be handled explicitly.
+
+---
+
+# 22. TWO COMPLETELY SEPARATE RESEARCH TRACKS
+
+Do NOT mix:
+
+### INTRADAY
+
+with:
+
+### DELIVERY/POSITIONAL
+
+Keep separate:
+
+* datasets
+* trade engines/rules
+* metrics
+* optimization
+* exits
+* holding periods
+* rankings
+* Excel outputs
+* final strategies
+
+---
+
+# 23. FINAL SEARCH OBJECTIVE
+
+For Intraday search for:
+
+```text
+>=800 trades
++
+60%+ WR
++
+1:1 to 1:3 RR
++
+40–80+ meaningful realized points where supported
++
+robust expectancy
++
+controlled DD
++
+stable OOS
++
+strong walk-forward
++
+parameter stability
++
+robust trailing/exit behaviour
+```
+
+For Positional search for:
+
+```text
+>=800 trades
++
+>65% WR
++
+1:1 to 1:3 RR
++
+approximately 100–300 realized points
++
+maximum 4 trading days
++
+robust expectancy
++
+controlled DD
++
+stable OOS
++
+strong walk-forward
++
+parameter stability
++
+robust trailing/exit behaviour
+```
+
+---
+
+# 24. IMPORTANT — DO NOT SELECT A WINNER TOO EARLY
+
+The previous AROONOSC + MAVP result:
+
+```text
+327 trades
+73.7% WR
+PF 3.18
+```
+
+must now be considered **insufficient for the new final benchmark because trade count <800**.
+
+Do not continue optimizing that exact strategy merely because it was the previous winner.
+
+It may remain as a benchmark/reference strategy, but it is NOT the new final target.
+
+---
+
+# 25. REQUIRED FINAL RANKING
+
+Do not rank by win rate alone.
+
+Create separate ranking functions for:
+
+## INTRADAY
+
+Priority:
+
+1. trade count >=800
+2. robust WR >=60%
+3. expectancy
+4. realized points
+5. RR
+6. drawdown
+7. PF
+8. OOS performance
+9. walk-forward performance
+10. parameter stability
+11. trailing/exit robustness
+12. regime stability
+13. complexity
+14. overfitting risk
+
+## POSITIONAL
+
+Priority:
+
+1. trade count >=800
+2. robust WR >65%
+3. expectancy
+4. realized points
+5. RR
+6. drawdown
+7. PF
+8. OOS performance
+9. walk-forward performance
+10. parameter stability
+11. holding-period stability
+12. trailing/exit robustness
+13. regime stability
+14. complexity
+15. overfitting risk
+
+---
+
+# 26. TRADE-FREQUENCY DISTRIBUTION
+
+For every final candidate show:
+
+* total trades
+* trades/year
+* trades/month
+* median trades/month
+* minimum trades/month
+* maximum trades/month
+* zero-trade months
+* average holding period
+* median holding period
+* maximum holding period
+
+This is necessary to verify that 800+ trades are distributed reasonably across the research period rather than concentrated in a short period.
+
+---
+
+# 27. FINAL TEST AND WALK-FORWARD
+
+The 800+ trade requirement must hold on the overall research sample, but also report:
+
+* Train
+* Validation
+* untouched Final Test
+* Walk-Forward OOS
+
+Do not optimize using final-test results.
+
+Do not select a winner based solely on TRAIN.
+
+---
+
+# 28. ROBUSTNESS REQUIREMENT
+
+The final strategy must survive:
+
+* nearby parameter changes
+* SL changes
+* TP changes
+* RR changes
+* trailing changes
+* entry timing perturbation
+* timeframe perturbation
+* regime changes
+* outlier removal
+* Monte Carlo
+* walk-forward testing
+
+The exact optimum should preferably sit inside a stable performance region.
+
+---
+
+# 29. FINAL OUTPUT — I WANT MULTIPLE TOP CANDIDATES
+
+Do not give me only one strategy.
+
+After the full search, provide:
+
+### TOP 20 INTRADAY
+
+and
+
+### TOP 20 POSITIONAL
+
+with:
+
+* indicator structure
+* entry indicators
+* exit indicators
+* parameters
+* entry timeframe
+* exit timeframe
+* SL
+* TP
+* RR
+* trailing mechanism
+* trades
+* WR
+* PF
+* expectancy
+* avg realized points
+* median realized points
+* DD
+* MFE
+* MAE
+* OOS
+* walk-forward
+* robustness
+* overfitting risk
+
+Then identify the final #1 strategy.
+
+---
+
+# 30. FINAL WINNER MUST PASS THE HARD BENCHMARK
+
+### INTRADAY FINAL WINNER
+
+Must have:
+
+**>=800 completed trades**
+
+and target:
+
+**60%+ WR**
+
+with minimum:
+
+**1:1 RR**
+
+and all other robustness requirements.
+
+### POSITIONAL FINAL WINNER
+
+Must have:
+
+**>=800 completed trades**
+
+and target:
+
+**>65% WR**
+
+with minimum:
+
+**1:1 RR**
+
+maximum:
+
+**4 trading days**
+
+and all other robustness requirements.
+
+If no strategy satisfies the complete benchmark, state:
+
+**NO QUALIFYING STRATEGY FOUND**
+
+Do NOT downgrade the benchmark just to produce a winner.
+
+---
+
+# 31. VERY IMPORTANT — RESEARCH FREEDOM
+
+You are explicitly allowed to discover unconventional architectures.
+
+For example:
+
+```text
+Entry:
+Indicator A + Indicator B
+
+Exit:
+Indicator C
+
+Trailing:
+ATR
+
+Entry TF:
+10m
+
+Exit TF:
+3m
+
+Execution:
+1m OPEN
+```
+
+or:
+
+```text
+Entry:
+3 indicators
+
+Exit:
+2 different indicators
+
+Trailing:
+dynamic volatility-based
+
+Entry TF:
+15m
+
+Exit TF:
+5m
+```
+
+or any other causally valid architecture.
+
+Do not reject a strategy merely because entry and exit use different indicators or timeframes.
+
+---
+
+# 32. DO NOT ARTIFICIALLY RESTRICT THE SEARCH
+
+Do not say:
+
+> “The best strategy is already AROONOSC + MAVP.”
+
+The previous result was only the best under a **327-trade sample**, while my current requirement is **minimum 800 trades**.
+
+This new requirement changes the optimization objective.
+
+Re-run the search accordingly.
+
+---
+
+# 33. FINAL INSTRUCTION
+
+I want you to perform a **full autonomous search for a high-frequency robust Intraday strategy and a separate high-frequency robust Delivery/Positional strategy.**
+
+You decide:
+
+* which indicators
+* which parameters
+* which timeframes
+* which entry combinations
+* which exit combinations
+* which RR
+* which SL
+* which TP
+* which trailing mechanism
+* which entry architecture
+* which exit architecture
+
+You must search the complete validated indicator universe and allow:
+
+**different indicators for entry and exit**
+
+and:
+
+**different timeframes for entry and exit**
+
+and:
+
+**fixed or dynamic SL/TP**
+
+and:
+
+**trailing mechanisms**
+
+.
+
+Do not manually shortcut the research.
+
+Do not stop after finding a profitable candidate.
+
+Do not stop after finding 60% WR.
+
+Do not select a strategy with fewer than 800 trades as the final winner.
+
+Continue the research until the complete candidate search and validation process is finished.
+
+The final objective is not:
+
+> “Highest win rate.”
+
+The final objective is:
+
+> **The highest-quality robust strategy that simultaneously satisfies the required trade-frequency benchmark, win-rate benchmark, RR requirements, realized-point objective, and out-of-sample/walk-forward robustness.**

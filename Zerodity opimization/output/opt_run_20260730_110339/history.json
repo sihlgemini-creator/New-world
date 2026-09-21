@@ -1,0 +1,26 @@
+{
+    "run_id": "opt_run_20260730_110339",
+    "best_params": {
+        "main_premium": 30,
+        "main_sl": 18,
+        "main_target": 40,
+        "main_momentum": 6,
+        "main_reentry_type": "OFF",
+        "main_reentry_limit": 0,
+        "lazy_premium": 45,
+        "lazy_sl": 25,
+        "lazy_target": 12,
+        "lazy_momentum": 1,
+        "lazy_reentry_type": "RE ASAP",
+        "lazy_reentry_limit": 1,
+        "portfolio_sl": "OFF",
+        "portfolio_target": "OFF",
+        "strike_selection": "Closest Premium",
+        "execution_price": "Close",
+        "session_close": "Force Close",
+        "profit_trigger": 20,
+        "lock_profit": 5
+    },
+    "importance_cagr": {},
+    "importance_dd": {}
+}

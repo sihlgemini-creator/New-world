@@ -1,0 +1,30 @@
+{
+  "best_no_sltp": {
+    "tf": 30,
+    "mode": "NO_SLTP",
+    "vb_per": 14,
+    "vb_mult": 2.0,
+    "sl_pct": 0.0,
+    "tp_pct": 0.0,
+    "trades": 863,
+    "win_rate": 0.4055619930475087,
+    "profit_factor": 1.4599822312530508,
+    "net_points": 80961.06478999993,
+    "avg_trade": 93.81351655851672,
+    "score": 0.6886101775161331
+  },
+  "best_with_sltp": {
+    "tf": 3,
+    "mode": "WITH_SLTP",
+    "vb_per": 10,
+    "vb_mult": 9.0,
+    "sl_pct": 0.5,
+    "tp_pct": 3.0,
+    "trades": 855,
+    "win_rate": 0.3719298245614035,
+    "profit_factor": 1.6083163437491588,
+    "net_points": 85929.97917515112,
+    "avg_trade": 100.5028996200598,
+    "score": 0.7004255078809256
+  }
+}

@@ -1,0 +1,2377 @@
+{
+  "technical": [
+    {
+      "name": "true_range",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "rma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "sma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "ema",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "wma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "vwma",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "hma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "dema",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "tema",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "smma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "alma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 9
+        },
+        {
+          "name": "offset",
+          "default": 0.85
+        },
+        {
+          "name": "sigma",
+          "default": 6.0
+        }
+      ]
+    },
+    {
+      "name": "macd",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 12
+        },
+        {
+          "name": "slow",
+          "default": 26
+        },
+        {
+          "name": "signal",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "adx",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "aroon",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 25
+        }
+      ]
+    },
+    {
+      "name": "supertrend",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 10
+        },
+        {
+          "name": "multiplier",
+          "default": 3.0
+        }
+      ]
+    },
+    {
+      "name": "parabolic_sar",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "step",
+          "default": 0.02
+        },
+        {
+          "name": "max_step",
+          "default": 0.2
+        }
+      ]
+    },
+    {
+      "name": "atr",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "bollinger_bands",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "std_mult",
+          "default": 2.0
+        }
+      ]
+    },
+    {
+      "name": "keltner_channel",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "ema_length",
+          "default": 20
+        },
+        {
+          "name": "atr_length",
+          "default": 10
+        },
+        {
+          "name": "multiplier",
+          "default": 2.0
+        }
+      ]
+    },
+    {
+      "name": "donchian_channel",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "choppiness_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "chandelier_exit",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 22
+        },
+        {
+          "name": "atr_length",
+          "default": 22
+        },
+        {
+          "name": "multiplier",
+          "default": 3.0
+        }
+      ]
+    },
+    {
+      "name": "rsi",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "stochastic",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "k_length",
+          "default": 14
+        },
+        {
+          "name": "k_smoothing",
+          "default": 3
+        },
+        {
+          "name": "d_smoothing",
+          "default": 3
+        }
+      ]
+    },
+    {
+      "name": "stoch_rsi",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "rsi_length",
+          "default": 14
+        },
+        {
+          "name": "stoch_length",
+          "default": 14
+        },
+        {
+          "name": "k_length",
+          "default": 3
+        },
+        {
+          "name": "d_length",
+          "default": 3
+        }
+      ]
+    },
+    {
+      "name": "williams_r",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "cci",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "roc",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 12
+        }
+      ]
+    },
+    {
+      "name": "momentum",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "awesome_oscillator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 5
+        },
+        {
+          "name": "slow",
+          "default": 34
+        }
+      ]
+    },
+    {
+      "name": "ultimate_oscillator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "short",
+          "default": 7
+        },
+        {
+          "name": "medium",
+          "default": 14
+        },
+        {
+          "name": "long",
+          "default": 28
+        }
+      ]
+    },
+    {
+      "name": "cmo",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "obv",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "vwap",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "mfi",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "accumulation_distribution",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "chaikin_money_flow",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "chaikin_oscillator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 3
+        },
+        {
+          "name": "slow",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "pivot_points",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "ichimoku",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "conversion_length",
+          "default": 9
+        },
+        {
+          "name": "base_length",
+          "default": 26
+        },
+        {
+          "name": "lagging_length",
+          "default": 52
+        },
+        {
+          "name": "displacement",
+          "default": 26
+        }
+      ]
+    },
+    {
+      "name": "bull_bear_power",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 13
+        }
+      ]
+    },
+    {
+      "name": "balance_of_power",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "fisher_transform",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "coppock_curve",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "roc1",
+          "default": 14
+        },
+        {
+          "name": "roc2",
+          "default": 11
+        },
+        {
+          "name": "wma_length",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "klinger_oscillator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 34
+        },
+        {
+          "name": "slow",
+          "default": 55
+        },
+        {
+          "name": "signal",
+          "default": 13
+        }
+      ]
+    },
+    {
+      "name": "add_common_indicators",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "inplace",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "advanced": [
+    {
+      "name": "true_range",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "rma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "sma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "ema",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "wma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "t3",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 5
+        },
+        {
+          "name": "volume_factor",
+          "default": 0.7
+        }
+      ]
+    },
+    {
+      "name": "kama",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 10
+        },
+        {
+          "name": "fast",
+          "default": 2
+        },
+        {
+          "name": "slow",
+          "default": 30
+        }
+      ]
+    },
+    {
+      "name": "mcginley_dynamic",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        },
+        {
+          "name": "k",
+          "default": 0.6
+        }
+      ]
+    },
+    {
+      "name": "zlema",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "vidya",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        },
+        {
+          "name": "alpha",
+          "default": 0.2
+        }
+      ]
+    },
+    {
+      "name": "lsma",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 25
+        }
+      ]
+    },
+    {
+      "name": "ehlers_super_smoother",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "period",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "ehlers_roofing_filter",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "hp_period",
+          "default": 48
+        },
+        {
+          "name": "ss_period",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "vortex_indicator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "trix",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 15
+        },
+        {
+          "name": "signal",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "ppo",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 12
+        },
+        {
+          "name": "slow",
+          "default": 26
+        },
+        {
+          "name": "signal",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "dpo",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "mass_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "ema_length",
+          "default": 9
+        },
+        {
+          "name": "sum_length",
+          "default": 25
+        }
+      ]
+    },
+    {
+      "name": "qstick",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "trend_intensity_index",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 30
+        }
+      ]
+    },
+    {
+      "name": "chande_forecast_oscillator",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "schaff_trend_cycle",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 23
+        },
+        {
+          "name": "slow",
+          "default": 50
+        },
+        {
+          "name": "cycle",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "kst",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "roc1",
+          "default": 10
+        },
+        {
+          "name": "roc2",
+          "default": 15
+        },
+        {
+          "name": "roc3",
+          "default": 20
+        },
+        {
+          "name": "roc4",
+          "default": 30
+        },
+        {
+          "name": "sma1",
+          "default": 10
+        },
+        {
+          "name": "sma2",
+          "default": 10
+        },
+        {
+          "name": "sma3",
+          "default": 10
+        },
+        {
+          "name": "sma4",
+          "default": 15
+        },
+        {
+          "name": "signal",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "rolling_regression",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "regression_slope",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "regression_r2",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "rmi",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        },
+        {
+          "name": "momentum",
+          "default": 5
+        }
+      ]
+    },
+    {
+      "name": "connors_rsi",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "rsi_length",
+          "default": 3
+        },
+        {
+          "name": "streak_rsi_length",
+          "default": 2
+        },
+        {
+          "name": "rank_length",
+          "default": 100
+        }
+      ]
+    },
+    {
+      "name": "smi",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        },
+        {
+          "name": "smooth",
+          "default": 3
+        },
+        {
+          "name": "signal",
+          "default": 3
+        }
+      ]
+    },
+    {
+      "name": "relative_vigor_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 10
+        },
+        {
+          "name": "signal",
+          "default": 4
+        }
+      ]
+    },
+    {
+      "name": "ergodic_oscillator",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "long",
+          "default": 32
+        },
+        {
+          "name": "short",
+          "default": 5
+        },
+        {
+          "name": "signal",
+          "default": 5
+        }
+      ]
+    },
+    {
+      "name": "inverse_fisher",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 10
+        }
+      ]
+    },
+    {
+      "name": "qqe",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "rsi_length",
+          "default": 14
+        },
+        {
+          "name": "smooth",
+          "default": 5
+        },
+        {
+          "name": "factor",
+          "default": 4.236
+        }
+      ]
+    },
+    {
+      "name": "elder_impulse",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "ema_length",
+          "default": 13
+        },
+        {
+          "name": "macd_fast",
+          "default": 12
+        },
+        {
+          "name": "macd_slow",
+          "default": 26
+        },
+        {
+          "name": "macd_signal",
+          "default": 9
+        }
+      ]
+    },
+    {
+      "name": "historical_volatility",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "annualization",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "parkinson_volatility",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "annualization",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "garman_klass_volatility",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "annualization",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "rogers_satchell_volatility",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "annualization",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "yang_zhang_volatility",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        },
+        {
+          "name": "annualization",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "atr_percent",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "normalized_atr",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "volatility_ratio",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "short",
+          "default": 5
+        },
+        {
+          "name": "long",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "squeeze_momentum",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "bb_length",
+          "default": 20
+        },
+        {
+          "name": "bb_mult",
+          "default": 2.0
+        },
+        {
+          "name": "kc_length",
+          "default": 20
+        },
+        {
+          "name": "kc_mult",
+          "default": 1.5
+        }
+      ]
+    },
+    {
+      "name": "volatility_stop",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "atr_length",
+          "default": 14
+        },
+        {
+          "name": "multiplier",
+          "default": 3.0
+        }
+      ]
+    },
+    {
+      "name": "coefficient_of_variation",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "force_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 13
+        }
+      ]
+    },
+    {
+      "name": "ease_of_movement",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "volume_oscillator",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "fast",
+          "default": 5
+        },
+        {
+          "name": "slow",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "volume_roc",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "positive_volume_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "negative_volume_index",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "price_volume_trend",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "rolling_vwap",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "anchored_vwap",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "anchor_timestamp",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "vwap_deviation",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "zscore",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "rolling_percentile",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 100
+        },
+        {
+          "name": "percentile",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "percentile_rank",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 100
+        }
+      ]
+    },
+    {
+      "name": "rolling_skew",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "rolling_kurtosis",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "autocorrelation",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        },
+        {
+          "name": "lag",
+          "default": 1
+        }
+      ]
+    },
+    {
+      "name": "rolling_correlation",
+      "args": [
+        {
+          "name": "series_a",
+          "default": null
+        },
+        {
+          "name": "series_b",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "rolling_beta",
+      "args": [
+        {
+          "name": "asset_returns",
+          "default": null
+        },
+        {
+          "name": "benchmark_returns",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 60
+        }
+      ]
+    },
+    {
+      "name": "rolling_alpha",
+      "args": [
+        {
+          "name": "asset_returns",
+          "default": null
+        },
+        {
+          "name": "benchmark_returns",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 60
+        }
+      ]
+    },
+    {
+      "name": "rolling_sharpe",
+      "args": [
+        {
+          "name": "returns",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 60
+        },
+        {
+          "name": "periods_per_year",
+          "default": 252
+        }
+      ]
+    },
+    {
+      "name": "rolling_downside_deviation",
+      "args": [
+        {
+          "name": "returns",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 60
+        },
+        {
+          "name": "target",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "rolling_sortino",
+      "args": [
+        {
+          "name": "returns",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 60
+        },
+        {
+          "name": "periods_per_year",
+          "default": 252
+        },
+        {
+          "name": "target",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "rolling_max_drawdown",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 100
+        }
+      ]
+    },
+    {
+      "name": "hurst_exponent",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 100
+        }
+      ]
+    },
+    {
+      "name": "fractal_dimension",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "sample_entropy",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 50
+        },
+        {
+          "name": "m",
+          "default": 2
+        },
+        {
+          "name": "r",
+          "default": 0.2
+        }
+      ]
+    },
+    {
+      "name": "swing_points",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "left",
+          "default": 2
+        },
+        {
+          "name": "right",
+          "default": 2
+        }
+      ]
+    },
+    {
+      "name": "market_structure",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "left",
+          "default": 2
+        },
+        {
+          "name": "right",
+          "default": 2
+        }
+      ]
+    },
+    {
+      "name": "previous_high_low",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "break_of_structure",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "left",
+          "default": 2
+        },
+        {
+          "name": "right",
+          "default": 2
+        },
+        {
+          "name": "use_close",
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "choch",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "left",
+          "default": 2
+        },
+        {
+          "name": "right",
+          "default": 2
+        }
+      ]
+    },
+    {
+      "name": "market_structure_shift",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "left",
+          "default": 2
+        },
+        {
+          "name": "right",
+          "default": 2
+        }
+      ]
+    },
+    {
+      "name": "equal_highs_lows",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "tolerance",
+          "default": 0.001
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "liquidity_sweep",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        },
+        {
+          "name": "tolerance",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "swing_failure_pattern",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "fair_value_gap",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "min_gap",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "fvg_fill",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "min_gap",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "fvg_mitigation",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "min_gap",
+          "default": 0.0
+        }
+      ]
+    },
+    {
+      "name": "displacement_candle",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "atr_length",
+          "default": 14
+        },
+        {
+          "name": "atr_multiplier",
+          "default": 1.5
+        }
+      ]
+    },
+    {
+      "name": "imbalance_ratio",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "order_blocks",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        },
+        {
+          "name": "atr_length",
+          "default": 14
+        },
+        {
+          "name": "displacement_mult",
+          "default": 1.5
+        }
+      ]
+    },
+    {
+      "name": "breaker_blocks",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "premium_discount",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 50
+        }
+      ]
+    },
+    {
+      "name": "classic_pivots",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "cpr",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "camarilla",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "fibonacci_levels",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "lookback",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "add_session_fields",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "timezone",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "session_vwap",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "session_high_low",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "opening_range",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "start",
+          "default": "09:15"
+        },
+        {
+          "name": "minutes",
+          "default": 15
+        }
+      ]
+    },
+    {
+      "name": "previous_session_levels",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "gap_features",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "intraday_range_features",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "time_of_day_features",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "relative_volume",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 20
+        }
+      ]
+    },
+    {
+      "name": "distance_from_level",
+      "args": [
+        {
+          "name": "price",
+          "default": null
+        },
+        {
+          "name": "level",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "orb_breakout",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "start",
+          "default": "09:15"
+        },
+        {
+          "name": "minutes",
+          "default": 15
+        }
+      ]
+    },
+    {
+      "name": "regime_score",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "rsi_local",
+      "args": [
+        {
+          "name": "series",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": 14
+        }
+      ]
+    },
+    {
+      "name": "add_advanced_features",
+      "args": [
+        {
+          "name": "df",
+          "default": null
+        },
+        {
+          "name": "include_intraday",
+          "default": false
+        }
+      ]
+    },
+    {
+      "name": "endpoint",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "forecast",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "calc",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "slope",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "r2",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "local_rsi",
+      "args": [
+        {
+          "name": "s",
+          "default": null
+        },
+        {
+          "name": "length",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "ac",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "hurst",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "fd",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "sampen",
+      "args": [
+        {
+          "name": "y",
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "count",
+      "args": [
+        {
+          "name": "mm",
+          "default": null
+        }
+      ]
+    }
+  ]
+}

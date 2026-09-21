@@ -1,0 +1,1002 @@
+{
+  "EVINDIA": {
+    "id": "24461",
+    "segment": "NSE_EQ"
+  },
+  "GROWWEV": {
+    "id": "24798",
+    "segment": "NSE_EQ"
+  },
+  "NEXT30ADD": {
+    "id": "29464",
+    "segment": "NSE_EQ"
+  },
+  "EVIETF": {
+    "id": "755881",
+    "segment": "NSE_EQ"
+  },
+  "SBINEQWETF": {
+    "id": "24524",
+    "segment": "NSE_EQ"
+  },
+  "SNXT30BEES": {
+    "id": "757455",
+    "segment": "NSE_EQ"
+  },
+  "CHEMICAL": {
+    "id": "759885",
+    "segment": "NSE_EQ"
+  },
+  "GROWWRAIL": {
+    "id": "29527",
+    "segment": "NSE_EQ"
+  },
+  "PSUBANK": {
+    "id": "15061",
+    "segment": "NSE_EQ"
+  },
+  "PSUBNKBEES": {
+    "id": "15032",
+    "segment": "NSE_EQ"
+  },
+  "PSUBNKIETF": {
+    "id": "14584",
+    "segment": "NSE_EQ"
+  },
+  "BANKPSU": {
+    "id": "25725",
+    "segment": "NSE_EQ"
+  },
+  "SBIBPB": {
+    "id": "30290",
+    "segment": "NSE_EQ"
+  },
+  "CPSEETF": {
+    "id": "2328",
+    "segment": "NSE_EQ"
+  },
+  "FMCGIETF": {
+    "id": "5306",
+    "segment": "NSE_EQ"
+  },
+  "OILIETF": {
+    "id": "24533",
+    "segment": "NSE_EQ"
+  },
+  "MOINFRA": {
+    "id": "757031",
+    "segment": "NSE_EQ"
+  },
+  "GROWWPOWER": {
+    "id": "758165",
+    "segment": "NSE_EQ"
+  },
+  "MOENERGY": {
+    "id": "759374",
+    "segment": "NSE_EQ"
+  },
+  "MOREALTY": {
+    "id": "23184",
+    "segment": "NSE_EQ"
+  },
+  "MODEFENCE": {
+    "id": "24944",
+    "segment": "NSE_EQ"
+  },
+  "GROWWDEFNC": {
+    "id": "25758",
+    "segment": "NSE_EQ"
+  },
+  "CONSUMER": {
+    "id": "28969",
+    "segment": "NSE_EQ"
+  },
+  "GROWWRLTY": {
+    "id": "759428",
+    "segment": "NSE_EQ"
+  },
+  "HEALTHIETF": {
+    "id": "3626",
+    "segment": "NSE_EQ"
+  },
+  "HEALTHY": {
+    "id": "6297",
+    "segment": "NSE_EQ"
+  },
+  "HEALTHADD": {
+    "id": "22592",
+    "segment": "NSE_EQ"
+  },
+  "MOHEALTH": {
+    "id": "10508",
+    "segment": "NSE_EQ"
+  },
+  "ITBEES": {
+    "id": "19084",
+    "segment": "NSE_EQ"
+  },
+  "ITIETF": {
+    "id": "22365",
+    "segment": "NSE_EQ"
+  },
+  "SBIETFIT": {
+    "id": "740",
+    "segment": "NSE_EQ"
+  },
+  "IT": {
+    "id": "2627",
+    "segment": "NSE_EQ"
+  },
+  "HDFCNIFIT": {
+    "id": "12101",
+    "segment": "NSE_EQ"
+  },
+  "ITBETA": {
+    "id": "22488",
+    "segment": "NSE_EQ"
+  },
+  "ITADD": {
+    "id": "17207",
+    "segment": "NSE_EQ"
+  },
+  "ICICIB22": {
+    "id": "522",
+    "segment": "NSE_EQ"
+  },
+  "ABSLPSE": {
+    "id": "23806",
+    "segment": "NSE_EQ"
+  },
+  "MOPSE": {
+    "id": "757431",
+    "segment": "NSE_EQ"
+  },
+  "NPBET": {
+    "id": "12978",
+    "segment": "NSE_EQ"
+  },
+  "SBIETFPB": {
+    "id": "722",
+    "segment": "NSE_EQ"
+  },
+  "PVTBANKADD": {
+    "id": "17576",
+    "segment": "NSE_EQ"
+  },
+  "NEXT50BETA": {
+    "id": "21478",
+    "segment": "NSE_EQ"
+  },
+  "BANKBETA": {
+    "id": "22440",
+    "segment": "NSE_EQ"
+  },
+  "BNKETFAXIS": {
+    "id": "1044",
+    "segment": "NSE_EQ"
+  },
+  "HDFCPVTBAN": {
+    "id": "12108",
+    "segment": "NSE_EQ"
+  },
+  "BANKADD": {
+    "id": "13644",
+    "segment": "NSE_EQ"
+  },
+  "BANKETF": {
+    "id": "17419",
+    "segment": "NSE_EQ"
+  },
+  "BBNPNBETF": {
+    "id": "24117",
+    "segment": "NSE_EQ"
+  },
+  "EBANKNIFTY": {
+    "id": "25258",
+    "segment": "NSE_EQ"
+  },
+  "MOCAPITAL": {
+    "id": "30065",
+    "segment": "NSE_EQ"
+  },
+  "MANUFGBEES": {
+    "id": "758667",
+    "segment": "NSE_EQ"
+  },
+  "GROWWCAPM": {
+    "id": "760051",
+    "segment": "NSE_EQ"
+  },
+  "INFRABEES": {
+    "id": "20072",
+    "segment": "NSE_EQ"
+  },
+  "INFRAIETF": {
+    "id": "10723",
+    "segment": "NSE_EQ"
+  },
+  "BSE500IETF": {
+    "id": "3001",
+    "segment": "NSE_EQ"
+  },
+  "MONIFTY500": {
+    "id": "19237",
+    "segment": "NSE_EQ"
+  },
+  "TOP100CASE": {
+    "id": "24081",
+    "segment": "NSE_EQ"
+  },
+  "HDFCSENSEX": {
+    "id": "11593",
+    "segment": "NSE_EQ"
+  },
+  "BSLSENETFG": {
+    "id": "5957",
+    "segment": "NSE_EQ"
+  },
+  "IVZINNIFTY": {
+    "id": "24217",
+    "segment": "NSE_EQ"
+  },
+  "AUTOBEES": {
+    "id": "7880",
+    "segment": "NSE_EQ"
+  },
+  "SENSEXAXIS": {
+    "id": "14742",
+    "segment": "NSE_EQ"
+  },
+  "SENSEXADD": {
+    "id": "17613",
+    "segment": "NSE_EQ"
+  },
+  "SENSEXETF": {
+    "id": "19224",
+    "segment": "NSE_EQ"
+  },
+  "ELM250": {
+    "id": "758952",
+    "segment": "NSE_EQ"
+  },
+  "SML100CASE": {
+    "id": "758955",
+    "segment": "NSE_EQ"
+  },
+  "ESENSEX": {
+    "id": "759995",
+    "segment": "NSE_EQ"
+  },
+  "TOP20": {
+    "id": "760415",
+    "segment": "NSE_EQ"
+  },
+  "CONSUMBEES": {
+    "id": "2435",
+    "segment": "NSE_EQ"
+  },
+  "PHARMABEES": {
+    "id": "4973",
+    "segment": "NSE_EQ"
+  },
+  "CONSUMAXIS": {
+    "id": "5732",
+    "segment": "NSE_EQ"
+  },
+  "CONSUMIETF": {
+    "id": "6446",
+    "segment": "NSE_EQ"
+  },
+  "SBIETFCON": {
+    "id": "5168",
+    "segment": "NSE_EQ"
+  },
+  "CONS": {
+    "id": "10512",
+    "segment": "NSE_EQ"
+  },
+  "SILVERIETF": {
+    "id": "7942",
+    "segment": "NSE_EQ"
+  },
+  "SILVER": {
+    "id": "8003",
+    "segment": "NSE_EQ"
+  },
+  "SILVERBEES": {
+    "id": "8080",
+    "segment": "NSE_EQ"
+  },
+  "HDFCSILVER": {
+    "id": "10876",
+    "segment": "NSE_EQ"
+  },
+  "SILVERAXIS": {
+    "id": "11193",
+    "segment": "NSE_EQ"
+  },
+  "SILVER1": {
+    "id": "13082",
+    "segment": "NSE_EQ"
+  },
+  "SILVERBETA": {
+    "id": "15085",
+    "segment": "NSE_EQ"
+  },
+  "SILVERAG": {
+    "id": "16777",
+    "segment": "NSE_EQ"
+  },
+  "ESILVER": {
+    "id": "20257",
+    "segment": "NSE_EQ"
+  },
+  "TATSILV": {
+    "id": "21428",
+    "segment": "NSE_EQ"
+  },
+  "SILVERADD": {
+    "id": "10761",
+    "segment": "NSE_EQ"
+  },
+  "SBISILVER": {
+    "id": "24366",
+    "segment": "NSE_EQ"
+  },
+  "SILVERCASE": {
+    "id": "30274",
+    "segment": "NSE_EQ"
+  },
+  "SILVER360": {
+    "id": "756150",
+    "segment": "NSE_EQ"
+  },
+  "MOSILVER": {
+    "id": "758457",
+    "segment": "NSE_EQ"
+  },
+  "SILVERBND": {
+    "id": "760328",
+    "segment": "NSE_EQ"
+  },
+  "NEXT50ADD": {
+    "id": "760599",
+    "segment": "NSE_EQ"
+  },
+  "MAFANG": {
+    "id": "3507",
+    "segment": "NSE_EQ"
+  },
+  "LIQUIDIETF": {
+    "id": "4838",
+    "segment": "NSE_EQ"
+  },
+  "MON100": {
+    "id": "22739",
+    "segment": "NSE_EQ"
+  },
+  "MONQ50": {
+    "id": "7422",
+    "segment": "NSE_EQ"
+  },
+  "METALIETF": {
+    "id": "24861",
+    "segment": "NSE_EQ"
+  },
+  "METAL": {
+    "id": "25744",
+    "segment": "NSE_EQ"
+  },
+  "GROWWMETAL": {
+    "id": "760438",
+    "segment": "NSE_EQ"
+  },
+  "MOGSEC": {
+    "id": "1507",
+    "segment": "NSE_EQ"
+  },
+  "SMALLCAP": {
+    "id": "22832",
+    "segment": "NSE_EQ"
+  },
+  "MIDSMALL": {
+    "id": "23855",
+    "segment": "NSE_EQ"
+  },
+  "MIDSELIETF": {
+    "id": "17702",
+    "segment": "NSE_EQ"
+  },
+  "EMULTIMQ": {
+    "id": "25996",
+    "segment": "NSE_EQ"
+  },
+  "SELECTIPO": {
+    "id": "30109",
+    "segment": "NSE_EQ"
+  },
+  "GROWWNET": {
+    "id": "757814",
+    "segment": "NSE_EQ"
+  },
+  "INTERNET": {
+    "id": "758595",
+    "segment": "NSE_EQ"
+  },
+  "AONETMMQ50": {
+    "id": "759992",
+    "segment": "NSE_EQ"
+  },
+  "DIVIDEND": {
+    "id": "760412",
+    "segment": "NSE_EQ"
+  },
+  "JUNIORBEES": {
+    "id": "10939",
+    "segment": "NSE_EQ"
+  },
+  "ABSLNN50ET": {
+    "id": "7339",
+    "segment": "NSE_EQ"
+  },
+  "SNXT50BETA": {
+    "id": "9168",
+    "segment": "NSE_EQ"
+  },
+  "AUTOIETF": {
+    "id": "7844",
+    "segment": "NSE_EQ"
+  },
+  "HDFCNEXT50": {
+    "id": "10619",
+    "segment": "NSE_EQ"
+  },
+  "MULTICAP": {
+    "id": "25080",
+    "segment": "NSE_EQ"
+  },
+  "ECAPINSURE": {
+    "id": "29019",
+    "segment": "NSE_EQ"
+  },
+  "EQUAL200": {
+    "id": "30121",
+    "segment": "NSE_EQ"
+  },
+  "MONEXT50": {
+    "id": "757167",
+    "segment": "NSE_EQ"
+  },
+  "GROWWNXT50": {
+    "id": "759458",
+    "segment": "NSE_EQ"
+  },
+  "NIF100IETF": {
+    "id": "30392",
+    "segment": "NSE_EQ"
+  },
+  "NIF100BEES": {
+    "id": "29577",
+    "segment": "NSE_EQ"
+  },
+  "SENSEXBETA": {
+    "id": "10515",
+    "segment": "NSE_EQ"
+  },
+  "LICNETFN50": {
+    "id": "11319",
+    "segment": "NSE_EQ"
+  },
+  "LICNETFSEN": {
+    "id": "11441",
+    "segment": "NSE_EQ"
+  },
+  "LICNFNHGP": {
+    "id": "15229",
+    "segment": "NSE_EQ"
+  },
+  "SENSEXIETF": {
+    "id": "4378",
+    "segment": "NSE_EQ"
+  },
+  "SHARIABEES": {
+    "id": "17044",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYBEES": {
+    "id": "10576",
+    "segment": "NSE_EQ"
+  },
+  "SETFNIF50": {
+    "id": "10176",
+    "segment": "NSE_EQ"
+  },
+  "IDFNIFTYET": {
+    "id": "18783",
+    "segment": "NSE_EQ"
+  },
+  "QNIFTY": {
+    "id": "16819",
+    "segment": "NSE_EQ"
+  },
+  "BSLNIFTY": {
+    "id": "24781",
+    "segment": "NSE_EQ"
+  },
+  "NETF": {
+    "id": "7838",
+    "segment": "NSE_EQ"
+  },
+  "PVTBANIETF": {
+    "id": "11386",
+    "segment": "NSE_EQ"
+  },
+  "ABSLBANETF": {
+    "id": "13987",
+    "segment": "NSE_EQ"
+  },
+  "ESG": {
+    "id": "1200",
+    "segment": "NSE_EQ"
+  },
+  "BFSI": {
+    "id": "5220",
+    "segment": "NSE_EQ"
+  },
+  "HDFCGROWTH": {
+    "id": "11241",
+    "segment": "NSE_EQ"
+  },
+  "HDFCBSE500": {
+    "id": "14230",
+    "segment": "NSE_EQ"
+  },
+  "HDFCNIFTY": {
+    "id": "11591",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYETF": {
+    "id": "6353",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYIETF": {
+    "id": "29553",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYBETF": {
+    "id": "21959",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYCASE": {
+    "id": "759302",
+    "segment": "NSE_EQ"
+  },
+  "ABSLMSCIN": {
+    "id": "761066",
+    "segment": "NSE_EQ"
+  },
+  "MOTOUR": {
+    "id": "757443",
+    "segment": "NSE_EQ"
+  },
+  "MONIFTY100": {
+    "id": "759371",
+    "segment": "NSE_EQ"
+  },
+  "MOSERVICE": {
+    "id": "760001",
+    "segment": "NSE_EQ"
+  },
+  "TOP15IETF": {
+    "id": "757781",
+    "segment": "NSE_EQ"
+  },
+  "HEALTHCARE": {
+    "id": "760986",
+    "segment": "NSE_EQ"
+  },
+  "SETFGOLD": {
+    "id": "17272",
+    "segment": "NSE_EQ"
+  },
+  "GOLDETF": {
+    "id": "14286",
+    "segment": "NSE_EQ"
+  },
+  "UNIONGOLD": {
+    "id": "29687",
+    "segment": "NSE_EQ"
+  },
+  "AONEGOLD": {
+    "id": "758904",
+    "segment": "NSE_EQ"
+  },
+  "GOLDBEES": {
+    "id": "14428",
+    "segment": "NSE_EQ"
+  },
+  "GOLDBETA": {
+    "id": "14535",
+    "segment": "NSE_EQ"
+  },
+  "BSLGOLDETF": {
+    "id": "23804",
+    "segment": "NSE_EQ"
+  },
+  "GOLD1": {
+    "id": "14858",
+    "segment": "NSE_EQ"
+  },
+  "QGOLDHALF": {
+    "id": "15330",
+    "segment": "NSE_EQ"
+  },
+  "GOLDAXIS": {
+    "id": "20532",
+    "segment": "NSE_EQ"
+  },
+  "HDFCGOLD": {
+    "id": "19543",
+    "segment": "NSE_EQ"
+  },
+  "GOLDIETF": {
+    "id": "19679",
+    "segment": "NSE_EQ"
+  },
+  "IVZINGOLD": {
+    "id": "18292",
+    "segment": "NSE_EQ"
+  },
+  "GOLDADD": {
+    "id": "15356",
+    "segment": "NSE_EQ"
+  },
+  "EGOLD": {
+    "id": "19933",
+    "segment": "NSE_EQ"
+  },
+  "BBNPPGOLD": {
+    "id": "20547",
+    "segment": "NSE_EQ"
+  },
+  "GOLDCASE": {
+    "id": "22901",
+    "segment": "NSE_EQ"
+  },
+  "GROWWGOLD": {
+    "id": "25872",
+    "segment": "NSE_EQ"
+  },
+  "GOLD360": {
+    "id": "30105",
+    "segment": "NSE_EQ"
+  },
+  "MOGOLD": {
+    "id": "757791",
+    "segment": "NSE_EQ"
+  },
+  "CHOICEGOLD": {
+    "id": "759610",
+    "segment": "NSE_EQ"
+  },
+  "GOLDBND": {
+    "id": "760325",
+    "segment": "NSE_EQ"
+  },
+  "TWCGOLDETF": {
+    "id": "760482",
+    "segment": "NSE_EQ"
+  },
+  "LICMFGOLD": {
+    "id": "25640",
+    "segment": "NSE_EQ"
+  },
+  "PSUBANKADD": {
+    "id": "17616",
+    "segment": "NSE_EQ"
+  },
+  "HDFCPSUBK": {
+    "id": "22595",
+    "segment": "NSE_EQ"
+  },
+  "BANKNIFTY1": {
+    "id": "5851",
+    "segment": "NSE_EQ"
+  },
+  "SETFNN50": {
+    "id": "7353",
+    "segment": "NSE_EQ"
+  },
+  "NEXT50IETF": {
+    "id": "4529",
+    "segment": "NSE_EQ"
+  },
+  "NEXT50": {
+    "id": "17181",
+    "segment": "NSE_EQ"
+  },
+  "TNIDETF": {
+    "id": "8882",
+    "segment": "NSE_EQ"
+  },
+  "FINIETF": {
+    "id": "12578",
+    "segment": "NSE_EQ"
+  },
+  "COMMOIETF": {
+    "id": "13198",
+    "segment": "NSE_EQ"
+  },
+  "FLEXIADD": {
+    "id": "759368",
+    "segment": "NSE_EQ"
+  },
+  "GROWWSC250": {
+    "id": "759522",
+    "segment": "NSE_EQ"
+  },
+  "GROWWMC150": {
+    "id": "759719",
+    "segment": "NSE_EQ"
+  },
+  "MID150": {
+    "id": "30469",
+    "segment": "NSE_EQ"
+  },
+  "MID150BEES": {
+    "id": "8506",
+    "segment": "NSE_EQ"
+  },
+  "MID150CASE": {
+    "id": "24077",
+    "segment": "NSE_EQ"
+  },
+  "MIDCAP": {
+    "id": "8077",
+    "segment": "NSE_EQ"
+  },
+  "MIDCAPBETA": {
+    "id": "18347",
+    "segment": "NSE_EQ"
+  },
+  "MIDCAPETF": {
+    "id": "8413",
+    "segment": "NSE_EQ"
+  },
+  "MIDCAPIETF": {
+    "id": "17152",
+    "segment": "NSE_EQ"
+  },
+  "MOSMALL250": {
+    "id": "23181",
+    "segment": "NSE_EQ"
+  },
+  "SMALLADD": {
+    "id": "760359",
+    "segment": "NSE_EQ"
+  },
+  "MOM100": {
+    "id": "21423",
+    "segment": "NSE_EQ"
+  },
+  "MOM30IETF": {
+    "id": "10585",
+    "segment": "NSE_EQ"
+  },
+  "MOM50": {
+    "id": "19289",
+    "segment": "NSE_EQ"
+  },
+  "MOMENTUM": {
+    "id": "10693",
+    "segment": "NSE_EQ"
+  },
+  "MOMENTUM30": {
+    "id": "759488",
+    "segment": "NSE_EQ"
+  },
+  "MOMENTUM50": {
+    "id": "25606",
+    "segment": "NSE_EQ"
+  },
+  "MOMIDMTM": {
+    "id": "757817",
+    "segment": "NSE_EQ"
+  },
+  "MOMOMENTUM": {
+    "id": "8182",
+    "segment": "NSE_EQ"
+  },
+  "HDFCMOMENT": {
+    "id": "11538",
+    "segment": "NSE_EQ"
+  },
+  "GROWWMOM50": {
+    "id": "756086",
+    "segment": "NSE_EQ"
+  },
+  "ALPHA": {
+    "id": "7412",
+    "segment": "NSE_EQ"
+  },
+  "ALPHAETF": {
+    "id": "19640",
+    "segment": "NSE_EQ"
+  },
+  "MOALPHA50": {
+    "id": "757669",
+    "segment": "NSE_EQ"
+  },
+  "ALPL30IETF": {
+    "id": "22344",
+    "segment": "NSE_EQ"
+  },
+  "LOWVOL": {
+    "id": "14786",
+    "segment": "NSE_EQ"
+  },
+  "LOWVOL1": {
+    "id": "8632",
+    "segment": "NSE_EQ"
+  },
+  "LOWVOLIETF": {
+    "id": "21254",
+    "segment": "NSE_EQ"
+  },
+  "HDFCLOWVOL": {
+    "id": "11547",
+    "segment": "NSE_EQ"
+  },
+  "GROWWLOVOL": {
+    "id": "758300",
+    "segment": "NSE_EQ"
+  },
+  "MOLOWVOL": {
+    "id": "8654",
+    "segment": "NSE_EQ"
+  },
+  "NV20": {
+    "id": "11457",
+    "segment": "NSE_EQ"
+  },
+  "NV20BEES": {
+    "id": "9847",
+    "segment": "NSE_EQ"
+  },
+  "NV20IETF": {
+    "id": "17475",
+    "segment": "NSE_EQ"
+  },
+  "HDFCVALUE": {
+    "id": "11260",
+    "segment": "NSE_EQ"
+  },
+  "MOVALUE": {
+    "id": "10825",
+    "segment": "NSE_EQ"
+  },
+  "VALUEAXIS": {
+    "id": "30155",
+    "segment": "NSE_EQ"
+  },
+  "QUALITY30": {
+    "id": "757946",
+    "segment": "NSE_EQ"
+  },
+  "QUAL30IETF": {
+    "id": "17808",
+    "segment": "NSE_EQ"
+  },
+  "NIFTYQLITY": {
+    "id": "10690",
+    "segment": "NSE_EQ"
+  },
+  "SBIETFQLTY": {
+    "id": "7218",
+    "segment": "NSE_EQ"
+  },
+  "MOQUALITY": {
+    "id": "10822",
+    "segment": "NSE_EQ"
+  },
+  "HDFCSML250": {
+    "id": "14233",
+    "segment": "NSE_EQ"
+  },
+  "HDFCMID150": {
+    "id": "14236",
+    "segment": "NSE_EQ"
+  },
+  "LICNMID100": {
+    "id": "22722",
+    "segment": "NSE_EQ"
+  },
+  "MAHKTECH": {
+    "id": "7074",
+    "segment": "NSE_EQ"
+  },
+  "HNGSNGBEES": {
+    "id": "18284",
+    "segment": "NSE_EQ"
+  },
+  "MASPTOP50": {
+    "id": "5782",
+    "segment": "NSE_EQ"
+  },
+  "MSCIINDIA": {
+    "id": "29758",
+    "segment": "NSE_EQ"
+  },
+  "MSCIADD": {
+    "id": "759978",
+    "segment": "NSE_EQ"
+  },
+  "EBBETF0430": {
+    "id": "16253",
+    "segment": "NSE_EQ"
+  },
+  "BBETF0432": {
+    "id": "7196",
+    "segment": "NSE_EQ"
+  },
+  "GILT10BETA": {
+    "id": "22524",
+    "segment": "NSE_EQ"
+  },
+  "GILT5YBEES": {
+    "id": "3172",
+    "segment": "NSE_EQ"
+  },
+  "SETF10GILT": {
+    "id": "17395",
+    "segment": "NSE_EQ"
+  },
+  "GSEC10ABSL": {
+    "id": "24847",
+    "segment": "NSE_EQ"
+  },
+  "GSEC10IETF": {
+    "id": "13143",
+    "segment": "NSE_EQ"
+  },
+  "GSEC10YEAR": {
+    "id": "14938",
+    "segment": "NSE_EQ"
+  },
+  "LTGILTBEES": {
+    "id": "17700",
+    "segment": "NSE_EQ"
+  },
+  "LTGILTCASE": {
+    "id": "758705",
+    "segment": "NSE_EQ"
+  },
+  "LICNETFGSC": {
+    "id": "6062",
+    "segment": "NSE_EQ"
+  },
+  "LIQUID": {
+    "id": "17572",
+    "segment": "NSE_EQ"
+  },
+  "LIQUIDSBI": {
+    "id": "19705",
+    "segment": "NSE_EQ"
+  },
+  "ABSLLIQUID": {
+    "id": "14518",
+    "segment": "NSE_EQ"
+  },
+  "ABGSEC": {
+    "id": "24404",
+    "segment": "NSE_EQ"
+  },
+  "DIVOPPBEES": {
+    "id": "2636",
+    "segment": "NSE_EQ"
+  },
+  "TOP10ADD": {
+    "id": "25171",
+    "segment": "NSE_EQ"
+  }
+}

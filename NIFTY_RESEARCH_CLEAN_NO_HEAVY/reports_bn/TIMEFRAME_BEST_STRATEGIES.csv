@@ -1,0 +1,20 @@
+tf,depth,type,indicators,sl_mult,rr,trailing,n,n_win,n_loss,win_rate,avg_win,avg_loss,max_win,max_loss,profit_factor,expectancy,gross_pnl,friction,net_pnl,max_drawdown,sharpe,trades_per_day,n_days,tp_exits,sl_exits,trail_exits,dyn_exits,eod_exits
+2M,5,Combined,OI_Abv_SMA + Price_OI_State1 + CMF_Pos + VWAP_Vol_Break + RSI_Mom,2.0,2.0,Breakeven,22,9,13,0.4091,149.21,-33.17,290.0,-81.6,3.114,41.44,1131.7,220.0,911.7,-247.85,5.608,2.44,9,4,0,4,14,0
+3M,4,Combined,OI_BuildUp + OI_Spike + Price_OI_State2 + EMA_Cross,1.5,2.5,Breakeven,15,5,10,0.3333,129.54,-19.42,227.62,-46.0,3.334,30.23,603.43,150.0,453.43,-133.45,6.084,1.67,9,3,0,6,3,3
+4M,5,Combined,OI_Abv_SMA + Vol_Spike + CMF_Pos + VWAP_Cross + EMA_Cross,2.0,2.5,Breakeven,33,14,19,0.4242,180.84,-55.24,365.0,-160.0,2.412,44.91,1812.18,330.0,1482.18,-282.72,4.911,2.06,16,4,0,5,24,0
+5M,5,Combined,OI_Abv_SMA + Price_OI_State1 + Vol_Spike + VWAP_Cross + RSI_Mom,2.0,2.5,None,41,19,22,0.4634,159.98,-55.68,384.0,-160.0,2.481,44.26,2224.59,410.0,1814.59,-468.06,4.682,1.64,25,6,2,0,32,1
+6M,5,Combined,OI_Abv_SMA + Price_OI_State1 + VWAP_Reclaim + VWAP_Vol_Break + EMA_Cross,2.0,2.5,None,60,32,28,0.5333,96.75,-57.78,365.0,-160.0,1.914,24.64,2078.17,600.0,1478.17,-363.03,3.566,2.5,24,2,3,0,52,3
+7M,5,Combined,OI_Abv_SMA + Price_OI_State2 + RVol_Exp + VWAP_Pullback + RSI_Mom,1.0,2.0,Breakeven,36,17,19,0.4722,127.54,-43.29,290.0,-134.31,2.636,37.38,1705.57,360.0,1345.57,-214.62,5.525,2.4,15,11,0,11,14,0
+8M,5,Combined,OI_BuildUp + Price_OI_State2 + VWAP_Reclaim + Vol_OI_Exp + EMA_Cross,1.5,1.5,None,27,15,12,0.5556,160.46,-70.9,222.5,-160.0,2.829,57.64,1826.15,270.0,1556.15,-402.95,7.029,1.69,16,11,4,0,7,5
+9M,5,Combined,OI_BuildUp + Price_OI_State2 + Vol_Spike + VWAP_Cross + RSI_Mom,2.0,2.0,None,25,16,9,0.64,189.92,-46.62,290.0,-79.6,7.242,104.76,2869.1,250.0,2619.1,-269.4,11.216,1.67,15,10,0,0,7,8
+10M,4,Combined,OI_BuildUp + Price_OI_State2 + VWAP_Vol_Break + EMA_Cross,1.5,2.5,Ratchet,21,13,8,0.619,100.24,-51.16,365.0,-126.05,3.184,42.57,1103.9,210.0,893.9,-126.05,6.144,1.5,14,3,0,6,5,7
+11M,5,Combined,OI_BuildUp + Price_OI_State2 + Vol_Spike + VWAP_Pullback + EMA_Cross,2.0,2.5,Ratchet,40,23,17,0.575,139.37,-74.31,365.0,-160.0,2.538,48.56,2342.32,400.0,1942.32,-495.62,5.208,1.38,29,5,0,17,11,7
+12M,5,Combined,OI_Abv_SMA + Vol_Spike + CMF_Pos + VWAP_Reclaim + EMA_Cross,1.0,2.5,None,29,19,10,0.6552,103.42,-67.94,312.28,-160.0,2.892,44.33,1575.57,290.0,1285.57,-261.1,5.955,1.71,17,4,4,0,17,4
+13M,5,Combined,OI_Abv_SMA + Price_OI_State2 + Vol_Spike + VWAP_Abv + EMA_Cross,2.0,2.5,Breakeven,21,11,9,0.5238,244.84,-52.22,365.0,-160.0,5.731,105.87,2433.3,210.0,2223.3,-311.25,9.309,1.24,17,6,0,3,11,1
+14M,5,Combined,OI_Abv_SMA + Price_OI_State2 + CMF_Pos + Price_Vol_OI_VWAP_4D + EMA_Cross,2.0,2.5,Breakeven,15,8,7,0.5333,293.21,-44.14,365.0,-160.0,7.592,135.78,2186.7,150.0,2036.7,-160.0,11.254,1.36,11,5,0,4,2,4
+15M,4,Combined,OI_Abv_SMA + Price_OI_State2 + Price_Vol_OI_VWAP_4D + EMA_Cross,1.5,2.5,Ratchet,21,15,6,0.7143,186.69,-100.74,365.0,-160.0,4.633,104.57,2405.88,210.0,2195.88,-269.2,9.317,1.5,14,6,0,8,4,3
+16M,5,Combined,OI_Abv_SMA + Price_OI_State1 + Vol_Spike + VWAP_Reclaim + EMA_Cross,1.5,1.5,None,25,16,9,0.64,110.46,-39.15,215.0,-95.6,5.016,56.6,1665.01,250.0,1415.01,-94.2,9.138,1.67,15,6,0,0,18,1
+17M,5,Volume + OI + VWAP,OI_Unwinding + Price_OI_State1 + Vol_Spike + CMF_Pos + VWAP_Reclaim,1.5,2.5,Breakeven,20,10,10,0.5,270.01,-74.79,365.0,-160.0,3.61,97.61,2152.11,200.0,1952.11,-575.6,7.963,1.18,17,8,0,4,7,1
+18M,5,Combined,OI_Abv_SMA + Price_OI_State2 + VWAP_Cross + EMA_Cross + RSI_Mom,1.0,2.5,Breakeven,24,11,13,0.4583,167.38,-52.3,365.0,-160.0,2.708,48.39,1401.34,240.0,1161.34,-197.65,5.214,1.2,20,3,0,5,15,1
+19M,5,Combined,OI_Abv_SMA + RVol_Exp + CMF_Pos + VWAP_OI_Break + EMA_Cross,1.0,2.5,Breakeven,25,14,11,0.56,149.92,-89.5,364.01,-160.0,2.132,44.57,1364.35,250.0,1114.35,-330.0,4.684,1.67,15,5,0,8,7,5
+20M,5,Combined,OI_Abv_SMA + Price_OI_State2 + Vol_Spike + CMF_Pos + EMA_Cross,1.0,2.0,Ratchet,30,19,11,0.6333,143.94,-66.29,290.0,-139.69,3.751,66.86,2305.67,300.0,2005.67,-400.79,7.964,1.58,19,9,0,10,9,2

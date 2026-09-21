@@ -1,0 +1,60 @@
+[
+  {
+    "mode": "PAPER_TRADING",
+    "orderId": "PAPER_61B3D9F721",
+    "orderStatus": "SUCCESS (SIMULATED)",
+    "correlationId": "CHARTINK_INFRABEES_BUY_9d3e580b",
+    "symbol": "INFRABEES",
+    "actual_symbol": "INFRABEES",
+    "securityId": "20072",
+    "transactionType": "BUY",
+    "quantity": 10,
+    "simulatedPrice": 968.74,
+    "timestamp": "2026-08-30 11:32:48",
+    "payload": {
+      "dhanClientId": "",
+      "correlationId": "CHARTINK_INFRABEES_BUY_9d3e580b",
+      "transactionType": "BUY",
+      "exchangeSegment": "NSE_EQ",
+      "productType": "CNC",
+      "orderType": "MARKET",
+      "validity": "DAY",
+      "tradingSymbol": "INFRABEES",
+      "securityId": "20072",
+      "quantity": 10,
+      "disclosedQuantity": 0,
+      "price": 968.74,
+      "triggerPrice": 0.0,
+      "afterMarketOrder": false
+    }
+  },
+  {
+    "mode": "PAPER_TRADING",
+    "orderId": "PAPER_13D6D23ED0",
+    "orderStatus": "SUCCESS (SIMULATED)",
+    "correlationId": "CHARTINK_PHARMABEES_BUY_b77d527f",
+    "symbol": "PHARMABEES",
+    "actual_symbol": "PHARMABEES",
+    "securityId": "4973",
+    "transactionType": "BUY",
+    "quantity": 364,
+    "simulatedPrice": 27.43,
+    "timestamp": "2026-08-30 11:32:48",
+    "payload": {
+      "dhanClientId": "",
+      "correlationId": "CHARTINK_PHARMABEES_BUY_b77d527f",
+      "transactionType": "BUY",
+      "exchangeSegment": "NSE_EQ",
+      "productType": "CNC",
+      "orderType": "MARKET",
+      "validity": "DAY",
+      "tradingSymbol": "PHARMABEES",
+      "securityId": "4973",
+      "quantity": 364,
+      "disclosedQuantity": 0,
+      "price": 27.43,
+      "triggerPrice": 0.0,
+      "afterMarketOrder": false
+    }
+  }
+]

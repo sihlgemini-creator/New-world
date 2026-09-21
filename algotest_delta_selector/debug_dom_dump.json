@@ -1,0 +1,631 @@
+{
+  "total_elements": 2143,
+  "visible_numeric_elements": 399,
+  "row_groups_found": 91,
+  "rows": [
+    {
+      "strike": 10350,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n10350\n\n---\n\n--- | 10350"
+    },
+    {
+      "strike": 10350,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "10350"
+    },
+    {
+      "strike": 10400,
+      "ceDelta": 1,
+      "ceLtp": 1,
+      "peLtp": 0.75,
+      "peDelta": -0.0,
+      "debug_raw": "1.00\n\n10400\n\n46.0\n0.75\n-0.00 | 1.00 | 1.00 | 10400 | 46.0 | 0.75 | -0.00"
+    },
+    {
+      "strike": 10400,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 0.75,
+      "debug_raw": "10400 | 0.75"
+    },
+    {
+      "strike": 10450,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n10450\n\n---\n\n--- | 10450"
+    },
+    {
+      "strike": 10450,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "10450"
+    },
+    {
+      "strike": 10500,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n10500\n\n---\n\n--- | 10500"
+    },
+    {
+      "strike": 10500,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "10500"
+    },
+    {
+      "strike": 11000,
+      "ceDelta": 0.99,
+      "ceLtp": 0.99,
+      "peLtp": 1.25,
+      "peDelta": -0.01,
+      "debug_raw": "0.99\n\n11000\n\n33.2\n1.25\n-0.01 | 0.99 | 0.99 | 11000 | 33.2 | 1.25 | -0.01"
+    },
+    {
+      "strike": 11000,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 1.25,
+      "debug_raw": "11000 | 1.25"
+    },
+    {
+      "strike": 11100,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n11100\n\n---\n\n--- | 11100"
+    },
+    {
+      "strike": 11100,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "11100"
+    },
+    {
+      "strike": 11200,
+      "ceDelta": 0.99,
+      "ceLtp": 0.99,
+      "peLtp": 1.45,
+      "peDelta": -0.01,
+      "debug_raw": "0.99\n\n11200\n\n28.7\n1.45\n-0.01 | 0.99 | 0.99 | 11200 | 28.7 | 1.45 | -0.01"
+    },
+    {
+      "strike": 11200,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 1.45,
+      "debug_raw": "11200 | 1.45"
+    },
+    {
+      "strike": 11300,
+      "ceDelta": 0.99,
+      "ceLtp": 0.99,
+      "peLtp": 1.55,
+      "peDelta": -0.01,
+      "debug_raw": "0.99\n\n11300\n\n26.3\n1.55\n-0.01 | 0.99 | 0.99 | 11300 | 26.3 | 1.55 | -0.01"
+    },
+    {
+      "strike": 11300,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 1.55,
+      "debug_raw": "11300 | 1.55"
+    },
+    {
+      "strike": 11400,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n11400\n\n---\n\n--- | 11400"
+    },
+    {
+      "strike": 11400,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "11400"
+    },
+    {
+      "strike": 11500,
+      "ceDelta": 0.98,
+      "ceLtp": 0.98,
+      "peLtp": 2.4,
+      "peDelta": -0.02,
+      "debug_raw": "0.98\n\n11500\n\n22.5\n2.40\n-0.02 | 0.98 | 0.98 | 11500 | 22.5 | 2.40 | -0.02"
+    },
+    {
+      "strike": 11500,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 2.4,
+      "debug_raw": "11500 | 2.40"
+    },
+    {
+      "strike": 11600,
+      "ceDelta": 0.97,
+      "ceLtp": 0.97,
+      "peLtp": 3.15,
+      "peDelta": -0.03,
+      "debug_raw": "0.97\n\n11600\n\n20.6\n3.15\n-0.03 | 0.97 | 0.97 | 11600 | 20.6 | 3.15 | -0.03"
+    },
+    {
+      "strike": 11600,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 3.15,
+      "debug_raw": "11600 | 3.15"
+    },
+    {
+      "strike": 11700,
+      "ceDelta": 0.97,
+      "ceLtp": 0.97,
+      "peLtp": 3.9,
+      "peDelta": -0.03,
+      "debug_raw": "0.97\n\n11700\n\n18.4\n3.90\n-0.03 | 0.97 | 0.97 | 11700 | 18.4 | 3.90 | -0.03"
+    },
+    {
+      "strike": 11700,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 3.9,
+      "debug_raw": "11700 | 3.90"
+    },
+    {
+      "strike": 11750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n11750\n\n---\n\n--- | 11750"
+    },
+    {
+      "strike": 11750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "11750"
+    },
+    {
+      "strike": 11800,
+      "ceDelta": 0.95,
+      "ceLtp": 0.95,
+      "peLtp": 4.95,
+      "peDelta": -0.05,
+      "debug_raw": "0.95\n426.10\n\n11800\n\n16.1\n4.95\n-0.05 | 0.95 | 426.10 | 11800 | 16.1 | 4.95 | -0.05"
+    },
+    {
+      "strike": 11800,
+      "ceDelta": 426.1,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 4.95,
+      "debug_raw": "426.10 | 11800 | 4.95"
+    },
+    {
+      "strike": 11850,
+      "ceDelta": 0.95,
+      "ceLtp": 0.95,
+      "peLtp": 5.45,
+      "peDelta": -0.05,
+      "debug_raw": "0.95\n\n11850\n\n14.9\n5.45\n-0.05 | 0.95 | 0.95 | 11850 | 14.9 | 5.45 | -0.05"
+    },
+    {
+      "strike": 11850,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 5.45,
+      "debug_raw": "11850 | 5.45"
+    },
+    {
+      "strike": 11900,
+      "ceDelta": 0.93,
+      "ceLtp": 0.93,
+      "peLtp": 6.55,
+      "peDelta": -0.07,
+      "debug_raw": "0.93\n\n11900\n\n13.8\n6.55\n-0.07 | 0.93 | 0.93 | 11900 | 13.8 | 6.55 | -0.07"
+    },
+    {
+      "strike": 11900,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 6.55,
+      "debug_raw": "11900 | 6.55"
+    },
+    {
+      "strike": 11950,
+      "ceDelta": 0.91,
+      "ceLtp": 0.91,
+      "peLtp": 8.1,
+      "peDelta": -0.09,
+      "debug_raw": "0.91\n\n11950\n\n12.7\n8.10\n-0.09 | 0.91 | 0.91 | 11950 | 12.7 | 8.10 | -0.09"
+    },
+    {
+      "strike": 11950,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 8.1,
+      "debug_raw": "11950 | 8.10"
+    },
+    {
+      "strike": 12000,
+      "ceDelta": 0.89,
+      "ceLtp": 0.89,
+      "peLtp": 10.5,
+      "peDelta": -0.11,
+      "debug_raw": "0.89\n233.10\n\n12000\n\n11.8\n10.50\n-0.11 | 0.89 | 233.10 | 12000 | 11.8 | 10.50 | -0.11"
+    },
+    {
+      "strike": 12000,
+      "ceDelta": 233.1,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 10.5,
+      "debug_raw": "233.10 | 12000 | 10.50"
+    },
+    {
+      "strike": 12050,
+      "ceDelta": 0.84,
+      "ceLtp": 0.84,
+      "peLtp": 15.2,
+      "peDelta": -0.16,
+      "debug_raw": "0.84\n\n12050\n\n11.1\n15.20\n-0.16 | 0.84 | 0.84 | 12050 | 11.1 | 15.20 | -0.16"
+    },
+    {
+      "strike": 12050,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 15.2,
+      "debug_raw": "12050 | 15.20"
+    },
+    {
+      "strike": 12100,
+      "ceDelta": 0.77,
+      "ceLtp": 0.77,
+      "peLtp": 23.5,
+      "peDelta": -0.23,
+      "debug_raw": "0.77\n146.00\n\n12100\n\n10.7\n23.50\n-0.23 | 0.77 | 146.00 | 12100 | 10.7 | 23.50 | -0.23"
+    },
+    {
+      "strike": 12100,
+      "ceDelta": 146,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 23.5,
+      "debug_raw": "146.00 | 12100 | 23.50"
+    },
+    {
+      "strike": 12150,
+      "ceDelta": 0.68,
+      "ceLtp": 0.68,
+      "peLtp": 35.05,
+      "peDelta": -0.32,
+      "debug_raw": "0.68\n107.05\n\n12150\n\n10.3\n35.05\n-0.32 | 0.68 | 107.05 | 12150 | 10.3 | 35.05 | -0.32"
+    },
+    {
+      "strike": 12150,
+      "ceDelta": 107.05,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 35.05,
+      "debug_raw": "107.05 | 12150 | 35.05"
+    },
+    {
+      "strike": 12200,
+      "ceDelta": 0.56,
+      "ceLtp": 0.56,
+      "peLtp": 53.2,
+      "peDelta": -0.44,
+      "debug_raw": "0.56\n76.30\n\n12200\n\n10.0\n53.20\n-0.44\nSynthetic FUT 12223.35 | 0.56 | 76.30 | 12200 | 10.0 | 53.20 | -0.44"
+    },
+    {
+      "strike": 12200,
+      "ceDelta": 76.3,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 53.2,
+      "debug_raw": "76.30 | 12200 | 53.20"
+    },
+    {
+      "strike": 12250,
+      "ceDelta": 0.44,
+      "ceLtp": 0.44,
+      "peLtp": 77.85,
+      "peDelta": -0.56,
+      "debug_raw": "0.44\n51.20\n\n12250\n\n10.0\n77.85\n-0.56 | 0.44 | 51.20 | 12250 | 10.0 | 77.85 | -0.56"
+    },
+    {
+      "strike": 12250,
+      "ceDelta": 51.2,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 77.85,
+      "debug_raw": "51.20 | 12250 | 77.85"
+    },
+    {
+      "strike": 12300,
+      "ceDelta": 0.32,
+      "ceLtp": 0.32,
+      "peLtp": 109.25,
+      "peDelta": -0.68,
+      "debug_raw": "0.32\n32.35\n\n12300\n\n9.9\n109.25\n-0.68 | 0.32 | 32.35 | 12300 | 9.9 | 109.25 | -0.68"
+    },
+    {
+      "strike": 12300,
+      "ceDelta": 32.35,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 109.25,
+      "debug_raw": "32.35 | 12300 | 109.25"
+    },
+    {
+      "strike": 12350,
+      "ceDelta": 0.21,
+      "ceLtp": 0.21,
+      "peLtp": 146.45,
+      "peDelta": -0.79,
+      "debug_raw": "0.21\n18.95\n\n12350\n\n9.8\n146.45\n-0.79 | 0.21 | 18.95 | 12350 | 9.8 | 146.45 | -0.79"
+    },
+    {
+      "strike": 12350,
+      "ceDelta": 18.95,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 146.45,
+      "debug_raw": "18.95 | 12350 | 146.45"
+    },
+    {
+      "strike": 12400,
+      "ceDelta": 0.14,
+      "ceLtp": 0.14,
+      "peLtp": 188.15,
+      "peDelta": -0.86,
+      "debug_raw": "0.14\n10.95\n\n12400\n\n10.0\n188.15\n-0.86 | 0.14 | 10.95 | 12400 | 10.0 | 188.15 | -0.86"
+    },
+    {
+      "strike": 12400,
+      "ceDelta": 10.95,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 188.15,
+      "debug_raw": "10.95 | 12400 | 188.15"
+    },
+    {
+      "strike": 12450,
+      "ceDelta": 0.08,
+      "ceLtp": 0.08,
+      "peLtp": -0.92,
+      "peDelta": -0.92,
+      "debug_raw": "0.08\n5.75\n\n12450\n\n10.0\n\n-0.92 | 0.08 | 5.75 | 12450 | 10.0 | -0.92 | -0.92"
+    },
+    {
+      "strike": 12450,
+      "ceDelta": 5.75,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "5.75 | 12450"
+    },
+    {
+      "strike": 12500,
+      "ceDelta": 0.05,
+      "ceLtp": 0.05,
+      "peLtp": 279.25,
+      "peDelta": -0.95,
+      "debug_raw": "0.05\n3.40\n\n12500\n\n10.3\n279.25\n-0.95 | 0.05 | 3.40 | 12500 | 10.3 | 279.25 | -0.95"
+    },
+    {
+      "strike": 12500,
+      "ceDelta": 3.4,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": 279.25,
+      "debug_raw": "3.40 | 12500 | 279.25"
+    },
+    {
+      "strike": 12550,
+      "ceDelta": 0.03,
+      "ceLtp": 0.03,
+      "peLtp": -0.97,
+      "peDelta": -0.97,
+      "debug_raw": "0.03\n2.00\n\n12550\n\n10.7\n\n-0.97 | 0.03 | 2.00 | 12550 | 10.7 | -0.97 | -0.97"
+    },
+    {
+      "strike": 12550,
+      "ceDelta": 2,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "2.00 | 12550"
+    },
+    {
+      "strike": 12600,
+      "ceDelta": 0.02,
+      "ceLtp": 0.02,
+      "peLtp": -0.98,
+      "peDelta": -0.98,
+      "debug_raw": "0.02\n1.40\n\n12600\n\n11.4\n\n-0.98 | 0.02 | 1.40 | 12600 | 11.4 | -0.98 | -0.98"
+    },
+    {
+      "strike": 12600,
+      "ceDelta": 1.4,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "1.40 | 12600"
+    },
+    {
+      "strike": 12650,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n12650\n\n---\n\n--- | 12650"
+    },
+    {
+      "strike": 12650,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "12650"
+    },
+    {
+      "strike": 12700,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n12700\n\n---\n\n--- | 12700"
+    },
+    {
+      "strike": 12700,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "12700"
+    },
+    {
+      "strike": 12750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n12750\n\n---\n\n--- | 12750"
+    },
+    {
+      "strike": 12750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "12750"
+    },
+    {
+      "strike": 12800,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n12800\n\n---\n\n--- | 12800"
+    },
+    {
+      "strike": 12800,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "12800"
+    },
+    {
+      "strike": 12900,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n12900\n\n---\n\n--- | 12900"
+    },
+    {
+      "strike": 12900,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "12900"
+    },
+    {
+      "strike": 13000,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n13000\n\n---\n\n--- | 13000"
+    },
+    {
+      "strike": 13000,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "13000"
+    },
+    {
+      "strike": 13500,
+      "ceDelta": 0,
+      "ceLtp": 0,
+      "peLtp": -1,
+      "peDelta": -1,
+      "debug_raw": "0.00\n0.40\n\n13500\n\n27.5\n\n-1.00 | 0.00 | 0.40 | 13500 | 27.5 | -1.00 | -1.00"
+    },
+    {
+      "strike": 13500,
+      "ceDelta": 0.4,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "0.40 | 13500"
+    },
+    {
+      "strike": 13600,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n13600\n\n---\n\n--- | 13600"
+    },
+    {
+      "strike": 13600,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "13600"
+    },
+    {
+      "strike": 13750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "---\n\n13750\n\n---\n\n--- | 13750"
+    },
+    {
+      "strike": 13750,
+      "ceDelta": null,
+      "ceLtp": null,
+      "peLtp": null,
+      "peDelta": null,
+      "debug_raw": "13750"
+    }
+  ]
+}

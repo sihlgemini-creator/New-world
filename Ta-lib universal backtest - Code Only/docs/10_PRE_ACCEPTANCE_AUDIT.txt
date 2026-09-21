@@ -1,0 +1,654 @@
+Before I accept the current results, I need a **FULL RESEARCH AUDIT / COVERAGE PROOF**.
+
+Do NOT give me another strategy recommendation yet.
+
+I want you to prove exactly what you actually executed against my previous research instructions.
+
+I gave you multiple prompts requiring:
+
+* complete validated indicator universe
+* all active indicators
+* reasonable parameter search
+* all applicable 1m–20m timeframes
+* multiple parameterized instances of the same indicator
+* cross-timeframe combinations
+* joint parameter optimization
+* complete pair search
+* complete 3-indicator search
+* complete 4-indicator search
+* complete 5-indicator search
+* no premature stopping
+* no hidden Top-N shortlist
+* explicit pruning methodology
+* full backtesting
+* fixed split
+* untouched OOS
+* walk-forward
+* robustness
+* separate Intraday and Positional research
+
+The current report says:
+
+**100,725 new screening evaluations + 865 fully validated candidates.**
+
+I need you to explain exactly what those numbers represent.
+
+---
+
+# 1. INDICATOR UNIVERSE AUDIT
+
+Report:
+
+```text
+Total indicators discovered
+Total after deduplication
+Total active indicators
+Total excluded
+Exclusion reason for every excluded indicator
+```
+
+Confirm explicitly:
+
+**Did every one of the 196 active indicators participate in the research?**
+
+Give me a table:
+
+```text
+indicator
+stage_1_tested
+stage_2_eligible
+stage_2_tested
+stage_3_eligible
+stage_3_tested
+stage_4_eligible
+stage_4_tested
+stage_5_eligible
+stage_5_tested
+reason_if_excluded
+```
+
+I want this for **all 196 indicators**, not just the winners.
+
+---
+
+# 2. STAGE-1 COVERAGE
+
+Tell me exactly:
+
+```text
+total possible Stage-1 configurations
+total parameter configurations generated
+total timeframe configurations
+total signal architectures
+total long configurations
+total short configurations
+total actually tested
+total excluded
+```
+
+For each indicator show:
+
+```text
+parameter range actually tested
+threshold range actually tested
+timeframes actually tested
+archetypes actually tested
+number of configurations
+number of backtests
+```
+
+Do not tell me “reasonable range.”
+
+Show the actual ranges.
+
+Example:
+
+```text
+SMA:
+period 1–100
+timeframes 1–20m
+etc.
+```
+
+Do this for every active indicator.
+
+---
+
+# 3. STAGE-2 PAIR AUDIT
+
+This is the most important part.
+
+I need an exact answer to:
+
+### How many distinct indicator pairs were actually generated?
+
+There are:
+
+**C(196,2) = 19,110**
+
+unique unordered indicator pairs before considering parameters.
+
+Tell me:
+
+```text
+19,110 possible structural pairs
+X generated
+Y actually tested
+Z excluded
+```
+
+If you did not test all 19,110 structural pairs, tell me EXACTLY why each excluded class was removed.
+
+Do NOT say merely:
+
+> “We selected strong candidates.”
+
+That would contradict my instructions.
+
+---
+
+# 4. PAIR PARAMETER COVERAGE
+
+For every tested pair, I want confirmation that you did NOT simply use the individually best parameters.
+
+For example:
+
+```text
+SMA + RSI
+```
+
+must have joint exploration of:
+
+```text
+SMA parameters
+×
+RSI parameters
+×
+thresholds
+×
+timeframes
+×
+valid architectures
+```
+
+Tell me exactly how many joint configurations were tested for representative pairs.
+
+Provide examples from at least:
+
+* one simple pair
+* one complex pair
+* one same-indicator pair
+* one cross-timeframe pair
+
+---
+
+# 5. SAME-INDICATOR PAIRS
+
+Confirm explicitly whether you tested:
+
+```text
+SMA + SMA
+EMA + EMA
+RSI + RSI
+ATR + ATR
+etc.
+```
+
+with distinct parameters.
+
+For example:
+
+```text
+SMA(10) + SMA(20)
+SMA(10) + SMA(30)
+...
+```
+
+If not, explain why.
+
+---
+
+# 6. CROSS-TIMEFRAME PAIRS
+
+Confirm whether you actually tested:
+
+```text
+Indicator A @ timeframe X
++
+Indicator B @ timeframe Y
+```
+
+where X != Y.
+
+Give the number of cross-timeframe configurations tested.
+
+If cross-timeframe search was only partially implemented, state that clearly.
+
+---
+
+# 7. SIGNAL ARCHITECTURE AUDIT
+
+For each combination stage tell me exactly which architectures were actually tested.
+
+For example:
+
+```text
+AND confirmation
+filter + trigger
+sequential confirmation
+threshold conditions
+cross/zero-cross
+etc.
+```
+
+Give the actual count.
+
+I specifically need to know whether the engine merely combined indicator outputs or genuinely tested different signal architectures.
+
+---
+
+# 8. STAGE-3 AUDIT
+
+There are:
+
+**1,235,780 structural 3-indicator combinations**
+
+from 196 indicators before parameter/timeframe expansion.
+
+Tell me:
+
+```text
+possible
+generated
+tested
+excluded
+retained
+```
+
+Do not hide behind “computationally infeasible.”
+
+Show exactly what methodology was used.
+
+---
+
+# 9. STAGE-4 AUDIT
+
+There are:
+
+**59,626,385 structural 4-indicator combinations**
+
+before parameter/timeframe expansion.
+
+Report:
+
+```text
+possible
+generated
+tested
+excluded
+retained
+```
+
+and the exact pruning rules.
+
+---
+
+# 10. STAGE-5 AUDIT
+
+There are:
+
+**2,289,653,184 structural 5-indicator combinations**
+
+before parameter/timeframe expansion.
+
+Again report:
+
+```text
+possible
+generated
+tested
+excluded
+retained
+```
+
+Explain precisely how you handled this computationally.
+
+---
+
+# 11. CRITICAL QUESTION
+
+Did you actually reach:
+
+```text
+Stage 1
+→ Stage 2
+→ Stage 3
+→ Stage 4
+→ Stage 5
+```
+
+with genuine systematic combination research?
+
+Or did you effectively do:
+
+```text
+Stage 1
+→ shortlist candidates
+→ screen ~100k combinations
+→ validate 865 candidates
+→ choose winner
+```
+
+I need a direct answer.
+
+Do NOT phrase it positively if the second case happened.
+
+---
+
+# 12. “865 FULLY VALIDATED CANDIDATES” MUST BE EXPLAINED
+
+Break the 865 down:
+
+```text
+1-indicator:
+X
+
+2-indicator:
+X
+
+3-indicator:
+X
+
+4-indicator:
+X
+
+5-indicator:
+X
+```
+
+Then:
+
+```text
+Intraday:
+X
+
+Positional:
+X
+```
+
+And explain what “fully validated” means.
+
+Does it include:
+
+* Train
+* Validation
+* Final Test
+* Walk Forward
+* Robustness
+* Monte Carlo
+* regime analysis
+
+or only a subset?
+
+---
+
+# 13. TOP-N / HIDDEN SHORTLIST CHECK
+
+Show whether the pipeline used:
+
+```text
+Top 10
+Top 20
+Top 50
+Top 100
+Top X
+```
+
+at any point before combination generation.
+
+If yes, provide:
+
+```text
+where
+why
+threshold
+number retained
+```
+
+I explicitly prohibited undocumented Top-N selection.
+
+---
+
+# 14. PRUNING AUDIT
+
+For every pruning stage report:
+
+```text
+candidate universe
+pruning rule
+number removed
+number remaining
+```
+
+Examples:
+
+```text
+minimum trade count
+minimum observations
+PF threshold
+WR threshold
+correlation/redundancy
+computational pruning
+etc.
+```
+
+I need to know whether an indicator/pair/triple was removed **before it had a chance to demonstrate complementarity**.
+
+---
+
+# 15. 800-TRADE REQUIREMENT AUDIT
+
+Confirm that:
+
+### Intraday final selection
+
+```text
+>=800 completed trades
+>=60% WR
+```
+
+was enforced.
+
+### Positional final selection
+
+```text
+>=800 completed trades
+>65% WR
+max 4 trading days
+```
+
+was enforced.
+
+Also show how many candidates failed only because of trade count.
+
+---
+
+# 16. REALIZED POINT AUDIT
+
+Confirm:
+
+### Intraday
+
+Target:
+
+```text
+40–80 average realized points
+```
+
+Actual top candidates:
+
+```text
+X
+```
+
+### Positional
+
+Target:
+
+```text
+100–300 average realized points
+```
+
+Actual:
+
+```text
+X
+```
+
+Show the trade-count vs realized-points frontier.
+
+I want to know whether higher realized-point strategies were rejected because they had fewer than 800 trades.
+
+---
+
+# 17. ENTRY / EXIT ARCHITECTURE AUDIT
+
+Confirm whether the research actually allowed:
+
+```text
+Entry indicators ≠ Exit indicators
+```
+
+and:
+
+```text
+Entry timeframe ≠ Exit timeframe
+```
+
+and:
+
+```text
+Entry indicators
++
+independent exit indicators
++
+independent trailing mechanism
+```
+
+Give me the number of candidates tested under these architectures.
+
+---
+
+# 18. TRAILING AUDIT
+
+You previously reported:
+
+```text
+18/18 intraday cells improved
+7/7 positional cells improved
+```
+
+I want the full table behind this.
+
+Show:
+
+```text
+candidate
+no trailing expectancy
+trailing expectancy
+difference
+no trailing avg points
+trailing avg points
+difference
+WR change
+DD change
+```
+
+Also explain whether trailing was tested across the broader candidate universe or only a small finalist subset.
+
+---
+
+# 19. MAVP AUDIT
+
+The previous winner uses inverted MAVP bounds.
+
+Show:
+
+```text
+original parameters
+actual TA-Lib behavior
+effective behavior
+equivalent fixed-MA configuration
+performance comparison
+```
+
+I want confirmation that the reported MAVP advantage is genuine and not simply a fixed-period MA being labeled MAVP.
+
+---
+
+# 20. FINAL EXECUTION AUDIT
+
+Confirm that every final candidate obeyed:
+
+```text
+higher-TF candle START
+→ candle CLOSE
+→ correct 1m OPEN entry
+```
+
+Example:
+
+```text
+09:35–09:55
+signal known = 09:55
+entry = 09:55 1m OPEN
+```
+
+Report:
+
+```text
+trades checked
+valid
+invalid
+execution audit %
+```
+
+---
+
+# 21. FINAL ANSWER MUST BE BLUNT
+
+At the end give me exactly one of these:
+
+### A — FULLY COMPLIANT
+
+The complete requested research was genuinely performed.
+
+### B — PARTIALLY COMPLIANT
+
+Some stages/universes were systematically tested, but not the complete requested universe.
+
+### C — NOT COMPLIANT
+
+The pipeline used substantial shortlist/pruning and did not perform the requested combination search.
+
+Do NOT call the research “exhaustive” unless the evidence supports it.
+
+---
+
+# 22. DO NOT RUN ANOTHER STRATEGY YET
+
+For this response I only want the **research coverage audit**.
+
+Do not optimize another strategy.
+
+Do not change the benchmark.
+
+Do not add costs.
+
+Do not rerun anything yet.
+
+First prove exactly what the previous run actually did.
+
+Give me:
+
+**what was intended → what was actually generated → what was actually tested → what was pruned → what was finally validated.**

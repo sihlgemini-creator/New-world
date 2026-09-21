@@ -1,0 +1,1023 @@
+I want you to **restart the combination research methodology from first principles and run the complete search autonomously from Stage 1 through Stage 5 without stopping early at any stage.**
+
+The previous instruction to build combinations primarily from “strongest Stage-1 candidates” is **too restrictive for my objective**.
+
+My actual objective is:
+
+> Find a strategy capable of achieving approximately **60%+ win rate with high trade frequency, ideally 1,000+ completed trades**, while remaining statistically robust and valid under out-of-sample and walk-forward testing.
+
+The 1,000+ trade requirement is important. Do not automatically prefer low-frequency strategies simply because they have a higher win rate.
+
+At the same time, **DO NOT manufacture trade frequency** by weakening signal quality, duplicating trades, overlapping positions, or relaxing execution rules.
+
+The trade count must come naturally from a valid strategy.
+
+---
+
+# 1. DO NOT STOP AT THE FIRST GOOD RESULT
+
+This is critical.
+
+Do NOT do:
+
+```text
+find one good indicator
+→ find one good pair
+→ call it best
+→ stop
+```
+
+Do NOT do:
+
+```text
+select top 10 indicators
+→ make pairs
+→ pick top 5
+→ make triples
+→ stop when one reaches 60% WR
+```
+
+That would create selection bias and incomplete research.
+
+Instead:
+
+```text
+FULL VALID INDICATOR UNIVERSE
+        ↓
+FULL PARAMETER SEARCH
+        ↓
+FULL INDICATOR × TIMEFRAME SEARCH
+        ↓
+SYSTEMATIC PAIR SEARCH
+        ↓
+SYSTEMATIC 3-WAY SEARCH
+        ↓
+SYSTEMATIC 4-WAY SEARCH
+        ↓
+SYSTEMATIC 5-WAY SEARCH
+        ↓
+FULL FINAL CANDIDATE VALIDATION
+        ↓
+FIXED OOS
+        ↓
+WALK-FORWARD
+        ↓
+ROBUSTNESS
+        ↓
+FINAL STRATEGY
+```
+
+You must continue through all research stages unless the computational universe is mathematically infeasible; in that case, use a documented exhaustive/staged search algorithm and clearly quantify what was searched and why.
+
+---
+
+# 2. PARAMETER SEARCH MUST BE REAL, NOT SUPERFICIAL
+
+Do not take one default parameter from each indicator and combine them.
+
+For every indicator, search its reasonable parameter space.
+
+Example:
+
+### SMA
+
+Do not test only:
+
+```text
+SMA(20)
+```
+
+Test the defined reasonable range, for example:
+
+```text
+SMA(1)
+SMA(2)
+SMA(3)
+...
+SMA(100)
+```
+
+or another justified range if the indicator's characteristics require it.
+
+The actual range must be determined from the indicator and documented.
+
+---
+
+# 3. MULTIPLE INSTANCES OF THE SAME INDICATOR
+
+This is extremely important.
+
+Do not assume that an indicator may appear only once.
+
+For indicators where multiple instances are mathematically meaningful, test multiple parameterizations.
+
+Example:
+
+```text
+SMA(fast)
++
+SMA(slow)
+```
+
+Systematically search:
+
+```text
+SMA(1) + SMA(2)
+SMA(1) + SMA(3)
+SMA(1) + SMA(4)
+...
+SMA(2) + SMA(3)
+...
+SMA(50) + SMA(100)
+```
+
+subject to logical constraints such as:
+
+```text
+fast_period < slow_period
+```
+
+when the strategy architecture requires a fast/slow relationship.
+
+Do NOT simply use:
+
+```text
+SMA(20) + SMA(50)
+```
+
+because it is a common trading setting.
+
+The research should discover the parameter relationship.
+
+---
+
+# 4. EXAMPLE — SMA + MACD
+
+For a pair:
+
+```text
+SMA + MACD
+```
+
+do not use only:
+
+```text
+SMA(20) + MACD(12,26,9)
+```
+
+Systematically evaluate reasonable joint parameter combinations:
+
+```text
+SMA(parameter)
+×
+MACD(fast, slow, signal)
+×
+timeframe
+×
+signal architecture
+```
+
+subject to logical constraints such as:
+
+```text
+fast < slow
+```
+
+and other indicator-specific validity rules.
+
+The parameters must be jointly optimized.
+
+---
+
+# 5. EXAMPLE — THREE INDICATORS
+
+For:
+
+```text
+SMA + MACD + RSI
+```
+
+research:
+
+```text
+SMA parameters
+×
+MACD parameters
+×
+RSI parameters
+×
+timeframe configuration
+×
+valid signal architecture
+```
+
+Do not simply take the individually best SMA, individually best MACD and individually best RSI.
+
+The combination must be optimized as a joint system.
+
+---
+
+# 6. EXAMPLE — ALL POSSIBLE MEANINGFUL ARCHITECTURES
+
+For each combination, evaluate logically meaningful structures such as:
+
+### Confirmation
+
+```text
+A AND B
+```
+
+### Filter + Trigger
+
+```text
+A = trend filter
+B = entry trigger
+```
+
+### Sequential confirmation
+
+```text
+A becomes true
+→ B confirms
+→ entry
+```
+
+### Threshold combinations
+
+```text
+A > threshold
+AND
+B > threshold
+```
+
+### Cross / zero-cross architectures
+
+where mathematically appropriate.
+
+Do not blindly generate nonsensical boolean combinations.
+
+The architecture must be appropriate to the indicators.
+
+---
+
+# 7. TIMEFRAME SEARCH
+
+Do not assume one universal timeframe.
+
+For every indicator/configuration test all applicable timeframes from:
+
+```text
+1m
+2m
+3m
+4m
+5m
+...
+20m
+```
+
+where the data/reconstruction supports them.
+
+The Stage-1 research already demonstrates that nonstandard timeframes such as 12m, 15m and 19m can matter.
+
+Therefore do not restrict the search to only:
+
+```text
+5m / 10m / 15m / 20m
+```
+
+unless technically impossible.
+
+Use every valid timeframe from 1m to 20m.
+
+---
+
+# 8. CROSS-TIMEFRAME COMBINATIONS
+
+Where computationally and logically valid, investigate whether different indicators can operate on different timeframes.
+
+Example:
+
+```text
+SMA on 19m
++
+RSI on 5m
+```
+
+or:
+
+```text
+Trend filter on 20m
++
+entry trigger on 3m
+```
+
+Do not assume all indicators in a strategy must share the same timeframe.
+
+However, the timestamp alignment must remain strictly causal.
+
+A higher-TF value becomes available only when that candle has fully closed.
+
+---
+
+# 9. NONSTANDARD TIMEFRAME RULE
+
+Treat the candle timestamp as candle START.
+
+Example:
+
+```text
+09:35 20m candle
+=
+09:35–09:55
+```
+
+Signal becomes known:
+
+```text
+09:55
+```
+
+Entry:
+
+```text
+09:55 1m OPEN
+```
+
+Never:
+
+```text
+09:35 OPEN
+```
+
+This execution invariant must remain active for every combination and every timeframe.
+
+---
+
+# 10. TRADE FREQUENCY IS A CORE OBJECTIVE
+
+The final research objective is not simply maximum win rate.
+
+I want a strategy with approximately:
+
+```text
+60%+ win rate
+AND
+high trade frequency
+AND preferably 1,000+ completed trades
+```
+
+Therefore ranking must explicitly consider trade count.
+
+Example:
+
+```text
+Strategy A
+WR = 63%
+Trades = 250
+
+Strategy B
+WR = 61%
+Trades = 1,250
+```
+
+Strategy B may be materially more useful for my objective and must not automatically lose the ranking just because Strategy A has a slightly higher WR.
+
+However:
+
+```text
+Strategy C
+WR = 67%
+Trades = 80
+```
+
+should not be treated as equivalent to a 1,000+ trade strategy.
+
+Make this trade-frequency objective explicit in the ranking function.
+
+---
+
+# 11. DO NOT FORCE 1,000 TRADES
+
+There is an important distinction.
+
+You must SEARCH for strategies capable of naturally generating approximately 1,000+ trades.
+
+You must NOT:
+
+* lower thresholds merely to create trades
+* create multiple entries from the same signal
+* overlap positions
+* violate one-position-at-a-time
+* enter before candle close
+* create duplicate trades
+* artificially split one trade
+* remove valid filters solely to increase frequency without research justification
+
+If the best robust strategy produces fewer than 1,000 trades, report the actual count.
+
+But **do not prematurely reject potentially high-frequency strategy families simply because an early stage candidate has low frequency.**
+
+---
+
+# 12. INTRADAY TARGET
+
+For the final Intraday strategy optimize toward:
+
+```text
+Win Rate >= 60%
+Completed Trades ideally 1,000–1,500
+Average Realized Points approximately 40–80
+Minimum initial RR = 1:0.8
+```
+
+while respecting:
+
+```text
+one open position
+sequential re-entry
+no overnight position
+square-off before 15:20
+```
+
+These are research objectives, not permission to overfit.
+
+---
+
+# 13. POSITIONAL TARGET
+
+Independently optimize:
+
+```text
+Win Rate >= 60%
+Completed Trades ideally 800–1,300
+Average Realized Points approximately 100–250
+Minimum initial RR = 1:0.9
+```
+
+Overnight holding is allowed.
+
+Do not mix these results with Intraday.
+
+---
+
+# 14. STAGE 1 — COMPLETE INDIVIDUAL RESEARCH
+
+For every valid non-candlestick indicator:
+
+```text
+indicator
+×
+reasonable parameter space
+×
+all applicable timeframes
+×
+valid signal archetypes
+×
+long
+×
+short
+```
+
+must be evaluated.
+
+Do not stop after finding a profitable configuration.
+
+Produce the complete Stage-1 result universe.
+
+---
+
+# 15. STAGE 2 — COMPLETE PAIR SEARCH
+
+Do not just combine the top few Stage-1 winners.
+
+Construct the eligible two-indicator universe systematically.
+
+Examples:
+
+```text
+SMA + SMA
+EMA + EMA
+SMA + EMA
+SMA + RSI
+SMA + MACD
+SMA + ADX
+RSI + MACD
+RSI + ATR
+MACD + ADX
+ADX + ATR
+Volume + Momentum
+Trend + Breakout
+Trend + Volatility
+Momentum + Volatility
+...
+```
+
+and every other mathematically meaningful pair allowed by the indicator universe.
+
+### IMPORTANT
+
+Same-family combinations are allowed when mathematically meaningful.
+
+Do NOT impose a rule that one pair must contain different indicator categories.
+
+Example:
+
+```text
+SMA + SMA
+EMA + EMA
+RSI + RSI with different parameterization
+ATR + ATR with different lookbacks
+```
+
+may be meaningful and must be considered where appropriate.
+
+---
+
+# 16. STAGE 3 — COMPLETE 3-INDICATOR SEARCH
+
+Systematically investigate meaningful:
+
+```text
+A + B + C
+```
+
+combinations from surviving pair building blocks and the broader valid universe.
+
+Do not stop because one 3-indicator strategy reaches 60% WR.
+
+Continue the research.
+
+---
+
+# 17. STAGE 4 — COMPLETE 4-INDICATOR SEARCH
+
+Repeat the same process.
+
+Test whether the fourth component adds genuine incremental value.
+
+If it adds complexity without robustness improvement, penalize it.
+
+---
+
+# 18. STAGE 5 — COMPLETE 5-INDICATOR SEARCH
+
+This is the maximum.
+
+Test meaningful 5-indicator systems.
+
+Do not automatically prefer them.
+
+The final model may contain:
+
+```text
+1 / 2 / 3 / 4 / 5 indicators
+```
+
+depending on evidence.
+
+---
+
+# 19. PARAMETER COMBINATION PRINCIPLE
+
+At every stage:
+
+**Do not freeze parameters too early.**
+
+The research should distinguish:
+
+### Individual optimum
+
+Best parameter for A alone.
+
+### Joint optimum
+
+Best parameter for A when combined with B.
+
+These are not necessarily the same.
+
+For example:
+
+```text
+Best standalone SMA = 37
+
+Best SMA when paired with MACD = 22
+```
+
+The pair search must be able to discover `22`.
+
+---
+
+# 20. FULL RESULT RETENTION
+
+Do not save only winners.
+
+Save:
+
+* all evaluated configurations
+* all evaluated pairs
+* all evaluated triples
+* all evaluated 4-way combinations
+* all evaluated 5-way combinations
+
+or, when a computationally impossible full Cartesian representation must be compressed, store sufficient summary statistics and reproducible identifiers to reconstruct every searched configuration.
+
+For every rejected candidate record a rejection reason.
+
+---
+
+# 21. MULTI-OBJECTIVE RANKING
+
+Do not optimize solely for:
+
+```text
+Win Rate
+```
+
+Use a balanced objective involving:
+
+```text
+Win Rate
+Trade Count
+Expectancy
+Profit Factor
+Average Realized Points
+Median Realized Points
+Drawdown
+Recovery Factor
+MFE
+MAE
+Monthly Stability
+Yearly Stability
+Regime Stability
+Parameter Stability
+Walk-Forward OOS
+Final-Test OOS
+Complexity
+Overfitting Risk
+```
+
+The ranking should explicitly reward:
+
+```text
+60%+ WR
++
+large valid trade sample
++
+positive expectancy
++
+stable OOS performance
+```
+
+---
+
+# 22. HIGH TRADE COUNT ANALYSIS
+
+For every strong candidate report trade-frequency statistics:
+
+```text
+trades/year
+trades/month
+average trades/month
+median trades/month
+minimum monthly trades
+maximum monthly trades
+percentage of months with zero trades
+```
+
+This determines whether “1,000 trades” is genuinely distributed over the sample or concentrated in a small period.
+
+---
+
+# 23. NO TRAIN-ONLY WINNERS
+
+A strategy is NOT a final winner because it has:
+
+```text
+65% WR on TRAIN
+```
+
+It must survive:
+
+```text
+TRAIN
+→ VALIDATION
+→ untouched FINAL TEST
+→ WALK-FORWARD OOS
+```
+
+and robustness analysis.
+
+---
+
+# 24. EXECUTION VALIDATION FOR EVERY FINAL CANDIDATE
+
+For every serious strategy and every trade verify:
+
+```text
+signal candle closed
+→ signal timestamp valid
+→ entry boundary correct
+→ 1-minute OPEN correct
+→ no lookahead
+→ no overlapping position
+→ exit sequencing correct
+```
+
+Maintain an automated execution-audit percentage.
+
+Target:
+
+```text
+100% valid
+```
+
+for the final strategy.
+
+---
+
+# 25. 1-MINUTE SL/TP SEQUENCING
+
+Continue using the validated 1-minute engine.
+
+If both SL and TP are touched within the same higher timeframe candle:
+
+```text
+use actual 1-minute sequence
+```
+
+not hindsight.
+
+If the 1-minute sequence cannot establish the order, use the predefined conservative rule and document it.
+
+---
+
+# 26. ROBUSTNESS
+
+For final candidates perform:
+
+* nearby parameter perturbation
+* timeframe perturbation
+* execution perturbation
+* entry-delay analysis
+* SL perturbation
+* TP perturbation
+* trailing perturbation
+* time-window perturbation
+* outlier removal
+* regime analysis
+* Monte Carlo trade-order analysis
+
+---
+
+# 27. FINAL SELECTION LOGIC
+
+The final selection should answer:
+
+> Which strategy has the strongest combination of **60%+ win probability, high natural trade frequency, meaningful realized points, positive expectancy, controlled drawdown, and robustness across unseen data?**
+
+Do not answer merely:
+
+> Which strategy has the highest TRAIN win rate?
+
+---
+
+# 28. FINAL OUTPUT — SHOW THE COMPLETE FUNNEL
+
+At the end, produce a research funnel like:
+
+```text
+Indicators discovered
+↓
+Indicators eligible
+↓
+Individual configurations tested
+↓
+Individual candidates retained
+↓
+Pair configurations tested
+↓
+Pairs retained
+↓
+3-way configurations tested
+↓
+3-way retained
+↓
+4-way configurations tested
+↓
+4-way retained
+↓
+5-way configurations tested
+↓
+5-way retained
+↓
+Fixed-split candidates
+↓
+Final OOS candidates
+↓
+Walk-forward candidates
+↓
+Robust candidates
+↓
+FINAL WINNER
+```
+
+For every stage provide counts.
+
+---
+
+# 29. FINAL TOP TABLE
+
+Produce separate final rankings for:
+
+## INTRADAY
+
+Show at least top 20 robust candidates with:
+
+```text
+Rank
+Indicators
+Parameters
+Timeframes
+Signal Logic
+Trades
+Win Rate
+Avg Points
+Median Points
+PF
+Expectancy
+Max DD
+MFE
+MAE
+Walk-Forward OOS
+Final-Test OOS
+Robustness Score
+Overfitting Risk
+```
+
+## POSITIONAL
+
+Same structure separately.
+
+---
+
+# 30. TARGET VS ACTUAL
+
+For the final strategy explicitly report:
+
+```text
+Target Win Rate      = 60%+
+Actual Win Rate      = X%
+
+Target Trades        = 1,000–1,500 / 800–1,300
+Actual Trades        = X
+
+Target Avg Points    = 40–80 / 100–250
+Actual Avg Points    = X
+
+Minimum RR           = 1:0.8 / 1:0.9
+Actual                = X
+
+Final Test Result     = X
+Walk Forward Result   = X
+Robustness            = PASS / CONDITIONAL / FAIL
+```
+
+Do not hide target failures.
+
+---
+
+# 31. MOST IMPORTANT INSTRUCTION
+
+**DO NOT “MALL PATTI CHIPKA” — do not artificially assemble a strategy by taking one good parameter from one indicator, another good parameter from another indicator, and declaring the combination optimized.**
+
+I want genuine systematic research.
+
+For example, if the universe contains:
+
+```text
+SMA period 1–100
+RSI period 2–100
+MACD multiple parameter combinations
+```
+
+the search must genuinely explore the relevant joint parameter space rather than assuming the independently best values are optimal together.
+
+Do the same for every indicator and every combination stage.
+
+---
+
+# 32. COMPUTATIONAL LIMITATION HANDLING
+
+I understand the search space can become enormous.
+
+Do NOT respond by simply saying the search is too large.
+
+Instead use:
+
+* vectorization
+* Numba
+* parallel processing
+* caching
+* feature reuse
+* parameter grids
+* staged complete enumeration
+* mathematically justified pruning
+* dominance filtering
+* symmetry reduction
+* redundancy detection
+* batched processing
+* persistent checkpoints
+
+But every pruning rule must be explicit and reproducible.
+
+If you reduce a universe from:
+
+```text
+X possible configurations
+→ Y actually evaluated
+```
+
+report:
+
+```text
+X
+Y
+why the remainder was excluded
+```
+
+There must be no hidden cherry-picking.
+
+---
+
+# 33. AUTONOMOUS EXECUTION
+
+Do not stop after Stage 1.
+
+Do not stop after Stage 2.
+
+Do not ask me:
+
+> “Which indicators should I combine?”
+
+Do not ask me:
+
+> “Which parameter should I use?”
+
+Do not ask me:
+
+> “Should I test SMA 20 or SMA 50?”
+
+You own the full research process.
+
+Continue automatically:
+
+```text
+Stage 1
+→ Stage 2
+→ Stage 3
+→ Stage 4
+→ Stage 5
+→ Fixed Split
+→ Final OOS
+→ Walk Forward
+→ Robustness
+→ Final Ranking
+→ Final Strategy
+```
+
+---
+
+# 34. PERSISTENCE
+
+Checkpoint every major stage.
+
+If interrupted:
+
+```text
+resume from latest checkpoint
+```
+
+Do not restart completed experiments.
+
+Maintain a clean workspace.
+
+---
+
+# 35. FINAL QUESTION YOU MUST ANSWER
+
+At the end I want a clear evidence-based answer to:
+
+> **What is the best robust NIFTY strategy discovered by the complete search, how many indicators does it use, what exact parameters/timeframes does it use, how many trades does it generate, what is its win rate, average realized points, PF, expectancy, drawdown, and how does it perform on untouched OOS and walk-forward data?**
+
+Also answer separately for:
+
+**Intraday**
+
+and
+
+**Positional**
+
+Do not select the winner from TRAIN performance alone.
+
+The final winner must be selected from the complete research evidence.

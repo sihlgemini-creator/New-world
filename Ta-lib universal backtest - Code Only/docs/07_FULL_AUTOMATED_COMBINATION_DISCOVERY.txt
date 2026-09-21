@@ -1,0 +1,630 @@
+I need you to change the research behavior to **FULL AUTOMATED COMBINATION DISCOVERY**.
+
+My requirement is NOT:
+
+> “Take the top indicators and test a few combinations.”
+
+My requirement is:
+
+> **YOU must independently generate, enumerate, test, rank, and validate as many possible valid combinations as exist across the COMPLETE validated indicator universe.**
+
+Do not expect me to tell you which indicators to combine.
+
+Do not expect me to tell you which parameters to use.
+
+Do not expect me to tell you which combinations to test.
+
+**You must discover all of that yourself.**
+
+---
+
+# 1. COMPLETE UNIVERSE — NO SMALL SHORTLIST
+
+The current validated universe contains:
+
+**196 active quantitative indicators**
+
+after deduplication, exclusion of candlestick patterns, leakage checks, utility-function removal, and other validity checks.
+
+Use the **entire 196-indicator active universe**.
+
+Do NOT replace this with:
+
+* Top 10
+* Top 20
+* Top 50
+* Top 100
+* manually selected indicators
+* only highest-WR indicators
+* only highest-PF indicators
+* only popular indicators
+
+A weak standalone indicator may become highly useful when combined with another indicator.
+
+Therefore, **standalone leaderboard rank must NOT be used as the sole reason to exclude an indicator from combination research.**
+
+---
+
+# 2. FULL PARAMETER DISCOVERY
+
+For every active indicator, automatically identify its valid/reasonable parameter space.
+
+Then systematically test those parameters.
+
+Example:
+
+```text id="hmz9ik"
+SMA → all valid periods
+RSI → all valid periods + meaningful thresholds
+MACD → all valid fast/slow/signal configurations
+ATR → all valid periods + meaningful multipliers
+ADX → all valid periods + thresholds
+```
+
+The same must be done for **EVERY ACTIVE INDICATOR**.
+
+Do not use defaults only.
+
+Do not manually select one “common” parameter.
+
+---
+
+# 3. MULTIPLE INSTANCES
+
+For combinations, the same indicator may appear more than once when mathematically meaningful.
+
+Example:
+
+```text id="5o2dfr"
+SMA(10) + SMA(20)
+SMA(10) + SMA(30)
+SMA(10) + SMA(40)
+...
+SMA(50) + SMA(100)
+```
+
+Similarly:
+
+```text id="8d6k2p"
+RSI(5) + RSI(14)
+EMA(9) + EMA(21)
+ATR(10) + ATR(30)
+```
+
+Do not restrict every strategy to unique indicator names.
+
+---
+
+# 4. ALL APPLICABLE TIMEFRAMES
+
+For every indicator/configuration, evaluate applicable timeframes from:
+
+**1m through 20m**
+
+including valid nonstandard timeframes.
+
+Do not only test:
+
+5m / 10m / 15m / 20m.
+
+The previous research already demonstrated that 12m and 19m configurations can matter.
+
+Use every technically valid timeframe.
+
+---
+
+# 5. CROSS-TIMEFRAME COMBINATIONS
+
+Where valid, also allow:
+
+```text id="jfj8kq"
+Indicator A on timeframe X
++
+Indicator B on timeframe Y
+```
+
+Example:
+
+```text id="4euqmm"
+Trend on 20m
++
+Momentum on 5m
+```
+
+or:
+
+```text id="x51xqm"
+Volatility on 19m
++
+Entry trigger on 3m
+```
+
+The combination is valid only if timestamp alignment remains causal.
+
+A higher-timeframe indicator becomes usable only after its candle closes.
+
+---
+
+# 6. STAGE 1 — ALL INDICATORS
+
+For every one of the 196 active indicators:
+
+```text id="z5qtrv"
+all valid/reasonable parameters
+×
+all applicable timeframes
+×
+all valid signal/threshold configurations
+×
+long
+×
+short
+```
+
+Do not prematurely reduce the universe.
+
+---
+
+# 7. STAGE 2 — EXHAUSTIVE PAIR GENERATION
+
+Now generate the **complete set of valid 2-indicator combinations** from the active universe.
+
+This means the engine itself should generate candidates such as:
+
+```text id="b8i7dv"
+A + B
+```
+
+for every valid A/B relationship.
+
+This includes:
+
+```text id="2gxfzw"
+Trend + Trend
+Trend + Momentum
+Trend + Volatility
+Trend + Volume
+Trend + Breakout
+
+Momentum + Momentum
+Momentum + Volatility
+Momentum + Volume
+Momentum + Breakout
+
+Volatility + Volatility
+Volatility + Volume
+Volatility + Breakout
+
+Volume + Volume
+Volume + Breakout
+
+Breakout + Breakout
+
+Mean-Reversion + Volatility
+
+and all other logically valid relationships.
+```
+
+Do NOT manually select a few categories.
+
+The registry/category system should be used to automatically enumerate the full valid combination universe.
+
+---
+
+# 8. EVERY PAIR MUST SEARCH ITS PARAMETER SPACE
+
+For each pair:
+
+```text id="fy4mha"
+A parameters
+×
+B parameters
+×
+A timeframe
+×
+B timeframe
+×
+valid signal architecture
+```
+
+must be researched.
+
+For example:
+
+```text id="cmz8a4"
+SMA + RSI
+```
+
+must search the relevant joint space rather than simply:
+
+```text id="4yveqf"
+SMA(20) + RSI(14)
+```
+
+The same principle applies to every other pair.
+
+---
+
+# 9. JOINT OPTIMIZATION — NOT “BEST + BEST”
+
+Never do:
+
+```text id="rn8aad"
+Best SMA alone
++
+Best RSI alone
+=
+Best SMA + RSI
+```
+
+That assumption is forbidden.
+
+The pair may have a completely different joint optimum.
+
+For example:
+
+```text id="0k5gfd"
+Best SMA standalone = 37
+Best RSI standalone = 14
+
+But best pair = SMA(23) + RSI(9)
+```
+
+The research engine must be capable of discovering the joint optimum.
+
+---
+
+# 10. STAGE 3 — ALL VALID 3-INDICATOR COMBINATIONS
+
+After completing the pair research, automatically generate the broad valid universe of:
+
+```text id="7ru2t8"
+A + B + C
+```
+
+and research:
+
+```text id="z9cr4e"
+A parameters
+×
+B parameters
+×
+C parameters
+×
+timeframes
+×
+valid architectures
+```
+
+Do not stop after finding one good triple.
+
+---
+
+# 11. STAGE 4 — ALL VALID 4-INDICATOR COMBINATIONS
+
+Continue automatically.
+
+Generate and test the valid universe of:
+
+```text id="z6y3f1"
+A + B + C + D
+```
+
+with full reasonable parameter/timeframe research.
+
+---
+
+# 12. STAGE 5 — ALL VALID 5-INDICATOR COMBINATIONS
+
+Continue automatically to:
+
+```text id="7f9v7p"
+A + B + C + D + E
+```
+
+Five is the maximum number of predictive indicators.
+
+Do not stop at four simply because a good result was found.
+
+---
+
+# 13. ABSOLUTE NO-EARLY-STOP RULE
+
+This is critical.
+
+Even if the system discovers:
+
+```text id="wz6j0o"
+65% WR
++
+1,300 trades
++
+excellent PF
+```
+
+the research must NOT stop.
+
+That result is a candidate, not the end of research.
+
+Continue searching the remaining valid universe.
+
+The final winner must be selected **after the planned search is complete**, not at the moment the first target is achieved.
+
+---
+
+# 14. DO NOT USE “TOP N” AS A HIDDEN SHORTCUT
+
+You are NOT allowed to use an undocumented rule such as:
+
+```text id="xk0mne"
+Take top 20 Stage-1 indicators
+```
+
+or:
+
+```text id="93w8li"
+Take top 50 pairs
+```
+
+and then ignore the rest.
+
+If computational pruning is necessary, it must be:
+
+1. predefined
+2. quantitative
+3. reproducible
+4. logged
+5. justified
+6. applied consistently
+
+And the final report must explicitly show:
+
+```text id="4w3xku"
+Total possible candidate universe
+Candidates generated
+Candidates evaluated
+Candidates pruned
+Exact pruning criteria
+Candidates retained
+```
+
+---
+
+# 15. COMPUTATIONAL FEASIBILITY
+
+I understand that literal Cartesian expansion of all parameters across all 196 indicators can become enormous.
+
+Do NOT solve that problem by arbitrary manual reduction.
+
+Instead implement intelligent exhaustive research using:
+
+* vectorization
+* Numba
+* parallel execution
+* caching
+* reusable feature matrices
+* parameter grids
+* symmetry reduction
+* duplicate elimination
+* mathematical equivalence reduction
+* staged enumeration
+* deterministic pruning
+* checkpoints
+* batch processing
+
+But preserve **maximum possible coverage of the actual strategy universe**.
+
+The system itself decides the computational strategy.
+
+I do NOT want to manually choose a subset.
+
+---
+
+# 16. REQUIRED “SEARCH COVERAGE” REPORT
+
+At each stage provide:
+
+### Stage 1
+
+```text
+Total active indicators
+Total parameter configurations
+Total timeframe configurations
+Total signal configurations
+Total evaluated
+Total excluded
+```
+
+### Stage 2
+
+```text
+Total possible pair structures
+Total parameterized pair configurations
+Total evaluated
+Total excluded
+Total retained
+```
+
+### Stage 3
+
+same.
+
+### Stage 4
+
+same.
+
+### Stage 5
+
+same.
+
+The report must make it obvious whether the engine genuinely searched the universe or merely sampled a small portion.
+
+---
+
+# 17. HIGH TRADE COUNT IS IMPORTANT
+
+Final Intraday objective:
+
+```text
+Win Rate >= 60%
+Trades ideally 1,000–1,500
+Average realized points approximately 40–80
+Minimum initial RR 1:0.8
+```
+
+Final Positional objective:
+
+```text
+Win Rate >= 60%
+Trades ideally 800–1,300
+Average realized points approximately 100–250
+Minimum initial RR 1:0.9
+```
+
+Do not optimize exclusively for WR.
+
+A 65% WR strategy with 100 trades should not automatically beat a 61% WR strategy with 1,250 valid trades.
+
+Trade frequency must be part of the objective.
+
+However, **never manufacture trades**.
+
+---
+
+# 18. FULL BACKTEST REQUIRED
+
+Every serious configuration must use the actual validated backtesting engine.
+
+Maintain:
+
+* one position at a time
+* sequential re-entry
+* no overlapping trades
+* correct entry boundary
+* correct 1-minute execution
+* correct intrabar SL/TP ordering
+* correct square-off
+* correct positional overnight handling
+
+---
+
+# 19. EXECUTION RULE CANNOT CHANGE
+
+Higher timeframe:
+
+```text id="g6u9n3"
+09:35 → 09:55
+```
+
+Signal known:
+
+```text id="3lnr5c"
+09:55
+```
+
+Entry:
+
+```text id="rhqmj7"
+09:55 1-minute OPEN
+```
+
+Never:
+
+```text id="q57bft"
+09:35 OPEN
+```
+
+This must remain true for every combination and every stage.
+
+---
+
+# 20. FINAL VALIDATION
+
+After the combination search is complete, take the strongest robust candidates and run:
+
+```text id="2g9vqs"
+TRAIN
+→ VALIDATION
+→ untouched FINAL TEST
+→ independent WALK-FORWARD
+→ parameter perturbation
+→ execution perturbation
+→ exit perturbation
+→ regime analysis
+→ outlier analysis
+→ Monte Carlo
+```
+
+Only after this process should final winners be selected.
+
+---
+
+# 21. FINAL SELECTION
+
+Select separately:
+
+### Best Intraday Strategy
+
+Optimized toward:
+
+**60%+ WR + high natural trade count + meaningful realized points + robustness**
+
+### Best Positional Strategy
+
+Optimized toward:
+
+**60%+ WR + high natural trade count + meaningful realized points + robustness**
+
+The strategy may use:
+
+```text id="y6z81k"
+1 / 2 / 3 / 4 / 5 indicators
+```
+
+Do not force five indicators.
+
+---
+
+# 22. MOST IMPORTANT STATEMENT
+
+**I am explicitly authorizing you to decide and execute the complete search yourself.**
+
+You must:
+
+* generate combinations yourself
+* generate parameter combinations yourself
+* generate timeframe combinations yourself
+* determine valid architectures yourself
+* run the backtests yourself
+* rank them yourself
+* continue through every stage yourself
+* maintain checkpoints yourself
+* determine the final winner yourself
+
+**Do not come back asking me which indicators to combine.**
+
+**Do not come back asking me which parameters to test.**
+
+**Do not come back asking me which timeframe to use.**
+
+**Do not come back after finding one good strategy and stop.**
+
+Continue the complete research pipeline automatically.
+
+---
+
+# 23. FINAL DEFINITION OF “EXHAUSTIVE”
+
+For this research, “exhaustive” means:
+
+> **Every valid active indicator is given a research opportunity; every indicator receives a justified parameter search; every applicable timeframe is considered; every logically valid combination level from 1 through 5 indicators is systematically enumerated as far as computationally feasible; joint parameters are optimized rather than pasted together; and every pruning decision is explicit, quantitative, reproducible, and logged.**
+
+This is the required behavior.
+
+**Do not perform a small sample of combinations and present it as exhaustive research.**
+
+**Do not stop early.**
+
+**Do not manually shortlist.**
+
+**Search broadly, systematically, and autonomously until the complete planned research funnel is finished.**

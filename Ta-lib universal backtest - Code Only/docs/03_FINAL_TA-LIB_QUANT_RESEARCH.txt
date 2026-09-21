@@ -1,0 +1,306 @@
+# FINAL TA-LIB QUANT RESEARCH INSTRUCTION
+
+Use the **official TA-Lib Python package/API** as the authoritative indicator source. Import indicators directly from `talib` and use the official TA-Lib implementations only. Do not recreate indicators manually with custom Pandas formulas when a TA-Lib implementation exists.
+
+My supplied `indicators.py` and other indicator files are only reference/supporting files. Cross-check them against official TA-Lib, but do not treat their custom implementations as authoritative.
+
+## 1. COMPLETE INDICATOR + PARAMETER SEARCH
+
+Enumerate the complete applicable TA-Lib indicator universe.
+
+For every usable indicator:
+
+* test all relevant/configurable parameters
+* test reasonable parameter ranges, not only defaults
+* test threshold values, periods, fast/slow/signal settings, multipliers, MA types, etc.
+* verify warm-up/lookback requirements
+* reject any implementation that creates look-ahead/future-data leakage
+
+Do not stop after finding one profitable indicator.
+
+First discover the best individual indicators and parameter regions, then build controlled combinations.
+
+## 2. COMBINATION RESEARCH
+
+Research:
+
+Indicator A
+
+then:
+
+Indicator A + B
+
+then stronger combinations such as:
+
+Trend + Momentum
+Trend + Volatility
+Trend + Momentum + Volatility
+Trend + Breakout
+Momentum + Breakout
+Trend + Regime
+Price Action + Indicator
+etc.
+
+Do not blindly generate millions of combinations.
+
+Use a controlled, reproducible search and penalize unnecessary complexity.
+
+For each combination optimize the participating indicator parameters jointly.
+
+## 3. INTRADAY
+
+Research separately for NIFTY Spot intraday.
+
+Target:
+
+* 2021–2026 available history
+* approximately 1000–1500 completed trades
+* average realized movement/points target: approximately 40–80
+* win rate: 60%+
+* minimum RR: 1:0.8
+* long + short
+* one open position at a time
+* sequential re-entry allowed
+* mandatory square-off before 15:20
+
+Do not manufacture trade frequency just to reach 1000–1500 trades.
+
+## 4. DELIVERY / POSITIONAL
+
+Run a completely separate positional research track.
+
+Target:
+
+* 2021–2026 available history
+* approximately 800–1300 completed trades
+* average realized points target: approximately 100–250
+* win rate: 60%+
+* minimum RR: 1:0.9
+* overnight holding allowed
+* exact holding/exit logic must be documented
+
+Do not mix intraday and positional research metrics.
+
+## 5. CRITICAL SIGNAL → EXECUTION RULE
+
+This must NEVER be violated.
+
+A signal is generated only after the signal candle has fully closed.
+
+The timestamp of the higher-timeframe candle identifies the candle START, not the entry time.
+
+Example:
+
+20-minute candle:
+
+09:35–09:55
+
+Signal becomes known:
+
+09:55
+
+Entry:
+
+09:55
+
+Entry price:
+
+09:55 1-minute candle OPEN
+
+Never enter at 09:35.
+
+The same principle must work correctly for every tested timeframe from 1m through 20m.
+
+Run an automated audit proving:
+
+`entry_timestamp = signal_candle_close_boundary`
+
+and
+
+`entry_price = correct 1-minute OPEN`
+
+for every applicable intraday trade.
+
+If this audit fails, stop the research and fix execution logic before producing results.
+
+## 6. TWO BACKTEST MODES
+
+Run BOTH:
+
+### A. Standard Backtest
+
+No walk-forward optimization.
+
+Use the fixed train / validation / final-test framework from the main research specification.
+
+### B. Walk-Forward Backtest
+
+Use rolling train → next-period OOS testing across the complete history.
+
+Never use future test periods while optimizing the current window.
+
+Report both results separately.
+
+Never merge walk-forward and non-walk-forward results into one metric.
+
+## 7. ROBUSTNESS
+
+For shortlisted strategies test:
+
+* parameter perturbation
+* nearby indicator settings
+* SL/TP perturbation
+* entry delay/execution deterioration
+* time perturbation where applicable
+* market regimes
+* yearly/monthly stability
+* long vs short
+* MFE / MAE
+* outlier dependence
+* Monte Carlo trade ordering
+* overfitting risk
+* strategy complexity
+
+A parameter must not be considered good merely because it is the single best historical value.
+
+Prefer broad stable parameter regions.
+
+## 8. EXPECTATION VS ACTUAL RESULT
+
+Before selecting a final strategy, compare the actual research results against my target expectations.
+
+Clearly report:
+
+### INTRADAY
+
+Expected:
+1000–1500 trades
+40–80 avg points
+60%+ win rate
+RR >= 1:0.8
+
+Actual:
+[measured results]
+
+### POSITIONAL
+
+Expected:
+800–1300 trades
+100–250 avg points
+60%+ win rate
+RR >= 1:0.9
+
+Actual:
+[measured results]
+
+For every metric classify:
+
+PASS
+CONDITIONAL
+FAIL
+
+Do not change the targets merely because the data does not meet them.
+
+## 9. MEMORY / COMPUTE CONTINUITY
+
+This is a long-running research task.
+
+Do NOT rush to produce a result.
+
+Use the available compute/time for deep research. If the environment permits a long-running session, continue for as long as necessary, potentially up to roughly 2 days rather than stopping after a quick scan.
+
+Maintain persistent checkpoints/research state so that progress is not lost.
+
+At every major stage save:
+
+* tested indicators
+* tested parameter ranges
+* tested combinations
+* best candidates
+* rejected candidates
+* validation results
+* OOS results
+* robustness results
+* remaining search space
+
+If execution is interrupted, resume from the last checkpoint instead of restarting blindly.
+
+## 10. CODE QUALITY
+
+Write clean, modular, production-quality research code.
+
+Use:
+
+* official `talib` functions
+* clear function boundaries
+* configuration-driven parameters
+* reproducible random seeds
+* structured logging
+* checkpointing
+* efficient vectorized calculations where possible
+* multiprocessing/parallelism only where safe
+* no duplicated indicator implementations
+* no hidden parameter changes
+* no hard-coded accidental assumptions
+
+Keep indicator calculation, signal generation, execution simulation, trade management, evaluation and reporting as separate modules.
+
+## 11. FINAL SELECTION
+
+Do not choose the final strategy based only on:
+
+* win rate
+* total profit
+* trade count
+
+Rank using:
+
+profitability
++
+frequency
++
+expectancy
++
+profit factor
++
+drawdown
++
+MFE/MAE
++
+OOS performance
++
+walk-forward stability
++
+parameter stability
++
+regime stability
++
+execution robustness
++
+simplicity
+
+The final choice must be the strongest robust strategy supported by the data.
+
+If no strategy satisfies the requested targets robustly, explicitly say so.
+
+## 12. FINAL OUTPUTS
+
+Produce:
+
+1. Standard/fixed-split backtest results
+2. Walk-forward results
+3. Complete indicator inventory
+4. Parameter search results
+5. Combination research results
+6. Complete trade logs
+7. MFE/MAE analysis
+8. Robustness analysis
+9. Monte Carlo analysis
+10. Regime analysis
+11. Overfitting analysis
+12. Intraday final strategy
+13. Positional final strategy
+14. Expected vs actual target comparison
+15. Exact machine-readable final rules
+
+Do not declare anything production-ready merely because the backtest is profitable.

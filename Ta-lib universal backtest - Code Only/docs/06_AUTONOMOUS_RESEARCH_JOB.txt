@@ -1,0 +1,311 @@
+Yes. Treat this as a **complete autonomous quantitative research job**, not as a step-by-step coding task where I manually tell you what to test.
+
+I will provide the **NIFTY historical data path/folder**, my main research specification, and the indicator/reference files.
+
+After that, you are responsible for everything else.
+
+## AUTONOMOUS RESPONSIBILITY
+
+You must independently:
+
+1. Inspect and validate the NIFTY dataset.
+2. Clean and organize the data correctly.
+3. Inspect all supplied code/specification files.
+4. Use the official TA-Lib package as the primary indicator source.
+5. Build the complete approved indicator universe.
+6. Add the advanced Level 2/3/4 indicator universe.
+7. Exclude all candlestick/pattern-recognition indicators.
+8. Remove duplicates.
+9. Audit every indicator for look-ahead/future-data leakage.
+10. Build the research/backtesting architecture.
+11. Decide the appropriate parameter search ranges yourself.
+12. Optimize all relevant indicator parameters yourself.
+13. Test all applicable timeframes yourself.
+14. Test 1 → 2 → 3 → 4 → 5 indicator combinations systematically.
+15. Decide which candidates should move to the next research stage.
+16. Run the complete intraday research.
+17. Run the complete delivery/positional research.
+18. Run both fixed-split and walk-forward research separately.
+19. Run MFE/MAE analysis.
+20. Run parameter sensitivity and robustness analysis.
+21. Run Monte Carlo analysis.
+22. Run regime analysis.
+23. Detect overfitting.
+24. Rank the final candidates.
+25. Generate clean final code.
+26. Keep the workspace/folders clean and organized.
+27. Maintain checkpoints so research can resume after interruption.
+28. Preserve all important intermediate research results.
+29. Produce the final research files and final strategy specification.
+
+## I SHOULD NOT HAVE TO MANUALLY OPTIMIZE ANYTHING
+
+Do not come back asking me:
+
+* which RSI periods to test
+* which EMA periods to test
+* which thresholds to test
+* which SL/TP values to test
+* which indicators to combine
+* which timeframe to use
+* which combinations to continue
+* which candidates to keep
+
+You must determine these yourself using a systematic and reproducible research methodology.
+
+I will provide the raw inputs and research requirements.
+
+**You perform the research.**
+
+## COMPLETE SEARCH LOGIC
+
+The research hierarchy must be:
+
+ALL VALID INDICATORS
+↓
+ALL REASONABLE PARAMETERS
+↓
+INDIVIDUAL TESTS
+↓
+BEST INDIVIDUAL CONFIGURATIONS
+↓
+2-INDICATOR COMBINATIONS
+↓
+BEST PAIRS
+↓
+3-INDICATOR COMBINATIONS
+↓
+BEST 3-WAY COMBINATIONS
+↓
+4-INDICATOR COMBINATIONS
+↓
+BEST 4-WAY COMBINATIONS
+↓
+5-INDICATOR COMBINATIONS
+↓
+FINAL CANDIDATES
+↓
+FIXED-SPLIT OOS
++
+WALK-FORWARD OOS
+↓
+ROBUSTNESS
+↓
+FINAL INTRADAY STRATEGY
++
+FINAL POSITIONAL STRATEGY
+
+Maximum combination size = **5 indicators**.
+
+You must decide automatically whether the best final strategy actually needs 1, 2, 3, 4 or 5 indicators.
+
+Do not assume more indicators are better.
+
+## OPTIMIZATION
+
+You must create the optimization/search methodology yourself.
+
+For every relevant indicator and combination, determine:
+
+* parameter ranges
+* threshold ranges
+* crossover conditions
+* timeframe
+* exit parameters
+* SL/TP parameters
+* trailing parameters where applicable
+
+Use controlled search, not arbitrary manual guesses.
+
+The optimization objective must consider:
+
+* expectancy
+* win rate
+* profit factor
+* average NIFTY points
+* drawdown
+* trade count
+* MFE
+* MAE
+* OOS performance
+* parameter stability
+* regime stability
+* complexity
+* overfitting risk
+
+Do NOT optimize only for maximum profit.
+
+## CRITICAL EXECUTION RULE
+
+This must be enforced in code and audited automatically.
+
+For example:
+
+20-minute candle = 09:35–09:55
+
+The candle timestamp 09:35 is its START.
+
+The signal becomes available only when the candle has completed:
+
+09:55
+
+Therefore:
+
+**Entry timestamp = 09:55**
+
+**Entry price = OPEN of the 09:55 1-minute candle**
+
+NEVER:
+
+09:35 OPEN
+
+This same rule must be correctly implemented for every tested timeframe.
+
+Before final reporting, run an execution audit proving that no trade entered using the opening price of its own signal candle.
+
+If the audit fails, fix the engine and rerun the affected research.
+
+## CODE QUALITY
+
+Write clean, modular, maintainable research code.
+
+Separate:
+
+* data ingestion
+* cleaning
+* timeframe construction
+* indicator engine
+* parameter engine
+* signal engine
+* execution engine
+* trade management
+* backtester
+* optimization
+* robustness
+* reporting
+
+Do not leave temporary/debug code mixed into the final research implementation.
+
+Use clear filenames and folder structure.
+
+Keep generated intermediate files organized rather than dumping everything into one folder.
+
+## DATA / WORKSPACE MANAGEMENT
+
+Keep the supplied NIFTY data untouched.
+
+Create separate clean working/output directories for:
+
+* raw data
+* cleaned data
+* indicator registry
+* checkpoints
+* optimization results
+* combination results
+* fixed-split results
+* walk-forward results
+* trade logs
+* robustness results
+* final outputs
+
+Do not duplicate huge datasets unnecessarily.
+
+## LONG-RUNNING RESEARCH
+
+This is intentionally a long research task.
+
+Do not rush to return a first result.
+
+Use the available compute effectively and continue the research as long as necessary.
+
+Maintain checkpoints after major stages so that an interruption does not destroy progress.
+
+If the research takes many hours, continue.
+
+If the environment supports long-running execution, use it.
+
+The objective is **research completeness and correctness**, not speed.
+
+## FINAL DELIVERABLE
+
+I should receive the result of the completed research, not a list of things I need to run myself.
+
+At the end give me:
+
+### INTRADAY
+
+* final strategy
+* exact indicators
+* exact parameters
+* exact entry rules
+* exact exit rules
+* exact SL/TP
+* exact timeframe
+* trade count
+* win rate
+* average points
+* expectancy
+* profit factor
+* max drawdown
+* MFE/MAE
+* fixed-split OOS
+* walk-forward OOS
+* robustness
+* overfitting risk
+
+### POSITIONAL / DELIVERY
+
+Same complete information, using the separate positional criteria.
+
+### ALSO PROVIDE
+
+* complete indicator registry
+* parameter search summary
+* combination search summary
+* rejected-candidate reasons
+* execution audit
+* final trade logs
+* research logs
+* fixed-split workbook
+* walk-forward workbook
+* final machine-readable strategy specification
+
+## EXPECTED VS ACTUAL
+
+Compare the final measured results against my targets.
+
+### INTRADAY TARGET
+
+1000–1500 trades
+40–80 average NIFTY points
+60%+ win rate
+minimum 1:0.8 RR
+
+### POSITIONAL TARGET
+
+800–1300 trades
+100–250 average NIFTY points
+60%+ win rate
+minimum 1:0.9 RR
+
+Clearly tell me:
+
+PASS / CONDITIONAL / FAIL
+
+for every target.
+
+Do not change the targets to make a strategy pass.
+
+## MOST IMPORTANT
+
+I am paying for the **research outcome**, not for partial code or a quick backtest.
+
+Therefore:
+
+**You own the research process.**
+
+I provide the NIFTY data and required source/spec files.
+
+You independently decide the optimization methodology, write/clean the code, execute the full research, maintain checkpoints, keep the workspace organized, run all required tests, and return the final evidence-backed result.
+
+Do not repeatedly ask me what to do next unless there is a genuine missing input that makes execution impossible.

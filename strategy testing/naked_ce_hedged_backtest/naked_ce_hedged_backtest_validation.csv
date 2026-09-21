@@ -1,0 +1,12 @@
+Rule,Pass,Detail
+Only CE options traded,True,"45 CE trades, 0 PE trades"
+Zero PE positions,True,Strategy never touches PE
+All CE sells executed at 10:00 AM open,True,
+Selected CE premium (9:59:59) <= max premium,True,max_premium=130.0; violations=[]
+Selected CE strike at or above ~3% OTM target,True,violations: []
+Hedge CE strike at or above sold strike * 1.02,True,violations: []
+Every roll stays within same monthly expiry,True,
+Old CE closed before new CE sold (no overlaps),True,
+Every CE trade has a buyback exit,True,
+No look-ahead bias,True,Spot/ATM from 9:45 close; premium from 9:59:59 close; execution at 10:00 open
+Gross P&L calculation correct,True,

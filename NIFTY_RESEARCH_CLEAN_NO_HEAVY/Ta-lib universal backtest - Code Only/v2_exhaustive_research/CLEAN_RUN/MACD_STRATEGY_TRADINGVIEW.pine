@@ -1,0 +1,162 @@
+//@version=5
+strategy("Clean Causal MACD Strategy [Audit Verified]", overlay=true, initial_capital=100000, default_qty_type=strategy.percent_of_equity, default_qty_value=100, process_orders_on_close=false)
+
+// =============================================================================
+// 1. INPUT SETTINGS (Matching Excel & Research Engine 1:1)
+// =============================================================================
+grp_preset = "Preset Selection"
+preset_choice = input.string("Excel Row 2 (14m Intraday)", "Strategy Preset", options=["Excel Row 2 (14m Intraday)", "Best Locked Winner (20m Positional)", "Custom"], group=grp_preset)
+
+grp_macd = "MACD Parameters"
+fast_in = input.int(5, "MACD Fast Period", minval=1, group=grp_macd)
+slow_in = input.int(17, "MACD Slow Period", minval=1, group=grp_macd)
+sig_in  = input.int(9, "MACD Signal Period", minval=1, group=grp_macd)
+arch_in = input.string("Histogram Zero-Cross (hist0)", "Signal Archetype", options=["Histogram Zero-Cross (hist0)", "MACD/Signal Line Cross (cross)", "Slope Turn (slope_k3)"], group=grp_macd)
+
+grp_exit = "Risk & Exit Management"
+track_in    = input.string("Intraday", "Trading Mode", options=["Intraday", "Positional"], group=grp_exit)
+atr_len     = input.int(14, "ATR Period for SL/TP", minval=1, group=grp_exit)
+sl_mult     = input.float(1.0, "Stop Loss (x ATR)", minval=0.1, step=0.1, group=grp_exit)
+rr_mult     = input.float(1.0, "Risk-to-Reward Ratio (RR)", minval=0.5, step=0.25, group=grp_exit)
+
+grp_trail = "Trailing Stop Settings"
+trail_mode_in = input.string("Fixed (No Trail)", "Trailing Mode", options=["Fixed (No Trail)", "Break-Even Trail (1R)", "Pure ATR Trail (0.75R / 0.75x)", "Pure ATR Trail (1.0R / 1.0x)"], group=grp_trail)
+
+grp_session = "Intraday Session Rules (IST)"
+entry_start_hour = input.int(9, "Entry Start Hour", group=grp_session)
+entry_start_min  = input.int(20, "Entry Start Minute (After 09:19)", group=grp_session)
+entry_end_hour   = input.int(15, "Entry Cutoff Hour", group=grp_session)
+entry_end_min    = input.int(0, "Entry Cutoff Minute (15:00)", group=grp_session)
+sqoff_hour       = input.int(15, "Squareoff Hour", group=grp_session)
+sqoff_min        = input.int(19, "Squareoff Minute (15:19)", group=grp_session)
+
+// =============================================================================
+// 2. PRESET AUTO-CONFIGURATOR
+// =============================================================================
+fast_len = preset_choice == "Excel Row 2 (14m Intraday)" ? 5 : (preset_choice == "Best Locked Winner (20m Positional)" ? 16 : fast_in)
+slow_len = preset_choice == "Excel Row 2 (14m Intraday)" ? 17 : (preset_choice == "Best Locked Winner (20m Positional)" ? 26 : slow_in)
+sig_len  = preset_choice == "Excel Row 2 (14m Intraday)" ? 9 : (preset_choice == "Best Locked Winner (20m Positional)" ? 13 : sig_in)
+rr       = preset_choice == "Excel Row 2 (14m Intraday)" ? 1.0 : (preset_choice == "Best Locked Winner (20m Positional)" ? 2.0 : rr_mult)
+is_intra = preset_choice == "Excel Row 2 (14m Intraday)" ? true : (preset_choice == "Best Locked Winner (20m Positional)" ? false : (track_in == "Intraday"))
+t_mode   = preset_choice == "Excel Row 2 (14m Intraday)" ? "fixed" : (preset_choice == "Best Locked Winner (20m Positional)" ? "pure_trail_075R_075x" : (trail_mode_in == "Fixed (No Trail)" ? "fixed" : (trail_mode_in == "Break-Even Trail (1R)" ? "be_trail_1R_1x" : (trail_mode_in == "Pure ATR Trail (0.75R / 0.75x)" ? "pure_trail_075R_075x" : "pure_trail_1R_1x"))))
+
+// =============================================================================
+// 3. INDICATOR CALCULATIONS
+// =============================================================================
+[macdLine, signalLine, histLine] = ta.macd(close, fast_len, slow_len, sig_len)
+atrVal = ta.atr(atr_len)
+
+// Signal Archetype Logic (Causal - Evaluated on Bar Close)
+long_cond = false
+short_cond = false
+
+if arch_in == "Histogram Zero-Cross (hist0)" or preset_choice != "Custom"
+    long_cond := ta.crossover(histLine, 0.0)
+    short_cond := ta.crossunder(histLine, 0.0)
+else if arch_in == "MACD/Signal Line Cross (cross)"
+    long_cond := ta.crossover(macdLine, signalLine)
+    short_cond := ta.crossunder(macdLine, signalLine)
+else if arch_in == "Slope Turn (slope_k3)"
+    long_cond := ta.crossover(macdLine, macdLine[3])
+    short_cond := ta.crossunder(macdLine, macdLine[3])
+
+// Session Timing
+cur_min = hour * 60 + minute
+valid_entry_time = (cur_min >= (entry_start_hour * 60 + entry_start_min)) and (cur_min <= (entry_end_hour * 60 + entry_end_min))
+is_squareoff_time = (cur_min >= (sqoff_hour * 60 + sqoff_min))
+
+// =============================================================================
+// 4. STRATEGY STATE & TRAILING STOP ENGINE
+// =============================================================================
+var float entry_px = 0.0
+var float initial_sl_dist = 0.0
+var float current_sl = 0.0
+var float target_tp = 0.0
+var float run_max_fav = 0.0
+
+in_long = strategy.position_size > 0
+in_short = strategy.position_size < 0
+is_flat = strategy.position_size == 0
+
+// Reset on Flat
+if is_flat
+    entry_px := 0.0
+    initial_sl_dist := 0.0
+    current_sl := 0.0
+    target_tp := 0.0
+    run_max_fav := 0.0
+
+// Trailing Stop Ratchet Logic
+if in_long
+    fav_move = high - entry_px
+    if fav_move > run_max_fav
+        run_max_fav := fav_move
+        
+    if t_mode == "be_trail_1R_1x" and run_max_fav >= (1.0 * initial_sl_dist)
+        new_sl = entry_px + run_max_fav - (1.0 * initial_sl_dist)
+        new_sl := math.max(new_sl, entry_px) // lock at break-even minimum
+        current_sl := math.max(current_sl, new_sl)
+        
+    else if t_mode == "pure_trail_075R_075x" and run_max_fav >= (0.75 * initial_sl_dist)
+        new_sl = entry_px + run_max_fav - (0.75 * initial_sl_dist)
+        current_sl := math.max(current_sl, new_sl)
+        
+    else if t_mode == "pure_trail_1R_1x" and run_max_fav >= (1.0 * initial_sl_dist)
+        new_sl = entry_px + run_max_fav - (1.0 * initial_sl_dist)
+        current_sl := math.max(current_sl, new_sl)
+
+if in_short
+    fav_move = entry_px - low
+    if fav_move > run_max_fav
+        run_max_fav := fav_move
+        
+    if t_mode == "be_trail_1R_1x" and run_max_fav >= (1.0 * initial_sl_dist)
+        new_sl = entry_px - run_max_fav + (1.0 * initial_sl_dist)
+        new_sl := math.min(new_sl, entry_px) // lock at break-even minimum
+        current_sl := math.min(current_sl, new_sl)
+        
+    else if t_mode == "pure_trail_075R_075x" and run_max_fav >= (0.75 * initial_sl_dist)
+        new_sl = entry_px - run_max_fav + (0.75 * initial_sl_dist)
+        current_sl := math.min(current_sl, new_sl)
+        
+    else if t_mode == "pure_trail_1R_1x" and run_max_fav >= (1.0 * initial_sl_dist)
+        new_sl = entry_px - run_max_fav + (1.0 * initial_sl_dist)
+        current_sl := math.min(current_sl, new_sl)
+
+// =============================================================================
+// 5. ORDER EXECUTION (Orders fill on NEXT bar OPEN - Zero Lookahead)
+// =============================================================================
+can_enter = is_flat and (not is_intra or valid_entry_time)
+
+if can_enter and long_cond
+    entry_px := open
+    initial_sl_dist := atrVal * sl_mult
+    current_sl := close - initial_sl_dist
+    target_tp := close + (initial_sl_dist * rr)
+    run_max_fav := 0.0
+    strategy.entry("LONG", strategy.long)
+
+if can_enter and short_cond
+    entry_px := open
+    initial_sl_dist := atrVal * sl_mult
+    current_sl := close + initial_sl_dist
+    target_tp := close - (initial_sl_dist * rr)
+    run_max_fav := 0.0
+    strategy.entry("SHORT", strategy.short)
+
+// Exits
+if in_long
+    strategy.exit("Exit LONG", "LONG", stop=current_sl, limit=target_tp)
+    if is_intra and is_squareoff_time
+        strategy.close("LONG", comment="Intraday Square-off (15:19)")
+
+if in_short
+    strategy.exit("Exit SHORT", "SHORT", stop=current_sl, limit=target_tp)
+    if is_intra and is_squareoff_time
+        strategy.close("SHORT", comment="Intraday Square-off (15:19)")
+
+// =============================================================================
+// 6. VISUAL PLOTS
+// =============================================================================
+plot(in_long or in_short ? current_sl : na, "Current Stop Loss", color=color.red, style=plot.style_linebr, linewidth=2)
+plot(in_long or in_short ? target_tp : na, "Take Profit Target", color=color.green, style=plot.style_linebr, linewidth=2)

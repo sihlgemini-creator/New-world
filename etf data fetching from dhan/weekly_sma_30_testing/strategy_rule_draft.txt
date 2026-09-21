@@ -1,0 +1,113 @@
+ETF PORTFOLIO STRATEGY – SIMPLE RULE DRAFT
+(Loss-Guard SMA30 Weekly Strategy – 5 ETF Index Basket)
+
+TIMEFRAME (EVERYTHING RUNS WEEKLY)
+- This strategy runs ONLY on a weekly basis. Nothing acts mid-week.
+- Every week, on the last trading day of the week (Friday / week-end),
+  the signal conditions are checked on that day's close.
+- All actions (new entry, exit, rebalance) are executed on the NEXT
+  trading day (Monday) at the 10:00 AM price.
+- Indicators: SMA30 = 30-DAY simple moving average of daily closes;
+  volume average = 15-DAY simple moving average of daily volume.
+  (Indicators use daily data, but decisions and trades happen weekly only.)
+- Backtest period: 01-Jan-2024 to 12-Aug-2026.
+
+FULL PARAMETER LIST
+- ETF universe: NIFTYBEES, MID150BEES, JUNIORBEES, GOLDBEES, SILVERBEES
+- Capital per client: INR 1,00,000
+- Max positions at one time: 5 (five slots)
+- Max allocation per ETF: INR 50,000
+- Entry condition 1 (trend): Close > SMA30
+- Entry condition 2 (volume): Volume >= 1.5 x 15-day average volume
+- Entry condition 3 (gap up): Open > previous day's Close
+- Exit signal: Close < SMA30
+- Rebalance/reduction rule: position reducible ONLY if its own profit > +2%
+- Exit gate: exit taken ONLY if profit > +15% AND exit signal fired
+- Aged-trade rule: 10 days (entry-age logic respected)
+- Circuit breaker: all positions closed if portfolio falls INR 25,000 from peak
+- Position sizing: whole ETF units only (floor), full target size or skip
+- Re-entry: only on a fresh weekly signal; released cash stays as free cash
+- Clients: one new client every 15 days, INR 1,00,000 each, fully independent
+
+UNIVERSE AND CAPITAL
+- ETFs traded: NIFTYBEES, MID150BEES, JUNIORBEES, GOLDBEES, SILVERBEES.
+- Total capital per client: INR 1,00,000.
+- Maximum 5 positions at one time (5 slots).
+- Maximum allocation per ETF: INR 50,000.
+- Whole ETF units only (no fractions).
+- Profits are NOT reinvested automatically; the allocation base stays INR 1,00,000.
+- Allocation split: with 1 or 2 positions, 50% each (INR 50,000); with
+  3 or more positions, equal split (1/n each), always capped at INR 50,000.
+
+HOW WE TAKE ENTRY (SIGNAL RULES)
+A new ETF entry needs ALL 3 conditions on the weekly close (last trading
+day of the week):
+1. Close is above the 30-day SMA (trend is up).
+2. Volume is at least 1.5 times the 15-day average volume (volume surge).
+3. Open is higher than the previous day's close (gap up).
+The entry is executed the next trading day (Monday) at 10:00 AM price.
+
+HOW A NEW ENTRY IS FUNDED (VERY IMPORTANT)
+When a new ETF gives a valid entry signal, capital is arranged in this order:
+- Priority 1 – Use free cash first.
+- Priority 2 – If cash is not enough, reduce (partially sell) ONLY those
+  existing positions whose individual profit is above +2%.
+- Priority 3 – If still not enough, DO NOT sell any losing position.
+  The new entry is SKIPPED completely (we never take a half-size entry
+  and we never force-sell a loser to fund a new entry).
+
+LOSS PROTECTION RULE (NO REDUCTION IN LOSS)
+- A losing position is NEVER reduced or sold just to make room or cash
+  for a new ETF.
+- A position is "reducible" only if its own profit is above +2%.
+- Profit/loss is checked PER ETF, never on total portfolio P&L.
+  Example: ETF A = +5,000, ETF B = -3,000. Portfolio is +2,000,
+  but ETF B is still protected and will not be touched.
+- If reducing a profitable position would sell its full quantity,
+  the whole position is closed (booked at profit) instead.
+
+EXIT RULES (NO-LOSS EXIT LOGIC)
+1. The normal exit signal is: Close below the 30-day SMA, checked weekly,
+   executed next trading day (Monday) at 10:00 AM.
+2. THE EXIT IS TAKEN ONLY IF THE POSITION IS IN PROFIT ABOVE +15%.
+   - Once a position gains more than +15%, the next weekly SMA exit
+     signal closes the trade and the profit is booked.
+3. If the exit signal comes but the position is below +15%
+   (loss, breakeven, +2%, +10%, +14%) the exit is IGNORED.
+   The position is HELD (carried) until it recovers.
+4. So a position can only be cut at a good profit (+15% or more).
+   A losing trade is never cut by the strategy.
+5. 10-day age rule: exit decisions also respect the entry-age logic
+   built into the system; the +15% profit rule is the controlling condition.
+6. Emergency rule: if the total portfolio falls INR 25,000 from its peak
+   value, a circuit breaker closes ALL positions of that client to protect
+   capital. This is the only situation where positions can close below +15%.
+
+WHAT HAPPENS AFTER AN EXIT
+- The money from the exited ETF stays as FREE CASH.
+- We do NOT automatically increase the quantity of the remaining ETFs.
+- We do NOT redistribute the released money.
+- The cash is used only when a new valid weekly entry signal comes.
+
+MULTI-CLIENT LOGIC (CLIENTS JOINING EVERY 15 DAYS)
+- A new client joins every 15 days with INR 1,00,000 (Client A on day 1,
+  Client B on day 16, Client C on day 31, and so on).
+- The weekly signals (SMA30/Chartink conditions) are the same for every
+  client because they are calculated only from market price data.
+- What is different per client: each client runs their OWN portfolio
+  engine with their own cash, slots and positions, and starts acting on
+  weekly signals only from their joining date. So clients who join on
+  different dates take different trades at different prices.
+- Each client is fully independent: one client's trades, profit/loss,
+  or circuit breaker never affects another client.
+
+SUMMARY IN ONE LINE
+Buy strong ETFs (SMA30 + volume surge + gap up) on the weekly close,
+fund new entries from cash first and only from >+2% profitable positions,
+never touch a losing position, and exit only above +15% profit —
+everything runs weekly; everything else is carried.
+
+NOTE
+This is a backtested rule set. Past performance does not guarantee future
+results. The carry-rules mean losses appear as "positions held underwater
+for some time" rather than quick exits.

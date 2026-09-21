@@ -1,0 +1,10 @@
+trial_id,stage,cagr,max_drawdown_pct,sharpe_ratio,net_profit,trade_count,profit_factor,passed_acceptance,main_premium,main_sl,main_target,main_momentum,main_reentry_type,main_reentry_limit,lazy_premium,lazy_sl,lazy_target,lazy_momentum,lazy_reentry_type,lazy_reentry_limit,portfolio_sl,portfolio_target,strike_selection,execution_price,session_close,profit_trigger,lock_profit
+S2_0,2,265.67,0.0,0.0,26.1,4,2.45,False,30,18,40,6,OFF,0,45,25,12,1,RE ASAP,1,OFF,OFF,Closest Premium,Close,Force Close,20,5
+S5_C1_4,5,173.51,0.0,0.0,20.23,2,20.23,False,26,12,60,6,OFF,0,45,25,15,1,RE ASAP,1,OFF,₹1000,Nearest ATM,Weighted Price,Hold Position,125,30
+S1_0,1,110.06,0.0,0.0,14.9,3,1.83,False,30,18,40,6,OFF,0,20,15,20,2,OFF,0,OFF,OFF,Closest Premium,Close,Force Close,20,5
+S5_C1_2,5,91.87,0.0,0.0,13.08,2,13.08,False,28,15,30,8,OFF,1,35,18,10,2,RE ASAP,2,OFF,₹500,Far OTM,Weighted Price,Hold Position,75,60
+S5_C1_3,5,69.23,0.0,0.0,10.55,2,10.55,False,26,12,30,10,OFF,0,50,20,18,1,RE ASAP,1,₹500,₹500,Nearest ATM,Typical Price,Force Close,75,40
+S3_0,3,69.13,0.0,0.0,10.54,2,5.84,False,30,18,40,6,OFF,0,45,25,12,1,RE ASAP,1,₹500,₹500,Nearest ATM,Weighted Price,Force Close,20,5
+S4_0,4,69.13,0.0,0.0,10.54,2,5.84,False,30,18,40,6,OFF,0,45,25,12,1,RE ASAP,1,₹500,₹500,Nearest ATM,Weighted Price,Force Close,125,50
+S5_C1_1,5,68.81,0.0,0.0,10.5,2,5.7,False,32,12,40,5,OFF,1,45,25,8,2,RE ASAP,1,₹500,₹500,Higher Strike,Typical Price,Hold Position,125,75
+S5_C1_0,5,-43.04,0.0,0.0,-11.22,2,0.35,False,28,18,30,6,OFF,0,50,25,18,0,RE ASAP,2,₹500,OFF,Far OTM,Weighted Price,Force Close,75,60

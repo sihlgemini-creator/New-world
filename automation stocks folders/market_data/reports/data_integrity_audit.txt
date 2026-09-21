@@ -1,0 +1,23 @@
+================================================================================
+  NIFTY 500 UNIVERSE DATA INTEGRITY & AUDIT REPORT
+================================================================================
+Loaded 500 symbols from CSV: e:\automation stocks folders\nifty500_symbols.csv
+Loaded 500 tickers from nifty500_symbols.csv.
+
+[+] Verification Audit Statistics:
+    - Total Stocks Checked : 500
+    - Status OK (Perfect)  : 500
+    - Status WARNINGs      : 0
+    - Missing Master files : 0
+    - Empty Master files   : 0
+    - Corrupt Master files : 0
+
+[+] PERFECT RUN: All 500 stocks checked successfully. No missing or corrupt files, no validation warnings!
+
+[+] Stock Datetime Alignment Audit:
+    Most common latest master timestamp:
+    - 2026-07-06 14:55:00 : 500 stocks
+
+================================================================================
+  AUDIT COMPLETED
+================================================================================

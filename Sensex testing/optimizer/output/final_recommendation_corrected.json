@@ -1,0 +1,22 @@
+{
+  "best_timeframe": 9,
+  "best_params": {
+    "period": 48,
+    "multiplier": 2.2,
+    "use_sltp": true,
+    "sl_pct": 5.0,
+    "tp_pct": 1.0,
+    "qty_pct": 25
+  },
+  "expected_metrics": {
+    "win_rate": 98.52941176470587,
+    "profit_factor": 14.066098622974932,
+    "max_drawdown": 1.74366450455205,
+    "cagr": 9.592572536417071,
+    "sharpe": 4.147198557862508,
+    "sortino": 8.823797965483223,
+    "trades": 68,
+    "net_profit": 19185.145072834144,
+    "passed_filters": true
+  }
+}
