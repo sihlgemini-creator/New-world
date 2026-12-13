@@ -1,0 +1,11 @@
+streamlit
+pandas
+pytest
+fastapi
+uvicorn
+sqlalchemy
+alembic
+httpx
+requests
+websockets
+python-dotenv

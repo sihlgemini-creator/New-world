@@ -1,0 +1,27 @@
+HOURLY BULLISH FILTER VALIDATION REPORT
+============================================================
+
+Rule: raw = (hourly RSI > hourly RSI-MA) on each valid completed hourly candle;
+state latches across candles until a valid completed candle fails it.
+FAIL-CLOSED: missing/invalid indicators or an unexplained in-day gap
+invalidates the latched state until a later valid candle re-confirms.
+Hourly close_ts = label + 60min for every candle (a missing intermediate
+candle does NOT shift closes). Verified exception: the regular-session
+final candle labeled 15:15 closes at 15:30 (verified vs 5m data: covers
+15:15-15:25, n=3 five-minute candles).
+
+Spec case candle 2026-10-16 13:15 (OPEN-time label), verified vs CSV:
+  RSI=65.29096816 (expected 65.29096816), RSI-MA=50.24549608 (expected 50.24549608) -> MATCH
+  raw bullish = True; label is open time -> covers [13:15,14:15),
+  becomes available at its close 2026-10-16 14:15:00+05:30
+  persisted filter state on this candle = True
+
+Hourly candle trace for 2026-10-16 (label / close_ts / RSI / RSI-MA / raw / state / reason):
+  2026-10-16 09:15:00+05:30  close=2026-10-16 10:15:00+05:30  RSI=65.1369  MA=48.6669  raw=True  state=True  evaluated on completed hourly candle
+  2026-10-16 10:15:00+05:30  close=2026-10-16 11:15:00+05:30  RSI=64.8653  MA=49.1402  raw=True  state=True  evaluated on completed hourly candle
+  2026-10-16 11:15:00+05:30  close=2026-10-16 12:15:00+05:30  RSI=65.6298  MA=49.5239  raw=True  state=True  evaluated on completed hourly candle
+  2026-10-16 12:15:00+05:30  close=2026-10-16 13:15:00+05:30  RSI=65.5798  MA=49.8846  raw=True  state=True  evaluated on completed hourly candle
+  2026-10-16 13:15:00+05:30  close=2026-10-16 14:15:00+05:30  RSI=65.2910  MA=50.2455  raw=True  state=True  evaluated on completed hourly candle
+  2026-10-16 14:15:00+05:30  close=2026-10-16 15:15:00+05:30  RSI=65.6076  MA=50.5763  raw=True  state=True  evaluated on completed hourly candle
+
+Total hourly candles: 15816; bullish state active on 8193; bearish state active on 7623; fail-closed invalidations: 3

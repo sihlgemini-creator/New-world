@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saral MoneyMaker — LIVE DEMO (Simulated)</title>
+<style>
+:root{--bg:#0a1628;--card:#0d1d33;--border:#1e3a5f;--green:#00c853;--red:#ff5252;--blue:#2979ff;--amber:#ffb300;--text:#e8f0fe;--muted:#7a9cc4;--input:#081222}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:13px;padding:10px 14px}
+.mono{font-family:Consolas,"Courier New",monospace}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px}
+.card h3{font-size:12px;letter-spacing:.5px;margin-bottom:10px}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:8px 4px}
+.topbar h1{font-size:20px}
+.clock{background:var(--input);border:1px solid var(--border);border-radius:8px;padding:8px 16px;font-size:15px}
+button{cursor:pointer;border:none;border-radius:7px;padding:8px 16px;font-size:13px;font-weight:600;color:#fff}
+.btn-green{background:var(--green);color:#04160a}
+.btn-red{background:var(--red)}
+.btn-blue{background:var(--blue)}
+.btn-grey{background:#3a4a63}
+button:disabled{opacity:.4;cursor:not-allowed}
+.badges{display:flex;gap:10px;margin:6px 0 12px;flex-wrap:wrap}
+.pill{padding:4px 12px;border-radius:12px;font-size:11px;font-weight:700;border:1px solid}
+.pill.amber{color:var(--amber);border-color:var(--amber)}
+.pill.green{color:var(--green);border-color:var(--green)}
+.pill.blue{color:var(--blue);border-color:var(--blue)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.dot.amber{background:var(--amber)}.dot.green{background:var(--green)}
+.strip{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.strip .field{display:flex;flex-direction:column;gap:4px}
+.strip label{color:var(--muted);font-size:11px}
+input,select{background:var(--input);border:1px solid var(--border);border-radius:6px;color:var(--text);padding:7px 10px;font-size:13px;width:130px}
+input[type=number]{width:100px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--border);font-size:11px;white-space:nowrap}
+td{padding:5px 8px;border-bottom:1px solid #12263f;white-space:nowrap}
+tr.sel{background:#12263f;cursor:pointer}
+tr:hover{background:#12263f}
+td input{width:78px;padding:4px 6px;font-size:12px}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.up{color:var(--green)}.down{color:var(--red)}
+.grid4{display:grid;grid-template-columns:1fr 1.2fr 1.2fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px}
+.kv{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #12263f}
+.kv span:first-child{color:var(--muted)}
+.ltp-big{font-size:26px;font-weight:700}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.mini div{background:var(--input);border:1px solid var(--border);border-radius:6px;padding:6px 8px}
+.mini label{display:block;color:var(--muted);font-size:10px}
+.mini input{width:100%;padding:4px 6px;font-size:12px}
+.footer{display:flex;gap:24px;padding:10px 14px;border-top:1px solid var(--border);background:var(--card);color:var(--muted);font-size:12px;flex-wrap:wrap}
+.footer b{color:var(--text)}
+.note{color:var(--amber);font-size:11px;margin-top:8px}
+.status-pill{padding:2px 10px;border-radius:10px;font-size:11px;font-weight:700}
+.st-active{background:#00c85322;color:var(--green)}
+.st-wait{background:#ffb30022;color:var(--amber)}
+.st-done{background:#2979ff22;color:var(--blue)}
+.st-off{background:#3a4a63;color:var(--muted)}
+.flash-up{animation:fu .6s}.flash-down{animation:fd .6s}
+@keyframes fu{0%{background:#00c85333}100%{background:transparent}}
+@keyframes fd{0%{background:#ff525233}100%{background:transparent}}
+.scroll{max-height:220px;overflow-y:auto}
+.demo-banner{background:#ffb30022;border:1px solid var(--amber);border-radius:8px;padding:8px 12px;color:var(--amber);font-size:12px;margin-bottom:10px}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <h1>&#128200; Saral MoneyMaker &mdash; Trading Template <span style="color:var(--amber);font-size:13px">(LIVE DEMO)</span></h1>
+  <div style="display:flex;gap:10px;align-items:center">
+    <div class="clock mono" id="clock">--:--:--</div>
+    <button class="btn-grey">&#9881; Settings</button>
+    <button class="btn-green" id="btnStart" onclick="startTrading()">&#9654; Start Trading</button>
+    <button class="btn-red" id="btnStop" onclick="stopTrading()" disabled>&#9632; Stop</button>
+  </div>
+</div>
+
+<div class="badges">
+  <span class="pill amber"><span class="dot amber"></span>Simulated Feed (Demo)</span>
+  <span class="pill green">TRADING MODE: PAPER</span>
+  <span class="pill blue">NO REAL ORDERS</span>
+  <span class="pill amber" id="engineBadge">ENGINE: STOPPED</span>
+</div>
+
+<div class="demo-banner">&#9888; FULLY SIMULATED DEMO &mdash; all prices are generated inside this page to demonstrate the strategy. No real market data, no real orders, no real money. Use it to decide what to keep or change.</div>
+
+<div class="card">
+  <h3>SETTINGS</h3>
+  <div class="strip">
+    <div class="field"><label>Market</label><select><option>NSE</option><option>BSE</option></select></div>
+    <div class="field"><label>Product</label><select><option>INTRADAY</option><option>DELIVERY</option></select></div>
+    <div class="field"><label>Order Type</label><select><option>LIMIT</option><option>MARKET</option></select></div>
+    <div class="field"><label>Price Diff Mode</label><select><option>Absolute (&#8377;)</option><option>Percent (%)</option></select></div>
+    <div class="field"><label>Default Qty</label><input type="number" value="1000"></div>
+    <div class="field"><label>Tick Size</label><input type="number" value="0.05" step="0.05"></div>
+    <div class="field"><label>Valid Till</label><select><option>DAY</option><option>IOC</option></select></div>
+    <div class="field"><label>Tick Speed</label><select id="speed"><option value="1000">1 sec</option><option value="500">0.5 sec</option><option value="200">Fast (0.2s)</option></select></div>
+    <button class="btn-green">&#10004; Apply to All</button>
+    <button class="btn-blue">&#128190; Save Template</button>
+  </div>
+</div>
+
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+    <h3 style="margin:0">STOCK RULES (EDITABLE FOR TODAY)</h3>
+    <div style="display:flex;gap:8px">
+      <input id="newSymbol" placeholder="SYMBOL" style="width:110px">
+      <button class="btn-blue" onclick="addStock()">+ Add Stock</button>
+      <button class="btn-blue" onclick="saveAll()">&#128190; Save Today's Settings</button>
+    </div>
+  </div>
+  <div id="stockTable"></div>
+</div>
+
+<div class="grid4">
+  <div class="card" id="quoteCard"></div>
+  <div class="card" id="rulesCard"></div>
+  <div class="card" id="ladderCard"></div>
+  <div class="card" id="pnlCard"></div>
+</div>
+
+<div class="grid3">
+  <div class="card">
+    <h3>Order Entry (<span id="oeSym">&mdash;</span>)</h3>
+    <div style="display:flex;gap:8px;margin-bottom:8px">
+      <button class="btn-green" style="flex:1" disabled>BUY</button>
+      <button class="btn-red" style="flex:1" disabled>SELL</button>
+    </div>
+    <div style="margin-bottom:6px"><label style="color:var(--muted);font-size:11px">Quantity</label><input type="number" value="1000" disabled></div>
+    <div style="margin-bottom:6px"><label style="color:var(--muted);font-size:11px">Price Type</label><select disabled><option>LIMIT</option></select></div>
+    <div style="margin-bottom:10px"><label style="color:var(--muted);font-size:11px">Price (&#8377;)</label><input disabled></div>
+    <button class="btn-green" style="width:100%;margin-bottom:6px" disabled>Place Buy Order</button>
+    <button class="btn-red" style="width:100%" disabled>Place Sell Order</button>
+    <div class="note">&#128274; LIVE ORDERING DISABLED &mdash; SARAL API NOT VERIFIED</div>
+  </div>
+  <div class="card">
+    <h3>Orders (Today) <span style="color:var(--muted);font-weight:400">&mdash; auto-generated by strategy</span></h3>
+    <div class="scroll"><table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Price</th><th>Status</th></tr></thead><tbody id="ordersBody"><tr><td colspan="6" style="color:var(--muted)">No orders yet... press Start Trading</td></tr></tbody></table></div>
+  </div>
+  <div class="card">
+    <h3>Trade Log (Today)</h3>
+    <div class="scroll"><table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Price</th><th>P&amp;L (&#8377;)</th></tr></thead><tbody id="tradesBody"><tr><td colspan="6" style="color:var(--muted)">No trades yet...</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<div class="footer">
+  <span><span class="dot amber"></span>SARAL API: <b>Simulated</b></span>
+  <span>Market: <b id="fMkt">Closed</b></span>
+  <span>Total Stocks: <b id="fTotal">0</b></span>
+  <span>Active: <b id="fActive">0</b></span>
+  <span>Total Inventory Value: <b id="fInv">&#8377; 0.00</b></span>
+  <span>Today's Realized P&amp;L: <b id="fReal" class="pos">&#8377; 0.00</b></span>
+  <span>Today's Unrealized P&amp;L: <b id="fUnreal">&#8377; 0.00</b></span>
+</div>
+
+<script>
+/* ================= DEMO TRADING ENGINE (pure JS replica of the Python engine) ================= */
+const fmt = n => n==null ? "\u2014" : Number(n).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
+const now = () => new Date().toLocaleTimeString("en-GB");
+
+let stocks = [
+  {symbol:"RELIANCE", enabled:true, reference_price:2486, sell_gap:3,   buyback_drop:1.5, sell_qty:1000, buyback_qty:1000, max_shares_to_sell:5000, starting_inventory:20000},
+  {symbol:"HDFCBANK", enabled:true, reference_price:1738, sell_gap:2,   buyback_drop:1,   sell_qty:1000, buyback_qty:1000, max_shares_to_sell:5000, starting_inventory:10000},
+  {symbol:"TCS",      enabled:true, reference_price:3418, sell_gap:5,   buyback_drop:2,   sell_qty:500,  buyback_qty:500,  max_shares_to_sell:2500, starting_inventory:5000},
+  {symbol:"INFY",     enabled:true, reference_price:1650, sell_gap:4,   buyback_drop:1.5, sell_qty:1000, buyback_qty:1000, max_shares_to_sell:5000, starting_inventory:10000},
+  {symbol:"ICICIBANK",enabled:true, reference_price:1285, sell_gap:2.5, buyback_drop:1,   sell_qty:1000, buyback_qty:1000, max_shares_to_sell:5000, starting_inventory:8000},
+];
+stocks.forEach(initStock);
+
+function initStock(s){
+  s.ltp = s.reference_price + 1;
+  s.prevLtp = s.ltp;
+  s.bid = null; s.ask = null;
+  s.dayOpen = s.ltp; s.dayHigh = s.ltp; s.dayLow = s.ltp;
+  s.inventory = s.starting_inventory;
+  s.totalBuyQty = 0; s.totalSellQty = 0; s.buyValue = 0; s.sellValue = 0;
+  s.realizedPnl = 0;
+  s.levels = [];
+  const n = Math.floor(s.max_shares_to_sell / s.sell_qty);
+  for(let i=1;i<=n;i++){
+    s.levels.push({index:i, trigger:+(s.reference_price + i*s.sell_gap).toFixed(2), state:"WAITING",
+      sellFilled:0, sellAvg:null, buybackTrigger:null, buyFilled:0, buyValue:0, lastPrice:null});
+  }
+}
+
+let running = false, timer = null, selected = "RELIANCE";
+const orders = [], trades = [];
+
+/* --- simulated live price: random walk oscillating around reference so ladders trigger both ways --- */
+function tickPrice(s){
+  s.prevLtp = s.ltp;
+  const mid = s.reference_price + s.sell_gap * (s.levels.length/2);
+  const pull = (mid - s.ltp) * 0.04;                 // mean reversion
+  const vol = s.sell_gap * (0.35 + Math.random()*0.5); // volatility ~ a fraction of the gap
+  const drift = (Math.random()-0.5) * vol;
+  let wave = Math.sin(Date.now()/9000 + s.reference_price) * s.sell_gap * 0.06; // slow wave up/down
+  s.ltp = Math.max(1, +(s.ltp + pull + drift + wave).toFixed(2));
+  const spread = Math.max(0.05, +(s.ltp*0.0002).toFixed(2));
+  s.bid = +(s.ltp - spread).toFixed(2);
+  s.ask = +(s.ltp + spread).toFixed(2);
+  s.dayHigh = Math.max(s.dayHigh, s.ltp); s.dayLow = Math.min(s.dayLow, s.ltp);
+}
+
+/* --- strategy: same rules as the Python ladder engine --- */
+function processLadder(s){
+  if(!s.enabled) return;
+  for(const lv of s.levels){
+    if(s.ltp === lv.lastPrice) continue; // duplicate tick protection
+    lv.lastPrice = s.ltp;
+
+    if(lv.state==="WAITING" && s.ltp >= lv.trigger){
+      const filled = Math.min(lv.sellQty||s.sell_qty, s.inventory);
+      if(filled<=0) continue;
+      lv.state="SOLD";
+      lv.sellFilled=filled; lv.sellAvg=s.ltp;
+      lv.buybackTrigger=+(s.ltp - s.buyback_drop).toFixed(2); // from ACTUAL fill price
+      s.inventory-=filled; s.totalSellQty+=filled; s.sellValue+=filled*s.ltp;
+      orders.unshift({time:now(),symbol:s.symbol,side:"SELL",qty:filled,price:s.ltp,status:"FILLED (SIM)"});
+      trades.unshift({time:now(),symbol:s.symbol,side:"SELL",qty:filled,price:s.ltp,pnl:null});
+    }
+    else if(lv.state==="SOLD" && s.ltp <= lv.buybackTrigger){
+      const qty=lv.sellFilled;
+      lv.state="DONE";
+      lv.buyFilled=qty; lv.buyValue=qty*s.ltp;
+      s.inventory+=qty; s.totalBuyQty+=qty; s.buyValue+=qty*s.ltp;
+      const pnl = qty*(lv.sellAvg - s.ltp);
+      s.realizedPnl += pnl;
+      orders.unshift({time:now(),symbol:s.symbol,side:"BUY",qty:qty,price:s.ltp,status:"FILLED (SIM)"});
+      trades.unshift({time:now(),symbol:s.symbol,side:"BUY",qty:qty,price:s.ltp,pnl:pnl});
+    }
+  }
+}
+
+function engineTick(){
+  stocks.forEach(s=>{ if(s.enabled){ tickPrice(s); processLadder(s); } });
+  render();
+}
+
+function startTrading(){
+  if(running) return;
+  running = true;
+  const speed = +document.getElementById("speed").value;
+  timer = setInterval(engineTick, speed);
+  document.getElementById("btnStart").disabled=true;
+  document.getElementById("btnStop").disabled=false;
+  document.getElementById("engineBadge").textContent="ENGINE: RUNNING";
+  document.getElementById("engineBadge").className="pill green";
+  document.getElementById("fMkt").textContent="Open (Simulated)";
+}
+function stopTrading(){
+  running=false; clearInterval(timer);
+  document.getElementById("btnStart").disabled=false;
+  document.getElementById("btnStop").disabled=true;
+  document.getElementById("engineBadge").textContent="ENGINE: STOPPED";
+  document.getElementById("engineBadge").className="pill amber";
+  document.getElementById("fMkt").textContent="Closed";
+}
+document.getElementById("speed").addEventListener("change",()=>{ if(running){stopTrading();startTrading();} });
+
+/* ================= RENDERING ================= */
+function levelCounts(s){
+  let w=0,d=0,a=0;
+  s.levels.forEach(l=>{ if(l.state==="WAITING")w++; else if(l.state==="DONE")d++; else a++; });
+  return {w,d,a};
+}
+function unrealized(s){
+  // value change of current inventory vs reference
+  return (s.ltp - s.reference_price) * s.inventory;
+}
+
+function render(){
+  renderTable(); renderPanels(); renderFooter(); renderLog();
+}
+
+function renderTable(){
+  const el=document.getElementById("stockTable");
+  let h='<table><thead><tr><th></th><th>Symbol</th><th>LTP (&#8377;)</th><th>Bid</th><th>Ask</th><th>Reference Price (&#8377;)</th><th>Sell Gap (&#8377;)</th><th>Buyback Gap (&#8377;)</th><th>Sell Qty</th><th>Buy Qty</th><th>Max Sell Qty</th><th>Next Sell (&#8377;)</th><th>Next Buyback (&#8377;)</th><th>Inventory</th><th>Realized P&amp;L (&#8377;)</th><th>Unrealized (&#8377;)</th><th>Status</th><th>Action</th></tr></thead><tbody>';
+  stocks.forEach(s=>{
+    const c=levelCounts(s);
+    const dir=s.ltp>s.prevLtp?"up":(s.ltp<s.prevLtp?"down":"");
+    const flash=s.ltp>s.prevLtp?"flash-up":(s.ltp<s.prevLtp?"flash-down":"");
+    const nextSell=s.levels.find(l=>l.state==="WAITING");
+    const nextBuy=s.levels.find(l=>l.state==="SOLD");
+    const upnl=unrealized(s);
+    h+=`<tr class="${s.symbol===selected?'sel':''}" onclick="selected='${s.symbol}';render()">
+      <td><input type="checkbox" ${s.enabled?'checked':''} onclick="event.stopPropagation();s=stocks.find(x=>x.symbol==='${s.symbol}');s.enabled=this.checked"></td>
+      <td><b>${s.symbol}</b></td>
+      <td class="mono ${dir} ${flash}"><b>${fmt(s.ltp)}</b></td>
+      <td class="mono">${s.bid?fmt(s.bid):"\u2014"}</td>
+      <td class="mono">${s.ask?fmt(s.ask):"\u2014"}</td>
+      <td><input type="number" step="0.05" value="${s.reference_price}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','reference_price',this.value)"></td>
+      <td><input type="number" step="0.05" value="${s.sell_gap}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','sell_gap',this.value)"></td>
+      <td><input type="number" step="0.05" value="${s.buyback_drop}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','buyback_drop',this.value)"></td>
+      <td><input type="number" value="${s.sell_qty}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','sell_qty',this.value)"></td>
+      <td><input type="number" value="${s.buyback_qty}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','buyback_qty',this.value)"></td>
+      <td><input type="number" value="${s.max_shares_to_sell}" onclick="event.stopPropagation()" onchange="updateField('${s.symbol}','max_shares_to_sell',this.value)"></td>
+      <td class="mono">${nextSell?fmt(nextSell.trigger):"\u2014"}</td>
+      <td class="mono">${nextBuy?fmt(nextBuy.buybackTrigger):"\u2014"}</td>
+      <td class="mono">${s.inventory.toLocaleString("en-IN")}</td>
+      <td class="mono ${s.realizedPnl>=0?'pos':'neg'}">${fmt(s.realizedPnl)}</td>
+      <td class="mono ${upnl>=0?'pos':'neg'}">${fmt(upnl)}</td>
+      <td><span class="status-pill ${s.enabled?'st-active':'st-off'}">${s.enabled?'Active':'Inactive'}</span></td>
+      <td><button class="btn-red" style="padding:4px 10px;font-size:11px" onclick="event.stopPropagation();delStock('${s.symbol}')">&#128465;</button></td></tr>`;
+  });
+  el.innerHTML=h+'</tbody></table>';
+}
+
+function updateField(sym,field,val){
+  const s=stocks.find(x=>x.symbol===sym); if(!s)return;
+  s[field]=parseFloat(val)||0;
+  // rebuild ladder from new rules (future levels only in real system; demo rebuilds)
+  const keep=s.realizedPnl, inv=s.inventory, tb=s.totalBuyQty, ts=s.totalSellQty, bv=s.buyValue, sv=s.sellValue, ltp=s.ltp;
+  initStock(s);
+  s.realizedPnl=keep; s.inventory=inv; s.totalBuyQty=tb; s.totalSellQty=ts; s.buyValue=bv; s.sellValue=sv; s.ltp=ltp; s.prevLtp=ltp;
+  render();
+}
+function addStock(){
+  const sym=document.getElementById("newSymbol").value.trim().toUpperCase(); if(!sym)return;
+  const s={symbol:sym,enabled:true,reference_price:100,sell_gap:1,buyback_drop:0.5,sell_qty:100,buyback_qty:100,max_shares_to_sell:500,starting_inventory:1000};
+  initStock(s); stocks.push(s); render();
+}
+function delStock(sym){
+  if(!confirm("Remove "+sym+"?"))return;
+  stocks=stocks.filter(s=>s.symbol!==sym);
+  if(selected===sym)selected=stocks[0]?stocks[0].symbol:null;
+  render();
+}
+function saveAll(){ alert("Demo: settings kept in this page session. The real system saves them to the backend (data/config.json)."); }
+
+function renderPanels(){
+  const s=stocks.find(x=>x.symbol===selected); if(!s)return;
+  document.getElementById("oeSym").textContent=s.symbol;
+  const chg=s.ltp-s.dayOpen, pct=(chg/s.dayOpen*100);
+  document.getElementById("quoteCard").innerHTML=`<h3>Selected Stock: ${s.symbol}</h3>
+    <div class="ltp-big ${chg>=0?'pos':'neg'}">&#8377; ${fmt(s.ltp)}</div>
+    <div class="${chg>=0?'pos':'neg'}" style="margin-bottom:8px">${chg>=0?'+':''}${fmt(chg)} (${chg>=0?'+':''}${pct.toFixed(2)}%)</div>
+    <div class="mini">
+      <div><label>Bid</label><b class="mono">${s.bid?fmt(s.bid):"\u2014"}</b></div>
+      <div><label>Ask</label><b class="mono">${s.ask?fmt(s.ask):"\u2014"}</b></div>
+      <div><label>Reference</label><b class="mono">${fmt(s.reference_price)}</b></div>
+      <div><label>High</label><b class="mono">${fmt(s.dayHigh)}</b></div>
+      <div><label>Low</label><b class="mono">${fmt(s.dayLow)}</b></div>
+      <div><label>Open</label><b class="mono">${fmt(s.dayOpen)}</b></div>
+    </div>`;
+  document.getElementById("rulesCard").innerHTML=`<h3>Edit Trading Rules (${s.symbol})</h3>
+    <div class="mini">
+      <div><label>Reference Price (&#8377;)</label><input type="number" step="0.05" value="${s.reference_price}" onchange="updateField('${s.symbol}','reference_price',this.value)"></div>
+      <div><label>Sell Gap (&#8377;)</label><input type="number" step="0.05" value="${s.sell_gap}" onchange="updateField('${s.symbol}','sell_gap',this.value)"></div>
+      <div><label>Buyback Gap (&#8377;)</label><input type="number" step="0.05" value="${s.buyback_drop}" onchange="updateField('${s.symbol}','buyback_drop',this.value)"></div>
+      <div><label>Sell Qty</label><input type="number" value="${s.sell_qty}" onchange="updateField('${s.symbol}','sell_qty',this.value)"></div>
+      <div><label>Buy Qty</label><input type="number" value="${s.buyback_qty}" onchange="updateField('${s.symbol}','buyback_qty',this.value)"></div>
+      <div><label>Max Sell Qty</label><input type="number" value="${s.max_shares_to_sell}" onchange="updateField('${s.symbol}','max_shares_to_sell',this.value)"></div>
+      <div><label>Starting Inventory</label><input type="number" value="${s.starting_inventory}" onchange="updateField('${s.symbol}','starting_inventory',this.value)"></div>
+      <div><label>Daily Loss Limit (&#8377;)</label><input type="number" value="0" disabled></div>
+      <div><label>Square Off Time</label><select disabled><option>15:15</option></select></div>
+    </div>
+    <div style="margin-top:10px;display:flex;gap:8px"><button class="btn-green" onclick="render()">Update Rules</button><button class="btn-blue" onclick="resetStock('${s.symbol}')">Reset</button></div>`;
+  // ladder
+  let lh=`<h3>Price Ladder (${s.symbol})</h3><div class="scroll"><table><thead><tr><th>Level</th><th>Sell Price (&#8377;)</th><th>Buyback Price (&#8377;)</th><th>Qty</th><th>Filled</th><th>Status</th></tr></thead><tbody>`;
+  s.levels.forEach(l=>{
+    const st=l.state==="DONE"?['st-done','Done']:(l.state==="SOLD"?['st-active','Sold &#9654; Buyback']:(s.ltp>=l.trigger-0.001?['st-active','Active']:['st-wait','Waiting']));
+    lh+=`<tr><td>${l.index}</td><td class="mono">${fmt(l.trigger)}</td><td class="mono">${l.buybackTrigger?fmt(l.buybackTrigger):fmt(l.trigger-s.buyback_drop)}</td><td class="mono">${s.sell_qty}</td><td class="mono">${l.sellFilled}/${l.buyFilled}</td><td><span class="status-pill ${st[0]}">${st[1]}</span></td></tr>`;
+  });
+  document.getElementById("ladderCard").innerHTML=lh+'</tbody></table></div>';
+  // pnl
+  const upnl=unrealized(s), tot=s.realizedPnl+upnl;
+  const avgBuy=s.totalBuyQty?s.buyValue/s.totalBuyQty:null, avgSell=s.totalSellQty?s.sellValue/s.totalSellQty:null;
+  document.getElementById("pnlCard").innerHTML=`<h3>Position &amp; P&amp;L (${s.symbol})</h3>
+    <div class="kv"><span>Current Inventory</span><b class="mono">${s.inventory.toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Total Sold Qty</span><b class="mono">${s.totalSellQty.toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Total Bought Qty</span><b class="mono">${s.totalBuyQty.toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Avg Buy Price</span><b class="mono">${avgBuy?fmt(avgBuy):"\u2014"}</b></div>
+    <div class="kv"><span>Avg Sell Price</span><b class="mono">${avgSell?fmt(avgSell):"\u2014"}</b></div>
+    <div class="kv"><span>Unrealized P&amp;L (&#8377;)</span><b class="mono ${upnl>=0?'pos':'neg'}">${fmt(upnl)}</b></div>
+    <div class="kv"><span>Realized P&amp;L (&#8377;)</span><b class="mono ${s.realizedPnl>=0?'pos':'neg'}">${fmt(s.realizedPnl)}</b></div>
+    <div class="kv"><span><b>Total P&amp;L (&#8377;)</b></span><b class="mono ${tot>=0?'pos':'neg'}" style="font-size:16px">${fmt(tot)}</b></div>`;
+}
+
+function resetStock(sym){
+  const s=stocks.find(x=>x.symbol===sym); if(!s)return;
+  const cfg={symbol:s.symbol,enabled:s.enabled,reference_price:s.reference_price,sell_gap:s.sell_gap,buyback_drop:s.buyback_drop,sell_qty:s.sell_qty,buyback_qty:s.buyback_qty,max_shares_to_sell:s.max_shares_to_sell,starting_inventory:s.starting_inventory};
+  Object.assign(s,cfg); initStock(s); render();
+}
+
+function renderLog(){
+  const ob=document.getElementById("ordersBody"), tb=document.getElementById("tradesBody");
+  ob.innerHTML=orders.length?orders.slice(0,50).map(o=>`<tr><td class="mono">${o.time}</td><td>${o.symbol}</td><td class="${o.side==='SELL'?'neg':'pos'}">${o.side}</td><td class="mono">${o.qty.toLocaleString("en-IN")}</td><td class="mono">${fmt(o.price)}</td><td>${o.status}</td></tr>`).join(""):'<tr><td colspan="6" style="color:var(--muted)">No orders yet... press Start Trading</td></tr>';
+  tb.innerHTML=trades.length?trades.slice(0,50).map(t=>`<tr><td class="mono">${t.time}</td><td>${t.symbol}</td><td class="${t.side==='SELL'?'neg':'pos'}">${t.side}</td><td class="mono">${t.qty.toLocaleString("en-IN")}</td><td class="mono">${fmt(t.price)}</td><td class="mono ${t.pnl==null?'':(t.pnl>=0?'pos':'neg')}">${t.pnl==null?"\u2014":fmt(t.pnl)}</td></tr>`).join(""):'<tr><td colspan="6" style="color:var(--muted)">No trades yet...</td></tr>';
+}
+
+function renderFooter(){
+  document.getElementById("fTotal").textContent=stocks.length;
+  document.getElementById("fActive").textContent=stocks.filter(s=>s.enabled).length;
+  const inv=stocks.reduce((a,s)=>a+s.inventory*s.ltp,0);
+  const real=stocks.reduce((a,s)=>a+s.realizedPnl,0);
+  const unr=stocks.reduce((a,s)=>a+unrealized(s),0);
+  document.getElementById("fInv").textContent="\u20B9 "+fmt(inv);
+  const fr=document.getElementById("fReal"); fr.textContent="\u20B9 "+fmt(real); fr.className=real>=0?"pos":"neg";
+  const fu=document.getElementById("fUnreal"); fu.textContent="\u20B9 "+fmt(unr); fu.className=unr>=0?"pos":"neg";
+}
+
+setInterval(()=>{document.getElementById("clock").textContent=now();},1000);
+render();
+</script>
+</body>
+</html>

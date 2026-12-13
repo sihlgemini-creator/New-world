@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saral MoneyMaker — Trading Template</title>
+<style>
+:root{--bg:#0a1628;--card:#0d1d33;--border:#1e3a5f;--green:#00c853;--red:#ff5252;--blue:#2979ff;--amber:#ffb300;--text:#e8f0fe;--muted:#7a9cc4;--input:#081222}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:13px;padding:10px 14px}
+.mono{font-family:Consolas,"Courier New",monospace}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px;margin-bottom:10px}
+.card h3{font-size:12px;letter-spacing:.5px;margin-bottom:10px;color:var(--text)}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:8px 4px}
+.topbar h1{font-size:20px}
+.clock{background:var(--input);border:1px solid var(--border);border-radius:8px;padding:8px 16px;font-size:15px}
+button{cursor:pointer;border:none;border-radius:7px;padding:8px 16px;font-size:13px;font-weight:600;color:#fff}
+.btn-green{background:var(--green);color:#04160a}
+.btn-red{background:var(--red)}
+.btn-blue{background:var(--blue)}
+.btn-grey{background:#3a4a63}
+button:disabled{opacity:.4;cursor:not-allowed}
+.badges{display:flex;gap:10px;margin:6px 0 12px}
+.pill{padding:4px 12px;border-radius:12px;font-size:11px;font-weight:700;border:1px solid}
+.pill.amber{color:var(--amber);border-color:var(--amber)}
+.pill.green{color:var(--green);border-color:var(--green)}
+.pill.blue{color:var(--blue);border-color:var(--blue)}
+.pill.red{color:var(--red);border-color:var(--red)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.dot.amber{background:var(--amber)}.dot.green{background:var(--green)}.dot.red{background:var(--red)}
+.strip{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.strip .field{display:flex;flex-direction:column;gap:4px}
+.strip label{color:var(--muted);font-size:11px}
+input,select{background:var(--input);border:1px solid var(--border);border-radius:6px;color:var(--text);padding:7px 10px;font-size:13px;width:130px}
+input[type=number]{width:100px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{color:var(--muted);text-align:left;padding:6px 8px;border-bottom:1px solid var(--border);font-size:11px;white-space:nowrap}
+td{padding:5px 8px;border-bottom:1px solid #12263f;white-space:nowrap}
+tr.sel{background:#12263f}
+td input{width:80px;padding:4px 6px;font-size:12px}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.grid4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px}
+.grid3{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:10px}
+.kv{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid #12263f}
+.kv span:first-child{color:var(--muted)}
+.ltp-big{font-size:26px;font-weight:700;color:var(--green)}
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:8px}
+.mini div{background:var(--input);border:1px solid var(--border);border-radius:6px;padding:6px 8px}
+.mini label{display:block;color:var(--muted);font-size:10px}
+.footer{display:flex;gap:24px;padding:10px 14px;border-top:1px solid var(--border);background:var(--card);border-radius:0 0 10px 10px;color:var(--muted);font-size:12px}
+.footer b{color:var(--text)}
+.note{color:var(--amber);font-size:11px;margin-top:8px}
+.err{color:var(--red);font-size:12px;margin:6px 0}
+.status-pill{padding:2px 10px;border-radius:10px;font-size:11px;font-weight:700}
+.st-active{background:#00c85322;color:var(--green)}
+.st-wait{background:#ffb30022;color:var(--amber)}
+.st-done{background:#2979ff22;color:var(--blue)}
+.st-off{background:#3a4a63;color:var(--muted)}
+.row-btns{display:flex;gap:6px}
+.small{padding:4px 10px;font-size:11px}
+.overlay{position:fixed;inset:0;background:rgba(4,10,20,.94);z-index:1000;display:flex;align-items:center;justify-content:center}
+.login-box{width:340px;padding:22px}
+.login-box .field{margin-bottom:10px}
+.login-box input{width:100%}
+.login-box label{color:var(--muted);font-size:11px;display:block;margin-bottom:4px}
+.token-pill{font-size:13px;padding:6px 14px}
+.token-on{background:#00c85322;color:var(--green)}
+.token-off{background:#ff525222;color:var(--red)}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <h1>&#128200; Saral MoneyMaker &mdash; Trading Template</h1>
+  <div style="display:flex;gap:10px;align-items:center">
+    <span class="pill blue" id="who">&#128081; OWNER VIEW</span>
+    <div class="clock mono" id="clock">--:--:--</div>
+    <button class="btn-grey" onclick="alert('Settings are in the strip below')">&#9881; Settings</button>
+    <button class="btn-green" onclick="trading('start')">&#9654; Start Trading</button>
+    <button class="btn-red" onclick="trading('emergency-stop')">&#9632; Stop</button>
+  </div>
+</div>
+
+<div class="badges" id="badges">
+  <span class="pill amber"><span class="dot amber"></span>Disconnected (Demo)</span>
+  <span class="pill green">TRADING MODE: PAPER</span>
+  <span class="pill blue">PAPER/NO FEED</span>
+  <span class="pill amber" id="engineBadge">ENGINE: STOPPED</span>
+</div>
+<div class="err" id="err"></div>
+
+<div class="card" id="clientsCard">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+    <h3 style="margin:0">CLIENTS</h3>
+    <div style="display:flex;gap:8px;align-items:center">
+      <input id="nc_code" placeholder="CODE" style="width:90px">
+      <input id="nc_name" placeholder="Name" style="width:150px">
+      <input id="nc_pin" placeholder="PIN" style="width:80px">
+      <button class="btn-blue" onclick="addClient()">+ Add Client</button>
+      <button class="btn-blue" onclick="document.getElementById('clientsCsv').click()">&#11014; Upload Excel</button>
+      <input type="file" id="clientsCsv" accept=".csv" style="display:none" onchange="uploadClientsCsv(this)">
+      <button class="btn-blue" onclick="downloadClientsCsv()">&#11015; Download Excel</button>
+    </div>
+  </div>
+  <div id="clientTable"><div style="color:var(--muted);padding:6px">Loading clients&hellip;</div></div>
+</div>
+
+<div class="card">
+  <h3>SETTINGS</h3>
+  <div class="strip">
+    <div class="field"><label>Market</label><select id="s_exchange"><option>NSE</option><option>BSE</option></select></div>
+    <div class="field"><label>Product</label><select id="s_product"><option>INTRADAY</option><option>DELIVERY</option></select></div>
+    <div class="field"><label>Order Type</label><select id="s_ordertype"><option>LIMIT</option><option>MARKET</option></select></div>
+    <div class="field"><label>Price Diff Mode</label><select><option>Absolute (&#8377;)</option><option>Percent (%)</option></select></div>
+    <div class="field"><label>Default Qty</label><input type="number" id="s_qty" value="1000"></div>
+    <div class="field"><label>Tick Size</label><input type="number" id="s_tick" value="0.05" step="0.05"></div>
+    <div class="field"><label>Valid Till</label><select id="s_validity"><option>DAY</option><option>IOC</option></select></div>
+    <button class="btn-green" onclick="saveSettings()">&#10004; Apply to All</button>
+    <button class="btn-blue" onclick="saveSettings()">&#128190; Save Template</button>
+  </div>
+</div>
+
+<div class="card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+    <h3 style="margin:0">STOCK RULES (EDITABLE FOR TODAY)</h3>
+    <div style="display:flex;gap:8px">
+      <input id="newSymbol" placeholder="SYMBOL" style="width:110px">
+      <button class="btn-blue" onclick="addStock()">+ Add Stock</button>
+      <button class="btn-blue" onclick="document.getElementById('csvFile').click()">&#11015; Load from Excel</button>
+      <input type="file" id="csvFile" accept=".csv" style="display:none" onchange="loadCsv(this)">
+      <button class="btn-blue" onclick="saveAll()">&#128190; Save Today's Settings</button>
+    </div>
+  </div>
+  <div id="stockTable"></div>
+  <div style="margin-top:10px"><button class="btn-grey small" onclick="loadDemo()">&#128200; Load demo stocks (DEMO DATA &mdash; not live prices)</button></div>
+</div>
+
+<div class="grid4">
+  <div class="card" id="quoteCard"><h3>Selected Stock: &mdash;</h3><div class="ltp-big">&#8377; &mdash;</div><div style="color:var(--muted)">Select a stock above</div></div>
+  <div class="card" id="rulesCard"><h3>Edit Trading Rules</h3><div style="color:var(--muted)">Select a stock above</div></div>
+  <div class="card" id="ladderCard"><h3>Price Ladder</h3><div style="color:var(--muted)">Select a stock above</div></div>
+  <div class="card" id="pnlCard"><h3>Position &amp; P&amp;L</h3><div style="color:var(--muted)">Select a stock above</div></div>
+</div>
+
+<div class="grid3">
+  <div class="card">
+    <h3>Order Entry (<span id="oeSym">&mdash;</span>)</h3>
+    <div style="display:flex;gap:8px;margin-bottom:8px">
+      <button class="btn-green" style="flex:1" disabled>BUY</button>
+      <button class="btn-red" style="flex:1" disabled>SELL</button>
+    </div>
+    <div class="field" style="margin-bottom:6px"><label style="color:var(--muted);font-size:11px">Quantity</label><input type="number" value="1000" disabled></div>
+    <div class="field" style="margin-bottom:6px"><label style="color:var(--muted);font-size:11px">Price Type</label><select disabled><option>LIMIT</option></select></div>
+    <div class="field" style="margin-bottom:10px"><label style="color:var(--muted);font-size:11px">Price (&#8377;)</label><input disabled></div>
+    <button class="btn-green" style="width:100%;margin-bottom:6px" disabled>Place Buy Order</button>
+    <button class="btn-red" style="width:100%" disabled>Place Sell Order</button>
+    <div class="note">&#128274; LIVE ORDERING DISABLED &mdash; SARAL API NOT VERIFIED</div>
+  </div>
+  <div class="card">
+    <h3>Orders (Today)</h3>
+    <div style="margin-bottom:8px">
+      <label style="color:var(--muted);font-size:11px">Simulate (paper only) &mdash; comma-separated prices for <span id="simSym">selected stock</span></label>
+      <div style="display:flex;gap:6px;margin-top:4px"><input id="simPrices" placeholder="e.g. 2489, 2492, 2490" style="flex:1"><button class="btn-blue small" onclick="simulate()">Simulate</button></div>
+    </div>
+    <table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Price</th><th>Status</th></tr></thead><tbody id="ordersBody"><tr><td colspan="6" style="color:var(--muted)">No orders yet...</td></tr></tbody></table>
+  </div>
+  <div class="card">
+    <h3>Trade Log (Today)</h3>
+    <table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Qty</th><th>Price</th><th>P&amp;L</th></tr></thead><tbody id="tradesBody"><tr><td colspan="6" style="color:var(--muted)">No trades yet...</td></tr></tbody></table>
+  </div>
+</div>
+
+<div class="footer" id="footerBar">
+  <span><span class="dot red"></span>SARAL API: <b>Not Connected</b></span>
+  <span>Market: <b>&mdash;</b></span>
+  <span>Total Stocks: <b id="fTotal">0</b></span>
+  <span>Active: <b id="fActive">0</b></span>
+  <span>Total Inventory Value: <b>&#8377; 0.00</b></span>
+  <span>Today's Realized P&amp;L: <b id="fReal" class="pos">&#8377; 0.00</b></span>
+  <span>Today's Unrealized P&amp;L: <b id="fUnreal">&#8377; &mdash;</b></span>
+</div>
+<div class="note" style="margin-top:8px">Demo / paper-trading template only. No live prices (feed: NO FEED); live ordering is disabled server-side (POST /api/orders returns 403). Nothing real trades here.</div>
+
+<script>
+const API = "http://127.0.0.1:8100";
+let authToken = null, me = null;
+let state = null, selected = null;
+let rulesRenderedFor = null;  // symbol the rules panel was last rendered for
+let sessions = {};       // symbol -> session row from GET /api/sessions
+let sessionStates = {};  // symbol -> /api/sessions/{id}/state payload
+const fmt = n => n==null ? "&mdash;" : Number(n).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});
+
+setInterval(()=>{document.getElementById("clock").textContent=new Date().toLocaleTimeString("en-GB");},1000);
+
+async function api(path, method="GET", body=null){
+  const headers={"Content-Type":"application/json"};
+  if(authToken) headers["Authorization"]="Bearer "+authToken;
+  const r = await fetch(API+path,{method,headers,body:body?JSON.stringify(body):null});
+  if(!r.ok){const t=await r.text();throw new Error(r.status+" "+t);}
+  return r.json();
+}
+function showErr(m){document.getElementById("err").textContent=m||"";}
+
+// ---------------- silent operator login (no prompt) ----------------
+async function autoLogin(){
+  const candidates=[["RAJESH","1111"],["ALPHA","2222"]];
+  for(const [code,pin] of candidates){
+    try{
+      const r=await api("/api/auth/login","POST",{client_code:code,pin:pin});
+      authToken=r.access_token; me=r.client;
+      document.getElementById("who").textContent="\uD83D\uDC51 OWNER VIEW \u2014 "+me.client_code;
+      return;
+    }catch(e){
+      if((e.message||"").indexOf("fetch")>=0) throw e; // backend offline: don't try fallbacks
+    }
+  }
+  // no known client worked — create the default owner client and log in
+  try{ await api("/api/clients","POST",{client_code:"OWNER",name:"Owner",pin:"0000"}); }catch(e){}
+  const r=await api("/api/auth/login","POST",{client_code:"OWNER",pin:"0000"});
+  authToken=r.access_token; me=r.client;
+  document.getElementById("who").textContent="\uD83D\uDC51 OWNER VIEW \u2014 "+me.client_code;
+}
+
+// ---------------- clients card ----------------
+async function refreshClients(){
+  if(!authToken) return;
+  try{
+    const list=await api("/api/clients");
+    renderClients(list);
+  }catch(e){ /* offline banner handled by refresh() */ }
+}
+function renderClients(list){
+  const el=document.getElementById("clientTable");
+  if(!list.length){el.innerHTML='<div style="color:var(--muted);padding:6px">No clients yet.</div>';return;}
+  // preserve a focused holdings editor input across the 5s re-render
+  const ae=document.activeElement;
+  const focus=(ae && ae.tagName==="INPUT" && el.contains(ae) && ae.id)
+    ? {id:ae.id, value:ae.value} : null;
+  let h='<table><thead><tr><th>Client Code</th><th>Name</th><th>Strategy</th><th>Token Status</th><th>Holdings</th><th>Paper Holdings (demo)</th><th>Action</th></tr></thead><tbody>';
+  list.forEach(c=>{
+    const ts=c.token_status||{};
+    const pill=ts.generated_today
+      ?'<span class="status-pill token-pill token-on">🟢 TOKEN ACTIVE</span>'
+      :'<span class="status-pill token-pill token-off">🔴 TOKEN EXPIRED / NOT GENERATED</span>';
+    const exp=ts.expires_at?'<div style="color:var(--muted);font-size:10px;margin-top:3px">expires '+String(ts.expires_at).replace("T"," ").slice(0,16)+'</div>':"";
+    const hPill=c.blocked
+      ?'<span class="status-pill token-pill token-off">🔴 INSUFFICIENT HOLDINGS</span>'
+      :'<span class="status-pill token-pill token-on">🟢 READY</span>';
+    const ph=(c.paper_holdings&&c.paper_holdings[0])||{};
+    h+=`<tr><td><b>${c.client_code}</b></td><td>${c.name}</td><td>Price Ladder</td><td>${pill}${exp}</td><td>${hPill}</td>
+      <td><input id="ph_sym_${c.id}" placeholder="TCS" value="${ph.symbol||""}" style="width:70px"> <input id="ph_qty_${c.id}" type="number" placeholder="qty" value="${ph.qty!=null?ph.qty:""}" style="width:90px"> <button class="btn-blue small" onclick="setHoldings(${c.id})">Set</button></td>
+      <td><button class="btn-green small" onclick="genToken(${c.id})">Generate Token</button></td></tr>`;
+  });
+  el.innerHTML=h+'</tbody></table>';
+  if(focus){
+    const n=document.getElementById(focus.id);
+    if(n){ n.value=focus.value; n.focus(); }
+  }
+}
+async function genToken(id){
+  try{ await api("/api/clients/"+id+"/token","POST"); refreshClients(); }
+  catch(e){ showErr("Token generation failed: "+e.message); }
+}
+async function setHoldings(id){
+  const sym=document.getElementById("ph_sym_"+id).value.trim().toUpperCase();
+  const qty=parseInt(document.getElementById("ph_qty_"+id).value,10);
+  if(!sym||isNaN(qty)||qty<0){showErr("Holdings: symbol and non-negative qty required");return;}
+  try{
+    await api("/api/paper-holdings","POST",{client_id:id,symbol:sym,qty:qty});
+    showErr(""); refreshClients();
+  }catch(e){showErr("Set holdings failed: "+e.message);}
+}
+async function addClient(){
+  const code=document.getElementById("nc_code").value.trim().toUpperCase();
+  const name=document.getElementById("nc_name").value.trim();
+  const pin=document.getElementById("nc_pin").value.trim();
+  if(!code||!name||!pin){showErr("Client code, name and PIN are required");return;}
+  try{
+    await api("/api/clients","POST",{client_code:code,name:name,pin:pin});
+    document.getElementById("nc_code").value="";document.getElementById("nc_name").value="";document.getElementById("nc_pin").value="";
+    showErr(""); refreshClients();
+  }catch(e){showErr("Add client failed: "+e.message);}
+}
+function uploadClientsCsv(inp){
+  const f=inp.files[0]; if(!f)return;
+  const r=new FileReader();
+  r.onload=async e=>{
+    const lines=e.target.result.split(/\r?\n/).filter(l=>l.trim());
+    let existing=[];
+    try{ existing=(await api("/api/clients")).map(c=>c.client_code.toUpperCase()); }catch(err){}
+    for(let i=0;i<lines.length;i++){
+      const p=lines[i].split(",").map(x=>x.trim());
+      if(!p[0]||p[0].toLowerCase()==="client_code")continue; // header row
+      const code=p[0].toUpperCase();
+      if(existing.indexOf(code)>=0)continue; // skip duplicates
+      try{
+        await api("/api/clients","POST",{client_code:code,name:p[1]||code,pin:p[2]||"0000"});
+        existing.push(code);
+      }catch(err){}
+    }
+    inp.value="";
+    refreshClients();
+  };
+  r.readAsText(f);
+}
+function downloadClientsCsv(){
+  api("/api/clients").then(list=>{
+    let csv="client_code,name,strategy,generated_today,token_date,expires_at\n";
+    list.forEach(c=>{
+      const ts=c.token_status||{};
+      csv+=[c.client_code,c.name,"Price Ladder",ts.generated_today?"true":"false",
+            ts.token_date||"",ts.expires_at||""].join(",")+"\n";
+    });
+    const blob=new Blob([csv],{type:"text/csv"});
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download="clients_"+new Date().toISOString().slice(0,10)+".csv";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }).catch(e=>showErr("Export failed: "+e.message));
+}
+setInterval(refreshClients,5000);
+
+// ---------------- stocks mapped onto strategy configs ----------------
+// old page fields -> new strategy_config snapshot keys:
+// buyback_drop -> buyback_gap, sell_qty/buyback_qty -> qty_per_level (single),
+// max_shares_to_sell -> max_sell_reservation.
+function mapConfigRow(r){
+  const s=r.snapshot||{};
+  return {config_id:r.id, config_version:r.config_version, symbol:r.symbol,
+    enabled:r.active, exchange:"NSE",
+    reference_price:s.reference_price, sell_gap:s.sell_gap,
+    buyback_drop:s.buyback_gap,
+    sell_qty:s.qty_per_level, buyback_qty:s.qty_per_level,
+    max_shares_to_sell:s.max_sell_reservation!=null?s.max_sell_reservation:s.qty_per_level*10,
+    starting_inventory:s.starting_inventory};
+}
+function toSnapshot(c){
+  return {symbol:c.symbol, reference_price:Number(c.reference_price),
+    sell_gap:Number(c.sell_gap), buyback_gap:Number(c.buyback_drop),
+    qty_per_level:Number(c.sell_qty), starting_inventory:Number(c.starting_inventory),
+    max_sell_reservation:Number(c.max_shares_to_sell)};
+}
+
+async function refresh(){
+  if(!authToken){
+    try{ await autoLogin(); }
+    catch(e){ showErr("Backend offline — start: uvicorn backend.app.main:app --port 8100"); return; }
+  }
+  try{
+    const rows=await api("/api/strategies/config");
+    const bySym={};
+    rows.forEach(r=>{if(!bySym[r.symbol]||r.config_version>bySym[r.symbol].config_version)bySym[r.symbol]=r;});
+    const sessRows=await api("/api/sessions");
+    sessions={}; let eng="STOPPED";
+    sessRows.forEach(s=>{
+      if(s.symbol) sessions[s.symbol]=s;
+      if(s.state==="RUNNING")eng="RUNNING";
+      else if(s.state==="PAUSED"&&eng!=="RUNNING")eng="PAUSED";
+      else if(s.state==="EMERGENCY"&&eng==="STOPPED")eng="EMERGENCY";
+      else if(s.state==="BLOCKED"&&eng==="STOPPED")eng="BLOCKED";
+    });
+    sessionStates={};
+    await Promise.all(sessRows.map(async s=>{
+      try{ if(s.symbol) sessionStates[s.symbol]=await api("/api/sessions/"+s.id+"/state"); }catch(e){}
+    }));
+    const stocksArr=Object.values(bySym).map(r=>{
+      const c=mapConfigRow(r);
+      const st=sessionStates[c.symbol];
+      const q=st?st.quote:null;
+      const ledger=st?{inventory:st.inventory.confirmed,realized_pnl:st.pnl.realized,
+        total_sell_qty:st.inventory.sold,total_buy_qty:st.inventory.bought,
+        unrealized_pnl:null,avg_buy_price:null,avg_sell_price:null}:null;
+      return {config:c,ltp:q?q.ltp:null,bid:q?q.bid:null,ask:q?q.ask:null,
+        ltp_simulated:!!(q&&q.simulated),ledger};
+    });
+    state={stocks:stocksArr,engine_status:eng};
+    showErr("");
+    renderAll();
+  }catch(e){ showErr("Backend offline — start: uvicorn backend.app.main:app --port 8100"); }
+}
+setInterval(refresh,2000);
+
+function stocks(){return (state&&state.stocks)||[];}
+function cfgOf(s){return s.config||s;}
+
+function renderAll(){
+  renderBadges(); renderTable(); renderFooter();
+  if(!selected && stocks().length) selected = cfgOf(stocks()[0]).symbol;
+  renderPanels();
+}
+
+function renderBadges(){
+  const eng = state.engine_status||"STOPPED";
+  document.getElementById("engineBadge").textContent = "ENGINE: "+eng;
+  document.getElementById("engineBadge").className = "pill "+(eng==="RUNNING"?"green":(eng==="BLOCKED"||eng==="EMERGENCY")?"red":"amber");
+}
+
+function renderTable(){
+  const el=document.getElementById("stockTable");
+  const ss=stocks();
+  if(!ss.length){el.innerHTML='<div style="color:var(--muted);padding:10px">No stocks configured.</div>';return;}
+  // Never clobber an input the user is editing: capture focus before the
+  // innerHTML rebuild and restore it afterwards.
+  const ae=document.activeElement;
+  const focus=(ae && ae.tagName==="INPUT" && el.contains(ae) && ae.id)
+    ? {id:ae.id, value:ae.value, s:ae.selectionStart, e:ae.selectionEnd} : null;
+  let h='<table><thead><tr><th></th><th>Symbol</th><th>LTP (&#8377;)</th><th>Bid</th><th>Ask</th><th>Reference Price (&#8377;)</th><th>Sell Gap (&#8377;)</th><th>Buyback Gap (&#8377;)</th><th>Sell Qty</th><th>Buy Qty</th><th>Max Sell Qty</th><th>Inventory</th><th>Realized P&amp;L (&#8377;)</th><th>Status</th><th>Action</th></tr></thead><tbody>';
+  ss.forEach(s=>{
+    const c=cfgOf(s);
+    const ltp=s.ltp==null?"&mdash;":'<span class="pos mono">'+fmt(s.ltp)+'</span>'+(s.ltp_simulated?' <span class="pill amber" style="font-size:9px;padding:1px 5px">SIM</span>':"");
+    const pnl=s.ledger?s.ledger.realized_pnl:0;
+    const blk=sessionStates[c.symbol]&&sessionStates[c.symbol].state==="BLOCKED";
+    const statusPill=blk
+      ?'<span class="status-pill" style="background:#ff525222;color:var(--red)">BLOCKED</span>'
+      :`<span class="status-pill ${c.enabled?'st-active':'st-off'}">${c.enabled?'Active':'Inactive'}</span>`;
+    h+=`<tr class="${c.symbol===selected?'sel':''}" onclick="selected='${c.symbol}';renderPanels()">
+      <td><input type="checkbox" ${c.enabled?'checked':''} onclick="event.stopPropagation();toggleStock('${c.symbol}',this.checked)"></td>
+      <td><b>${c.symbol}</b></td><td>${ltp}</td><td>${s.bid==null?"&mdash;":fmt(s.bid)}</td><td>${s.ask==null?"&mdash;":fmt(s.ask)}</td>
+      <td><input type="number" id="cell-${c.symbol}-reference_price" step="0.05" value="${c.reference_price}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','reference_price',this.value)"></td>
+      <td><input type="number" id="cell-${c.symbol}-sell_gap" step="0.05" value="${c.sell_gap}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','sell_gap',this.value)"></td>
+      <td><input type="number" id="cell-${c.symbol}-buyback_drop" step="0.05" value="${c.buyback_drop}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','buyback_drop',this.value)"></td>
+      <td><input type="number" id="cell-${c.symbol}-sell_qty" value="${c.sell_qty}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','sell_qty',this.value)"></td>
+      <td><input type="number" id="cell-${c.symbol}-buyback_qty" value="${c.buyback_qty}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','buyback_qty',this.value)"></td>
+      <td><input type="number" id="cell-${c.symbol}-max_shares_to_sell" value="${c.max_shares_to_sell}" onclick="event.stopPropagation()" onchange="editField('${c.symbol}','max_shares_to_sell',this.value)"></td>
+      <td class="mono">${s.ledger?s.ledger.inventory:c.starting_inventory}</td>
+      <td class="mono ${pnl>=0?'pos':'neg'}">${fmt(pnl)}</td>
+      <td>${statusPill}</td>
+      <td class="row-btns"><button class="btn-grey small" onclick="event.stopPropagation();selected='${c.symbol}';renderPanels()">Edit</button>
+      <button class="btn-red small" onclick="event.stopPropagation();delStock('${c.symbol}')">&#128465;</button></td></tr>`;
+  });
+  el.innerHTML=h+'</tbody></table>';
+  if(focus){
+    const n=document.getElementById(focus.id);
+    if(n){
+      n.value=focus.value;
+      n.focus();
+      try{n.setSelectionRange(focus.s,focus.e);}catch(e){}
+    }
+  }
+}
+
+async function editField(sym,field,val){
+  const s=stocks().find(x=>cfgOf(x).symbol===sym); if(!s)return;
+  const c=Object.assign({},cfgOf(s)); c[field]=Number(val);
+  try{
+    const body=Object.assign(toSnapshot(c),{active:c.enabled});
+    await api("/api/strategies/config/"+c.config_id,"PUT",body);
+    refresh();
+  }catch(e){showErr("Save failed: "+e.message);}
+}
+async function toggleStock(sym,on){
+  const s=stocks().find(x=>cfgOf(x).symbol===sym); if(!s)return;
+  const c=cfgOf(s);
+  try{
+    const body=Object.assign(toSnapshot(c),{active:on});
+    await api("/api/strategies/config/"+c.config_id,"PUT",body);
+    refresh();
+  }catch(e){showErr(e.message);}
+}
+async function addStock(){
+  const sym=document.getElementById("newSymbol").value.trim().toUpperCase(); if(!sym)return;
+  const c={symbol:sym,reference_price:100,sell_gap:1,buyback_drop:0.5,sell_qty:100,buyback_qty:100,max_shares_to_sell:500,starting_inventory:1000};
+  try{ await api("/api/strategies/config","POST",toSnapshot(c)); refresh(); }catch(e){showErr(e.message);}
+}
+async function delStock(sym){ if(!confirm("Remove "+sym+"?"))return;
+  const s=stocks().find(x=>cfgOf(x).symbol===sym); if(!s)return;
+  try{ await api("/api/strategies/config/"+cfgOf(s).config_id,"DELETE"); if(selected===sym){selected=null;rulesRenderedFor=null;} refresh(); }
+  catch(e){showErr("Remove failed: "+e.message);}
+}
+function saveAll(){ refresh(); alert("All edits are already saved automatically on change."); }
+
+// ---------------- rules panel: explicit save / reset ----------------
+function _ruleVal(id, fallback){
+  const el=document.getElementById(id);
+  const v=el?parseFloat(el.value):NaN;
+  return isNaN(v)?fallback:v;
+}
+async function saveRules(){
+  if(!selected)return;
+  const s=stocks().find(x=>cfgOf(x).symbol===selected); if(!s)return;
+  const c=cfgOf(s);
+  const body=toSnapshot({
+    symbol:selected,
+    reference_price:_ruleVal("r_reference_price",c.reference_price),
+    sell_gap:_ruleVal("r_sell_gap",c.sell_gap),
+    buyback_drop:_ruleVal("r_buyback_drop",c.buyback_drop),
+    sell_qty:_ruleVal("r_sell_qty",c.sell_qty),
+    starting_inventory:_ruleVal("r_starting_inventory",c.starting_inventory),
+    max_shares_to_sell:_ruleVal("r_max_shares_to_sell",c.max_shares_to_sell),
+  });
+  body.active=c.enabled;
+  try{
+    await api("/api/strategies/config/"+c.config_id,"PUT",body);
+    const tick=document.getElementById("savedTick");
+    if(tick){ tick.style.opacity=1; setTimeout(()=>{tick.style.opacity=0;},1600); }
+    refresh();  // rules panel keeps the just-saved values (no re-render)
+  }catch(e){showErr("Save failed: "+e.message);}
+}
+function resetRules(){
+  rulesRenderedFor=null;  // force re-render from last saved config
+  renderPanels();
+}
+
+async function loadDemo(){
+  const demo=[
+    {symbol:"RELIANCE",reference_price:2486,sell_gap:3,buyback_drop:1.5,sell_qty:1000,buyback_qty:1000,max_shares_to_sell:5000,starting_inventory:20000},
+    {symbol:"HDFCBANK",reference_price:1738,sell_gap:2,buyback_drop:1,sell_qty:1000,buyback_qty:1000,max_shares_to_sell:5000,starting_inventory:10000},
+    {symbol:"TCS",reference_price:3418,sell_gap:5,buyback_drop:2,sell_qty:500,buyback_qty:500,max_shares_to_sell:2500,starting_inventory:5000},
+    {symbol:"INFY",reference_price:1650,sell_gap:4,buyback_drop:1.5,sell_qty:1000,buyback_qty:1000,max_shares_to_sell:5000,starting_inventory:10000},
+    {symbol:"ICICIBANK",reference_price:1285,sell_gap:2.5,buyback_drop:1,sell_qty:1000,buyback_qty:1000,max_shares_to_sell:5000,starting_inventory:8000}];
+  for(const d of demo){
+    try{ await api("/api/strategies/config","POST",toSnapshot(d));}catch(e){}
+  }
+  refresh();
+}
+
+function loadCsv(inp){
+  const f=inp.files[0]; if(!f)return;
+  const r=new FileReader();
+  r.onload=async e=>{
+    const lines=e.target.result.split(/\r?\n/).filter(l=>l.trim());
+    for(let i=0;i<lines.length;i++){
+      const p=lines[i].split(",").map(x=>x.trim());
+      if(isNaN(parseFloat(p[1])))continue; // header
+      const c={symbol:p[0].toUpperCase(),reference_price:+p[1],sell_gap:+p[2],buyback_drop:+p[3],sell_qty:+p[4]||1000,buyback_qty:+p[5]||1000,max_shares_to_sell:+p[6]||5000,starting_inventory:+p[7]||10000};
+      try{await api("/api/strategies/config","POST",toSnapshot(c));}catch(err){}
+    }
+    refresh();
+  };
+  r.readAsText(f);
+}
+
+async function renderPanels(){
+  if(!selected)return;
+  const s=stocks().find(x=>cfgOf(x).symbol===selected); if(!s)return;
+  const c=cfgOf(s), led=s.ledger||{};
+  document.getElementById("oeSym").textContent=selected;
+  document.getElementById("simSym").textContent=selected;
+  // quote card
+  document.getElementById("quoteCard").innerHTML=`<h3>Selected Stock: ${selected}</h3>
+    <div class="ltp-big">${s.ltp==null?"&#8377; &mdash;":"&#8377; "+fmt(s.ltp)}</div>
+    <div style="color:var(--muted);margin-bottom:8px">${s.ltp_simulated?"SIMULATED DEMO PRICE":"NO FEED"}</div>
+    <div class="mini">
+      <div><label>Bid</label><b>${s.bid==null?"&mdash;":fmt(s.bid)}</b></div>
+      <div><label>Ask</label><b>${s.ask==null?"&mdash;":fmt(s.ask)}</b></div>
+      <div><label>Reference</label><b class="mono">${fmt(c.reference_price)}</b></div>
+      <div><label>Sell Gap</label><b class="mono">${fmt(c.sell_gap)}</b></div>
+      <div><label>Buyback Gap</label><b class="mono">${fmt(c.buyback_drop)}</b></div>
+      <div><label>Tick</label><b class="mono">0.05</b></div>
+    </div>`;
+  // rules card — rendered ONCE per selected stock (not on every poll), so
+  // typing is never interrupted. Saving is explicit via "Update Rules".
+  if(rulesRenderedFor!==selected){
+    rulesRenderedFor=selected;
+    document.getElementById("rulesCard").innerHTML=`<h3>Edit Trading Rules (${selected})</h3>
+    <div class="mini">
+      <div><label>Reference Price (&#8377;)</label><input type="number" id="r_reference_price" step="0.05" value="${c.reference_price}"></div>
+      <div><label>Sell Gap (&#8377;)</label><input type="number" id="r_sell_gap" step="0.05" value="${c.sell_gap}"></div>
+      <div><label>Buyback Gap (&#8377;)</label><input type="number" id="r_buyback_drop" step="0.05" value="${c.buyback_drop}"></div>
+      <div><label>Sell Qty</label><input type="number" id="r_sell_qty" value="${c.sell_qty}"></div>
+      <div><label>Buy Qty</label><input type="number" id="r_buyback_qty" value="${c.buyback_qty}"></div>
+      <div><label>Max Sell Qty</label><input type="number" id="r_max_shares_to_sell" value="${c.max_shares_to_sell}"></div>
+      <div><label>Starting Inventory</label><input type="number" id="r_starting_inventory" value="${c.starting_inventory}"></div>
+      <div><label>Daily Loss Limit (&#8377;)</label><input type="number" value="0"></div>
+      <div><label>Square Off Time</label><select><option>15:15</option><option>15:00</option></select></div>
+    </div>
+    <div style="margin-top:10px;display:flex;gap:8px;align-items:center"><button class="btn-green" onclick="saveRules()">Update Rules</button><button class="btn-blue" onclick="resetRules()">Reset</button><span id="savedTick" style="color:var(--green);opacity:0;transition:opacity .6s;font-size:12px;font-weight:700">Saved &#10003;</span></div>
+    <div class="note">Edits apply only when you click Update Rules; other stocks are never touched. Reset restores the last saved values.</div>`;
+  }
+  // ladder card
+  let ladHtml=`<h3>Price Ladder (${selected})</h3>`;
+  const st=sessionStates[selected];
+  if(st){
+    ladHtml+='<table><thead><tr><th>Level</th><th>Sell Price (&#8377;)</th><th>Buyback Price (&#8377;)</th><th>Qty</th><th>Filled</th><th>Status</th></tr></thead><tbody>';
+    (st.ladder_levels||[]).forEach(l=>{
+      const cls=l.state==="FILLED"?'st-done':(l.state==="OPEN"||l.state==="PARTIALLY_FILLED")?'st-active':'st-off';
+      ladHtml+=`<tr><td>${l.level}</td><td class="mono">${fmt(l.price)}</td><td class="mono">${fmt(l.price-c.buyback_drop)}</td><td class="mono">${l.qty}</td><td class="mono">${l.filled_qty}</td><td><span class="status-pill ${cls}">${l.state}</span></td></tr>`;
+    });
+    ladHtml+='</tbody></table>';
+  }else{
+    ladHtml+='<table><thead><tr><th>Level</th><th>Sell Price (&#8377;)</th><th>Buyback Price (&#8377;)</th><th>Qty</th><th>Status</th></tr></thead><tbody>';
+    for(let i=1;i<=6;i++){
+      const price=Number(c.reference_price)+i*Number(c.sell_gap);
+      ladHtml+=`<tr><td>${i}</td><td class="mono">${fmt(price)}</td><td class="mono">${fmt(price-Number(c.buyback_drop))}</td><td class="mono">${c.sell_qty}</td><td><span class="status-pill st-wait">Preview</span></td></tr>`;
+    }
+    ladHtml+='</tbody></table><div class="note">PREVIEW &mdash; start trading to generate the live ladder.</div>';
+  }
+  document.getElementById("ladderCard").innerHTML=ladHtml;
+  // pnl card
+  const tot=(led.realized_pnl||0)+(led.unrealized_pnl||0);
+  document.getElementById("pnlCard").innerHTML=`<h3>Position &amp; P&amp;L (${selected})</h3>
+    <div class="kv"><span>Current Inventory</span><b class="mono">${led.inventory!=null?led.inventory.toLocaleString("en-IN"):c.starting_inventory.toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Total Sold Qty</span><b class="mono">${(led.total_sell_qty||0).toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Total Bought Qty</span><b class="mono">${(led.total_buy_qty||0).toLocaleString("en-IN")}</b></div>
+    <div class="kv"><span>Avg Buy Price</span><b class="mono">${led.avg_buy_price?fmt(led.avg_buy_price):"&mdash;"}</b></div>
+    <div class="kv"><span>Avg Sell Price</span><b class="mono">${led.avg_sell_price?fmt(led.avg_sell_price):"&mdash;"}</b></div>
+    <div class="kv"><span>Unrealized P&amp;L (&#8377;)</span><b class="mono">${led.unrealized_pnl==null?"&mdash;":fmt(led.unrealized_pnl)}</b></div>
+    <div class="kv"><span>Realized P&amp;L (&#8377;)</span><b class="mono ${(led.realized_pnl||0)>=0?'pos':'neg'}">${fmt(led.realized_pnl||0)}</b></div>
+    <div class="kv"><span><b>Total P&amp;L (&#8377;)</b></span><b class="mono ${tot>=0?'pos':'neg'}" style="font-size:16px">${fmt(tot)}</b></div>`;
+  // orders + trades tables for the selected stock's session
+  const sess=sessions[selected];
+  if(sess){
+    try{
+      const orders=await api("/api/orders?session_id="+sess.id);
+      const ob=document.getElementById("ordersBody");
+      if(orders.length){
+        ob.innerHTML=orders.map(o=>`<tr><td class="mono">${(o.created_at||"").slice(11,19)}</td><td>${o.symbol}</td><td class="${o.side==='SELL'?'neg':'pos'}">${o.side}</td><td class="mono">${o.qty}</td><td class="mono">${fmt(o.limit_price)}</td><td>${o.status}${o.filled_qty?(" "+o.filled_qty+"/"+o.qty):""}</td></tr>`).join("");
+      }
+    }catch(e){}
+    try{
+      const cycles=await api("/api/pnl/cycles?session_id="+sess.id);
+      const tb=document.getElementById("tradesBody");
+      if(cycles.length){
+        tb.innerHTML=cycles.map(t=>`<tr><td class="mono">${(t.created_at||"").slice(11,19)}</td><td>${selected}</td><td class="pos">CYCLE</td><td class="mono">${t.matched_qty}</td><td class="mono">${fmt(t.sell_exec_price)}</td><td class="mono ${t.cycle_pnl>=0?'pos':'neg'}">${fmt(t.cycle_pnl)}</td></tr>`).join("");
+      }
+    }catch(e){}
+  }
+}
+
+function renderFooter(){
+  const ss=stocks();
+  document.getElementById("fTotal").textContent=ss.length;
+  document.getElementById("fActive").textContent=ss.filter(s=>cfgOf(s).enabled).length;
+  const real=ss.reduce((a,s)=>a+((s.ledger&&s.ledger.realized_pnl)||0),0);
+  const fr=document.getElementById("fReal"); fr.textContent="\u20B9 "+fmt(real); fr.className=real>=0?"pos":"neg";
+}
+
+async function trading(action){
+  try{
+    if(action==="start"){
+      const ss=stocks().filter(s=>cfgOf(s).enabled);
+      if(!ss.length){showErr("No active stocks to start.");return;}
+      for(const s of ss){
+        const c=cfgOf(s);
+        const existing=sessions[c.symbol];
+        if(existing){
+          if(existing.state==="PAUSED")
+            await api("/api/strategies/"+existing.id+"/resume","POST");
+          continue;
+        }
+        const sess=await api("/api/strategies/sessions","POST",{config_id:c.config_id});
+        await api("/api/strategies/"+sess.id+"/start","POST");
+      }
+    }else if(action==="emergency-stop"){
+      for(const s of Object.values(sessions)){
+        try{ await api("/api/strategies/"+s.id+"/emergency-stop","POST"); }catch(e){}
+      }
+    }
+    refresh();
+  }catch(e){showErr(e.message);}
+}
+async function simulate(){
+  if(!selected){showErr("Select a stock first");return;}
+  const sess=sessions[selected];
+  if(!sess){showErr("Start trading first — simulation drives the paper session via POST /api/sessions/{id}/fills.");return;}
+  const prices=document.getElementById("simPrices").value.split(",").map(x=>parseFloat(x.trim())).filter(x=>!isNaN(x));
+  if(!prices.length){showErr("Enter prices like: 2489, 2492, 2490");return;}
+  try{
+    for(const p of prices.sort((a,b)=>a-b)){
+      const st=await api("/api/sessions/"+sess.id+"/state");
+      const open=(st.active_sell_orders||[]).slice().sort((a,b)=>a.price-b.price);
+      const target=open.find(o=>o.price<=p);
+      if(target){
+        await api("/api/sessions/"+sess.id+"/fills","POST",
+          {order_ref:target.order_ref,qty:target.remaining_qty,price:target.price});
+      }
+    }
+    refresh();
+  }catch(e){showErr(e.message);}
+}
+async function saveSettings(){ alert("Settings saved (global strip is visual; per-stock rules save automatically)."); }
+
+refresh();
+</script>
+</body>
+</html>

@@ -88,11 +88,11 @@ logger = logging.getLogger("NakedCEBacktest")
 @dataclass
 class BacktestConfig:
     # Paths
-    spot_csv: str = r"E:\strategy testing\NIFTY_SPOT_15M_2021_LATEST (1).csv"
+    spot_csv: str = r"E:\strategy testing\NIFTY_SPOT_15M_2021_2026_MERGED.csv"
     vix_csv: str = r"E:\strategy testing\INDIA VIX_minute.csv"
     option_data_root: str = r"E:\option data"
     output_dir: str = r"E:\strategy testing"
-    output_name: str = "naked_ce_vix_expday_1515_backtest"
+    output_name: str = "naked_ce_vix_expday_1515_backtest_2023_2026"
 
     # Strategy parameters
     otm_pct: float = 0.03
@@ -100,6 +100,7 @@ class BacktestConfig:
     qty_lots: int = 1
     lot_size: int = 65
     use_hedge: bool = False
+    use_vix_filter: bool = False
 
     # Costs per executed side (SELL or BUY).
     brokerage_per_side: float = 20.0
@@ -330,6 +331,11 @@ def load_option_day(date_obj: date, option_root: str) -> Optional[pd.DataFrame]:
         if not chunks:
             return None
         df = pd.concat(chunks, ignore_index=True).sort_values(["Ticker", "timestamp"]).reset_index(drop=True)
+        # Some source files contain rows from neighbouring dates; keep only the
+        # requested trading day so all intraday lookups stay on the correct date.
+        df = df[df["timestamp"].dt.date == date_obj]
+        if df.empty:
+            return None
     except Exception as e:
         logger.error(f"Failed to read option CSV {path}: {e}")
         return None
@@ -569,9 +575,11 @@ def get_option_expiry_exit_price(
         return None
     ts = datetime.combine(option_chain["timestamp"].iloc[0].date(), EXIT_EXECUTION_TIME)
     sub = sub[sub["timestamp"] >= ts]
-    if sub.empty:
-        return None
-    return float(sub.iloc[0]["Close"])
+    if not sub.empty:
+        return float(sub.iloc[0]["Close"])
+    # Fallback: the strike may stop trading before 15:15 on expiry day
+    # (e.g. top-of-chain strikes). Use the last available print of the day.
+    return float(sub_all.iloc[-1]["Close"]) if not (sub_all := option_chain[option_chain["Ticker"] == ticker]).empty else None
 
 
 def select_ce_strike(
@@ -912,7 +920,11 @@ def run_monthly_cycle(
     entry_spot = float(spot_series["Close"])
 
     # VIX filter at the 9:45 decision point
-    vix_ok, vix_val = vix_filter_passes(vix_df, entry_date)
+    vix_ok, vix_val = (
+        vix_filter_passes(vix_df, entry_date)
+        if config.use_vix_filter
+        else (True, None)
+    )
     if not vix_ok:
         logs.append(
             f"  SKIP entry on {entry_date:%Y-%m-%d}: VIX={vix_val if vix_val is not None else 'N/A'} "
@@ -1000,7 +1012,11 @@ def run_monthly_cycle(
                 logs.append(f"  {d:%Y-%m-%d}: no spot data, skipping re-entry")
                 continue
             day_spot = float(spot_series["Close"])
-            vix_ok, vix_val = vix_filter_passes(vix_df, d)
+            vix_ok, vix_val = (
+                vix_filter_passes(vix_df, d)
+                if config.use_vix_filter
+                else (True, None)
+            )
             if not vix_ok:
                 logs.append(
                     f"  {d:%Y-%m-%d}: VIX={vix_val if vix_val is not None else 'N/A'} "

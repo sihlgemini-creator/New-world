@@ -1,0 +1,39 @@
+# RSI Strategy 2 configuration.
+# Data
+data_3m: "NIFTY_SPOT_RESAMPLED_2024_2026_1_TO_15M/NIFTY_SPOT_3M_2024_2026.csv"
+data_15m: "NIFTY_SPOT_RESAMPLED_2024_2026_1_TO_15M/NIFTY_SPOT_15M_2024_2026.csv"
+datetime_col: "Datetime"
+
+# Candles (minutes). Datetime label = candle OPEN time.
+candle_minutes_3m: 3
+candle_minutes_15m: 15
+
+# RSI
+trend_rsi_length: 9      # 15-minute RSI length
+entry_rsi_length: 14     # 3-minute RSI length (platform default)
+
+# Thresholds (strict inequalities; equality never triggers)
+trend_long_threshold: 50.0    # 15m RSI > 50 -> long bias
+trend_short_threshold: 50.0   # 15m RSI < 50 -> short bias
+long_entry_threshold: 55.0    # 3m RSI > 55 -> LONG entry
+short_entry_threshold: 45.0   # 3m RSI < 45 -> SHORT entry
+long_exit_threshold: 50.0     # 3m RSI < 50 -> LONG exit
+short_exit_threshold: 50.0    # 3m RSI > 50 -> SHORT exit
+
+# Position management
+allow_reversal: false
+# Strict direction alternation: after a LONG closes, next entry must be SHORT;
+# after a SHORT closes, next entry must be LONG. First trade may be either side.
+alternate_directions: true
+
+# Execution model: "next_open" = execute at the OPEN of the next 3m candle
+# after the signal candle closes.
+execution: "next_open"
+
+# Trading costs (points, per unit). Slippage applies to each fill;
+# brokerage is a flat per-trade cost applied once per round trip.
+slippage_points: 0.50
+brokerage_per_trade: 40.0
+
+# Outputs
+output_dir: "rsi_strategy2/output"

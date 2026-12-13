@@ -1,0 +1,27 @@
+============================================================
+9M HAWKES BAND STRATEGY - FINAL REPORT
+============================================================
+Hawkes parameters: {'K': 2.5, 'VOL_MULTIPLIER': 2.5, 'ROLLING_WINDOW': 10, 'DECAY': 0.9, 'NORM_WINDOW': 200, 'VOL_MEAN_WINDOW': 50}
+Signal band: 1.0 < H_t < 4.0
+Holding period: 20 bars
+Data period: 2021-01-03 18:00:00 to 2026-09-11 16:48:00
+Total bars: 218,488
+
+Total signals: 331
+Total trades: 331
+BUY trades: 161
+SELL trades: 170
+Win rate: 55.59%
+BUY win rate: 57.14%
+SELL win rate: 54.12%
+Average return: 0.0267%
+Median return: 0.0349%
+Total return: 8.83%
+Profit factor: 1.245
+Expectancy: 0.0267%
+Max drawdown: -4.29%
+Sharpe: 0.573
+Sortino: 0.673
+Avg holding bars: 20.0
+Avg holding minutes: 180.0
+============================================================

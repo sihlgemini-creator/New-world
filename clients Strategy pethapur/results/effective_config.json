@@ -1,0 +1,44 @@
+{
+  "paths": {
+    "st_a": "NSE_NIFTY, 30 st 7.3.csv",
+    "st_b": "NSE_NIFTY, 30, tf st 7,2.csv",
+    "option_raw_root": "E:/option data",
+    "cache_dir": "data_cache",
+    "results_dir": "results"
+  },
+  "strategy": {
+    "candle_minutes": 30,
+    "session_start": "09:15",
+    "session_end": "15:30",
+    "short_target": 50.0,
+    "short_lots": 2,
+    "hedge_target": 10.0,
+    "hedge_lots": 1,
+    "next_expiry_target": 100.0,
+    "next_expiry_lots": 1,
+    "max_deviation": 15.0,
+    "allow_overlap": false,
+    "expiry_exit_time": "15:15"
+  },
+  "costs": {
+    "cost_mode": "zero_cost",
+    "brokerage_per_order": 0.0,
+    "stt_sell_pct": 0.0,
+    "exchange_txn_pct": 0.0,
+    "gst_pct": 0.0,
+    "sebi_per_crore": 0.0,
+    "stamp_duty_buy_pct": 0.0,
+    "slippage_pct": 0.0,
+    "lot_size_mode": "fixed65",
+    "fixed_lot_size": 65,
+    "lot_sizes": {
+      "2022-01-01": 50,
+      "2024-04-26": 25,
+      "2024-11-20": 75,
+      "2025-12-31": 65
+    }
+  },
+  "report": {
+    "capital": 1000000.0
+  }
+}

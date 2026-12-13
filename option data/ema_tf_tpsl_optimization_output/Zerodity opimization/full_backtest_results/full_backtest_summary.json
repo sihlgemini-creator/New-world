@@ -1,0 +1,89 @@
+{
+  "strategy": "AlgoTest Lazy Leg Nifty 0DTE",
+  "backtest_period": "2021-01-07 to 2026-06-23",
+  "total_expiry_days": 283,
+  "total_trades": 874,
+  "performance": {
+    "net_profit_pts": 757.4,
+    "net_profit_rs": 37872.01,
+    "cagr_pct": 6.06,
+    "expiry_win_rate_pct": 43.46,
+    "trade_win_rate_pct": 40.27,
+    "profit_factor": 1.09,
+    "expectancy_pts": 0.87,
+    "sharpe_ratio": 0.72,
+    "sortino_ratio": 1.25,
+    "calmar_ratio": 0.38,
+    "max_drawdown_pts": 469.83,
+    "max_drawdown_pct": 16.11,
+    "return_dd_ratio": 1.61,
+    "avg_pnl_per_expiry_pts": 2.68,
+    "median_pnl_per_expiry_pts": -4.08,
+    "best_expiry_pts": 104.19,
+    "worst_expiry_pts": -303.43,
+    "max_winning_expiry_streak": 6,
+    "max_losing_expiry_streak": 8
+  },
+  "yearly_summary": [
+    {
+      "year": 2021,
+      "expiry_count": 50,
+      "trade_count": 144,
+      "expiry_win_rate": 46.0,
+      "pnl_pts": 477.04,
+      "pnl_rs": 23852.0,
+      "avg_pnl_per_expiry_pts": 9.54,
+      "cagr_pct": 23.85
+    },
+    {
+      "year": 2022,
+      "expiry_count": 51,
+      "trade_count": 164,
+      "expiry_win_rate": 35.29,
+      "pnl_pts": 76.91,
+      "pnl_rs": 3845.5,
+      "avg_pnl_per_expiry_pts": 1.51,
+      "cagr_pct": 3.85
+    },
+    {
+      "year": 2023,
+      "expiry_count": 52,
+      "trade_count": 164,
+      "expiry_win_rate": 40.38,
+      "pnl_pts": -14.24,
+      "pnl_rs": -712.0,
+      "avg_pnl_per_expiry_pts": -0.27,
+      "cagr_pct": -0.71
+    },
+    {
+      "year": 2024,
+      "expiry_count": 52,
+      "trade_count": 160,
+      "expiry_win_rate": 46.15,
+      "pnl_pts": 2.22,
+      "pnl_rs": 111.0,
+      "avg_pnl_per_expiry_pts": 0.04,
+      "cagr_pct": 0.11
+    },
+    {
+      "year": 2025,
+      "expiry_count": 53,
+      "trade_count": 162,
+      "expiry_win_rate": 45.28,
+      "pnl_pts": 171.85,
+      "pnl_rs": 8592.5,
+      "avg_pnl_per_expiry_pts": 3.24,
+      "cagr_pct": 8.59
+    },
+    {
+      "year": 2026,
+      "expiry_count": 25,
+      "trade_count": 80,
+      "expiry_win_rate": 52.0,
+      "pnl_pts": 43.62,
+      "pnl_rs": 2181.0,
+      "avg_pnl_per_expiry_pts": 1.74,
+      "cagr_pct": 2.18
+    }
+  ]
+}

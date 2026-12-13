@@ -1,0 +1,34 @@
+DHAN NIFTY 15-MIN OHLC DATA VALIDATION REPORT
+Generated: 2026-11-07 12:41:58 IST
+============================================================
+Mode:                      incremental update
+Total candles downloaded:  5289
+First candle timestamp:    2026-01-01 09:15:00
+Last candle timestamp:     2026-11-06 15:15:00
+Total trading days:        210
+
+QUALITY CHECKS
+------------------------------------------------------------
+Null OHLC values:                    0
+Invalid OHLC candles:                0
+Duplicate timestamps:                0
+Chronological order:                 True
+Non-15min intervals within sessions: 0
+Missing candles during market hours: 0
+Days with 15:30 close candle:        39
+Out-of-session candles:              0
+Future candles:                      0
+Failed API requests:                 0
+
+SUCCESSFULLY DOWNLOADED DATE RANGES
+------------------------------------------------------------
+  2026-10-31 -> 2026-11-07 (125 candles)
+
+FAILED DATE RANGES
+------------------------------------------------------------
+  (none)
+
+WEEKDAYS WITH NO CANDLES
+------------------------------------------------------------
+  NSE holidays (13): 2026-01-15, 2026-01-26, 2026-03-03, 2026-03-26, 2026-03-31, 2026-04-03, 2026-04-14, 2026-05-01, 2026-05-28, 2026-06-26, 2026-09-14, 2026-10-02, 2026-10-20
+  Suspicious non-holiday gaps (0): none

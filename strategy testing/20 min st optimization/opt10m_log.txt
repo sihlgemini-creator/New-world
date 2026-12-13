@@ -1,0 +1,139 @@
+12:20:57 Loading 1-minute data and building candles ...
+12:20:57 Data: 2021-01-01 09:15:00 -> 2026-10-21 15:29:00
+12:21:01 [CANDLES 10M] excluded 40 incomplete candles (missing 1-min bars)
+12:21:05 [CANDLES 20M] excluded 41 incomplete candles (missing 1-min bars)
+12:21:05 Candles: 10M=54336 20M=27150 | raw FVG signals=6334
+12:23:02 Precomputed 546 Supertrend series in 116s
+12:23:04 ATR length 5 done | 30/16380 sims | 3s elapsed
+12:23:07 ATR length 5 done | 60/16380 sims | 6s elapsed
+12:23:10 ATR length 5 done | 90/16380 sims | 9s elapsed
+12:23:13 ATR length 5 done | 120/16380 sims | 11s elapsed
+12:23:15 ATR length 5 done | 150/16380 sims | 14s elapsed
+12:23:18 ATR length 5 done | 180/16380 sims | 16s elapsed
+12:23:21 ATR length 5 done | 210/16380 sims | 19s elapsed
+12:23:24 ATR length 5 done | 240/16380 sims | 23s elapsed
+12:23:27 ATR length 5 done | 270/16380 sims | 26s elapsed
+12:23:31 ATR length 5 done | 300/16380 sims | 29s elapsed
+12:23:34 ATR length 5 done | 330/16380 sims | 32s elapsed
+12:23:37 ATR length 5 done | 360/16380 sims | 36s elapsed
+12:23:41 ATR length 5 done | 390/16380 sims | 39s elapsed
+12:23:44 ATR length 5 done | 420/16380 sims | 43s elapsed
+12:23:47 ATR length 5 done | 450/16380 sims | 46s elapsed
+12:23:51 ATR length 5 done | 480/16380 sims | 49s elapsed
+12:23:55 ATR length 5 done | 510/16380 sims | 54s elapsed
+12:24:00 ATR length 5 done | 540/16380 sims | 58s elapsed
+12:24:03 ATR length 5 done | 570/16380 sims | 62s elapsed
+12:24:07 ATR length 5 done | 600/16380 sims | 65s elapsed
+12:24:10 ATR length 5 done | 630/16380 sims | 69s elapsed
+12:27:10 ATR length 10 done | 3180/16380 sims | 248s elapsed
+12:27:11 ATR length 10 done | 3210/16380 sims | 250s elapsed
+12:27:13 ATR length 10 done | 3240/16380 sims | 252s elapsed
+12:27:15 ATR length 10 done | 3270/16380 sims | 254s elapsed
+12:27:17 ATR length 10 done | 3300/16380 sims | 256s elapsed
+12:27:19 ATR length 10 done | 3330/16380 sims | 258s elapsed
+12:27:21 ATR length 10 done | 3360/16380 sims | 260s elapsed
+12:27:23 ATR length 10 done | 3390/16380 sims | 262s elapsed
+12:27:25 ATR length 10 done | 3420/16380 sims | 264s elapsed
+12:27:28 ATR length 10 done | 3450/16380 sims | 266s elapsed
+12:27:30 ATR length 10 done | 3480/16380 sims | 268s elapsed
+12:27:32 ATR length 10 done | 3510/16380 sims | 270s elapsed
+12:27:34 ATR length 10 done | 3540/16380 sims | 272s elapsed
+12:27:36 ATR length 10 done | 3570/16380 sims | 274s elapsed
+12:27:38 ATR length 10 done | 3600/16380 sims | 276s elapsed
+12:27:40 ATR length 10 done | 3630/16380 sims | 278s elapsed
+12:27:42 ATR length 10 done | 3660/16380 sims | 280s elapsed
+12:27:44 ATR length 10 done | 3690/16380 sims | 282s elapsed
+12:27:46 ATR length 10 done | 3720/16380 sims | 285s elapsed
+12:27:48 ATR length 10 done | 3750/16380 sims | 287s elapsed
+12:27:50 ATR length 10 done | 3780/16380 sims | 289s elapsed
+12:31:11 ATR length 15 done | 6330/16380 sims | 490s elapsed
+12:31:13 ATR length 15 done | 6360/16380 sims | 492s elapsed
+12:31:15 ATR length 15 done | 6390/16380 sims | 494s elapsed
+12:31:18 ATR length 15 done | 6420/16380 sims | 496s elapsed
+12:31:20 ATR length 15 done | 6450/16380 sims | 499s elapsed
+12:31:23 ATR length 15 done | 6480/16380 sims | 501s elapsed
+12:31:25 ATR length 15 done | 6510/16380 sims | 504s elapsed
+12:31:28 ATR length 15 done | 6540/16380 sims | 506s elapsed
+12:31:30 ATR length 15 done | 6570/16380 sims | 509s elapsed
+12:31:35 ATR length 15 done | 6600/16380 sims | 514s elapsed
+12:31:39 ATR length 15 done | 6630/16380 sims | 518s elapsed
+12:31:43 ATR length 15 done | 6660/16380 sims | 521s elapsed
+12:31:46 ATR length 15 done | 6690/16380 sims | 525s elapsed
+12:31:49 ATR length 15 done | 6720/16380 sims | 528s elapsed
+12:31:52 ATR length 15 done | 6750/16380 sims | 530s elapsed
+12:31:54 ATR length 15 done | 6780/16380 sims | 533s elapsed
+12:31:57 ATR length 15 done | 6810/16380 sims | 536s elapsed
+12:31:59 ATR length 15 done | 6840/16380 sims | 538s elapsed
+12:32:02 ATR length 15 done | 6870/16380 sims | 541s elapsed
+12:32:05 ATR length 15 done | 6900/16380 sims | 544s elapsed
+12:32:10 ATR length 15 done | 6930/16380 sims | 549s elapsed
+12:36:00 ATR length 20 done | 9480/16380 sims | 778s elapsed
+12:36:02 ATR length 20 done | 9510/16380 sims | 781s elapsed
+12:36:05 ATR length 20 done | 9540/16380 sims | 783s elapsed
+12:36:07 ATR length 20 done | 9570/16380 sims | 785s elapsed
+12:36:09 ATR length 20 done | 9600/16380 sims | 788s elapsed
+12:36:12 ATR length 20 done | 9630/16380 sims | 790s elapsed
+12:36:14 ATR length 20 done | 9660/16380 sims | 793s elapsed
+12:36:16 ATR length 20 done | 9690/16380 sims | 795s elapsed
+12:36:19 ATR length 20 done | 9720/16380 sims | 797s elapsed
+12:36:21 ATR length 20 done | 9750/16380 sims | 800s elapsed
+12:36:24 ATR length 20 done | 9780/16380 sims | 802s elapsed
+12:36:26 ATR length 20 done | 9810/16380 sims | 805s elapsed
+12:36:29 ATR length 20 done | 9840/16380 sims | 807s elapsed
+12:36:32 ATR length 20 done | 9870/16380 sims | 810s elapsed
+12:36:35 ATR length 20 done | 9900/16380 sims | 813s elapsed
+12:36:37 ATR length 20 done | 9930/16380 sims | 816s elapsed
+12:36:40 ATR length 20 done | 9960/16380 sims | 819s elapsed
+12:36:44 ATR length 20 done | 9990/16380 sims | 822s elapsed
+12:36:47 ATR length 20 done | 10020/16380 sims | 825s elapsed
+12:36:49 ATR length 20 done | 10050/16380 sims | 828s elapsed
+12:36:52 ATR length 20 done | 10080/16380 sims | 830s elapsed
+12:40:33 ATR length 25 done | 12630/16380 sims | 1052s elapsed
+12:40:35 ATR length 25 done | 12660/16380 sims | 1054s elapsed
+12:40:38 ATR length 25 done | 12690/16380 sims | 1056s elapsed
+12:40:40 ATR length 25 done | 12720/16380 sims | 1058s elapsed
+12:40:42 ATR length 25 done | 12750/16380 sims | 1061s elapsed
+12:40:45 ATR length 25 done | 12780/16380 sims | 1063s elapsed
+12:40:47 ATR length 25 done | 12810/16380 sims | 1065s elapsed
+12:40:49 ATR length 25 done | 12840/16380 sims | 1068s elapsed
+12:40:52 ATR length 25 done | 12870/16380 sims | 1070s elapsed
+12:40:54 ATR length 25 done | 12900/16380 sims | 1072s elapsed
+12:40:56 ATR length 25 done | 12930/16380 sims | 1075s elapsed
+12:40:59 ATR length 25 done | 12960/16380 sims | 1077s elapsed
+12:41:01 ATR length 25 done | 12990/16380 sims | 1080s elapsed
+12:41:03 ATR length 25 done | 13020/16380 sims | 1082s elapsed
+12:41:06 ATR length 25 done | 13050/16380 sims | 1084s elapsed
+12:41:08 ATR length 25 done | 13080/16380 sims | 1087s elapsed
+12:41:10 ATR length 25 done | 13110/16380 sims | 1089s elapsed
+12:41:13 ATR length 25 done | 13140/16380 sims | 1091s elapsed
+12:41:15 ATR length 25 done | 13170/16380 sims | 1094s elapsed
+12:41:18 ATR length 25 done | 13200/16380 sims | 1096s elapsed
+12:41:20 ATR length 25 done | 13230/16380 sims | 1099s elapsed
+12:44:42 ATR length 30 done | 15780/16380 sims | 1300s elapsed
+12:44:44 ATR length 30 done | 15810/16380 sims | 1302s elapsed
+12:44:46 ATR length 30 done | 15840/16380 sims | 1305s elapsed
+12:44:49 ATR length 30 done | 15870/16380 sims | 1307s elapsed
+12:44:52 ATR length 30 done | 15900/16380 sims | 1310s elapsed
+12:44:55 ATR length 30 done | 15930/16380 sims | 1313s elapsed
+12:44:58 ATR length 30 done | 15960/16380 sims | 1316s elapsed
+12:45:01 ATR length 30 done | 15990/16380 sims | 1319s elapsed
+12:45:03 ATR length 30 done | 16020/16380 sims | 1322s elapsed
+12:45:06 ATR length 30 done | 16050/16380 sims | 1325s elapsed
+12:45:09 ATR length 30 done | 16080/16380 sims | 1328s elapsed
+12:45:12 ATR length 30 done | 16110/16380 sims | 1330s elapsed
+12:45:14 ATR length 30 done | 16140/16380 sims | 1333s elapsed
+12:45:17 ATR length 30 done | 16170/16380 sims | 1335s elapsed
+12:45:19 ATR length 30 done | 16200/16380 sims | 1337s elapsed
+12:45:21 ATR length 30 done | 16230/16380 sims | 1340s elapsed
+12:45:24 ATR length 30 done | 16260/16380 sims | 1343s elapsed
+12:45:27 ATR length 30 done | 16290/16380 sims | 1345s elapsed
+12:45:30 ATR length 30 done | 16320/16380 sims | 1348s elapsed
+12:45:32 ATR length 30 done | 16350/16380 sims | 1351s elapsed
+12:45:35 ATR length 30 done | 16380/16380 sims | 1354s elapsed
+12:45:35 Grid complete: 16380 simulations in 22.6 min
+12:45:42 Recommendations:
+   recommendation  atr_length  multiplier  wait_candles  train_score  train_conf_pct  train_confirmed  val_score  val_conf_pct  full_confirmed  full_conf_pct  full_avg_wait  oos_confirmed  oos_conf_pct  oos_avg_wait
+         BALANCED         5.0         1.0          10.0      708.395           99.83           1206.0    570.813         99.37          2239.0          99.73           0.05          721.0         99.72         0.046
+ MAX_CONFIRMATION         5.0         1.0          10.0      708.395           99.83           1206.0    570.813         99.37          2239.0          99.73           0.05          721.0         99.72         0.046
+ORIGINAL_BASELINE        10.0         3.0           4.0      491.312           73.84            827.0    384.660         71.43          1531.0          73.08           0.47          484.0         72.46         0.438
+12:45:43 All done in 24.8 min

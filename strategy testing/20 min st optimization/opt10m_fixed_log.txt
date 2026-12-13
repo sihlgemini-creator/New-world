@@ -1,0 +1,171 @@
+13:57:10 Loading 1-minute data and building candles ...
+13:57:14 [CANDLES 10M] excluded 40 incomplete candles (missing 1-min bars)
+13:57:18 [CANDLES 20M] excluded 41 incomplete candles (missing 1-min bars)
+13:57:18 Data: 2021-01-01 09:15:00 -> 2026-10-21 15:29:00 | 10M candles=54336 20M=27150 | raw FVG signals=6334
+13:57:25 Precomputed 546 Supertrend series in 7s
+13:57:27 ATR length 5 done | 10/5460 sims | 3s elapsed
+13:57:29 ATR length 5 done | 20/5460 sims | 5s elapsed
+13:57:31 ATR length 5 done | 30/5460 sims | 7s elapsed
+13:57:33 ATR length 5 done | 40/5460 sims | 9s elapsed
+13:57:36 ATR length 5 done | 50/5460 sims | 11s elapsed
+13:57:38 ATR length 5 done | 60/5460 sims | 13s elapsed
+13:57:40 ATR length 5 done | 70/5460 sims | 15s elapsed
+13:57:43 ATR length 5 done | 80/5460 sims | 18s elapsed
+13:57:45 ATR length 5 done | 90/5460 sims | 21s elapsed
+13:57:48 ATR length 5 done | 100/5460 sims | 23s elapsed
+13:57:50 ATR length 5 done | 110/5460 sims | 25s elapsed
+13:57:53 ATR length 5 done | 120/5460 sims | 28s elapsed
+13:57:55 ATR length 5 done | 130/5460 sims | 30s elapsed
+13:57:57 ATR length 5 done | 140/5460 sims | 32s elapsed
+13:57:59 ATR length 5 done | 150/5460 sims | 34s elapsed
+13:58:01 ATR length 5 done | 160/5460 sims | 37s elapsed
+13:58:04 ATR length 5 done | 170/5460 sims | 39s elapsed
+13:58:06 ATR length 5 done | 180/5460 sims | 41s elapsed
+13:58:08 ATR length 5 done | 190/5460 sims | 43s elapsed
+13:58:10 ATR length 5 done | 200/5460 sims | 45s elapsed
+13:58:12 ATR length 5 done | 210/5460 sims | 48s elapsed
+14:01:16 ATR length 10 done | 1060/5460 sims | 231s elapsed
+14:01:18 ATR length 10 done | 1070/5460 sims | 233s elapsed
+14:01:20 ATR length 10 done | 1080/5460 sims | 236s elapsed
+14:01:23 ATR length 10 done | 1090/5460 sims | 238s elapsed
+14:01:25 ATR length 10 done | 1100/5460 sims | 240s elapsed
+14:01:28 ATR length 10 done | 1110/5460 sims | 243s elapsed
+14:01:30 ATR length 10 done | 1120/5460 sims | 245s elapsed
+14:01:32 ATR length 10 done | 1130/5460 sims | 248s elapsed
+14:01:35 ATR length 10 done | 1140/5460 sims | 250s elapsed
+14:01:37 ATR length 10 done | 1150/5460 sims | 252s elapsed
+14:01:39 ATR length 10 done | 1160/5460 sims | 255s elapsed
+14:01:42 ATR length 10 done | 1170/5460 sims | 257s elapsed
+14:01:45 ATR length 10 done | 1180/5460 sims | 260s elapsed
+14:01:47 ATR length 10 done | 1190/5460 sims | 263s elapsed
+14:01:49 ATR length 10 done | 1200/5460 sims | 265s elapsed
+14:01:52 ATR length 10 done | 1210/5460 sims | 267s elapsed
+14:01:54 ATR length 10 done | 1220/5460 sims | 269s elapsed
+14:01:56 ATR length 10 done | 1230/5460 sims | 272s elapsed
+14:01:59 ATR length 10 done | 1240/5460 sims | 274s elapsed
+14:02:01 ATR length 10 done | 1250/5460 sims | 276s elapsed
+14:02:04 ATR length 10 done | 1260/5460 sims | 279s elapsed
+14:05:53 ATR length 15 done | 2110/5460 sims | 508s elapsed
+14:05:55 ATR length 15 done | 2120/5460 sims | 510s elapsed
+14:05:57 ATR length 15 done | 2130/5460 sims | 512s elapsed
+14:05:59 ATR length 15 done | 2140/5460 sims | 514s elapsed
+14:06:01 ATR length 15 done | 2150/5460 sims | 516s elapsed
+14:06:03 ATR length 15 done | 2160/5460 sims | 518s elapsed
+14:06:05 ATR length 15 done | 2170/5460 sims | 520s elapsed
+14:06:07 ATR length 15 done | 2180/5460 sims | 522s elapsed
+14:06:09 ATR length 15 done | 2190/5460 sims | 524s elapsed
+14:06:11 ATR length 15 done | 2200/5460 sims | 526s elapsed
+14:06:13 ATR length 15 done | 2210/5460 sims | 528s elapsed
+14:06:15 ATR length 15 done | 2220/5460 sims | 530s elapsed
+14:06:17 ATR length 15 done | 2230/5460 sims | 532s elapsed
+14:06:19 ATR length 15 done | 2240/5460 sims | 534s elapsed
+14:06:21 ATR length 15 done | 2250/5460 sims | 536s elapsed
+14:06:23 ATR length 15 done | 2260/5460 sims | 538s elapsed
+14:06:25 ATR length 15 done | 2270/5460 sims | 541s elapsed
+14:06:27 ATR length 15 done | 2280/5460 sims | 543s elapsed
+14:06:29 ATR length 15 done | 2290/5460 sims | 545s elapsed
+14:06:32 ATR length 15 done | 2300/5460 sims | 547s elapsed
+14:06:34 ATR length 15 done | 2310/5460 sims | 549s elapsed
+14:09:41 ATR length 20 done | 3160/5460 sims | 736s elapsed
+14:09:43 ATR length 20 done | 3170/5460 sims | 738s elapsed
+14:09:45 ATR length 20 done | 3180/5460 sims | 741s elapsed
+14:09:48 ATR length 20 done | 3190/5460 sims | 743s elapsed
+14:09:50 ATR length 20 done | 3200/5460 sims | 745s elapsed
+14:09:52 ATR length 20 done | 3210/5460 sims | 748s elapsed
+14:09:55 ATR length 20 done | 3220/5460 sims | 750s elapsed
+14:09:57 ATR length 20 done | 3230/5460 sims | 752s elapsed
+14:09:59 ATR length 20 done | 3240/5460 sims | 755s elapsed
+14:10:02 ATR length 20 done | 3250/5460 sims | 757s elapsed
+14:10:04 ATR length 20 done | 3260/5460 sims | 759s elapsed
+14:10:08 ATR length 20 done | 3270/5460 sims | 763s elapsed
+14:10:11 ATR length 20 done | 3280/5460 sims | 766s elapsed
+14:10:14 ATR length 20 done | 3290/5460 sims | 769s elapsed
+14:10:16 ATR length 20 done | 3300/5460 sims | 771s elapsed
+14:10:19 ATR length 20 done | 3310/5460 sims | 774s elapsed
+14:10:21 ATR length 20 done | 3320/5460 sims | 776s elapsed
+14:10:23 ATR length 20 done | 3330/5460 sims | 779s elapsed
+14:10:26 ATR length 20 done | 3340/5460 sims | 781s elapsed
+14:10:28 ATR length 20 done | 3350/5460 sims | 783s elapsed
+14:10:30 ATR length 20 done | 3360/5460 sims | 786s elapsed
+14:13:27 ATR length 25 done | 4210/5460 sims | 962s elapsed
+14:13:29 ATR length 25 done | 4220/5460 sims | 964s elapsed
+14:13:31 ATR length 25 done | 4230/5460 sims | 966s elapsed
+14:13:33 ATR length 25 done | 4240/5460 sims | 968s elapsed
+14:13:35 ATR length 25 done | 4250/5460 sims | 970s elapsed
+14:13:37 ATR length 25 done | 4260/5460 sims | 972s elapsed
+14:13:39 ATR length 25 done | 4270/5460 sims | 974s elapsed
+14:13:41 ATR length 25 done | 4280/5460 sims | 976s elapsed
+14:13:43 ATR length 25 done | 4290/5460 sims | 978s elapsed
+14:13:45 ATR length 25 done | 4300/5460 sims | 980s elapsed
+14:13:47 ATR length 25 done | 4310/5460 sims | 982s elapsed
+14:13:49 ATR length 25 done | 4320/5460 sims | 984s elapsed
+14:13:51 ATR length 25 done | 4330/5460 sims | 986s elapsed
+14:13:53 ATR length 25 done | 4340/5460 sims | 988s elapsed
+14:13:55 ATR length 25 done | 4350/5460 sims | 990s elapsed
+14:13:57 ATR length 25 done | 4360/5460 sims | 993s elapsed
+14:13:59 ATR length 25 done | 4370/5460 sims | 995s elapsed
+14:14:01 ATR length 25 done | 4380/5460 sims | 997s elapsed
+14:14:04 ATR length 25 done | 4390/5460 sims | 999s elapsed
+14:14:06 ATR length 25 done | 4400/5460 sims | 1001s elapsed
+14:14:08 ATR length 25 done | 4410/5460 sims | 1004s elapsed
+14:17:48 ATR length 30 done | 5260/5460 sims | 1223s elapsed
+14:17:50 ATR length 30 done | 5270/5460 sims | 1225s elapsed
+14:17:52 ATR length 30 done | 5280/5460 sims | 1228s elapsed
+14:17:55 ATR length 30 done | 5290/5460 sims | 1230s elapsed
+14:17:57 ATR length 30 done | 5300/5460 sims | 1233s elapsed
+14:18:00 ATR length 30 done | 5310/5460 sims | 1235s elapsed
+14:18:02 ATR length 30 done | 5320/5460 sims | 1238s elapsed
+14:18:05 ATR length 30 done | 5330/5460 sims | 1240s elapsed
+14:18:07 ATR length 30 done | 5340/5460 sims | 1243s elapsed
+14:18:10 ATR length 30 done | 5350/5460 sims | 1245s elapsed
+14:18:12 ATR length 30 done | 5360/5460 sims | 1248s elapsed
+14:18:15 ATR length 30 done | 5370/5460 sims | 1250s elapsed
+14:18:17 ATR length 30 done | 5380/5460 sims | 1253s elapsed
+14:18:20 ATR length 30 done | 5390/5460 sims | 1255s elapsed
+14:18:22 ATR length 30 done | 5400/5460 sims | 1258s elapsed
+14:18:26 ATR length 30 done | 5410/5460 sims | 1261s elapsed
+14:18:29 ATR length 30 done | 5420/5460 sims | 1264s elapsed
+14:18:31 ATR length 30 done | 5430/5460 sims | 1266s elapsed
+14:18:34 ATR length 30 done | 5440/5460 sims | 1269s elapsed
+14:18:36 ATR length 30 done | 5450/5460 sims | 1272s elapsed
+14:18:39 ATR length 30 done | 5460/5460 sims | 1274s elapsed
+14:18:39 Accounting invariant holds for all 5460 simulations.
+14:18:39 Vacuous (non-filtering) Supertrend combos disclosed, not recommended: 14
+14:18:39 Analysis A complete: 5460 simulations -> E:\strategy testing\20 min st optimization\10m_supertrend_optimization_results.csv
+14:18:39 Fixed cohort (Analysis B): 2262 eligible signals
+14:18:39 Cohort analysis 100/546 combos | 0s
+14:18:39 Cohort analysis 200/546 combos | 0s
+14:18:39 Cohort analysis 300/546 combos | 0s
+14:18:40 Cohort analysis 400/546 combos | 0s
+14:18:40 Cohort analysis 500/546 combos | 1s
+14:18:40 Analysis B complete: 546 combos -> E:\strategy testing\20 min st optimization\10m_supertrend_fixed_cohort_analysis.csv
+14:18:40 Recommendations:
+                 recommendation  atr_length  multiplier  wait_candles  eligible_signals  raw_fvg_signals  confirmed_total  immediate_confirmed  delayed_confirmed  expired  superseded  invalidated  pending_at_end  confirmation_pct  resolved_confirmation_pct  wilson_low_pct  wilson_high_pct  avg_wait_candles  median_wait_candles  avg_delay_min  supersession_pct  score  confirmed_buy  confirmed_sell                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  note
+                           FAST          17         1.0             1              2262             6334             2192                 2147                 45       70           0            0               0             96.91                      96.91           96.11            97.54             0.021                  0.0            3.0              0.00 98.225           1101            1091                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+                       BALANCED          17         1.0            10              2264             6334             2223                 2147                 76        9          32            0               0             98.19                      99.60           97.55            98.66             0.089                  0.0            4.8              1.41 99.002           1116            1107 Effectively tied with: ST(19,1.0) w10; ST(21,1.0) w10; ST(17,1.0) w8; ST(26,1.0) w10; ST(24,1.0) w10; ST(23,1.0) w10; ST(25,1.0) w10; ST(27,1.0) w10; ST(22,1.0) w10; ST(17,1.0) w7; ST(19,1.0) w8; ST(19,1.0) w7; ST(17,1.0) w4; ST(21,1.0) w8; ST(19,1.0) w4; ST(26,1.0) w8; ST(24,1.0) w8; ST(27,1.0) w8; ST(25,1.0) w8; ST(17,1.0) w3; ST(17,1.0) w6; ST(17,1.0) w5; ST(23,1.0) w8; ST(22,1.0) w8; ST(24,1.0) w7; ST(27,1.0) w7; ST(25,1.0) w7; ST(21,1.0) w7; ST(26,1.0) w7; ST(19,1.0) w3; ST(28,1.0) w10; ST(29,1.0) w10; ST(30,1.0) w10; ST(19,1.0) w5; ST(19,1.0) w6; ST(24,1.0) w4; ST(25,1.0) w4; ST(22,1.0) w7; ST(26,1.0) w4; ST(23,1.0) w7; ST(24,1.0) w3; ST(25,1.0) w3; ST(21,1.0) w4
+               MAX_CONFIRMATION          17         1.0            10              2264             6334             2223                 2147                 76        9          32            0               0             98.19                      99.60           97.55            98.66             0.089                  0.0            4.8              1.41 99.002           1116            1107                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 Waiting delay disclosed: avg 0.089 candles / 4.8 min.
+              ORIGINAL_BASELINE          10         3.0             4              2421             6334             1531                 1105                426      564         325            0               1             63.24                      73.08           61.30            65.14             0.465                  0.0           78.4             13.42 49.132            770             761                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    Existing production configuration.
+RAW_GRID_WINNER_NOT_RECOMMENDED           5         1.0            10              2263             6334             2239                 2195                 44        6          18            0               0             98.94                      99.73           98.43            99.29             0.049                  0.0            1.7              0.80    NaN           1123            1116                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             Highest raw confirmation rate on the grid; disclosed only - vacuous filter (accepts ~everything at once).
+14:18:40 Signal details exported for FAST ST(17,1.0) wait=1: 6334 rows
+14:18:41 Signal details exported for BALANCED ST(17,1.0) wait=10: 6334 rows
+14:18:42 Signal details exported for ORIGINAL_BASELINE ST(10,3.0) wait=4: 6334 rows
+14:18:44 Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+14:18:44 Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+14:18:45 Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+14:18:45 Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+14:18:47 HTML report written: E:\strategy testing\20 min st optimization\10m_supertrend_analysis.html
+14:18:47 1. Which ATR length gives the highest confirmation rate? -> ATR length 5 on average across the grid (mean confirmation 63.41%). Single best cell: ST(5,1.0) w10 at 98.94%.
+14:18:47 2. Which multiplier gives the highest confirmation rate? -> Multiplier 1.0 on average across the grid (mean 97.46%).
+14:18:47 3. Which combination confirms the most signals? -> ST(5,1.25) w10: 2223 confirmed signals (among non-vacuous, sufficiently sampled configs).
+14:18:47 4. How many signals confirm immediately? -> 2147 of 2223 confirmed signals for the BALANCED config ST(17,1.0) w10.
+14:18:47 5. How many first confirm after 1, 2, 3 and 4 candles? -> C1: 46, C2: 7, C3: 5, C4: 4 (BALANCED config, actual simulation).
+14:18:47 6. Additional signals confirmed by waiting 5, 6, 7, 8, 10 candles (beyond 4)? -> w5: +3; w6: +6; w7: +14; w8: +18; w10: +25 (fixed-cohort counterfactual for ST(17,1.0); cumulative +66 beyond candle 4).
+14:18:47 7. How many signals are superseded at each waiting window? -> w0: 0; w1: 0; w2: 12; w3: 12; w4: 23; w5: 23; w6: 27; w7: 27; w8: 30; w10: 32 (BALANCED Supertrend ST(17,1.0), actual simulation).
+14:18:47 8. Does waiting longer meaningfully improve confirmation? -> Fixed-cohort cumulative gain beyond 4 candles: +66 signals (3.0% relative to the 4-candle cumulative). Whether that is meaningful is a trading decision: each extra candle also adds entry delay (see delay chart).
+14:18:47 9. At which waiting period does the marginal benefit start declining? -> Marginal confirmations per window (fixed cohort): w0=+2147, w1=+45, w2=+7, w3=+6, w4=+4, w5=+3, w6=+3, w7=+8, w8=+4, w10=+7. Marginal benefit becomes negligible (<=5% of the immediate-candle gain) from window 1.
+14:18:47 10. Which configuration is best for FAST confirmation? -> ST(17,1.0) w1: 96.91% confirmation, avg wait 0.021 candles.
+14:18:47 11. Which configuration is best for BALANCED confirmation? -> ST(17,1.0) w10: 98.19% confirmation, 2223 confirmed, avg wait 0.089 candles (score 99.002).
+14:18:47 12. Which configuration maximizes confirmed signals? -> ST(17,1.0) w10: 2223 confirmed (98.19%), avg delay 4.8 min.
+14:18:47 13. Is the original ST(10, 3.0), wait=4 configuration competitive? -> Original: 63.24% confirmation, 1531 confirmed, avg wait 0.465 candles. BALANCED: 98.19%, 2223 confirmed. The original is beaten by the BALANCED recommendation on the composite score.
+14:18:47 14. Recommended settings based on the complete historical simulation? -> FAST: ST(17,1.0) w1; BALANCED: ST(17,1.0) w10; MAX_CONFIRMATION: ST(17,1.0) w10. REMINDER: these are full-history in-sample optima, not validated forecasts.
+14:18:47 All done in 21.5 min

@@ -1,0 +1,58 @@
+# Institutional Options Strategy Engine Configuration
+symbol: NIFTY
+entry_time: "09:25:00"
+exit_time: "15:25:00"
+no_new_reentry_after: "14:30:00"
+options_data_root: "f:\\Exit time option\\Algotest 0DTElogic and data\\Option data"
+spot_data_path: "f:\\Exit time option\\Algotest 0DTElogic and data\\NIFTY 50_minute.csv"
+dte: 0
+premium_tolerance: 15.0
+
+legs:
+  - leg_id: 1
+    position_type: SELL
+    option_type: CE
+    lots: 1
+    target_premium: 25.0
+    stop_loss_value: 15.0
+    stop_loss_type: "POINTS"
+    target_profit_value: 90.0
+    target_profit_type: "PERCENT"
+    reentry_limit: 1
+    reentry_type: "PREMIUM_DIFFERENCE"
+    reentry_momentum_pts: 2.0
+
+  - leg_id: 2
+    position_type: SELL
+    option_type: PE
+    lots: 1
+    target_premium: 25.0
+    stop_loss_value: 15.0
+    stop_loss_type: "POINTS"
+    target_profit_value: 90.0
+    target_profit_type: "PERCENT"
+    reentry_limit: 1
+    reentry_type: "PREMIUM_DIFFERENCE"
+    reentry_momentum_pts: 2.0
+
+  - leg_id: 3
+    position_type: SELL
+    option_type: PE
+    lots: 1
+    target_premium: 20.0
+    lazy_trigger_leg_id: 1
+    stop_loss_value: 10.0
+    stop_loss_type: "POINTS"
+    target_profit_value: 15.0
+    target_profit_type: "POINTS"
+
+  - leg_id: 4
+    position_type: SELL
+    option_type: CE
+    lots: 1
+    target_premium: 20.0
+    lazy_trigger_leg_id: 2
+    stop_loss_value: 10.0
+    stop_loss_type: "POINTS"
+    target_profit_value: 15.0
+    target_profit_type: "POINTS"

@@ -1,0 +1,24 @@
+{
+  "combo": "tp70_sl140_vix1315",
+  "closed": 191,
+  "skipped_by_vix": 148,
+  "net_pnl": 48035.000000000015,
+  "win_rate": 0.6858638743455497,
+  "profit_factor": 1.2230909722117402,
+  "risk_reward": 0.5601943384175909,
+  "largest_loss": -13416.0,
+  "max_drawdown": -28401.75,
+  "sharpe_daily": 0.6356362400732137,
+  "yearly": {
+    "2024": 2752.750000000012,
+    "2025": 21797.75,
+    "2026": 23484.5
+  },
+  "exit_mix": {
+    "SHORT_TP": 103,
+    "SIGNAL": 54,
+    "SHORT_SL": 26,
+    "EXPIRY_DAY": 7,
+    "RETRY/SHORT_TP": 1
+  }
+}

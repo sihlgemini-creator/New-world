@@ -1,0 +1,25 @@
+FUTURES + OPTION HEDGE BACKTEST SUMMARY
+========================================
+Configuration: Config1 240M HTF / 30M Entry
+Futures TP: +/- 0.60%  |  Futures SL: +/- 1.20%
+Hedge strike offset: 25 points from base 50-strike
+Total processed trades: 244
+
+COMBINED (FUTURES + HEDGE) RESULTS
+  Total net P&L (points): 1971.30
+  Win rate: 52.87%  (129 wins / 115 losses / 0 breakeven)
+  Average win: 78.05  |  Average loss: -70.41
+  Realized RR: 1.109
+  Profit factor: 1.243
+  Gross profit: 10068.50  |  Gross loss: -8097.20
+
+FUTURES LEG ONLY
+  Futures win rate: 58.61%  (143 wins)
+  Futures gross P&L: 4687.00
+  Hedge gross P&L: -2715.70
+
+EXIT REASON BREAKDOWN
+  TP: 91
+  TIME_EXIT: 87
+  SIGNAL_EXIT: 51
+  SL: 15

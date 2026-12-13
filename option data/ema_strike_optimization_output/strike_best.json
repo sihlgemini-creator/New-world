@@ -1,0 +1,41 @@
+{
+  "experiment": "v2.0-strike",
+  "grid": {
+    "offsets": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "timeframes": [
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19
+    ],
+    "tp": [
+      35,
+      40,
+      45,
+      50
+    ],
+    "sl": [
+      15,
+      20,
+      25,
+      30
+    ]
+  },
+  "combinations": 1120,
+  "failed": [],
+  "note": "Grid frozen before viewing results. ATM offset=0 row cross-checks against the v1.0 robust region."
+}

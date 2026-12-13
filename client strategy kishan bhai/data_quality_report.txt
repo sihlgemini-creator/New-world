@@ -1,0 +1,35 @@
+DATA QUALITY REPORT
+============================================================
+
+[5-minute] rows=107669, range=2021-01-01 09:15:00+05:30 .. 2026-10-21 15:25:00+05:30
+  missing RSI: 21, missing RSI_MA: 70 (never zero-filled)
+  invalid OHLC candles: 2 (excluded from signals)
+  duplicate timestamps remaining: 0
+
+[Hourly] rows=15816, range=2017-08-11 14:15:00+05:30 .. 2026-10-21 14:15:00+05:30
+  missing RSI: 0, missing RSI_MA: 0 (never zero-filled)
+  invalid OHLC candles: 0 (excluded from signals)
+  duplicate timestamps remaining: 0
+
+Issues / policies applied:
+  - resolved 5m input: E:\client strategy kishan bhai\NIFTY_SPOT_5M_2021_LATEST.csv
+  - 5m: 2 candles with invalid OHLC (missing/non-finite/<=0, high below open/close/low, or low above open/close) -> recorded, excluded from signals, no cross across them
+  - resolved hourly input: E:\client strategy kishan bhai\NSE_NIFTY, 60 (1).csv
+  - 5m: 21 rows missing RSI, 70 rows missing RSI_MA (skipped, never zero-filled)
+  - 5m: unexplained in-day gap before 2021-08-07 14:00:00+05:30 (prev candle 2021-08-07 13:55:00+05:30 missing) -> fail closed
+  - 5m: unexplained in-day gap before 2024-03-02 11:30:00+05:30 (prev candle 2024-03-02 11:25:00+05:30 missing) -> fail closed
+  - 5m: unexplained in-day gap before 2024-05-18 11:30:00+05:30 (prev candle 2024-05-18 11:25:00+05:30 missing) -> fail closed
+  - hourly: unexplained in-day gap before 2021-02-24 15:15:00+05:30 (prev candle 2021-02-24 14:15:00+05:30 missing) -> fail closed
+  - hourly: unexplained in-day gap before 2024-03-02 11:15:00+05:30 (prev candle 2024-03-02 10:15:00+05:30 missing) -> fail closed
+  - hourly: unexplained in-day gap before 2024-05-18 11:15:00+05:30 (prev candle 2024-05-18 10:15:00+05:30 missing) -> fail closed
+  - 5m: recalc-vs-source RSI: n=107648, mean|diff|=2.582721, max|diff|=21.332423 (informational; parity with the source chart is UNESTABLISHED — vendor formula/period undocumented, config values are placeholders)
+  - 5m: recalc-vs-source RSI_MA: n=107599, mean|diff|=6.771981, max|diff|=35.710257 (informational; parity with the source chart is UNESTABLISHED — vendor formula/period undocumented, config values are placeholders)
+  - hourly: recalc-vs-source RSI: n=15802, mean|diff|=3.081307, max|diff|=25.937601 (informational; parity with the source chart is UNESTABLISHED — vendor formula/period undocumented, config values are placeholders)
+  - hourly: recalc-vs-source RSI_MA: n=15789, mean|diff|=7.997931, max|diff|=31.770138 (informational; parity with the source chart is UNESTABLISHED — vendor formula/period undocumented, config values are placeholders)
+  - resolved output: E:\client strategy kishan bhai\buy_signals.csv
+  - resolved output: E:\client strategy kishan bhai\sell_signals.csv
+  - resolved output: E:\client strategy kishan bhai\signals.xlsx
+
+raw side signals (cross+filter, full history): BUY 25705, SELL 24126
+alternation-suppressed (full history): BUY 25339, SELL 23760
+BUY signals written (window): 175; SELL signals written (window): 176; alternating sequence rows: 351

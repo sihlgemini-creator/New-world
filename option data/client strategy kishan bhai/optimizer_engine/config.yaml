@@ -1,0 +1,96 @@
+# NIFTY multi-timeframe RSI strategy optimization engine
+# Timestamps in the CSVs are naive IST candle OPEN-time labels; a candle
+# labeled T covers [T, T+tf) and is only usable after its close T+tf.
+
+timezone: "Asia/Kolkata"
+
+data:
+  spot_dir: "../../NIFTY_SPOT_RESAMPLED_2024_2026_1_TO_15M"
+  file_template: "NIFTY_SPOT_{tf}M_2024_2026.csv"
+  timeframes_available: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,20,30,40,45,60,120,240]
+  resample_from: 15            # tf missing from files is resampled from this
+  finest_tf: 1                 # used for accurate SL/TP exit replay
+
+# ---------------------------------------------------------------------------
+# Baseline (authoritative strategy: 5m entry, hourly filter, direction rule)
+# ---------------------------------------------------------------------------
+baseline:
+  htf_tf: 60
+  entry_tf: 5
+  htf_rsi_length: 14
+  htf_rsi_ma_length: 14
+  htf_rsi_ma_method: "EMA"
+  entry_rsi_length: 14
+  entry_rsi_ma_length: 14
+  entry_rsi_ma_method: "EMA"
+  entry_rule: "direction"      # "direction" (default) or "cross"
+  allow_equal_htf_close: false # true: htf_close <= etf_close (spec '<='); false matches baseline strict '<'
+  sl_pct: 0.50
+  tp_pct: 0.75
+  max_holding_min: 240
+  exit_eod: true
+
+# ---------------------------------------------------------------------------
+# Optimization space (spec section 4)
+# ---------------------------------------------------------------------------
+optimizer:
+  method: "random"             # random search ONLY (staged grid & Bayesian SKIPPED by user decision)
+  n_samples: 3000
+  seed: 42
+  htf_tfs: [15,30,45,60,90,120,240]
+  entry_tfs: [1,3,5,10,15,30]
+  htf_rsi_lengths: [7,9,10,12,14,16,18,21,24,28]
+  htf_rsi_ma_lengths: [3,5,7,9,10,12,14,16,20]
+  entry_rsi_lengths: [5,7,9,10,12,14,16,18,21]
+  entry_rsi_ma_lengths: [3,4,5,7,9,10,12,14]
+  ma_methods: ["EMA","SMA"]
+  sl_pcts: [0.20,0.30,0.40,0.50,0.60,0.75,1.00]
+  tp_pcts: [0.25,0.40,0.50,0.60,0.75,1.00,1.25,1.50]
+  max_holding_mins: [30,60,120,240]
+  entry_rule: "direction"
+  checkpoint_path: "results/checkpoint.csv"
+  checkpoint_every: 10
+
+walk_forward:
+  discovery_frac: 0.60
+  validation_frac: 0.20
+  final_oos_frac: 0.20          # of full timeline; discovery+validation = 0.80
+  n_folds: 3                    # folds inside the 80% discovery+validation part
+  n_samples_per_fold: 600
+  seed: 42
+
+# GROSS P&L by decision; cost model implemented per spec section 9 but all
+# defaults are 0 and results are labelled "gross".
+cost_model:
+  label: "gross"
+  brokerage_per_trade_pct: 0.0     # % of entry notional, per side
+  slippage_pct: 0.0                # % applied adversely on entry and exit
+  exchange_txn_pct: 0.0            # % of turnover
+  stt_pct: 0.0
+  gst_pct: 0.0
+  stamp_duty_pct: 0.0
+  sebi_charges_flat: 0.0
+
+ranking:
+  # Hard eligibility filters (spec section 11; thresholds configurable
+  # because >=200 trades may be impossible on this dataset)
+  min_trades: 100
+  min_profit_factor: 1.05
+  max_drawdown_pct: 30.0
+  min_win_rate_pct: 0.0
+  # Normalized multi-objective score weights
+  weights:
+    expectancy_pct: 0.30
+    profit_factor: 0.25
+    sharpe: 0.20
+    max_drawdown_pct: 0.15       # lower DD scores higher
+    trades_per_month: 0.10
+
+forward_movement:
+  horizons_min: [5,10,15,30,45,60,90,120]
+  thresholds_pct: [0.25,0.50,0.75,1.00]
+
+cache_dir: "cache"
+
+outputs:
+  results_dir: "results"

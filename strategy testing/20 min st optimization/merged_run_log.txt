@@ -1,0 +1,39 @@
+======================================================================
+20M FVG + TWO-TIMEFRAME SUPERTREND STUDY
+======================================================================
+
+[1/7] Loading candles ...
+  10M=54376  20M=27191  30M=18604  45M=12881  60M=10019
+  trading days=1434  thin days (<300 1-min rows)=4
+
+[2/7] Precomputing Supertrend grid (cached to disk) ...
+  10M: 110 series done
+  30M: 110 series done
+  45M: 110 series done
+  60M: 110 series done
+  total 440 series in 22.5s
+  raw FVG events detected on 20M: 6348 (BUY=3384, SELL=2964)
+
+[3/7] Baseline (original strategy: single 10M ST 10/3.0) ...
+  FULL: raw=6348 confirmed=1537 conf%=73.1
+
+[4/7] Stage-1 proxy scoring of dual-ST combos per timeframe ...
+  10M: scored 2631 combos, best proxy=0.5014
+  30M: scored 2631 combos, best proxy=0.5067
+  45M: scored 2631 combos, best proxy=0.5172
+  60M: scored 2631 combos, best proxy=0.5087
+
+[5/7] Stage-2 grid backtests + walk-forward selection ...
+  A_10M_30M: 225 configs in 36s | chosen 10M fast=(14,3.5) slow=(16,3.5) | HTF fast=(14,2.0) slow=(16,2.0)
+    OOS: confirmed=368 conf%=56.0
+  B_10M_45M: 225 configs in 37s | chosen 10M fast=(14,2.5) slow=(16,2.5) | HTF fast=(9,2.0) slow=(10,2.0)
+    OOS: confirmed=305 conf%=47.3
+  C_10M_60M: 225 configs in 38s | chosen 10M fast=(14,2.5) slow=(16,2.5) | HTF fast=(14,2.0) slow=(12,2.0)
+    OOS: confirmed=293 conf%=45.4
+
+[6/7] Shared-10M configuration analysis ...
+  shared 10M combo: fast=(14,2.5) slow=(16,2.5)
+
+[7/7] Writing Excel report ...
+
+Done in 2.8 min -> E:\strategy testing\20 min st optimization\strategy_optimization_report.xlsx

@@ -1,0 +1,68 @@
+# Multi-timeframe RSI signal engine configuration
+timezone: "Asia/Kolkata"          # IST, UTC+05:30
+
+five_minute:
+  path: "NIFTY_SPOT_5M_2021_LATEST.csv"
+  datetime_col: "Datetime"
+  columns: ["Open", "High", "Low", "Close", "Volume", "RSI", "RSI_MA"]
+  rsi_col: "RSI"
+  rsi_ma_col: "RSI_MA"
+  candle_duration_minutes: 5
+
+hourly:
+  path: "NSE_NIFTY, 60 (1).csv"
+  datetime_col: "time"
+  columns: ["open", "high", "low", "close", "RSI", "RSI-based MA"]
+  rsi_col: "RSI"
+  rsi_ma_col: "RSI-based MA"
+  candle_duration_minutes: 60
+
+# Indicator settings (only used when recalculating; source files already
+# provide RSI / RSI-MA columns, so these are informational/placeholder)
+# Indicator resolution mode:
+#   A (default): use source RSI/RSI-MA columns AS-IS, never touch them.
+#   B: force recalculation from Close using the settings below, even if
+#      source columns exist (originals kept as *_source for comparison).
+# Parity with the source chart is UNESTABLISHED: the vendor's formula/period
+# (esp. the hourly "RSI-based MA") is undocumented, so the values below are
+# placeholders and exact match cannot be claimed.
+indicator_mode: "A"
+# 5m entry rule: "direction" (default) = fire on the FIRST completed 5m
+# candle already in the hourly filter's direction (RSI > RSI-MA for BUY,
+# RSI < RSI-MA for SELL); "cross" = legacy cross requirement
+# (prev <= MA & cur > MA / prev >= MA & cur < MA). Note: with strict
+# alternation active, each direction-mode signal in practice waits for the
+# hourly filter to flip to the opposite side. The *_Bullish/Bearish_Crossover
+# output columns keep their names for compatibility but carry the ENTRY
+# CONDITION result (direction condition under "direction", cross under "cross").
+entry_rule: "direction"
+rsi_length: 14
+rsi_ma_length: 14
+rsi_ma_method: "EMA"   # EMA or SMA
+
+# Output-time signal window on Signal_Timestamp (5m candle close).
+# INCLUSIVE start, EXCLUSIVE end; both accept tz-naive or tz-aware values
+# (naive = Asia/Kolkata). null = unbounded. Calculation always uses FULL
+# history regardless of this window (no warm-up reset).
+signal_start_date: "2024-01-01"
+signal_end_date: null
+
+outputs:
+  signals: "buy_signals.csv"
+  sell_signals: "sell_signals.csv"
+  excel: "signals.xlsx"
+  hourly_filter_report: "hourly_filter_report.txt"
+  crossover_report: "crossover_report.txt"
+  data_quality_report: "data_quality_report.txt"
+
+notes:
+  - "Signal timestamps are 5m candle CLOSE times (open-time label + 5min)."
+  - "Hourly_Confirmation_Close = close time of the hourly candle used for confirmation."
+  - "SELL signals exit the prior long (not short-selling). Signals strictly"
+  - "alternate BUY/SELL over full history; alternation state is not reset"
+  - "at the output window start."
+  - "Hourly 'RSI-based MA' period/method is not documented by the source; source"
+  - "columns are authoritative. Recalc comparison (Wilder RSI 14 + EMA MA) is"
+  - "informational only; exact formula match cannot be claimed."
+  - "rsi_length/rsi_ma_length in this config are placeholders used ONLY for"
+  - "recalculation/validation, not for the default signal path."

@@ -80,6 +80,7 @@ OUTPUT_DIR: Path = Path("e:/etf data fetching from dhan/sma_etf_scan_results")
 CLOSE_SMA_PERIOD: int = 30
 VOLUME_SMA_PERIOD: int = 15
 VOLUME_SURGE_MULTIPLIER: float = 1.5
+BACKTEST_START_DATE: pd.Timestamp = pd.Timestamp("2021-01-01")
 
 # Portfolio parameters (LAYER 2)
 INITIAL_CAPITAL: float = 100_000.0
@@ -1012,7 +1013,7 @@ def run_backtest(etf_map: Dict[str, pd.DataFrame]) -> PortfolioEngine:
         signal_date = dates[i]
         exec_date = dates[i + 1]
 
-        if exec_date < pd.Timestamp("2024-01-01"):
+        if exec_date < BACKTEST_START_DATE:
             continue
 
         # Enforce Weekly Base: Only evaluate on Friday/Week-End close for Monday 10:00 AM entry!
@@ -1283,26 +1284,23 @@ def save_excel(engine: PortfolioEngine, signals_df: pd.DataFrame) -> None:
     excel_path = OUTPUT_DIR / "sma_etf_index_50pct_trades.xlsx"
 
     trades_df = pd.DataFrame(engine.trade_ledger)
-    out_csv = Path("e:/etf data fetching from dhan/weekly_sma_30_testing/index_basket_weekly_sma30_50pct_vol_2024_2026_weekly_trades.csv")
-    alt_csv = Path("e:/etf data fetching from dhan/weekly_sma_30_testing/index_basket_weekly_sma30_50pct_vol_2024_2026_allocation_trades.csv")
-    csv_path = Path("e:/etf data fetching from dhan/weekly_sma_30_testing/index_basket_weekly_sma30_50pct_vol_2021_2026_trades.csv")
-    out_csv.parent.mkdir(parents=True, exist_ok=True)
+    csv_paths = [
+        Path("e:/etf data fetching from dhan/weekly_sma_30_testing/index_basket_weekly_sma30_50pct_vol_2021_2026_trades.csv"),
+        Path("e:/etf data fetching from dhan/weekly sma 30 testing/index_basket_weekly_sma30_50pct_vol_2021_2026_trades.csv"),
+    ]
+    xlsx_paths = [
+        Path("e:/etf data fetching from dhan/weekly_sma_30_testing/index_basket_weekly_sma30_50pct_vol_2021_2026_trades.xlsx"),
+        Path("e:/etf data fetching from dhan/weekly sma 30 testing/index_basket_weekly_sma30_50pct_vol_2021_2026_trades.xlsx"),
+    ]
     if not trades_df.empty:
-        try:
-            trades_df.to_csv(out_csv, index=False)
-            logging.info(f"Saved Weekly Trades CSV to -> {out_csv}")
-        except Exception as e:
-            logging.warning(f"Could not save out_csv: {e}")
-        try:
-            trades_df.to_csv(alt_csv, index=False)
-            logging.info(f"Saved Allocation CSV to -> {alt_csv}")
-        except Exception as e:
-            logging.warning(f"Could not save alt_csv: {e}")
-        try:
-            trades_df.to_csv(csv_path, index=False)
-            logging.info(f"Saved CSV to -> {csv_path}")
-        except Exception as e:
-            logging.warning(f"Could not save csv_path: {e}")
+        for cp in csv_paths:
+            cp.parent.mkdir(parents=True, exist_ok=True)
+            trades_df.to_csv(cp, index=False)
+            logging.info(f"Saved CSV to -> {cp}")
+        for xp in xlsx_paths:
+            xp.parent.mkdir(parents=True, exist_ok=True)
+            trades_df.to_excel(xp, index=False)
+            logging.info(f"Saved Excel to -> {xp}")
         
     alloc_df = pd.DataFrame(engine.alloc_ledger)
     breach_df = pd.DataFrame(engine.breach_ledger)

@@ -1,0 +1,289 @@
+[
+ {
+  "run_id": "20261118_213300_262962",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "667b24e9b45da96d",
+  "status": "failed",
+  "failed_stage": "02",
+  "stages": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261118_215936_769887",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "683453d9c8fd82a8",
+  "status": "failed",
+  "failed_stage": "04",
+  "stages": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261119_202125_127495",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "683453d9c8fd82a8",
+  "status": "success",
+  "stages_rerun": [
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261121_105536_848068",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "ce6f0b9589ae49b9",
+  "status": "failed",
+  "failed_stage": "05",
+  "stages": [
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261121_110319_138898",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "ce6f0b9589ae49b9",
+  "status": "success",
+  "stages_rerun": [
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261121_111223_686901",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "b9ef80f5090677a4",
+  "status": "success",
+  "stages_rerun": [
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261121_140912_115418",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "35e1b0908feda7dc",
+  "status": "failed",
+  "failed_stage": "05",
+  "stages": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261123_112916_027216",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "35e1b0908feda7dc",
+  "status": "failed",
+  "failed_stage": "11",
+  "stages": [
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261123_113751_167219",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "35e1b0908feda7dc",
+  "status": "failed",
+  "failed_stage": "11",
+  "stages": [
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ },
+ {
+  "run_id": "20261123_142502_997534",
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "libraries": {
+   "pandas": "2.3.3",
+   "numpy": "2.4.1",
+   "pyarrow": "24.0.0",
+   "openpyxl": "3.1.5",
+   "plotly": "7.0.0",
+   "scipy": "1.17.1"
+  },
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "status": "success",
+  "stages_rerun": [
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "11",
+   "10",
+   "09",
+   "12"
+  ]
+ }
+]

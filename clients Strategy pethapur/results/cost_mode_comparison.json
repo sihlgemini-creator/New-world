@@ -1,0 +1,47 @@
+{
+  "Metric": [
+    "Cost Mode",
+    "Slippage Applied",
+    "Brokerage & Taxes Applied",
+    "Total Completed Structures",
+    "Gross Realized P&L (Rs)",
+    "Total Transaction Costs (Rs)",
+    "Net Realized P&L (Rs)",
+    "Win Rate (%)",
+    "Profit Factor",
+    "Max Drawdown (Rs)",
+    "Daily Sharpe Ratio",
+    "CAGR (%)",
+    "Trade vs Leg Reconciliation"
+  ],
+  "Zero-Cost Mode": [
+    "zero_cost",
+    "0.0%",
+    "Rs 0.00",
+    "97",
+    "Rs -42,877.25",
+    "Rs 0.00",
+    "Rs -42,877.25",
+    "60.82%",
+    "0.74",
+    "Rs -55,542.50",
+    "-0.96",
+    "-4.73%",
+    "Exact (Diff = Rs 0.00)"
+  ],
+  "Realistic-Cost Mode": [
+    "realistic_cost",
+    "0.5% adverse per leg",
+    "Zerodha (Rs 20 + STT 0.0625% + Txn 0.053% + GST 18%)",
+    "97",
+    "Rs -56,265.06",
+    "Rs 16,233.15",
+    "Rs -72,498.20",
+    "58.76%",
+    "0.59",
+    "Rs -83,893.79",
+    "-1.57",
+    "-7.99%",
+    "Exact (Diff = Rs 0.00)"
+  ]
+}

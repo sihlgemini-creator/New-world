@@ -1,0 +1,848 @@
+run_at: 2026-10-26T13:13:38.273331
+config: {"data": {"root_dir": "..", "years": [2024, 2025, 2026], "file_glob": "GFDLNFO_OPTIONS_*.csv", "ticker_prefix": "NIFTY", "usecols": ["Ticker", "Time", "Open", "High", "Low", "Close"]}, "session": {"first_time": "09:15:59", "monitor_start": "09:20:59", "eod_time": "15:15:59"}, "strategy": {"premium_min": 90, "premium_max": 100, "premium_target": 95, "selection_rule": "closeness_to_95", "restrict_to_current_expiry": true, "max_trades_per_day": 1, "sl_points": 10, "target_points": 5, "stop_first_on
+duplicate_file_for_date 30012025: kept E:\option data\2025\FEB 2025\GFDLNFO_OPTIONS_30012025.csv, skipped E:\option data\2025\JANUARY 2025\GFDLNFO_OPTIONS_30012025.csv
+duplicate_file_for_date 31012025: kept E:\option data\2025\FEB 2025\GFDLNFO_OPTIONS_31012025.csv, skipped E:\option data\2025\JANUARY 2025\GFDLNFO_OPTIONS_31012025.csv
+duplicate_file_for_date 04052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_04052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_04052026.csv
+duplicate_file_for_date 05052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_05052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_05052026.csv
+duplicate_file_for_date 06052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_06052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_06052026.csv
+duplicate_file_for_date 07052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_07052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_07052026.csv
+duplicate_file_for_date 08052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_08052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_08052026.csv
+duplicate_file_for_date 11052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_11052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_11052026.csv
+duplicate_file_for_date 12052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_12052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_12052026.csv
+duplicate_file_for_date 13052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_13052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_13052026.csv
+duplicate_file_for_date 14052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_14052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_14052026.csv
+duplicate_file_for_date 15052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_15052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_15052026.csv
+duplicate_file_for_date 18052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_18052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_18052026.csv
+duplicate_file_for_date 19052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_19052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_19052026.csv
+duplicate_file_for_date 20052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_20052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_20052026.csv
+duplicate_file_for_date 21052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_21052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_21052026.csv
+duplicate_file_for_date 22052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_22052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_22052026.csv
+duplicate_file_for_date 25052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_25052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_25052026.csv
+duplicate_file_for_date 26052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_26052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_26052026.csv
+duplicate_file_for_date 27052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_27052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_27052026.csv
+duplicate_file_for_date 29052026: kept E:\option data\2026\May 2026\GFDLNFO_OPTIONS_29052026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\May 2026\GFDLNFO_OPTIONS_29052026.csv
+duplicate_file_for_date 01062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_01062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_01062026.csv
+duplicate_file_for_date 02062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_02062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_02062026.csv
+duplicate_file_for_date 03062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_03062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_03062026.csv
+duplicate_file_for_date 04062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_04062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_04062026.csv
+duplicate_file_for_date 05062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_05062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_05062026.csv
+duplicate_file_for_date 08062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_08062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_08062026.csv
+duplicate_file_for_date 09062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_09062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_09062026.csv
+duplicate_file_for_date 10062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_10062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_10062026.csv
+duplicate_file_for_date 11062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_11062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_11062026.csv
+duplicate_file_for_date 12062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_12062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_12062026.csv
+duplicate_file_for_date 15062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_15062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_15062026.csv
+duplicate_file_for_date 16062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_16062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_16062026.csv
+duplicate_file_for_date 17062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_17062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_17062026.csv
+duplicate_file_for_date 18062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_18062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_18062026.csv
+duplicate_file_for_date 19062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_19062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_19062026.csv
+duplicate_file_for_date 22062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_22062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_22062026.csv
+duplicate_file_for_date 23062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_23062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_23062026.csv
+duplicate_file_for_date 24062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_24062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_24062026.csv
+duplicate_file_for_date 25062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_25062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_25062026.csv
+duplicate_file_for_date 29062026: kept E:\option data\2026\June 2026\GFDLNFO_OPTIONS_29062026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\June 2026\GFDLNFO_OPTIONS_29062026.csv
+duplicate_file_for_date 01072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_01072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_01072026.csv
+duplicate_file_for_date 02072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_02072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_02072026.csv
+duplicate_file_for_date 03072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_03072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_03072026.csv
+duplicate_file_for_date 06072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_06072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_06072026.csv
+duplicate_file_for_date 07072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_07072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_07072026.csv
+duplicate_file_for_date 08072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_08072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_08072026.csv
+duplicate_file_for_date 09072026: kept E:\option data\2026\july 2026\GFDLNFO_OPTIONS_09072026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\july 2026\GFDLNFO_OPTIONS_09072026.csv
+duplicate_file_for_date 01042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_01042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_01042026.csv
+duplicate_file_for_date 02042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_02042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_02042026.csv
+duplicate_file_for_date 06042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_06042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_06042026.csv
+duplicate_file_for_date 07042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_07042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_07042026.csv
+duplicate_file_for_date 08042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_08042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_08042026.csv
+duplicate_file_for_date 09042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_09042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_09042026.csv
+duplicate_file_for_date 10042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_10042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_10042026.csv
+duplicate_file_for_date 13042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_13042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_13042026.csv
+duplicate_file_for_date 15042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_15042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_15042026.csv
+duplicate_file_for_date 16042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_16042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_16042026.csv
+duplicate_file_for_date 17042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_17042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_17042026.csv
+duplicate_file_for_date 20042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_20042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_20042026.csv
+duplicate_file_for_date 21042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_21042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_21042026.csv
+duplicate_file_for_date 22042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_22042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_22042026.csv
+duplicate_file_for_date 23042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_23042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_23042026.csv
+duplicate_file_for_date 24042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_24042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_24042026.csv
+duplicate_file_for_date 27042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_27042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_27042026.csv
+duplicate_file_for_date 28042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_28042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_28042026.csv
+duplicate_file_for_date 29042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_29042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_29042026.csv
+duplicate_file_for_date 30042026: kept E:\option data\2026\April 2026\GFDLNFO_OPTIONS_30042026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\April 2026\GFDLNFO_OPTIONS_30042026.csv
+duplicate_file_for_date 02032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_02032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_02032026.csv
+duplicate_file_for_date 04032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_04032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_04032026.csv
+duplicate_file_for_date 05032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_05032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_05032026.csv
+duplicate_file_for_date 06032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_06032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_06032026.csv
+duplicate_file_for_date 09032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_09032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_09032026.csv
+duplicate_file_for_date 10032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_10032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_10032026.csv
+duplicate_file_for_date 11032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_11032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_11032026.csv
+duplicate_file_for_date 12032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_12032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_12032026.csv
+duplicate_file_for_date 13032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_13032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_13032026.csv
+duplicate_file_for_date 16032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_16032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_16032026.csv
+duplicate_file_for_date 17032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_17032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_17032026.csv
+duplicate_file_for_date 18032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_18032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_18032026.csv
+duplicate_file_for_date 19032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_19032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_19032026.csv
+duplicate_file_for_date 20032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_20032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_20032026.csv
+duplicate_file_for_date 23032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_23032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_23032026.csv
+duplicate_file_for_date 24032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_24032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_24032026.csv
+duplicate_file_for_date 25032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_25032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_25032026.csv
+duplicate_file_for_date 27032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_27032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_27032026.csv
+duplicate_file_for_date 30032026: kept E:\option data\2026\March 2026\GFDLNFO_OPTIONS_30032026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\March 2026\GFDLNFO_OPTIONS_30032026.csv
+duplicate_file_for_date 01022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_01022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_01022026.csv
+duplicate_file_for_date 02022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_02022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_02022026.csv
+duplicate_file_for_date 03022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_03022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_03022026.csv
+duplicate_file_for_date 04022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_04022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_04022026.csv
+duplicate_file_for_date 05022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_05022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_05022026.csv
+duplicate_file_for_date 06022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_06022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_06022026.csv
+duplicate_file_for_date 09022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_09022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_09022026.csv
+duplicate_file_for_date 10022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_10022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_10022026.csv
+duplicate_file_for_date 11022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_11022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_11022026.csv
+duplicate_file_for_date 12022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_12022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_12022026.csv
+duplicate_file_for_date 13022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_13022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_13022026.csv
+duplicate_file_for_date 16022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_16022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_16022026.csv
+duplicate_file_for_date 17022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_17022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_17022026.csv
+duplicate_file_for_date 18022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_18022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_18022026.csv
+duplicate_file_for_date 19022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_19022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_19022026.csv
+duplicate_file_for_date 20022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_20022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_20022026.csv
+duplicate_file_for_date 23022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_23022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_23022026.csv
+duplicate_file_for_date 24022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_24022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_24022026.csv
+duplicate_file_for_date 25022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_25022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_25022026.csv
+duplicate_file_for_date 26022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_26022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_26022026.csv
+duplicate_file_for_date 27022026: kept E:\option data\2026\Febuary 2026\GFDLNFO_OPTIONS_27022026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\Febuary 2026\GFDLNFO_OPTIONS_27022026.csv
+duplicate_file_for_date 01012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_01012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_01012026.csv
+duplicate_file_for_date 02012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_02012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_02012026.csv
+duplicate_file_for_date 05012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_05012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_05012026.csv
+duplicate_file_for_date 06012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_06012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_06012026.csv
+duplicate_file_for_date 07012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_07012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_07012026.csv
+duplicate_file_for_date 08012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_08012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_08012026.csv
+duplicate_file_for_date 09012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_09012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_09012026.csv
+duplicate_file_for_date 12012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_12012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_12012026.csv
+duplicate_file_for_date 13012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_13012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_13012026.csv
+duplicate_file_for_date 14012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_14012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_14012026.csv
+duplicate_file_for_date 16012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_16012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_16012026.csv
+duplicate_file_for_date 19012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_19012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_19012026.csv
+duplicate_file_for_date 20012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_20012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_20012026.csv
+duplicate_file_for_date 21012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_21012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_21012026.csv
+duplicate_file_for_date 22012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_22012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_22012026.csv
+duplicate_file_for_date 23012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_23012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_23012026.csv
+duplicate_file_for_date 27012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_27012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_27012026.csv
+duplicate_file_for_date 28012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_28012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_28012026.csv
+duplicate_file_for_date 29012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_29012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_29012026.csv
+duplicate_file_for_date 30012026: kept E:\option data\2026\JANUARY 2026\GFDLNFO_OPTIONS_30012026.csv, skipped E:\option data\2026\Nifty_Greeks_Calculated\JANUARY 2026\GFDLNFO_OPTIONS_30012026.csv
+data_files_found: 624
+01042024: restricted_to_current_expiry:04APR24 (6 far-expiry contract(s) dropped)
+02042024: restricted_to_current_expiry:04APR24 (4 far-expiry contract(s) dropped)
+03042024: restricted_to_current_expiry:04APR24 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:04APR24
+04042024: restricted_to_current_expiry:04APR24 (6 far-expiry contract(s) dropped)
+05042024: restricted_to_current_expiry:10APR24 (3 far-expiry contract(s) dropped)
+08042024: restricted_to_current_expiry:10APR24 (1 far-expiry contract(s) dropped)
+09042024: restricted_to_current_expiry:10APR24 (8 far-expiry contract(s) dropped)
+10042024: restricted_to_current_expiry:10APR24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:10APR24
+12042024: restricted_to_current_expiry:18APR24 (4 far-expiry contract(s) dropped)
+15042024: restricted_to_current_expiry:18APR24 (3 far-expiry contract(s) dropped)
+16042024: restricted_to_current_expiry:18APR24 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:18APR24
+18042024: restricted_to_current_expiry:18APR24 (7 far-expiry contract(s) dropped)
+19042024: restricted_to_current_expiry:25APR24 (8 far-expiry contract(s) dropped)
+22042024: restricted_to_current_expiry:25APR24 (7 far-expiry contract(s) dropped)
+23042024: restricted_to_current_expiry:25APR24 (8 far-expiry contract(s) dropped)
+24042024: restricted_to_current_expiry:25APR24 (6 far-expiry contract(s) dropped)
+25042024: restricted_to_current_expiry:25APR24 (6 far-expiry contract(s) dropped)
+26042024: restricted_to_current_expiry:02MAY24 (5 far-expiry contract(s) dropped)
+29042024: restricted_to_current_expiry:02MAY24 (5 far-expiry contract(s) dropped)
+30042024: restricted_to_current_expiry:02MAY24 (4 far-expiry contract(s) dropped)
+01082024: restricted_to_current_expiry:01AUG24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:01AUG24
+02082024: restricted_to_current_expiry:08AUG24 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+05082024: restricted_to_current_expiry:08AUG24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:08AUG24
+06082024: restricted_to_current_expiry:08AUG24 (3 far-expiry contract(s) dropped)
+07082024: restricted_to_current_expiry:08AUG24 (2 far-expiry contract(s) dropped)
+08082024: restricted_to_current_expiry:08AUG24 (5 far-expiry contract(s) dropped)
+09082024: restricted_to_current_expiry:14AUG24 (2 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+12082024: restricted_to_current_expiry:14AUG24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14AUG24
+13082024: restricted_to_current_expiry:14AUG24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14AUG24
+14082024: restricted_to_current_expiry:14AUG24 (3 far-expiry contract(s) dropped)
+16082024: restricted_to_current_expiry:22AUG24 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:22AUG24
+19082024: restricted_to_current_expiry:22AUG24 (5 far-expiry contract(s) dropped)
+20082024: restricted_to_current_expiry:22AUG24 (3 far-expiry contract(s) dropped)
+21082024: restricted_to_current_expiry:22AUG24 (3 far-expiry contract(s) dropped)
+22082024: restricted_to_current_expiry:22AUG24 (7 far-expiry contract(s) dropped)
+23082024: restricted_to_current_expiry:29AUG24 (3 far-expiry contract(s) dropped)
+26082024: restricted_to_current_expiry:29AUG24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:29AUG24
+27082024: restricted_to_current_expiry:29AUG24 (6 far-expiry contract(s) dropped)
+28082024: restricted_to_current_expiry:29AUG24 (4 far-expiry contract(s) dropped)
+29082024: restricted_to_current_expiry:29AUG24 (5 far-expiry contract(s) dropped)
+30082024: restricted_to_current_expiry:05SEP24 (4 far-expiry contract(s) dropped)
+02122024: restricted_to_current_expiry:05DEC24 (4 far-expiry contract(s) dropped)
+03122024: restricted_to_current_expiry:05DEC24 (4 far-expiry contract(s) dropped)
+04122024: restricted_to_current_expiry:05DEC24 (7 far-expiry contract(s) dropped)
+05122024: restricted_to_current_expiry:05DEC24 (5 far-expiry contract(s) dropped)
+06122024: restricted_to_current_expiry:12DEC24 (8 far-expiry contract(s) dropped)
+09122024: restricted_to_current_expiry:12DEC24 (4 far-expiry contract(s) dropped)
+10122024: restricted_to_current_expiry:12DEC24 (5 far-expiry contract(s) dropped)
+11122024: restricted_to_current_expiry:12DEC24 (2 far-expiry contract(s) dropped)
+12122024: restricted_to_current_expiry:12DEC24 (4 far-expiry contract(s) dropped)
+13122024: restricted_to_current_expiry:19DEC24 (4 far-expiry contract(s) dropped)
+16122024: restricted_to_current_expiry:19DEC24 (2 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+17122024: restricted_to_current_expiry:19DEC24 (4 far-expiry contract(s) dropped)
+18122024: restricted_to_current_expiry:19DEC24 (8 far-expiry contract(s) dropped)
+19122024: restricted_to_current_expiry:19DEC24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:19DEC24
+20122024: restricted_to_current_expiry:26DEC24 (11 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+23122024: restricted_to_current_expiry:26DEC24 (5 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+24122024: restricted_to_current_expiry:26DEC24 (3 far-expiry contract(s) dropped)
+26122024: restricted_to_current_expiry:26DEC24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:26DEC24
+27122024: restricted_to_current_expiry:02JAN25 (7 far-expiry contract(s) dropped)
+30122024: restricted_to_current_expiry:02JAN25 (9 far-expiry contract(s) dropped)
+31122024: restricted_to_current_expiry:02JAN25 (2 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+01022024: restricted_to_current_expiry:01FEB24 (12 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:01FEB24
+02022024: restricted_to_current_expiry:08FEB24 (2 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+05022024: restricted_to_current_expiry:08FEB24 (4 far-expiry contract(s) dropped)
+06022024: restricted_to_current_expiry:08FEB24 (4 far-expiry contract(s) dropped)
+07022024: restricted_to_current_expiry:08FEB24 (3 far-expiry contract(s) dropped)
+08022024: restricted_to_current_expiry:08FEB24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:08FEB24
+09022024: restricted_to_current_expiry:15FEB24 (4 far-expiry contract(s) dropped)
+12022024: restricted_to_current_expiry:15FEB24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:15FEB24
+13022024: restricted_to_current_expiry:15FEB24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:15FEB24
+14022024: restricted_to_current_expiry:15FEB24 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:15FEB24
+15022024: restricted_to_current_expiry:15FEB24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:15FEB24
+16022024: restricted_to_current_expiry:22FEB24 (7 far-expiry contract(s) dropped)
+19022024: restricted_to_current_expiry:22FEB24 (5 far-expiry contract(s) dropped)
+20022024: restricted_to_current_expiry:22FEB24 (7 far-expiry contract(s) dropped)
+21022024: restricted_to_current_expiry:22FEB24 (5 far-expiry contract(s) dropped)
+22022024: restricted_to_current_expiry:22FEB24 (3 far-expiry contract(s) dropped)
+23022024: restricted_to_current_expiry:29FEB24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:29FEB24
+26022024: restricted_to_current_expiry:29FEB24 (5 far-expiry contract(s) dropped)
+27022024: restricted_to_current_expiry:29FEB24 (6 far-expiry contract(s) dropped)
+28022024: restricted_to_current_expiry:29FEB24 (5 far-expiry contract(s) dropped)
+29022024: restricted_to_current_expiry:29FEB24 (5 far-expiry contract(s) dropped)
+01012024: restricted_to_current_expiry:04JAN24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:04JAN24
+02012024: restricted_to_current_expiry:04JAN24 (8 far-expiry contract(s) dropped)
+03012024: restricted_to_current_expiry:04JAN24 (6 far-expiry contract(s) dropped)
+04012024: restricted_to_current_expiry:04JAN24 (2 far-expiry contract(s) dropped)
+05012024: restricted_to_current_expiry:11JAN24 (8 far-expiry contract(s) dropped)
+08012024: restricted_to_current_expiry:11JAN24 (5 far-expiry contract(s) dropped)
+09012024: restricted_to_current_expiry:11JAN24 (3 far-expiry contract(s) dropped)
+10012024: restricted_to_current_expiry:11JAN24 (5 far-expiry contract(s) dropped)
+11012024: restricted_to_current_expiry:11JAN24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:11JAN24
+12012024: restricted_to_current_expiry:18JAN24 (6 far-expiry contract(s) dropped)
+15012024: restricted_to_current_expiry:18JAN24 (3 far-expiry contract(s) dropped)
+16012024: restricted_to_current_expiry:18JAN24 (6 far-expiry contract(s) dropped)
+17012024: restricted_to_current_expiry:18JAN24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:18JAN24
+18012024: restricted_to_current_expiry:18JAN24 (6 far-expiry contract(s) dropped)
+19012024: restricted_to_current_expiry:25JAN24 (3 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+20012024: restricted_to_current_expiry:25JAN24 (6 far-expiry contract(s) dropped)
+23012024: restricted_to_current_expiry:25JAN24 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+24012024: restricted_to_current_expiry:25JAN24 (11 far-expiry contract(s) dropped)
+25012024: restricted_to_current_expiry:25JAN24 (10 far-expiry contract(s) dropped)
+29012024: restricted_to_current_expiry:01FEB24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:01FEB24
+30012024: restricted_to_current_expiry:01FEB24 (5 far-expiry contract(s) dropped)
+31012024: restricted_to_current_expiry:01FEB24 (7 far-expiry contract(s) dropped)
+01072024: restricted_to_current_expiry:04JUL24 (8 far-expiry contract(s) dropped)
+02072024: restricted_to_current_expiry:04JUL24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:04JUL24
+03072024: restricted_to_current_expiry:04JUL24 (4 far-expiry contract(s) dropped)
+04072024: restricted_to_current_expiry:04JUL24 (6 far-expiry contract(s) dropped)
+05072024: restricted_to_current_expiry:11JUL24 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+08072024: restricted_to_current_expiry:11JUL24 (2 far-expiry contract(s) dropped)
+09072024: restricted_to_current_expiry:11JUL24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:11JUL24
+10072024: restricted_to_current_expiry:11JUL24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:11JUL24
+11072024: restricted_to_current_expiry:11JUL24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:11JUL24
+12072024: restricted_to_current_expiry:18JUL24 (2 far-expiry contract(s) dropped)
+15072024: restricted_to_current_expiry:18JUL24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:18JUL24
+16072024: restricted_to_current_expiry:18JUL24 (4 far-expiry contract(s) dropped)
+18072024: restricted_to_current_expiry:18JUL24 (7 far-expiry contract(s) dropped)
+19072024: restricted_to_current_expiry:25JUL24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:25JUL24
+22072024: restricted_to_current_expiry:25JUL24 (6 far-expiry contract(s) dropped)
+23072024: restricted_to_current_expiry:25JUL24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:25JUL24
+24072024: restricted_to_current_expiry:25JUL24 (5 far-expiry contract(s) dropped)
+25072024: restricted_to_current_expiry:25JUL24 (5 far-expiry contract(s) dropped)
+26072024: restricted_to_current_expiry:01AUG24 (6 far-expiry contract(s) dropped)
+29072024: restricted_to_current_expiry:01AUG24 (3 far-expiry contract(s) dropped)
+30072024: restricted_to_current_expiry:01AUG24 (4 far-expiry contract(s) dropped)
+31072024: restricted_to_current_expiry:01AUG24 (4 far-expiry contract(s) dropped)
+03062024: restricted_to_current_expiry:06JUN24 (7 far-expiry contract(s) dropped)
+04062024: restricted_to_current_expiry:06JUN24 (7 far-expiry contract(s) dropped); selection_truncated_CE:3->1
+05062024: restricted_to_current_expiry:06JUN24 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+06062024: restricted_to_current_expiry:06JUN24 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+07062024: restricted_to_current_expiry:13JUN24 (2 far-expiry contract(s) dropped)
+10062024: restricted_to_current_expiry:13JUN24 (7 far-expiry contract(s) dropped)
+11062024: restricted_to_current_expiry:13JUN24 (6 far-expiry contract(s) dropped)
+12062024: restricted_to_current_expiry:13JUN24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13JUN24
+13062024: restricted_to_current_expiry:13JUN24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13JUN24
+14062024: restricted_to_current_expiry:20JUN24 (2 far-expiry contract(s) dropped)
+18062024: restricted_to_current_expiry:20JUN24 (4 far-expiry contract(s) dropped)
+19062024: restricted_to_current_expiry:20JUN24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20JUN24
+20062024: restricted_to_current_expiry:20JUN24 (3 far-expiry contract(s) dropped)
+21062024: restricted_to_current_expiry:27JUN24 (3 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+24062024: restricted_to_current_expiry:27JUN24 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:27JUN24
+25062024: restricted_to_current_expiry:27JUN24 (3 far-expiry contract(s) dropped)
+26062024: restricted_to_current_expiry:27JUN24 (3 far-expiry contract(s) dropped)
+27062024: restricted_to_current_expiry:27JUN24 (5 far-expiry contract(s) dropped)
+28062024: restricted_to_current_expiry:04JUL24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:04JUL24
+01032024: restricted_to_current_expiry:07MAR24 (2 far-expiry contract(s) dropped)
+02032024: restricted_to_current_expiry:07MAR24 (1 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07MAR24
+04032024: restricted_to_current_expiry:07MAR24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07MAR24
+05032024: restricted_to_current_expiry:07MAR24 (4 far-expiry contract(s) dropped)
+06032024: restricted_to_current_expiry:07MAR24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07MAR24
+07032024: restricted_to_current_expiry:07MAR24 (5 far-expiry contract(s) dropped)
+11032024: restricted_to_current_expiry:14MAR24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14MAR24
+12032024: restricted_to_current_expiry:14MAR24 (5 far-expiry contract(s) dropped)
+13032024: restricted_to_current_expiry:14MAR24 (2 far-expiry contract(s) dropped)
+14032024: restricted_to_current_expiry:14MAR24 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14MAR24
+15032024: restricted_to_current_expiry:21MAR24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:21MAR24
+18032024: restricted_to_current_expiry:21MAR24 (6 far-expiry contract(s) dropped)
+19032024: restricted_to_current_expiry:21MAR24 (3 far-expiry contract(s) dropped)
+20032024: restricted_to_current_expiry:21MAR24 (3 far-expiry contract(s) dropped)
+21032024: restricted_to_current_expiry:21MAR24 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:21MAR24
+22032024: restricted_to_current_expiry:28MAR24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28MAR24
+26032024: restricted_to_current_expiry:28MAR24 (5 far-expiry contract(s) dropped)
+27032024: restricted_to_current_expiry:28MAR24 (6 far-expiry contract(s) dropped)
+28032024: restricted_to_current_expiry:28MAR24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28MAR24
+02052024: restricted_to_current_expiry:02MAY24 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02MAY24
+03052024: restricted_to_current_expiry:09MAY24 (4 far-expiry contract(s) dropped)
+06052024: restricted_to_current_expiry:09MAY24 (5 far-expiry contract(s) dropped)
+07052024: restricted_to_current_expiry:09MAY24 (2 far-expiry contract(s) dropped)
+08052024: restricted_to_current_expiry:09MAY24 (5 far-expiry contract(s) dropped)
+09052024: invalid_ohlc_rows:1; restricted_to_current_expiry:09MAY24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09MAY24
+10052024: invalid_ohlc_rows:1; restricted_to_current_expiry:16MAY24 (7 far-expiry contract(s) dropped)
+13052024: restricted_to_current_expiry:16MAY24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16MAY24
+14052024: restricted_to_current_expiry:16MAY24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16MAY24
+15052024: restricted_to_current_expiry:16MAY24 (2 far-expiry contract(s) dropped)
+16052024: restricted_to_current_expiry:16MAY24 (5 far-expiry contract(s) dropped)
+17052024: restricted_to_current_expiry:23MAY24 (3 far-expiry contract(s) dropped)
+18052024: restricted_to_current_expiry:23MAY24 (5 far-expiry contract(s) dropped)
+21052024: restricted_to_current_expiry:23MAY24 (4 far-expiry contract(s) dropped)
+22052024: restricted_to_current_expiry:23MAY24 (4 far-expiry contract(s) dropped)
+23052024: restricted_to_current_expiry:23MAY24 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:23MAY24
+24052024: restricted_to_current_expiry:30MAY24 (2 far-expiry contract(s) dropped)
+27052024: restricted_to_current_expiry:30MAY24 (2 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+28052024: restricted_to_current_expiry:30MAY24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30MAY24
+29052024: restricted_to_current_expiry:30MAY24 (4 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+30052024: restricted_to_current_expiry:30MAY24 (4 far-expiry contract(s) dropped)
+31052024: restricted_to_current_expiry:06JUN24 (3 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+01112024: no_rows_in_session_window
+04112024: restricted_to_current_expiry:07NOV24 (4 far-expiry contract(s) dropped)
+05112024: restricted_to_current_expiry:07NOV24 (3 far-expiry contract(s) dropped)
+06112024: restricted_to_current_expiry:07NOV24 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+07112024: restricted_to_current_expiry:07NOV24 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07NOV24
+08112024: restricted_to_current_expiry:14NOV24 (4 far-expiry contract(s) dropped)
+11112024: restricted_to_current_expiry:14NOV24 (6 far-expiry contract(s) dropped)
+12112024: restricted_to_current_expiry:14NOV24 (4 far-expiry contract(s) dropped)
+13112024: restricted_to_current_expiry:14NOV24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14NOV24
+14112024: restricted_to_current_expiry:14NOV24 (8 far-expiry contract(s) dropped)
+18112024: restricted_to_current_expiry:21NOV24 (4 far-expiry contract(s) dropped)
+19112024: restricted_to_current_expiry:21NOV24 (3 far-expiry contract(s) dropped)
+21112024: restricted_to_current_expiry:21NOV24 (8 far-expiry contract(s) dropped); selection_truncated_CE:3->1
+22112024: restricted_to_current_expiry:28NOV24 (6 far-expiry contract(s) dropped)
+25112024: restricted_to_current_expiry:28NOV24 (11 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+26112024: restricted_to_current_expiry:28NOV24 (3 far-expiry contract(s) dropped)
+27112024: restricted_to_current_expiry:28NOV24 (6 far-expiry contract(s) dropped)
+28112024: restricted_to_current_expiry:28NOV24 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28NOV24
+29112024: restricted_to_current_expiry:05DEC24 (4 far-expiry contract(s) dropped)
+01102024: restricted_to_current_expiry:03OCT24 (4 far-expiry contract(s) dropped)
+03102024: restricted_to_current_expiry:03OCT24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03OCT24
+04102024: restricted_to_current_expiry:10OCT24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:10OCT24
+07102024: restricted_to_current_expiry:10OCT24 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:10OCT24
+08102024: restricted_to_current_expiry:10OCT24 (6 far-expiry contract(s) dropped)
+09102024: restricted_to_current_expiry:10OCT24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:10OCT24
+10102024: restricted_to_current_expiry:10OCT24 (8 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+11102024: restricted_to_current_expiry:17OCT24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17OCT24
+14102024: restricted_to_current_expiry:17OCT24 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17OCT24
+15102024: restricted_to_current_expiry:17OCT24 (3 far-expiry contract(s) dropped)
+16102024: restricted_to_current_expiry:17OCT24 (5 far-expiry contract(s) dropped)
+17102024: restricted_to_current_expiry:17OCT24 (3 far-expiry contract(s) dropped)
+18102024: restricted_to_current_expiry:24OCT24 (5 far-expiry contract(s) dropped)
+21102024: restricted_to_current_expiry:24OCT24 (5 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+22102024: restricted_to_current_expiry:24OCT24 (4 far-expiry contract(s) dropped)
+23102024: restricted_to_current_expiry:24OCT24 (1 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+24102024: restricted_to_current_expiry:24OCT24 (4 far-expiry contract(s) dropped)
+25102024: restricted_to_current_expiry:31OCT24 (3 far-expiry contract(s) dropped)
+28102024: restricted_to_current_expiry:31OCT24 (8 far-expiry contract(s) dropped)
+29102024: restricted_to_current_expiry:31OCT24 (5 far-expiry contract(s) dropped)
+30102024: restricted_to_current_expiry:31OCT24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:31OCT24
+31102024: restricted_to_current_expiry:31OCT24 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:31OCT24
+02092024: restricted_to_current_expiry:05SEP24 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:05SEP24
+03092024: restricted_to_current_expiry:05SEP24 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:05SEP24
+04092024: restricted_to_current_expiry:05SEP24 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:05SEP24
+05092024: restricted_to_current_expiry:05SEP24 (7 far-expiry contract(s) dropped)
+06092024: restricted_to_current_expiry:12SEP24 (2 far-expiry contract(s) dropped)
+09092024: restricted_to_current_expiry:12SEP24 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:12SEP24
+10092024: restricted_to_current_expiry:12SEP24 (5 far-expiry contract(s) dropped)
+11092024: restricted_to_current_expiry:12SEP24 (3 far-expiry contract(s) dropped)
+12092024: restricted_to_current_expiry:12SEP24 (6 far-expiry contract(s) dropped)
+13092024: restricted_to_current_expiry:19SEP24 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+16092024: restricted_to_current_expiry:19SEP24 (1 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:19SEP24
+17092024: restricted_to_current_expiry:19SEP24 (3 far-expiry contract(s) dropped)
+18092024: restricted_to_current_expiry:19SEP24 (4 far-expiry contract(s) dropped)
+19092024: restricted_to_current_expiry:19SEP24 (6 far-expiry contract(s) dropped)
+20092024: restricted_to_current_expiry:26SEP24 (5 far-expiry contract(s) dropped)
+23092024: restricted_to_current_expiry:26SEP24 (4 far-expiry contract(s) dropped)
+24092024: restricted_to_current_expiry:26SEP24 (6 far-expiry contract(s) dropped)
+25092024: restricted_to_current_expiry:26SEP24 (6 far-expiry contract(s) dropped)
+26092024: restricted_to_current_expiry:26SEP24 (8 far-expiry contract(s) dropped)
+27092024: restricted_to_current_expiry:03OCT24 (6 far-expiry contract(s) dropped)
+30092024: restricted_to_current_expiry:03OCT24 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+01042025: restricted_to_current_expiry:03APR25 (10 far-expiry contract(s) dropped)
+02042025: restricted_to_current_expiry:03APR25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03APR25
+03042025: restricted_to_current_expiry:03APR25 (12 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03APR25
+04042025: restricted_to_current_expiry:09APR25 (6 far-expiry contract(s) dropped)
+07042025: restricted_to_current_expiry:09APR25 (4 far-expiry contract(s) dropped); selection_truncated_PE:4->1
+08042025: restricted_to_current_expiry:09APR25 (7 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:4->1
+09042025: restricted_to_current_expiry:09APR25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09APR25
+11042025: restricted_to_current_expiry:17APR25 (3 far-expiry contract(s) dropped); selection_truncated_PE:3->1
+15042025: restricted_to_current_expiry:17APR25 (9 far-expiry contract(s) dropped)
+16042025: restricted_to_current_expiry:17APR25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17APR25
+17042025: restricted_to_current_expiry:17APR25 (9 far-expiry contract(s) dropped)
+21042025: restricted_to_current_expiry:24APR25 (13 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+22042025: restricted_to_current_expiry:24APR25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:24APR25
+23042025: restricted_to_current_expiry:24APR25 (7 far-expiry contract(s) dropped)
+24042025: restricted_to_current_expiry:24APR25 (8 far-expiry contract(s) dropped)
+25042025: restricted_to_current_expiry:30APR25 (8 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+28042025: restricted_to_current_expiry:30APR25 (7 far-expiry contract(s) dropped)
+29042025: restricted_to_current_expiry:30APR25 (7 far-expiry contract(s) dropped)
+30042025: restricted_to_current_expiry:30APR25 (12 far-expiry contract(s) dropped)
+01082025: restricted_to_current_expiry:07AUG25 (10 far-expiry contract(s) dropped)
+04082025: restricted_to_current_expiry:07AUG25 (8 far-expiry contract(s) dropped)
+05082025: restricted_to_current_expiry:07AUG25 (7 far-expiry contract(s) dropped)
+06082025: restricted_to_current_expiry:07AUG25 (5 far-expiry contract(s) dropped)
+07082025: restricted_to_current_expiry:07AUG25 (4 far-expiry contract(s) dropped)
+08082025: restricted_to_current_expiry:14AUG25 (6 far-expiry contract(s) dropped)
+11082025: restricted_to_current_expiry:14AUG25 (8 far-expiry contract(s) dropped)
+12082025: restricted_to_current_expiry:14AUG25 (6 far-expiry contract(s) dropped)
+13082025: restricted_to_current_expiry:14AUG25 (5 far-expiry contract(s) dropped)
+14082025: restricted_to_current_expiry:14AUG25 (3 far-expiry contract(s) dropped)
+18082025: restricted_to_current_expiry:21AUG25 (8 far-expiry contract(s) dropped)
+19082025: restricted_to_current_expiry:21AUG25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:21AUG25
+20082025: restricted_to_current_expiry:21AUG25 (9 far-expiry contract(s) dropped)
+21082025: restricted_to_current_expiry:21AUG25 (9 far-expiry contract(s) dropped)
+22082025: restricted_to_current_expiry:28AUG25 (8 far-expiry contract(s) dropped)
+25082025: restricted_to_current_expiry:28AUG25 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28AUG25
+26082025: restricted_to_current_expiry:28AUG25 (4 far-expiry contract(s) dropped)
+28082025: restricted_to_current_expiry:28AUG25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28AUG25
+29082025: restricted_to_current_expiry:02SEP25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02SEP25
+01122025: restricted_to_current_expiry:02DEC25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02DEC25
+02122025: restricted_to_current_expiry:02DEC25 (6 far-expiry contract(s) dropped)
+03122025: restricted_to_current_expiry:09DEC25 (6 far-expiry contract(s) dropped)
+04122025: restricted_to_current_expiry:09DEC25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09DEC25
+05122025: restricted_to_current_expiry:09DEC25 (6 far-expiry contract(s) dropped)
+08122025: restricted_to_current_expiry:09DEC25 (7 far-expiry contract(s) dropped)
+09122025: restricted_to_current_expiry:09DEC25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09DEC25
+10122025: restricted_to_current_expiry:16DEC25 (5 far-expiry contract(s) dropped)
+11122025: restricted_to_current_expiry:16DEC25 (7 far-expiry contract(s) dropped)
+12122025: restricted_to_current_expiry:16DEC25 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16DEC25
+15122025: restricted_to_current_expiry:16DEC25 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+16122025: restricted_to_current_expiry:16DEC25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16DEC25
+17122025: restricted_to_current_expiry:23DEC25 (5 far-expiry contract(s) dropped)
+18122025: restricted_to_current_expiry:23DEC25 (10 far-expiry contract(s) dropped)
+19122025: restricted_to_current_expiry:23DEC25 (9 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+22122025: restricted_to_current_expiry:23DEC25 (9 far-expiry contract(s) dropped)
+23122025: restricted_to_current_expiry:23DEC25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:23DEC25
+24122025: restricted_to_current_expiry:30DEC25 (7 far-expiry contract(s) dropped)
+26122025: restricted_to_current_expiry:30DEC25 (3 far-expiry contract(s) dropped)
+29122025: restricted_to_current_expiry:30DEC25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30DEC25
+30122025: restricted_to_current_expiry:30DEC25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30DEC25
+31122025: restricted_to_current_expiry:06JAN26 (4 far-expiry contract(s) dropped)
+01022025: restricted_to_current_expiry:06FEB25 (2 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+03022025: restricted_to_current_expiry:06FEB25 (6 far-expiry contract(s) dropped)
+04022025: restricted_to_current_expiry:06FEB25 (3 far-expiry contract(s) dropped)
+05022025: restricted_to_current_expiry:06FEB25 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:06FEB25
+06022025: restricted_to_current_expiry:06FEB25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:06FEB25
+07022025: restricted_to_current_expiry:13FEB25 (4 far-expiry contract(s) dropped)
+10022025: restricted_to_current_expiry:13FEB25 (7 far-expiry contract(s) dropped)
+11022025: restricted_to_current_expiry:13FEB25 (5 far-expiry contract(s) dropped)
+12022025: restricted_to_current_expiry:13FEB25 (5 far-expiry contract(s) dropped)
+13022025: restricted_to_current_expiry:13FEB25 (4 far-expiry contract(s) dropped)
+14022025: restricted_to_current_expiry:20FEB25 (5 far-expiry contract(s) dropped)
+17022025: restricted_to_current_expiry:20FEB25 (5 far-expiry contract(s) dropped)
+18022025: restricted_to_current_expiry:20FEB25 (5 far-expiry contract(s) dropped)
+19022025: restricted_to_current_expiry:20FEB25 (4 far-expiry contract(s) dropped)
+20022025: restricted_to_current_expiry:20FEB25 (5 far-expiry contract(s) dropped)
+21022025: restricted_to_current_expiry:27FEB25 (4 far-expiry contract(s) dropped)
+24022025: restricted_to_current_expiry:27FEB25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:27FEB25
+25022025: restricted_to_current_expiry:27FEB25 (6 far-expiry contract(s) dropped)
+27022025: restricted_to_current_expiry:27FEB25 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:27FEB25
+28022025: restricted_to_current_expiry:06MAR25 (9 far-expiry contract(s) dropped)
+30012025: restricted_to_current_expiry:30JAN25 (4 far-expiry contract(s) dropped)
+31012025: restricted_to_current_expiry:06FEB25 (2 far-expiry contract(s) dropped)
+01012025: restricted_to_current_expiry:02JAN25 (4 far-expiry contract(s) dropped)
+02012025: restricted_to_current_expiry:02JAN25 (5 far-expiry contract(s) dropped)
+03012025: restricted_to_current_expiry:09JAN25 (6 far-expiry contract(s) dropped)
+06012025: restricted_to_current_expiry:09JAN25 (5 far-expiry contract(s) dropped)
+07012025: restricted_to_current_expiry:09JAN25 (3 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+08012025: restricted_to_current_expiry:09JAN25 (5 far-expiry contract(s) dropped)
+09012025: restricted_to_current_expiry:09JAN25 (4 far-expiry contract(s) dropped)
+10012025: restricted_to_current_expiry:16JAN25 (5 far-expiry contract(s) dropped)
+13012025: restricted_to_current_expiry:16JAN25 (1 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16JAN25
+14012025: restricted_to_current_expiry:16JAN25 (9 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+15012025: restricted_to_current_expiry:16JAN25 (3 far-expiry contract(s) dropped)
+16012025: restricted_to_current_expiry:16JAN25 (11 far-expiry contract(s) dropped)
+17012025: restricted_to_current_expiry:23JAN25 (1 far-expiry contract(s) dropped)
+20012025: restricted_to_current_expiry:23JAN25 (7 far-expiry contract(s) dropped)
+21012025: restricted_to_current_expiry:23JAN25 (5 far-expiry contract(s) dropped)
+22012025: restricted_to_current_expiry:23JAN25 (5 far-expiry contract(s) dropped)
+23012025: restricted_to_current_expiry:23JAN25 (4 far-expiry contract(s) dropped)
+24012025: restricted_to_current_expiry:30JAN25 (5 far-expiry contract(s) dropped)
+27012025: restricted_to_current_expiry:30JAN25 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+28012025: restricted_to_current_expiry:30JAN25 (7 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+29012025: restricted_to_current_expiry:30JAN25 (4 far-expiry contract(s) dropped)
+01072025: restricted_to_current_expiry:03JUL25 (9 far-expiry contract(s) dropped)
+02072025: restricted_to_current_expiry:03JUL25 (5 far-expiry contract(s) dropped)
+03072025: restricted_to_current_expiry:03JUL25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03JUL25
+04072025: restricted_to_current_expiry:10JUL25 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+07072025: restricted_to_current_expiry:10JUL25 (7 far-expiry contract(s) dropped)
+08072025: restricted_to_current_expiry:10JUL25 (7 far-expiry contract(s) dropped)
+09072025: restricted_to_current_expiry:10JUL25 (5 far-expiry contract(s) dropped)
+10072025: restricted_to_current_expiry:10JUL25 (5 far-expiry contract(s) dropped)
+11072025: restricted_to_current_expiry:17JUL25 (4 far-expiry contract(s) dropped)
+14072025: restricted_to_current_expiry:17JUL25 (8 far-expiry contract(s) dropped)
+15072025: restricted_to_current_expiry:17JUL25 (5 far-expiry contract(s) dropped)
+16072025: restricted_to_current_expiry:17JUL25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17JUL25
+17072025: restricted_to_current_expiry:17JUL25 (9 far-expiry contract(s) dropped)
+18072025: restricted_to_current_expiry:24JUL25 (8 far-expiry contract(s) dropped)
+21072025: restricted_to_current_expiry:24JUL25 (6 far-expiry contract(s) dropped)
+22072025: restricted_to_current_expiry:24JUL25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:24JUL25
+23072025: restricted_to_current_expiry:24JUL25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:24JUL25
+24072025: restricted_to_current_expiry:24JUL25 (5 far-expiry contract(s) dropped)
+25072025: restricted_to_current_expiry:31JUL25 (5 far-expiry contract(s) dropped)
+28072025: restricted_to_current_expiry:31JUL25 (2 far-expiry contract(s) dropped)
+29072025: restricted_to_current_expiry:31JUL25 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+30072025: restricted_to_current_expiry:31JUL25 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:31JUL25
+31072025: restricted_to_current_expiry:31JUL25 (11 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:31JUL25
+02062025: restricted_to_current_expiry:05JUN25 (5 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+03062025: restricted_to_current_expiry:05JUN25 (9 far-expiry contract(s) dropped)
+04062025: restricted_to_current_expiry:05JUN25 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+05062025: restricted_to_current_expiry:05JUN25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:05JUN25
+06062025: restricted_to_current_expiry:12JUN25 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+09062025: restricted_to_current_expiry:12JUN25 (6 far-expiry contract(s) dropped)
+10062025: restricted_to_current_expiry:12JUN25 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:12JUN25
+11062025: restricted_to_current_expiry:12JUN25 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:12JUN25
+12062025: restricted_to_current_expiry:12JUN25 (4 far-expiry contract(s) dropped)
+13062025: restricted_to_current_expiry:19JUN25 (4 far-expiry contract(s) dropped)
+16062025: restricted_to_current_expiry:19JUN25 (8 far-expiry contract(s) dropped)
+17062025: restricted_to_current_expiry:19JUN25 (8 far-expiry contract(s) dropped)
+18062025: restricted_to_current_expiry:19JUN25 (4 far-expiry contract(s) dropped)
+19062025: restricted_to_current_expiry:19JUN25 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:19JUN25
+20062025: restricted_to_current_expiry:26JUN25 (6 far-expiry contract(s) dropped)
+23062025: restricted_to_current_expiry:26JUN25 (11 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:26JUN25
+24062025: restricted_to_current_expiry:26JUN25 (14 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+25062025: restricted_to_current_expiry:26JUN25 (6 far-expiry contract(s) dropped)
+26062025: restricted_to_current_expiry:26JUN25 (7 far-expiry contract(s) dropped)
+27062025: restricted_to_current_expiry:03JUL25 (5 far-expiry contract(s) dropped)
+30062025: restricted_to_current_expiry:03JUL25 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03JUL25
+03032025: restricted_to_current_expiry:06MAR25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:06MAR25
+04032025: restricted_to_current_expiry:06MAR25 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+05032025: restricted_to_current_expiry:06MAR25 (10 far-expiry contract(s) dropped)
+06032025: restricted_to_current_expiry:06MAR25 (8 far-expiry contract(s) dropped)
+07032025: restricted_to_current_expiry:13MAR25 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13MAR25
+10032025: restricted_to_current_expiry:13MAR25 (4 far-expiry contract(s) dropped)
+11032025: restricted_to_current_expiry:13MAR25 (9 far-expiry contract(s) dropped)
+12032025: restricted_to_current_expiry:13MAR25 (5 far-expiry contract(s) dropped)
+13032025: restricted_to_current_expiry:13MAR25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13MAR25
+17032025: load_exception: invalid literal for int() with base 10: '9:'
+18032025: restricted_to_current_expiry:20MAR25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20MAR25
+19032025: restricted_to_current_expiry:20MAR25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20MAR25
+20032025: restricted_to_current_expiry:20MAR25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20MAR25
+21032025: restricted_to_current_expiry:27MAR25 (2 far-expiry contract(s) dropped)
+24032025: restricted_to_current_expiry:27MAR25 (5 far-expiry contract(s) dropped)
+25032025: restricted_to_current_expiry:27MAR25 (9 far-expiry contract(s) dropped)
+26032025: restricted_to_current_expiry:27MAR25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:27MAR25
+27032025: restricted_to_current_expiry:27MAR25 (9 far-expiry contract(s) dropped)
+28032025: restricted_to_current_expiry:03APR25 (10 far-expiry contract(s) dropped)
+02052025: restricted_to_current_expiry:08MAY25 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+05052025: restricted_to_current_expiry:08MAY25 (9 far-expiry contract(s) dropped)
+06052025: restricted_to_current_expiry:08MAY25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:08MAY25
+07052025: restricted_to_current_expiry:08MAY25 (4 far-expiry contract(s) dropped)
+08052025: restricted_to_current_expiry:08MAY25 (5 far-expiry contract(s) dropped)
+09052025: restricted_to_current_expiry:15MAY25 (6 far-expiry contract(s) dropped); selection_truncated_PE:5->1
+12052025: restricted_to_current_expiry:15MAY25 (16 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+13052025: restricted_to_current_expiry:15MAY25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:15MAY25
+14052025: restricted_to_current_expiry:15MAY25 (8 far-expiry contract(s) dropped)
+15052025: restricted_to_current_expiry:15MAY25 (6 far-expiry contract(s) dropped)
+16052025: restricted_to_current_expiry:22MAY25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:22MAY25
+19052025: restricted_to_current_expiry:22MAY25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:22MAY25
+20052025: restricted_to_current_expiry:22MAY25 (6 far-expiry contract(s) dropped)
+21052025: restricted_to_current_expiry:22MAY25 (8 far-expiry contract(s) dropped)
+22052025: restricted_to_current_expiry:22MAY25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:22MAY25
+23052025: restricted_to_current_expiry:29MAY25 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+26052025: restricted_to_current_expiry:29MAY25 (7 far-expiry contract(s) dropped)
+27052025: restricted_to_current_expiry:29MAY25 (6 far-expiry contract(s) dropped)
+28052025: restricted_to_current_expiry:29MAY25 (9 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+29052025: restricted_to_current_expiry:29MAY25 (3 far-expiry contract(s) dropped)
+30052025: restricted_to_current_expiry:05JUN25 (4 far-expiry contract(s) dropped)
+03112025: restricted_to_current_expiry:04NOV25 (7 far-expiry contract(s) dropped)
+04112025: restricted_to_current_expiry:04NOV25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:04NOV25
+06112025: restricted_to_current_expiry:11NOV25 (10 far-expiry contract(s) dropped)
+07112025: restricted_to_current_expiry:11NOV25 (9 far-expiry contract(s) dropped)
+10112025: restricted_to_current_expiry:11NOV25 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:11NOV25
+11112025: restricted_to_current_expiry:11NOV25 (6 far-expiry contract(s) dropped)
+12112025: restricted_to_current_expiry:18NOV25 (9 far-expiry contract(s) dropped)
+13112025: restricted_to_current_expiry:18NOV25 (4 far-expiry contract(s) dropped)
+14112025: restricted_to_current_expiry:18NOV25 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+17112025: restricted_to_current_expiry:18NOV25 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:18NOV25
+18112025: restricted_to_current_expiry:18NOV25 (6 far-expiry contract(s) dropped)
+19112025: restricted_to_current_expiry:25NOV25 (6 far-expiry contract(s) dropped)
+20112025: restricted_to_current_expiry:25NOV25 (5 far-expiry contract(s) dropped)
+21112025: restricted_to_current_expiry:25NOV25 (10 far-expiry contract(s) dropped)
+24112025: restricted_to_current_expiry:25NOV25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:25NOV25
+25112025: restricted_to_current_expiry:25NOV25 (6 far-expiry contract(s) dropped)
+26112025: restricted_to_current_expiry:02DEC25 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+27112025: restricted_to_current_expiry:02DEC25 (11 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02DEC25
+28112025: restricted_to_current_expiry:02DEC25 (7 far-expiry contract(s) dropped)
+01102025: restricted_to_current_expiry:07OCT25 (5 far-expiry contract(s) dropped)
+03102025: restricted_to_current_expiry:07OCT25 (9 far-expiry contract(s) dropped)
+06102025: restricted_to_current_expiry:07OCT25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07OCT25
+07102025: restricted_to_current_expiry:07OCT25 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07OCT25
+08102025: restricted_to_current_expiry:14OCT25 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+09102025: restricted_to_current_expiry:14OCT25 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14OCT25
+10102025: restricted_to_current_expiry:14OCT25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14OCT25
+13102025: restricted_to_current_expiry:14OCT25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:14OCT25
+14102025: restricted_to_current_expiry:14OCT25 (6 far-expiry contract(s) dropped)
+15102025: restricted_to_current_expiry:20OCT25 (2 far-expiry contract(s) dropped)
+16102025: restricted_to_current_expiry:20OCT25 (3 far-expiry contract(s) dropped)
+17102025: restricted_to_current_expiry:20OCT25 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20OCT25
+20102025: restricted_to_current_expiry:20OCT25 (15 far-expiry contract(s) dropped)
+21102025: no_915_candle_day_skipped
+23102025: restricted_to_current_expiry:28OCT25 (5 far-expiry contract(s) dropped)
+24102025: restricted_to_current_expiry:28OCT25 (9 far-expiry contract(s) dropped)
+27102025: restricted_to_current_expiry:28OCT25 (8 far-expiry contract(s) dropped)
+28102025: restricted_to_current_expiry:28OCT25 (7 far-expiry contract(s) dropped)
+29102025: restricted_to_current_expiry:04NOV25 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+30102025: restricted_to_current_expiry:04NOV25 (7 far-expiry contract(s) dropped)
+31102025: restricted_to_current_expiry:04NOV25 (9 far-expiry contract(s) dropped)
+01092025: restricted_to_current_expiry:02SEP25 (3 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+02092025: restricted_to_current_expiry:02SEP25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02SEP25
+03092025: restricted_to_current_expiry:09SEP25 (4 far-expiry contract(s) dropped)
+04092025: restricted_to_current_expiry:09SEP25 (5 far-expiry contract(s) dropped)
+05092025: restricted_to_current_expiry:09SEP25 (7 far-expiry contract(s) dropped)
+08092025: restricted_to_current_expiry:09SEP25 (5 far-expiry contract(s) dropped)
+09092025: restricted_to_current_expiry:09SEP25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09SEP25
+10092025: restricted_to_current_expiry:16SEP25 (3 far-expiry contract(s) dropped)
+11092025: restricted_to_current_expiry:16SEP25 (4 far-expiry contract(s) dropped)
+12092025: restricted_to_current_expiry:16SEP25 (5 far-expiry contract(s) dropped)
+15092025: restricted_to_current_expiry:16SEP25 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16SEP25
+16092025: restricted_to_current_expiry:16SEP25 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16SEP25
+17092025: restricted_to_current_expiry:23SEP25 (3 far-expiry contract(s) dropped)
+18092025: restricted_to_current_expiry:23SEP25 (6 far-expiry contract(s) dropped)
+19092025: restricted_to_current_expiry:23SEP25 (6 far-expiry contract(s) dropped)
+22092025: restricted_to_current_expiry:23SEP25 (9 far-expiry contract(s) dropped)
+23092025: restricted_to_current_expiry:23SEP25 (6 far-expiry contract(s) dropped)
+24092025: restricted_to_current_expiry:30SEP25 (4 far-expiry contract(s) dropped)
+25092025: restricted_to_current_expiry:30SEP25 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30SEP25
+26092025: restricted_to_current_expiry:30SEP25 (6 far-expiry contract(s) dropped)
+29092025: restricted_to_current_expiry:30SEP25 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30SEP25
+30092025: restricted_to_current_expiry:30SEP25 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30SEP25
+01042026: restricted_to_current_expiry:07APR26 (8 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+02042026: restricted_to_current_expiry:07APR26 (4 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+06042026: restricted_to_current_expiry:07APR26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+07042026: restricted_to_current_expiry:07APR26 (13 far-expiry contract(s) dropped)
+08042026: restricted_to_current_expiry:13APR26 (3 far-expiry contract(s) dropped)
+09042026: restricted_to_current_expiry:13APR26 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13APR26
+10042026: restricted_to_current_expiry:13APR26 (4 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+13042026: restricted_to_current_expiry:13APR26 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+15042026: restricted_to_current_expiry:21APR26 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+16042026: restricted_to_current_expiry:21APR26 (6 far-expiry contract(s) dropped)
+17042026: restricted_to_current_expiry:21APR26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:21APR26
+20042026: restricted_to_current_expiry:21APR26 (5 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+21042026: restricted_to_current_expiry:21APR26 (10 far-expiry contract(s) dropped)
+22042026: restricted_to_current_expiry:28APR26 (9 far-expiry contract(s) dropped)
+23042026: restricted_to_current_expiry:28APR26 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+24042026: restricted_to_current_expiry:28APR26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:28APR26
+27042026: restricted_to_current_expiry:28APR26 (8 far-expiry contract(s) dropped)
+28042026: restricted_to_current_expiry:28APR26 (11 far-expiry contract(s) dropped)
+29042026: restricted_to_current_expiry:05MAY26 (6 far-expiry contract(s) dropped)
+30042026: restricted_to_current_expiry:05MAY26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+01022026: restricted_to_current_expiry:03FEB26 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:03FEB26
+02022026: restricted_to_current_expiry:03FEB26 (11 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+03022026: restricted_to_current_expiry:03FEB26 (5 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+04022026: restricted_to_current_expiry:10FEB26 (10 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+05022026: restricted_to_current_expiry:10FEB26 (7 far-expiry contract(s) dropped)
+06022026: restricted_to_current_expiry:10FEB26 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:10FEB26
+09022026: restricted_to_current_expiry:10FEB26 (6 far-expiry contract(s) dropped)
+10022026: restricted_to_current_expiry:10FEB26 (9 far-expiry contract(s) dropped)
+11022026: restricted_to_current_expiry:17FEB26 (5 far-expiry contract(s) dropped)
+12022026: restricted_to_current_expiry:17FEB26 (8 far-expiry contract(s) dropped)
+13022026: restricted_to_current_expiry:17FEB26 (8 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+16022026: restricted_to_current_expiry:17FEB26 (11 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+17022026: restricted_to_current_expiry:17FEB26 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17FEB26
+18022026: restricted_to_current_expiry:24FEB26 (5 far-expiry contract(s) dropped)
+19022026: restricted_to_current_expiry:24FEB26 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:24FEB26
+20022026: restricted_to_current_expiry:24FEB26 (8 far-expiry contract(s) dropped)
+23022026: restricted_to_current_expiry:24FEB26 (8 far-expiry contract(s) dropped)
+24022026: restricted_to_current_expiry:24FEB26 (12 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:24FEB26
+25022026: restricted_to_current_expiry:02MAR26 (10 far-expiry contract(s) dropped)
+26022026: restricted_to_current_expiry:02MAR26 (10 far-expiry contract(s) dropped)
+27022026: restricted_to_current_expiry:02MAR26 (14 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02MAR26
+01012026: restricted_to_current_expiry:06JAN26 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:06JAN26
+02012026: restricted_to_current_expiry:06JAN26 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:06JAN26
+05012026: restricted_to_current_expiry:06JAN26 (8 far-expiry contract(s) dropped)
+06012026: restricted_to_current_expiry:06JAN26 (6 far-expiry contract(s) dropped)
+07012026: restricted_to_current_expiry:13JAN26 (5 far-expiry contract(s) dropped)
+08012026: restricted_to_current_expiry:13JAN26 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13JAN26
+09012026: restricted_to_current_expiry:13JAN26 (6 far-expiry contract(s) dropped)
+12012026: restricted_to_current_expiry:13JAN26 (10 far-expiry contract(s) dropped)
+13012026: restricted_to_current_expiry:13JAN26 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:13JAN26
+14012026: restricted_to_current_expiry:20JAN26 (4 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20JAN26
+16012026: restricted_to_current_expiry:20JAN26 (7 far-expiry contract(s) dropped)
+19012026: restricted_to_current_expiry:20JAN26 (5 far-expiry contract(s) dropped)
+20012026: restricted_to_current_expiry:20JAN26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:20JAN26
+21012026: restricted_to_current_expiry:27JAN26 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:27JAN26
+22012026: restricted_to_current_expiry:27JAN26 (10 far-expiry contract(s) dropped)
+23012026: restricted_to_current_expiry:27JAN26 (8 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+27012026: restricted_to_current_expiry:27JAN26 (10 far-expiry contract(s) dropped)
+28012026: restricted_to_current_expiry:03FEB26 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+29012026: restricted_to_current_expiry:03FEB26 (7 far-expiry contract(s) dropped)
+30012026: restricted_to_current_expiry:03FEB26 (11 far-expiry contract(s) dropped)
+01062026: restricted_to_current_expiry:02JUN26 (7 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+02062026: restricted_to_current_expiry:02JUN26 (9 far-expiry contract(s) dropped)
+03062026: restricted_to_current_expiry:09JUN26 (11 far-expiry contract(s) dropped)
+04062026: restricted_to_current_expiry:09JUN26 (4 far-expiry contract(s) dropped)
+05062026: restricted_to_current_expiry:09JUN26 (10 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+08062026: restricted_to_current_expiry:09JUN26 (13 far-expiry contract(s) dropped)
+09062026: restricted_to_current_expiry:09JUN26 (12 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:09JUN26
+10062026: restricted_to_current_expiry:16JUN26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+11062026: restricted_to_current_expiry:16JUN26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16JUN26
+12062026: restricted_to_current_expiry:16JUN26 (10 far-expiry contract(s) dropped)
+15062026: restricted_to_current_expiry:16JUN26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:16JUN26
+16062026: restricted_to_current_expiry:16JUN26 (7 far-expiry contract(s) dropped)
+17062026: restricted_to_current_expiry:23JUN26 (4 far-expiry contract(s) dropped)
+18062026: restricted_to_current_expiry:23JUN26 (5 far-expiry contract(s) dropped)
+19062026: restricted_to_current_expiry:23JUN26 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:23JUN26
+22062026: restricted_to_current_expiry:23JUN26 (9 far-expiry contract(s) dropped)
+23062026: restricted_to_current_expiry:23JUN26 (6 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:23JUN26
+24062026: restricted_to_current_expiry:30JUN26 (3 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:30JUN26
+25062026: restricted_to_current_expiry:30JUN26 (5 far-expiry contract(s) dropped)
+29062026: restricted_to_current_expiry:30JUN26 (5 far-expiry contract(s) dropped)
+02032026: restricted_to_current_expiry:02MAR26 (4 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+04032026: restricted_to_current_expiry:10MAR26 (7 far-expiry contract(s) dropped); selection_truncated_PE:3->1
+05032026: restricted_to_current_expiry:10MAR26 (2 far-expiry contract(s) dropped)
+06032026: restricted_to_current_expiry:10MAR26 (8 far-expiry contract(s) dropped); selection_truncated_CE:3->1; selection_truncated_PE:3->1
+09032026: restricted_to_current_expiry:10MAR26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1; selection_truncated_PE:2->1
+10032026: restricted_to_current_expiry:10MAR26 (5 far-expiry contract(s) dropped)
+11032026: restricted_to_current_expiry:17MAR26 (8 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+12032026: restricted_to_current_expiry:17MAR26 (6 far-expiry contract(s) dropped); selection_truncated_PE:3->1
+13032026: restricted_to_current_expiry:17MAR26 (2 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17MAR26
+16032026: restricted_to_current_expiry:17MAR26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+17032026: restricted_to_current_expiry:17MAR26 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:17MAR26
+18032026: restricted_to_current_expiry:24MAR26 (5 far-expiry contract(s) dropped)
+19032026: restricted_to_current_expiry:24MAR26 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+20032026: restricted_to_current_expiry:24MAR26 (10 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+23032026: restricted_to_current_expiry:24MAR26 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+24032026: restricted_to_current_expiry:24MAR26 (5 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+25032026: restricted_to_current_expiry:30MAR26 (4 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+27032026: restricted_to_current_expiry:30MAR26 (6 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+30032026: restricted_to_current_expiry:30MAR26 (5 far-expiry contract(s) dropped)
+04052026: restricted_to_current_expiry:05MAY26 (12 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+05052026: restricted_to_current_expiry:05MAY26 (9 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+06052026: restricted_to_current_expiry:12MAY26 (8 far-expiry contract(s) dropped)
+07052026: restricted_to_current_expiry:12MAY26 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+08052026: restricted_to_current_expiry:12MAY26 (6 far-expiry contract(s) dropped)
+11052026: restricted_to_current_expiry:12MAY26 (14 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+12052026: restricted_to_current_expiry:12MAY26 (10 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:12MAY26
+13052026: restricted_to_current_expiry:19MAY26 (6 far-expiry contract(s) dropped); selection_truncated_PE:3->1
+14052026: restricted_to_current_expiry:19MAY26 (7 far-expiry contract(s) dropped); selection_truncated_CE:2->1
+15052026: restricted_to_current_expiry:19MAY26 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:19MAY26
+18052026: restricted_to_current_expiry:19MAY26 (7 far-expiry contract(s) dropped)
+19052026: restricted_to_current_expiry:19MAY26 (5 far-expiry contract(s) dropped)
+20052026: restricted_to_current_expiry:26MAY26 (10 far-expiry contract(s) dropped)
+21052026: restricted_to_current_expiry:26MAY26 (6 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+22052026: restricted_to_current_expiry:26MAY26 (5 far-expiry contract(s) dropped)
+25052026: restricted_to_current_expiry:26MAY26 (14 far-expiry contract(s) dropped)
+26052026: restricted_to_current_expiry:26MAY26 (9 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:26MAY26
+27052026: restricted_to_current_expiry:02JUN26 (6 far-expiry contract(s) dropped)
+29052026: restricted_to_current_expiry:02JUN26 (5 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:02JUN26
+01072026: restricted_to_current_expiry:07JUL26 (6 far-expiry contract(s) dropped)
+02072026: restricted_to_current_expiry:07JUL26 (6 far-expiry contract(s) dropped)
+03072026: restricted_to_current_expiry:07JUL26 (7 far-expiry contract(s) dropped)
+06072026: restricted_to_current_expiry:07JUL26 (8 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07JUL26
+07072026: restricted_to_current_expiry:07JUL26 (7 far-expiry contract(s) dropped); no_contracts_in_premium_range_for_current_expiry:07JUL26
+08072026: restricted_to_current_expiry:14JUL26 (4 far-expiry contract(s) dropped)
+09072026: restricted_to_current_expiry:14JUL26 (7 far-expiry contract(s) dropped); selection_truncated_PE:2->1
+
+=== TICKER PARSING / DATA-QUALITY DIAGNOSTICS ===
+unique_nifty_tickers_seen: 27473
+tickers_parsed_ok: 27473
+tickers_failed_parse: 0 examples: []
+total_rows_rejected_invalid_ohlc: 2
+total_duplicate_ticker_time_rows_deduped: 0
+days_with_no_eligible_ce_and_pe: 161
+engine_done: trades=442 elapsed=779s
+
+=== MANUAL VALIDATION (trades re-verified against raw CSVs) ===
+duplicate_(date,ticker)_trades: 0 -> PASS
+trades_with_exit_before_entry: 0 -> PASS
+trades_with_nonzero_costs_or_net!=gross: 0 -> PASS
+[winner] NIFTY04JAN2421750PE.NFO 02012024 exit=TARGET entry=09:57:59@124.2 exit=09:57:59@129.2 -> FAIL: sl==entry-6, target==entry+3
+[loser] NIFTY11JAN2421750CE.NFO 08012024 exit=SL entry=09:24:59@101.7 exit=09:29:59@91.7 -> FAIL: sl==entry-6, target==entry+3
+[gap_through_sl] NIFTY09MAY2422900CE.NFO 03052024 exit=SL_GAP entry=09:23:59@92.95 exit=10:05:59@82.95 -> FAIL: sl==entry-6, target==entry+3
+[both_sl_and_target_in_one_candle] NIFTY23MAY2422550CE.NFO 18052024 exit=SL_BOTH_IN_CANDLE entry=09:23:59@97.55 exit=11:30:59@87.55 -> FAIL: sl==entry-6, target==entry+3
+[eod_exit] NIFTY23JUN2624200CE.NFO 18062026 exit=EOD entry=15:07:59@105.35 exit=15:15:59@104.25 -> FAIL: sl==entry-6, target==entry+3
+[random_5] NIFTY30APR2524250CE.NFO 30042025 exit=SL entry=09:31:59@98.8 exit=09:31:59@88.8 -> FAIL: sl==entry-6, target==entry+3
+[random_6] NIFTY26MAY2623800CE.NFO 22052026 exit=TARGET entry=09:22:59@130.3 exit=09:22:59@135.3 -> FAIL: sl==entry-6, target==entry+3
+[random_7] NIFTY07AUG2524700CE.NFO 04082025 exit=TARGET entry=09:24:59@116.5 exit=09:28:59@121.5 -> FAIL: sl==entry-6, target==entry+3
+[random_8] NIFTY29FEB2422200CE.NFO 27022024 exit=TARGET entry=09:24:59@97.65 exit=09:26:59@102.65 -> FAIL: sl==entry-6, target==entry+3
+[random_9] NIFTY13JAN2625750PE.NFO 12012026 exit=TARGET entry=09:21:59@161.0 exit=09:21:59@166.0 -> FAIL: sl==entry-6, target==entry+3
+[random_10] NIFTY07JUL2624200CE.NFO 02072026 exit=TARGET entry=09:24:59@100.65 exit=09:32:59@105.65 -> FAIL: sl==entry-6, target==entry+3
+
+=== OPENING 5-MIN CANDLE SAMPLE AUDIT (recomputed from raw CSV) ===
+NIFTY04JAN2421750PE.NFO 02012024: reported 5m O=94.2 H=113.7 L=90.9 C=97.7
+    src 09:15:59  O=94.2  H=113.7  L=93.7  C=97.35
+    src 09:16:59  O=98.1  H=103.6  L=90.9  C=100.15
+    src 09:17:59  O=100.4  H=104.5  L=100.0  C=103.65
+    src 09:18:59  O=103.15  H=103.15  L=97.4  C=98.9
+    src 09:19:59  O=100.15  H=100.15  L=94.0  C=97.7
+    recomputed O=94.2 H=113.7 L=90.9 C=97.7 -> MATCH
+NIFTY04JAN2421650PE.NFO 03012024: reported 5m O=95.0 H=110.0 L=86.05 C=97.9
+    src 09:15:59  O=95.0  H=110.0  L=86.05  C=102.2
+    src 09:16:59  O=102.15  H=102.25  L=98.7  C=99.85
+    src 09:17:59  O=99.95  H=102.65  L=99.15  C=102.65
+    src 09:18:59  O=103.1  H=103.1  L=97.1  C=99.85
+    src 09:19:59  O=101.85  H=101.85  L=95.05  C=97.9
+    recomputed O=95.0 H=110.0 L=86.05 C=97.9 -> MATCH
+NIFTY04JAN2421500CE.NFO 04012024: reported 5m O=100.0 H=102.75 L=74.6 C=102.5
+    src 09:15:59  O=100.0  H=100.0  L=74.6  C=86.25
+    src 09:16:59  O=86.8  H=96.7  L=86.8  C=92.55
+    src 09:17:59  O=93.25  H=96.2  L=90.1  C=91.45
+    src 09:18:59  O=92.45  H=101.25  L=92.3  C=99.45
+    src 09:19:59  O=99.75  H=102.75  L=97.0  C=102.5
+    recomputed O=100.0 H=102.75 L=74.6 C=102.5 -> MATCH
+validation: 0/11 sampled trades passed all checks
+reconciliation: trades_net=-95.85 daily_net=-95.85 monthly_net=-95.85 -> PASS
+
+=== RE-VALIDATION after SL/TP check fix (config-driven) ===
+
+=== MANUAL VALIDATION (trades re-verified against raw CSVs) ===
+duplicate_(date,ticker)_trades: 0 -> PASS
+trades_with_exit_before_entry: 0 -> PASS
+trades_with_nonzero_costs_or_net!=gross: 0 -> PASS
+[winner] NIFTY04JAN2421750PE.NFO 02012024 exit=TARGET entry=09:57:59@124.2 exit=09:57:59@129.2 -> PASS
+[loser] NIFTY11JAN2421750CE.NFO 08012024 exit=SL entry=09:24:59@101.7 exit=09:29:59@91.7 -> PASS
+[gap_through_sl] NIFTY09MAY2422900CE.NFO 03052024 exit=SL_GAP entry=09:23:59@92.95 exit=10:05:59@82.95 -> PASS
+[both_sl_and_target_in_one_candle] NIFTY23MAY2422550CE.NFO 18052024 exit=SL_BOTH_IN_CANDLE entry=09:23:59@97.55 exit=11:30:59@87.55 -> PASS
+[eod_exit] NIFTY23JUN2624200CE.NFO 18062026 exit=EOD entry=15:07:59@105.35 exit=15:15:59@104.25 -> PASS
+[random_5] NIFTY30APR2524250CE.NFO 30042025 exit=SL entry=09:31:59@98.8 exit=09:31:59@88.8 -> PASS
+[random_6] NIFTY26MAY2623800CE.NFO 22052026 exit=TARGET entry=09:22:59@130.3 exit=09:22:59@135.3 -> PASS
+[random_7] NIFTY07AUG2524700CE.NFO 04082025 exit=TARGET entry=09:24:59@116.5 exit=09:28:59@121.5 -> PASS
+[random_8] NIFTY29FEB2422200CE.NFO 27022024 exit=TARGET entry=09:24:59@97.65 exit=09:26:59@102.65 -> PASS
+[random_9] NIFTY13JAN2625750PE.NFO 12012026 exit=TARGET entry=09:21:59@161.0 exit=09:21:59@166.0 -> PASS
+[random_10] NIFTY07JUL2624200CE.NFO 02072026 exit=TARGET entry=09:24:59@100.65 exit=09:32:59@105.65 -> PASS
+
+=== OPENING 5-MIN CANDLE SAMPLE AUDIT (recomputed from raw CSV) ===
+NIFTY04JAN2421750PE.NFO 02012024: reported 5m O=94.2 H=113.7 L=90.9 C=97.7
+    src 09:15:59  O=94.2  H=113.7  L=93.7  C=97.35
+    src 09:16:59  O=98.1  H=103.6  L=90.9  C=100.15
+    src 09:17:59  O=100.4  H=104.5  L=100.0  C=103.65
+    src 09:18:59  O=103.15  H=103.15  L=97.4  C=98.9
+    src 09:19:59  O=100.15  H=100.15  L=94.0  C=97.7
+    recomputed O=94.2 H=113.7 L=90.9 C=97.7 -> MATCH
+NIFTY04JAN2421650PE.NFO 03012024: reported 5m O=95.0 H=110.0 L=86.05 C=97.9
+    src 09:15:59  O=95.0  H=110.0  L=86.05  C=102.2
+    src 09:16:59  O=102.15  H=102.25  L=98.7  C=99.85
+    src 09:17:59  O=99.95  H=102.65  L=99.15  C=102.65
+    src 09:18:59  O=103.1  H=103.1  L=97.1  C=99.85
+    src 09:19:59  O=101.85  H=101.85  L=95.05  C=97.9
+    recomputed O=95.0 H=110.0 L=86.05 C=97.9 -> MATCH
+NIFTY04JAN2421500CE.NFO 04012024: reported 5m O=100.0 H=102.75 L=74.6 C=102.5
+    src 09:15:59  O=100.0  H=100.0  L=74.6  C=86.25
+    src 09:16:59  O=86.8  H=96.7  L=86.8  C=92.55
+    src 09:17:59  O=93.25  H=96.2  L=90.1  C=91.45
+    src 09:18:59  O=92.45  H=101.25  L=92.3  C=99.45
+    src 09:19:59  O=99.75  H=102.75  L=97.0  C=102.5
+    recomputed O=100.0 H=102.75 L=74.6 C=102.5 -> MATCH
+validation: 11/11 sampled trades passed all checks
+reconciliation: trades_net=-95.85 daily_net=-95.85 monthly_net=-95.85 -> PASS

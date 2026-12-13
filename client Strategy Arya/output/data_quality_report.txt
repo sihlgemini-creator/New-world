@@ -1,0 +1,31 @@
+SPOT DATA ISSUES
+================
+none
+
+OPTION DATA ISSUES (signal days)
+================================
+[WARNING] 2021-01-01: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(500)]
+[WARNING] 2021-01-04: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(500)]
+[WARNING] 2021-01-06: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(300), np.int64(500)]
+[WARNING] 2021-01-07: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(300), np.int64(500), np.int64(1000)]
+[WARNING] 2021-01-11: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(500)]
+[WARNING] 2021-01-12: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(500), np.int64(900)]
+[WARNING] 2021-01-14: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(450), np.int64(500), np.int64(1000)]
+[WARNING] 2021-01-15: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(400), np.int64(500)]
+[WARNING] 2021-01-18: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(400), np.int64(500)]
+[WARNING] 2021-01-20: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(300), np.int64(400), np.int64(500)]
+[WARNING] 2021-01-21: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(350), np.int64(500)]
+[WARNING] 2021-01-22: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(350), np.int64(500)]
+[WARNING] 2021-01-25: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(350), np.int64(500)]
+[WARNING] 2021-01-27: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(350), np.int64(500)]
+[WARNING] 2021-01-28: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(350), np.int64(500)]
+[WARNING] 2021-01-29: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(150), np.int64(200), np.int64(300), np.int64(350), np.int64(500)]
+[WARNING] 2021-02-02: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(350), np.int64(400), np.int64(450), np.int64(500), np.int64(2000)]
+[WARNING] 2021-02-03: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(350), np.int64(450), np.int64(500), np.int64(2500)]
+[WARNING] 2021-02-04: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(200), np.int64(450), np.int64(500)]
+[WARNING] 2021-02-05: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(200), np.int64(300), np.int64(400), np.int64(450), np.int64(500), np.int64(2000)]
+[WARNING] 2021-02-08: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(450), np.int64(500)]
+[WARNING] 2021-02-09: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(400), np.int64(450), np.int64(500)]
+[WARNING] 2021-02-10: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(400), np.int64(450), np.int64(500)]
+[WARNING] 2021-02-11: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(400), np.int64(450), np.int64(500), np.int64(1000)]
+[WARNING] 2021-02-12: NONUNIFORM_STRIKE_INTERVALS (mode 50): [np.int64(50), np.int64(100), np.int64(200), np.int64(300), np.int64(350), np.int64(450), np.int64(500)]

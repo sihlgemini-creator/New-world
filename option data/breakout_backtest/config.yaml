@@ -1,0 +1,56 @@
+# NIFTY intraday options breakout backtest configuration
+
+data:
+  root_dir: ".."            # relative to breakout_backtest/ ; the year dirs 2024/ 2025/ 2026/
+  years: [2024, 2025, 2026]
+  file_glob: "GFDLNFO_OPTIONS_*.csv"
+  ticker_prefix: "NIFTY"    # exact prefix; excludes BANKNIFTY / FINNIFTY
+  usecols: ["Ticker", "Time", "Open", "High", "Low", "Close"]
+
+# GFDL timestamp convention: Time = candle CLOSE time.
+# The 09:15:59 row IS the 9:15 candle (covers 09:15:00-09:15:59).
+# 5-min candle = close-times 09:15:59..09:19:59.
+# Monitoring starts with the 09:20:59 candle.
+# Signal at candle with close-time T -> entry at OPEN of candle with close-time T+1min.
+session:
+  first_time: "09:15:59"        # 9:15 candle (close-time)
+  monitor_start: "09:20:59"     # first candle monitored for breakout
+  eod_time: "15:15:59"          # open positions closed at this candle's Close
+
+strategy:
+  premium_min: 90               # 9:15 candle Open must be in [90, 100]
+  premium_max: 100
+  premium_target: 95            # selection sorts by closeness to this
+  selection_rule: "closeness_to_95"   # or "all"
+  restrict_to_current_expiry: true  # only nearest expiry; never trade next expiry
+  max_trades_per_day: 1         # applied independently to CE and PE => max 2 trades/day
+  sl_points: 10                 # SL = entry - sl_points  (allowed range: 5..100)
+  target_points: 5              # target = entry + target_points (allowed range: 5..100)
+  stop_first_on_both: true      # conservative: if SL & target both in one candle -> SL
+  target_fill: "close"          # "close" = exit at the candle's Close when target is
+                                # achieved intracandle (no guaranteed TP fill);
+                                # "fixed" = exit at the exact entry+TP price
+  sl_fill: "close"              # "close" = exit at the candle's Close when the SL is
+                                # touched intracandle; "fixed" = exit at entry-SL
+  ratchet_trigger_points: 0      # lock-in: when High reaches entry + trigger, the SL
+  ratchet_sl_points: 0           # tightens to entry - ratchet_sl (0 trigger = off)
+  scale_out: false               # true = book tp1_qty at +tp1_points, rest rides to TP
+  scale_qty_total: 1300          # total quantity per trade
+  scale_tp1_points: 10           # first profit-booking level (points above entry)
+  scale_tp1_qty: 975             # quantity booked at TP1 (rest = qty_total - this)
+  # gap exits always fill at the candle's actual Open (SL_GAP / TARGET_GAP);
+  # there is no configurable alternative fill.
+
+costs:
+  qty: 1                        # units per trade (lot sizing off by default)
+  lot_size_note: "NIFTY lot was 75 in 2024, changed to 25 later; do not hardcode."
+  # Transaction-cost model is DISABLED: no brokerage, STT, GST, exchange txn,
+  # SEBI, stamp duty, or slippage. Net P&L == gross P&L exactly.
+  # The slippage/charge keys below are retained for compatibility but are
+  # NOT used by apply_costs_and_pnl.
+  slippage_per_side: 0.0
+  brokerage: 0
+  exchange_txn_rate: 0
+  sebi_rate: 0
+  gst_rate: 0
+  stamp_duty_rate: 0

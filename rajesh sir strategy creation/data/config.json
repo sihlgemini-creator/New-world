@@ -1,0 +1,31 @@
+{
+  "global_settings": {
+    "exchange": "NSE",
+    "product_type": "DELIVERY",
+    "order_type": "LIMIT",
+    "validity": "DAY",
+    "default_qty": 1,
+    "tick_size": 0.05,
+    "trading_start": "09:15",
+    "stop_new_orders_time": "15:00",
+    "max_order_value": 0.0,
+    "daily_loss_limit": 0.0,
+    "max_open_orders": 0,
+    "max_position_size": 0
+  },
+  "stocks": [
+    {
+      "enabled": true,
+      "symbol": "RELIANCE",
+      "exchange": "NSE",
+      "instrument_id": "",
+      "reference_price": 2486.0,
+      "sell_gap": 3.0,
+      "buyback_drop": 1.15,
+      "sell_qty": 1000,
+      "buyback_qty": 1000,
+      "max_shares_to_sell": 5000,
+      "starting_inventory": 20000
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+2026-11-12 09:19:11,772 | INFO     | main                 | ======================================================================
+2026-11-12 09:19:11,779 | INFO     | main                 | AlgoTest Delta Selector (0.35/0.15, BUY->PE / SELL->CE)  –  START
+2026-11-12 09:19:11,779 | INFO     | main                 | Input  : E:\strategy testing\20 min st optimization\signal file of new st settings.xlsx
+2026-11-12 09:19:11,779 | INFO     | main                 | Output : retry_56_results.xlsx
+2026-11-12 09:19:11,779 | INFO     | main                 | ======================================================================
+2026-11-12 09:19:11,779 | INFO     | excel_handler        | Loading sheet from: E:\strategy testing\20 min st optimization\signal file of new st settings.xlsx
+2026-11-12 09:19:12,821 | INFO     | excel_handler        | Using sheet: 'Sheet1'
+2026-11-12 09:19:13,142 | INFO     | excel_handler        | Loaded 1651 rows. Date range: 2021-01-01 12:55:00 → 2026-10-21 10:35:00
+2026-11-12 09:19:13,142 | INFO     | excel_handler        | Directions: {'BUY': 832, 'SELL': 819}
+2026-11-12 09:19:13,158 | INFO     | main                 | Resuming from checkpoint. 56 rows remaining.
+2026-11-12 09:19:13,158 | INFO     | main                 | Processing 56 rows...
+2026-11-12 09:19:15,105 | INFO     | main                 | Launching persistent context in: E:\strategy testing\20 min st optimization\algotest_automation\browser_profile
+2026-11-12 09:19:27,256 | INFO     | login                | Navigating to login page...
+2026-11-12 09:19:36,537 | INFO     | login                | Detected 'Already logged in' interstitial. Navigating to simulator...
+2026-11-12 09:19:41,209 | INFO     | login                | Already logged in – skipping login flow.
+2026-11-12 09:19:41,209 | INFO     | main                 | Login confirmed. Starting row processing...
+2026-11-12 09:19:41,209 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:19:41,209 | INFO     | main                 | Row 1/56: 2021-02-24 09:55:00 | BUY | PE
+2026-11-12 09:19:41,209 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:19:41,209 | INFO     | navigation           | ║ Target: 2021-02-24 09:55 (Skip Date: False)
+2026-11-12 09:19:41,223 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:19:41,384 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:19:42,051 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:19:42,243 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:19:42,243 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:19:46,492 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:19:46,500 | WARNING  | navigation           | ║ Attempt 1 raised: Day 24 not found in calendar grid.
+2026-11-12 09:19:46,617 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt1_20261112_091946.png
+2026-11-12 09:19:47,764 | INFO     | navigation           | ║ [Attempt 2/3]
+2026-11-12 09:19:48,909 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:19:50,871 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:19:51,057 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:19:51,058 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:20:00,675 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:20:00,675 | WARNING  | navigation           | ║ Attempt 2 raised: Day 24 not found in calendar grid.
+2026-11-12 09:20:00,793 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt2_20261112_092000.png
+2026-11-12 09:20:01,928 | INFO     | navigation           | ║ [Attempt 3/3]
+2026-11-12 09:20:03,093 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:20:05,423 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:20:05,587 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:20:05,587 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:20:10,660 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:20:10,660 | WARNING  | navigation           | ║ Attempt 3 raised: Day 24 not found in calendar grid.
+2026-11-12 09:20:10,773 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt3_20261112_092010.png
+2026-11-12 09:20:11,915 | ERROR    | navigation           | ╚═ ALL ATTEMPTS FAILED ══════════════════════════════
+2026-11-12 09:20:11,915 | WARNING  | main                 | Row 1 attempt 1 failed: Date/time navigation failed.
+2026-11-12 09:20:25,621 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:20:25,621 | INFO     | navigation           | ║ Target: 2021-02-24 09:55 (Skip Date: False)
+2026-11-12 09:20:25,627 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:20:25,773 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:20:26,420 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:20:26,611 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:20:26,611 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:20:31,411 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:20:31,411 | WARNING  | navigation           | ║ Attempt 1 raised: Day 24 not found in calendar grid.
+2026-11-12 09:20:31,525 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt1_20261112_092031.png
+2026-11-12 09:20:32,667 | INFO     | navigation           | ║ [Attempt 2/3]
+2026-11-12 09:20:33,817 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:20:35,427 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:20:35,611 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:20:35,611 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:20:40,564 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:20:40,571 | WARNING  | navigation           | ║ Attempt 2 raised: Day 24 not found in calendar grid.
+2026-11-12 09:20:40,678 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt2_20261112_092040.png
+2026-11-12 09:20:41,853 | INFO     | navigation           | ║ [Attempt 3/3]
+2026-11-12 09:20:43,101 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:20:44,706 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:20:44,886 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:20:44,887 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:20:49,794 | INFO     | navigation           | ║ ├─ Clicking day 24...
+2026-11-12 09:20:49,811 | WARNING  | navigation           | ║ Attempt 3 raised: Day 24 not found in calendar grid.
+2026-11-12 09:20:49,938 | INFO     | navigation           | Screenshot saved: E:\strategy testing\20 min st optimization\algotest_delta_selector\screenshots\nav_fail_attempt3_20261112_092049.png
+2026-11-12 09:20:51,085 | ERROR    | navigation           | ╚═ ALL ATTEMPTS FAILED ══════════════════════════════
+2026-11-12 09:20:51,085 | WARNING  | main                 | Row 1 attempt 2 failed: Date/time navigation failed.
+2026-11-12 09:20:55,073 | ERROR    | main                 | Row 1 FAILED after all retries.
+2026-11-12 09:20:56,376 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (1 rows)
+2026-11-12 09:20:56,581 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:20:56,581 | INFO     | main                 | Row 2/56: 2021-03-02 11:25:00 | SELL | CE
+2026-11-12 09:20:56,581 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:20:56,581 | INFO     | navigation           | ║ Target: 2021-03-02 11:25 (Skip Date: False)
+2026-11-12 09:20:56,791 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:20:57,385 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:20:58,173 | INFO     | navigation           | Opening date picker using: Wed04 Nov 26
+2026-11-12 09:20:58,359 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:20:58,359 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:21:03,075 | INFO     | navigation           | ║ ├─ Clicking day 2...
+2026-11-12 09:21:03,075 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:21:06,959 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:21:07,110 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 11:25)
+2026-11-12 09:21:07,846 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 11:25)
+2026-11-12 09:21:08,545 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 11:16, target: 11:25)
+2026-11-12 09:21:09,196 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:21, target: 11:25)
+2026-11-12 09:21:09,803 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:22, target: 11:25)
+2026-11-12 09:21:10,531 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:23, target: 11:25)
+2026-11-12 09:21:11,264 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:24, target: 11:25)
+2026-11-12 09:21:12,040 | INFO     | navigation           | ║ ├─ Time reached: 11:25
+2026-11-12 09:21:12,040 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:21:12,059 | INFO     | navigation           | State validated: 2021-03-02 11:25
+2026-11-12 09:21:12,059 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:21:12,059 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:21:12,130 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:12,130 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:21:13,246 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:13,246 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:21:14,342 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:14,342 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:21:15,366 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:21:15,385 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (2d)
+2026-11-12 09:21:15,491 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:21:15,491 | INFO     | navigation           | ║ Target: 2021-03-02 11:25 (Skip Date: False)
+2026-11-12 09:21:15,500 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:21:15,628 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:21:16,168 | INFO     | navigation           | Opening date picker using: Tue02 Mar 21
+2026-11-12 09:21:16,337 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:21:16,337 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:21:16,343 | INFO     | navigation           | ║ ├─ Clicking day 2...
+2026-11-12 09:21:16,364 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:21:20,010 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:21:20,156 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 11:25)
+2026-11-12 09:21:21,019 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 11:25)
+2026-11-12 09:21:21,826 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 11:16, target: 11:25)
+2026-11-12 09:21:22,661 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:21, target: 11:25)
+2026-11-12 09:21:23,542 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:22, target: 11:25)
+2026-11-12 09:21:24,492 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:23, target: 11:25)
+2026-11-12 09:21:25,339 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:24, target: 11:25)
+2026-11-12 09:21:26,146 | INFO     | navigation           | ║ ├─ Time reached: 11:25
+2026-11-12 09:21:26,146 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:21:26,156 | INFO     | navigation           | State validated: 2021-03-02 11:25
+2026-11-12 09:21:26,156 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:21:26,156 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:21:26,238 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:26,238 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:21:27,323 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:27,324 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:21:28,423 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14803.35 | 04 MAR (2d) | 10 MAR (8d) | 18 MAR (16d) | 25 MAR (23d) | 01 APR (30d) | 08 APR (37d) | 22 APR (51d) | 29 APR (58d) | 27 MAY (86d) | 24 JUN (114d) | 30 DEC (303d) | 29 DEC (667d) | 26 JUN (1577d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:28,423 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:21:29,444 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:21:29,461 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (2d)
+2026-11-12 09:21:29,558 | ERROR    | main                 | Row 2 FAILED after all retries.
+2026-11-12 09:21:29,811 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (2 rows)
+2026-11-12 09:21:30,021 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:21:30,021 | INFO     | main                 | Row 3/56: 2021-03-03 09:35:00 | BUY | PE
+2026-11-12 09:21:30,021 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:21:30,021 | INFO     | navigation           | ║ Target: 2021-03-03 09:35 (Skip Date: False)
+2026-11-12 09:21:30,028 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:21:30,163 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:21:30,726 | INFO     | navigation           | Opening date picker using: Tue02 Mar 21
+2026-11-12 09:21:30,894 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:21:30,894 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:21:30,916 | INFO     | navigation           | ║ ├─ Clicking day 3...
+2026-11-12 09:21:30,928 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:21:34,249 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:21:34,416 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 09:16, target: 09:35)
+2026-11-12 09:21:35,201 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:31, target: 09:35)
+2026-11-12 09:21:36,033 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:32, target: 09:35)
+2026-11-12 09:21:36,644 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:33, target: 09:35)
+2026-11-12 09:21:37,325 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:34, target: 09:35)
+2026-11-12 09:21:37,988 | INFO     | navigation           | ║ ├─ Time reached: 09:35
+2026-11-12 09:21:37,989 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:21:38,006 | INFO     | navigation           | State validated: 2021-03-03 09:35
+2026-11-12 09:21:38,006 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:21:38,007 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:21:38,079 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:38,079 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:21:39,217 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:39,217 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:21:40,317 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:40,317 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:21:41,344 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:21:41,346 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (1d)
+2026-11-12 09:21:41,459 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:21:41,459 | INFO     | navigation           | ║ Target: 2021-03-03 09:35 (Skip Date: False)
+2026-11-12 09:21:41,467 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:21:41,634 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:21:42,195 | INFO     | navigation           | Opening date picker using: Wed03 Mar 21
+2026-11-12 09:21:42,362 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:21:42,362 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:21:42,386 | INFO     | navigation           | ║ ├─ Clicking day 3...
+2026-11-12 09:21:42,397 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:21:45,733 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:21:45,946 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 09:16, target: 09:35)
+2026-11-12 09:21:46,864 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:31, target: 09:35)
+2026-11-12 09:21:47,735 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:32, target: 09:35)
+2026-11-12 09:21:48,623 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:33, target: 09:35)
+2026-11-12 09:21:49,480 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:34, target: 09:35)
+2026-11-12 09:21:50,361 | INFO     | navigation           | ║ ├─ Time reached: 09:35
+2026-11-12 09:21:50,361 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:21:50,377 | INFO     | navigation           | State validated: 2021-03-03 09:35
+2026-11-12 09:21:50,377 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:21:50,377 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:21:50,463 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:50,463 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:21:51,578 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:51,578 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:21:52,746 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15064.95 | 04 MAR (1d) | 10 MAR (7d) | 18 MAR (15d) | 25 MAR (22d) | 01 APR (29d) | 08 APR (36d) | 29 APR (57d) | 27 MAY (85d) | 24 JUN (113d) | 30 DEC (302d) | 30 JUN (484d) | 29 DEC (666d) | 28 DEC (1030d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:21:52,762 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:21:53,793 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:21:53,809 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (1d)
+2026-11-12 09:21:54,223 | ERROR    | main                 | Row 3 FAILED after all retries.
+2026-11-12 09:21:54,483 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (3 rows)
+2026-11-12 09:21:54,685 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:21:54,685 | INFO     | main                 | Row 4/56: 2021-03-04 09:55:00 | SELL | CE
+2026-11-12 09:21:54,685 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:21:54,685 | INFO     | navigation           | ║ Target: 2021-03-04 09:55 (Skip Date: False)
+2026-11-12 09:21:54,694 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:21:54,835 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:21:55,376 | INFO     | navigation           | Opening date picker using: Wed03 Mar 21
+2026-11-12 09:21:55,662 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:21:55,663 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:21:55,684 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:21:55,712 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:21:59,029 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:21:59,197 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 09:16, target: 09:55)
+2026-11-12 09:22:00,147 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 09:46, target: 09:55)
+2026-11-12 09:22:01,119 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:51, target: 09:55)
+2026-11-12 09:22:01,947 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:52, target: 09:55)
+2026-11-12 09:22:02,595 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:53, target: 09:55)
+2026-11-12 09:22:03,281 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:54, target: 09:55)
+2026-11-12 09:22:03,897 | INFO     | navigation           | ║ ├─ Time reached: 09:55
+2026-11-12 09:22:03,898 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:22:03,928 | INFO     | navigation           | State validated: 2021-03-04 09:55
+2026-11-12 09:22:03,928 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:22:03,928 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:22:04,094 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:04,094 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:22:05,271 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:05,271 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:22:06,368 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:06,368 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:22:07,399 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:22:07,414 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:22:07,528 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:22:07,528 | INFO     | navigation           | ║ Target: 2021-03-04 09:55 (Skip Date: False)
+2026-11-12 09:22:07,536 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:22:07,666 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:22:08,213 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:22:08,398 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:22:08,398 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:22:08,420 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:22:08,431 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:22:11,514 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:22:11,714 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 09:16, target: 09:55)
+2026-11-12 09:22:12,699 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 09:46, target: 09:55)
+2026-11-12 09:22:13,520 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:51, target: 09:55)
+2026-11-12 09:22:14,180 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:52, target: 09:55)
+2026-11-12 09:22:14,966 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:53, target: 09:55)
+2026-11-12 09:22:15,835 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:54, target: 09:55)
+2026-11-12 09:22:16,648 | INFO     | navigation           | ║ ├─ Time reached: 09:55
+2026-11-12 09:22:16,648 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:22:16,682 | INFO     | navigation           | State validated: 2021-03-04 09:55
+2026-11-12 09:22:16,682 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:22:16,682 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:22:16,765 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:16,765 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:22:17,867 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:17,867 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:22:18,951 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15025.85 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:18,951 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:22:19,982 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:22:19,982 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:22:20,095 | ERROR    | main                 | Row 4 FAILED after all retries.
+2026-11-12 09:22:20,349 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (4 rows)
+2026-11-12 09:22:20,561 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:22:20,561 | INFO     | main                 | Row 5/56: 2021-03-04 11:35:00 | BUY | PE
+2026-11-12 09:22:20,561 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:22:20,561 | INFO     | navigation           | ║ Target: 2021-03-04 11:35 (Skip Date: False)
+2026-11-12 09:22:20,567 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:22:20,733 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:22:21,317 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:22:21,449 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:22:21,449 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:22:21,473 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:22:21,482 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:22:24,749 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:22:24,899 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 11:35)
+2026-11-12 09:22:25,805 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 11:35)
+2026-11-12 09:22:26,666 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 11:16, target: 11:35)
+2026-11-12 09:22:27,492 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:31, target: 11:35)
+2026-11-12 09:22:28,285 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:32, target: 11:35)
+2026-11-12 09:22:29,049 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:33, target: 11:35)
+2026-11-12 09:22:29,840 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:34, target: 11:35)
+2026-11-12 09:22:30,626 | INFO     | navigation           | ║ ├─ Time reached: 11:35
+2026-11-12 09:22:30,626 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:22:30,643 | INFO     | navigation           | State validated: 2021-03-04 11:35
+2026-11-12 09:22:30,643 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:22:30,643 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:22:30,720 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:30,720 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:22:31,820 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:31,820 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:22:33,066 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:33,066 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:22:34,117 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:22:34,131 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:22:34,235 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:22:34,235 | INFO     | navigation           | ║ Target: 2021-03-04 11:35 (Skip Date: False)
+2026-11-12 09:22:34,254 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:22:34,385 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:22:34,982 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:22:35,161 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:22:35,161 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:22:35,181 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:22:35,197 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:22:38,999 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:22:39,333 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 11:35)
+2026-11-12 09:22:40,451 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 11:35)
+2026-11-12 09:22:41,484 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 11:16, target: 11:35)
+2026-11-12 09:22:42,421 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:31, target: 11:35)
+2026-11-12 09:22:43,352 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:32, target: 11:35)
+2026-11-12 09:22:44,490 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:33, target: 11:35)
+2026-11-12 09:22:46,103 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 11:34, target: 11:35)
+2026-11-12 09:22:47,272 | INFO     | navigation           | ║ ├─ Time reached: 11:35
+2026-11-12 09:22:47,272 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:22:47,307 | INFO     | navigation           | State validated: 2021-03-04 11:35
+2026-11-12 09:22:47,307 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:22:47,307 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:22:47,451 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:47,451 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:22:48,570 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:48,570 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:22:49,685 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15146.55 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:22:49,685 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:22:50,724 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:22:50,809 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:22:50,966 | ERROR    | main                 | Row 5 FAILED after all retries.
+2026-11-12 09:22:51,477 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (5 rows)
+2026-11-12 09:22:51,678 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:22:51,678 | INFO     | main                 | Row 6/56: 2021-03-04 15:15:00 | SELL | CE
+2026-11-12 09:22:51,678 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:22:51,678 | INFO     | navigation           | ║ Target: 2021-03-04 15:15 (Skip Date: False)
+2026-11-12 09:22:51,686 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:22:51,821 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:22:52,384 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:22:52,561 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:22:52,561 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:22:52,578 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:22:52,594 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:22:56,485 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:22:56,674 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 15:15)
+2026-11-12 09:22:57,669 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 15:15)
+2026-11-12 09:22:58,738 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 11:16, target: 15:15)
+2026-11-12 09:22:59,603 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 12:16, target: 15:15)
+2026-11-12 09:23:00,511 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 13:16, target: 15:15)
+2026-11-12 09:23:01,288 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 14:16, target: 15:15)
+2026-11-12 09:23:02,792 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 14:46, target: 15:15)
+2026-11-12 09:23:03,911 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 15:01, target: 15:15)
+2026-11-12 09:23:04,763 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 15:06, target: 15:15)
+2026-11-12 09:23:05,433 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:11, target: 15:15)
+2026-11-12 09:23:06,270 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:12, target: 15:15)
+2026-11-12 09:23:07,251 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:13, target: 15:15)
+2026-11-12 09:23:08,095 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:14, target: 15:15)
+2026-11-12 09:23:09,039 | INFO     | navigation           | ║ ├─ Time reached: 15:15
+2026-11-12 09:23:09,040 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:23:09,057 | INFO     | navigation           | State validated: 2021-03-04 15:15
+2026-11-12 09:23:09,057 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:23:09,057 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:23:09,148 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:09,148 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:23:10,272 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:10,272 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:23:11,385 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:11,385 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:23:12,401 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:23:12,429 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:23:12,533 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:23:12,533 | INFO     | navigation           | ║ Target: 2021-03-04 15:15 (Skip Date: False)
+2026-11-12 09:23:12,541 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:23:12,683 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:23:13,253 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:23:13,412 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:23:13,412 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:23:13,427 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:23:13,440 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:23:16,619 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:23:16,825 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 15:15)
+2026-11-12 09:23:17,859 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 15:15)
+2026-11-12 09:23:18,725 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 11:16, target: 15:15)
+2026-11-12 09:23:19,571 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 12:16, target: 15:15)
+2026-11-12 09:23:20,406 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 13:16, target: 15:15)
+2026-11-12 09:23:21,272 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 14:16, target: 15:15)
+2026-11-12 09:23:22,138 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 14:46, target: 15:15)
+2026-11-12 09:23:23,171 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 15:01, target: 15:15)
+2026-11-12 09:23:24,043 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 15:06, target: 15:15)
+2026-11-12 09:23:24,821 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:11, target: 15:15)
+2026-11-12 09:23:25,571 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:12, target: 15:15)
+2026-11-12 09:23:26,373 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:13, target: 15:15)
+2026-11-12 09:23:27,126 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 15:14, target: 15:15)
+2026-11-12 09:23:27,901 | INFO     | navigation           | ║ ├─ Time reached: 15:15
+2026-11-12 09:23:27,901 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:23:27,924 | INFO     | navigation           | State validated: 2021-03-04 15:15
+2026-11-12 09:23:27,925 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:23:27,925 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:23:27,988 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:27,988 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:23:29,073 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:29,073 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:23:30,173 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15105.05 | 04 MAR (0d) | 10 MAR (6d) | 18 MAR (14d) | 25 MAR (21d) | 01 APR (28d) | 22 APR (49d) | 29 APR (56d) | 27 MAY (84d) | 24 JUN (112d) | 30 SEP (210d) | 30 DEC (301d) | 28 JUN (846d) | 26 JUN (1575d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:30,173 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:23:31,205 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:23:31,222 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=04 MAR (0d)
+2026-11-12 09:23:31,335 | ERROR    | main                 | Row 6 FAILED after all retries.
+2026-11-12 09:23:31,588 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (6 rows)
+2026-11-12 09:23:31,803 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:23:31,803 | INFO     | main                 | Row 7/56: 2021-03-05 14:15:00 | SELL | CE
+2026-11-12 09:23:31,803 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:23:31,803 | INFO     | navigation           | ║ Target: 2021-03-05 14:15 (Skip Date: False)
+2026-11-12 09:23:31,811 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:23:31,943 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:23:32,639 | INFO     | navigation           | Opening date picker using: Thu04 Mar 21
+2026-11-12 09:23:32,774 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:23:32,774 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:23:32,797 | INFO     | navigation           | ║ ├─ Clicking day 5...
+2026-11-12 09:23:32,813 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:23:36,288 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:23:36,457 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 14:15)
+2026-11-12 09:23:37,211 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 14:15)
+2026-11-12 09:23:37,837 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 11:16, target: 14:15)
+2026-11-12 09:23:38,590 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 12:16, target: 14:15)
+2026-11-12 09:23:39,257 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 13:16, target: 14:15)
+2026-11-12 09:23:40,011 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 13:46, target: 14:15)
+2026-11-12 09:23:40,768 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 14:01, target: 14:15)
+2026-11-12 09:23:41,523 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 14:06, target: 14:15)
+2026-11-12 09:23:42,184 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:11, target: 14:15)
+2026-11-12 09:23:43,011 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:12, target: 14:15)
+2026-11-12 09:23:43,604 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:13, target: 14:15)
+2026-11-12 09:23:44,191 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:14, target: 14:15)
+2026-11-12 09:23:44,763 | INFO     | navigation           | ║ ├─ Time reached: 14:15
+2026-11-12 09:23:44,763 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:23:44,773 | INFO     | navigation           | State validated: 2021-03-05 14:15
+2026-11-12 09:23:44,773 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:23:44,773 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:23:44,838 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:44,838 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:23:45,928 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:45,928 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:23:47,042 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:23:47,042 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:23:48,072 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:23:48,087 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (5d)
+2026-11-12 09:23:48,188 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:23:48,189 | INFO     | navigation           | ║ Target: 2021-03-05 14:15 (Skip Date: False)
+2026-11-12 09:23:48,196 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:23:48,325 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:23:48,886 | INFO     | navigation           | Opening date picker using: Fri05 Mar 21
+2026-11-12 09:23:49,046 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:23:49,046 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:23:49,057 | INFO     | navigation           | ║ ├─ Clicking day 5...
+2026-11-12 09:23:49,160 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:23:52,323 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:23:52,559 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 14:15)
+2026-11-12 09:23:53,416 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 10:16, target: 14:15)
+2026-11-12 09:23:54,223 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 11:16, target: 14:15)
+2026-11-12 09:23:55,312 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 12:16, target: 14:15)
+2026-11-12 09:23:56,094 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 13:16, target: 14:15)
+2026-11-12 09:23:56,943 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 13:46, target: 14:15)
+2026-11-12 09:23:57,886 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 14:01, target: 14:15)
+2026-11-12 09:23:58,742 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 14:06, target: 14:15)
+2026-11-12 09:23:59,492 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:11, target: 14:15)
+2026-11-12 09:24:00,253 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:12, target: 14:15)
+2026-11-12 09:24:00,991 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:13, target: 14:15)
+2026-11-12 09:24:01,759 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 14:14, target: 14:15)
+2026-11-12 09:24:02,460 | INFO     | navigation           | ║ ├─ Time reached: 14:15
+2026-11-12 09:24:02,460 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:24:02,476 | INFO     | navigation           | State validated: 2021-03-05 14:15
+2026-11-12 09:24:02,476 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:24:02,476 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:24:02,547 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:02,547 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:24:03,643 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:03,643 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:24:04,726 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 14892.95 | 10 MAR (5d) | 18 MAR (13d) | 25 MAR (20d) | 01 APR (27d) | 08 APR (34d) | 29 APR (55d) | 27 MAY (83d) | 24 JUN (111d) | 30 SEP (209d) | 30 DEC (300d) | 30 JUN (482d) | 29 DEC (664d) | 28 DEC (1028d) | 26 JUN (1574d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:04,726 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:24:05,760 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:24:05,775 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (5d)
+2026-11-12 09:24:05,886 | ERROR    | main                 | Row 7 FAILED after all retries.
+2026-11-12 09:24:06,132 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (7 rows)
+2026-11-12 09:24:06,341 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:24:06,341 | INFO     | main                 | Row 8/56: 2021-03-08 09:35:00 | BUY | PE
+2026-11-12 09:24:06,341 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:24:06,341 | INFO     | navigation           | ║ Target: 2021-03-08 09:35 (Skip Date: False)
+2026-11-12 09:24:06,341 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:24:06,506 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:24:07,072 | INFO     | navigation           | Opening date picker using: Fri05 Mar 21
+2026-11-12 09:24:07,238 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:24:07,239 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:24:07,260 | INFO     | navigation           | ║ ├─ Clicking day 8...
+2026-11-12 09:24:07,277 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:24:10,425 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:24:10,573 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 09:16, target: 09:35)
+2026-11-12 09:24:11,175 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:31, target: 09:35)
+2026-11-12 09:24:11,801 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:32, target: 09:35)
+2026-11-12 09:24:12,368 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:33, target: 09:35)
+2026-11-12 09:24:12,919 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:34, target: 09:35)
+2026-11-12 09:24:13,535 | INFO     | navigation           | ║ ├─ Time reached: 09:35
+2026-11-12 09:24:13,535 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:24:13,552 | INFO     | navigation           | State validated: 2021-03-08 09:35
+2026-11-12 09:24:13,552 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:24:13,553 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:24:13,629 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:13,629 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:24:14,732 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:14,733 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:24:15,822 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:15,822 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:24:16,858 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:24:16,873 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (2d)
+2026-11-12 09:24:16,969 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:24:16,969 | INFO     | navigation           | ║ Target: 2021-03-08 09:35 (Skip Date: False)
+2026-11-12 09:24:16,976 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:24:17,145 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:24:17,704 | INFO     | navigation           | Opening date picker using: Mon08 Mar 21
+2026-11-12 09:24:17,861 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:24:17,861 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:24:17,878 | INFO     | navigation           | ║ ├─ Clicking day 8...
+2026-11-12 09:24:17,892 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:24:21,010 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:24:21,282 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +15m (current: 09:16, target: 09:35)
+2026-11-12 09:24:22,130 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:31, target: 09:35)
+2026-11-12 09:24:22,930 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:32, target: 09:35)
+2026-11-12 09:24:23,732 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:33, target: 09:35)
+2026-11-12 09:24:24,515 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 09:34, target: 09:35)
+2026-11-12 09:24:25,336 | INFO     | navigation           | ║ ├─ Time reached: 09:35
+2026-11-12 09:24:25,336 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:24:25,343 | INFO     | navigation           | State validated: 2021-03-08 09:35
+2026-11-12 09:24:25,343 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:24:25,343 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:24:25,431 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:25,431 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:24:26,589 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:26,589 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:24:27,679 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15043.65 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:27,679 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:24:28,709 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:24:28,715 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (2d)
+2026-11-12 09:24:28,827 | ERROR    | main                 | Row 8 FAILED after all retries.
+2026-11-12 09:24:29,078 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (8 rows)
+2026-11-12 09:24:29,288 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:24:29,288 | INFO     | main                 | Row 9/56: 2021-03-08 10:55:00 | SELL | CE
+2026-11-12 09:24:29,288 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:24:29,288 | INFO     | navigation           | ║ Target: 2021-03-08 10:55 (Skip Date: False)
+2026-11-12 09:24:29,288 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:24:29,429 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:24:29,978 | INFO     | navigation           | Opening date picker using: Mon08 Mar 21
+2026-11-12 09:24:30,146 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:24:30,146 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:24:30,162 | INFO     | navigation           | ║ ├─ Clicking day 8...
+2026-11-12 09:24:30,179 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:24:33,313 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:24:33,484 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 10:55)
+2026-11-12 09:24:34,144 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 10:16, target: 10:55)
+2026-11-12 09:24:34,963 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 10:46, target: 10:55)
+2026-11-12 09:24:35,587 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:51, target: 10:55)
+2026-11-12 09:24:36,170 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:52, target: 10:55)
+2026-11-12 09:24:36,761 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:53, target: 10:55)
+2026-11-12 09:24:37,479 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:54, target: 10:55)
+2026-11-12 09:24:38,183 | INFO     | navigation           | ║ ├─ Time reached: 10:55
+2026-11-12 09:24:38,183 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:24:38,268 | INFO     | navigation           | State validated: 2021-03-08 10:55
+2026-11-12 09:24:38,268 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:24:38,268 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:24:38,461 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:38,461 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:24:39,591 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:39,591 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:24:40,761 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:40,761 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:24:41,796 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:24:41,796 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (2d)
+2026-11-12 09:24:41,910 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:24:41,911 | INFO     | navigation           | ║ Target: 2021-03-08 10:55 (Skip Date: False)
+2026-11-12 09:24:41,919 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:24:42,048 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:24:42,629 | INFO     | navigation           | Opening date picker using: Mon08 Mar 21
+2026-11-12 09:24:42,780 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:24:42,780 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:24:42,802 | INFO     | navigation           | ║ ├─ Clicking day 8...
+2026-11-12 09:24:42,817 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:24:46,417 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:24:46,664 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 10:55)
+2026-11-12 09:24:47,567 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +30m (current: 10:16, target: 10:55)
+2026-11-12 09:24:48,432 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +5m (current: 10:46, target: 10:55)
+2026-11-12 09:24:49,267 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:51, target: 10:55)
+2026-11-12 09:24:50,153 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:52, target: 10:55)
+2026-11-12 09:24:50,930 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:53, target: 10:55)
+2026-11-12 09:24:51,894 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1m (current: 10:54, target: 10:55)
+2026-11-12 09:24:52,901 | INFO     | navigation           | ║ ├─ Time reached: 10:55
+2026-11-12 09:24:52,901 | INFO     | navigation           | ║ └─ Validating toolbar state...
+2026-11-12 09:24:52,934 | INFO     | navigation           | State validated: 2021-03-08 10:55
+2026-11-12 09:24:52,934 | INFO     | navigation           | ╚═ SUCCESS ══════════════════════════════════════════
+2026-11-12 09:24:52,934 | INFO     | navigation           | Selecting expiry tab: 11 MAR
+2026-11-12 09:24:53,012 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:53,012 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 1).
+2026-11-12 09:24:54,096 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:54,112 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 2).
+2026-11-12 09:24:55,201 | INFO     | navigation           | Visible expiry labels: FUT (25 Mar) 15033.00 | 10 MAR (2d) | 18 MAR (10d) | 25 MAR (17d) | 01 APR (24d) | 22 APR (45d) | 29 APR (52d) | 27 MAY (80d) | 24 JUN (108d) | 30 DEC (297d) | 30 JUN (479d) | 29 DEC (661d) | Expiry on: 17 Dec, 2026
+2026-11-12 09:24:55,201 | WARNING  | navigation           | Expiry tab 11 MAR not active (attempt 3).
+2026-11-12 09:24:56,247 | ERROR    | navigation           | Could not activate expiry tab for 11 MAR
+2026-11-12 09:24:56,263 | WARNING  | main                 | Expiry mismatch. expected=11 MAR selected=10 MAR (2d)
+2026-11-12 09:24:56,661 | ERROR    | main                 | Row 9 FAILED after all retries.
+2026-11-12 09:24:56,934 | INFO     | excel_handler        | Output saved → retry_56_results.xlsx  (9 rows)
+2026-11-12 09:24:57,135 | INFO     | main                 | 
+────────────────────────────────────────────────────────────
+2026-11-12 09:24:57,135 | INFO     | main                 | Row 10/56: 2021-05-04 12:35:00 | SELL | CE
+2026-11-12 09:24:57,135 | INFO     | navigation           | ╔═ SET DATE AND TIME ═════════════════════════════════
+2026-11-12 09:24:57,135 | INFO     | navigation           | ║ Target: 2021-05-04 12:35 (Skip Date: False)
+2026-11-12 09:24:57,135 | INFO     | navigation           | ║ [Attempt 1/3]
+2026-11-12 09:24:57,271 | INFO     | navigation           | ║ ├─ Opening date picker...
+2026-11-12 09:24:57,929 | INFO     | navigation           | Opening date picker using: Mon08 Mar 21
+2026-11-12 09:24:58,096 | INFO     | navigation           | Date picker opened successfully
+2026-11-12 09:24:58,096 | INFO     | navigation           | ║ ├─ Navigating to month...
+2026-11-12 09:24:58,236 | INFO     | navigation           | ║ ├─ Clicking day 4...
+2026-11-12 09:24:58,253 | INFO     | navigation           | ║ ├─ Clicking Confirm...
+2026-11-12 09:25:01,269 | INFO     | navigation           | ║ ├─ Using toolbar time navigation only
+2026-11-12 09:25:01,746 | INFO     | navigation           | ║ ├─ Clicking toolbar button: +1h (current: 09:16, target: 12:35)

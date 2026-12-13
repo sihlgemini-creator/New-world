@@ -1,0 +1,14 @@
+# Institutional Options Strategy Optimizer Configuration
+search_engine: "optuna_tpe"      # Options: optuna_tpe, optuna_nsgaii (Genetic), random, grid
+n_trials: 100                     # Number of optimization trials per stage
+n_jobs: 3                         # Use 3 parallel workers for speed (leaving 1 core for OS)
+initial_capital: 2000.0           # Initial capital in points (for CAGR & Max DD %)
+multiplier: 50.0                  # Lot multiplier (Nifty lot size) for rupee target/SL conversion
+fast_mode: true                   # Sub-samples weekly expiry dates (runs 3x faster)
+
+validation_mode: "single_split"   # Options: single_split, walk_forward
+date_split:
+  train_start: "2019-01-01"
+  train_end: "2026-12-31"
+  test_start: "2026-01-01"
+  test_end: "2026-12-31"

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "reason": "Exact 1-to-1 match across all 271 completed trades",
+  "trade_gross_pnl": -7702.499999999985,
+  "leg_gross_pnl": -7702.5,
+  "gross_difference": 1.4551915228366852e-11,
+  "trade_net_pnl": -7702.499999999985,
+  "leg_net_pnl": -7702.5,
+  "net_difference": 1.4551915228366852e-11,
+  "total_completed_trades": 271,
+  "reconciled": true,
+  "discrepancies": []
+}

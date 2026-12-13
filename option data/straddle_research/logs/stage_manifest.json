@@ -1,0 +1,312 @@
+{
+ "01": {
+  "stage": "01",
+  "status": "success",
+  "run_id": "20261123_122201_403147",
+  "start": "2026-11-23T12:22:01",
+  "end": "2026-11-23T12:26:25",
+  "duration_s": 264.07,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {},
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\data_discovery_files.csv",
+    "size": 201730,
+    "mtime": 1795416985.474891,
+    "sha256": "29c2f1c12b2a3012952edee09ef4c4f89049314673b06d0b6009f83030b8d9d6"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\data_discovery_files.csv"
+  ]
+ },
+ "03": {
+  "stage": "03",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:28:28",
+  "end": "2026-11-23T14:28:47",
+  "duration_s": 19.64,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "02": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\expiry_calendar.csv",
+    "size": 137567,
+    "mtime": 1795424327.8073432,
+    "sha256": "2b739f8e884e5ffc402bd87d07ab4b1ecef65dd4540154830fa64c2c7b9c5dd3"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\expiry_calendar.csv"
+  ]
+ },
+ "05": {
+  "stage": "05",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:28:54",
+  "end": "2026-11-23T14:30:20",
+  "duration_s": 86.46,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "04": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\daily_summary.csv",
+    "size": 837664,
+    "mtime": 1795424420.8096683,
+    "sha256": "b5c8a5a9315a57831a1806819b0748b6218d36f0488d67cd0a357735899fe752"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\daily_summary.csv"
+  ]
+ },
+ "06": {
+  "stage": "06",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:30:20",
+  "end": "2026-11-23T14:30:35",
+  "duration_s": 15.06,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "05": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\probability_summary.csv",
+    "size": 5551,
+    "mtime": 1795424435.960136,
+    "sha256": "54088360fc84b4a243d4e8b3c6bd963a45a79eef5cb8e4025fc67fed76493447"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\probability_summary.csv"
+  ]
+ },
+ "07": {
+  "stage": "07",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:30:35",
+  "end": "2026-11-23T14:30:50",
+  "duration_s": 14.92,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "05": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\time_based_summary.csv",
+    "size": 41259,
+    "mtime": 1795424450.7414353,
+    "sha256": "c0bbafc5e8c87c731699a9c0b499fc2587f1a4e1317e1bc830468a4b7eab315d"
+   },
+   {
+    "path": "E:\\option data\\straddle_research\\output\\premium_buckets.csv",
+    "size": 4993,
+    "mtime": 1795424450.8599758,
+    "sha256": "1daec0615c2b0aff4f156dc5af9ccf11a51d1f0ae276cc30483f7cfcd3b58139"
+   },
+   {
+    "path": "E:\\option data\\straddle_research\\output\\expiry_day_summary.csv",
+    "size": 170320,
+    "mtime": 1795424450.772678,
+    "sha256": "553428b1f575a25f9261c99c49678f079374585660fdd9d66dda235bf5eb5e58"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\time_based_summary.csv",
+   "E:\\option data\\straddle_research\\output\\premium_buckets.csv",
+   "E:\\option data\\straddle_research\\output\\expiry_day_summary.csv"
+  ]
+ },
+ "08": {
+  "stage": "08",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:30:50",
+  "end": "2026-11-23T14:30:51",
+  "duration_s": 0.28,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "05": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\directional_comparison.csv",
+    "size": 869,
+    "mtime": 1795424451.110128,
+    "sha256": "e2c76ba3e8ac2b64093e254e4b45337f7f27e8c6f3c401ec53a294260fb80359"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\directional_comparison.csv"
+  ]
+ },
+ "11": {
+  "stage": "11",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:30:51",
+  "end": "2026-11-23T14:30:53",
+  "duration_s": 1.86,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "03": "20261123_142502_997534",
+   "05": "20261123_142502_997534",
+   "08": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\validation_log.csv",
+    "size": 20879,
+    "mtime": 1795424453.0939255,
+    "sha256": "3fab763970e030949fa11fa47fe8887641e9887a3161eec1b430d8dcf65a164d"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\validation_log.csv"
+  ]
+ },
+ "10": {
+  "stage": "10",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:30:53",
+  "end": "2026-11-23T14:30:59",
+  "duration_s": 6.74,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "11": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_HISTORICAL_ANALYSIS.xlsx",
+    "size": 1370541,
+    "mtime": 1795424459.547526,
+    "sha256": "b637ef99c69e346412eb40492c9f1b8b492b978bbf6234c6d9ed6eb683ef9a2d"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_HISTORICAL_ANALYSIS.xlsx"
+  ]
+ },
+ "09": {
+  "stage": "09",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:31:00",
+  "end": "2026-11-23T14:32:23",
+  "duration_s": 83.34,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "10": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_RESEARCH_DASHBOARD.html",
+    "size": 42323479,
+    "mtime": 1795424543.2331183,
+    "sha256": "7b51d57a0b4d94360e53b1f1c73d150723b92b69f821ab7525d115d70a3cb883"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_RESEARCH_DASHBOARD.html"
+  ]
+ },
+ "12": {
+  "stage": "12",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:32:24",
+  "end": "2026-11-23T14:32:24",
+  "duration_s": 0.11,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "10": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_FINAL_RESEARCH_REPORT.html",
+    "size": 10162,
+    "mtime": 1795424544.4774437,
+    "sha256": "bfeab47e76b785e400882aa5305ffde71b50b375bb4762630edf318f4c26721a"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\NIFTY_ATM_STRADDLE_FINAL_RESEARCH_REPORT.html"
+  ]
+ },
+ "02": {
+  "stage": "02",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:25:03",
+  "end": "2026-11-23T14:28:27",
+  "duration_s": 204.71,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "01": "20261123_122201_403147"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\cache",
+    "dir": true,
+    "n": 1456,
+    "bytes": 2432106348,
+    "names": "3c42e3e460ee2358"
+   },
+   {
+    "path": "E:\\option data\\straddle_research\\output\\data_quality_report.csv",
+    "size": 128294,
+    "mtime": 1795417002.476091,
+    "sha256": "87c7196a96225b91cf465d223d21bdceebe8a4a71417c4037903778686015829"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\cache",
+   "E:\\option data\\straddle_research\\output\\data_quality_report.csv"
+  ]
+ },
+ "04": {
+  "stage": "04",
+  "status": "success",
+  "run_id": "20261123_142502_997534",
+  "start": "2026-11-23T14:28:47",
+  "end": "2026-11-23T14:28:54",
+  "duration_s": 6.53,
+  "config_fp": "1617c19b7b73ea89",
+  "script_fp": "f8c19c8ae502cfcc",
+  "upstream_run_ids": {
+   "03": "20261123_142502_997534"
+  },
+  "outputs": [
+   {
+    "path": "E:\\option data\\straddle_research\\output\\straddle_build_meta.csv",
+    "size": 167591,
+    "mtime": 1795424334.224589,
+    "sha256": "aca96ebd639c682d924a50fe7ccbf948d12e89713ebd2405b5f3a1500a69385c"
+   }
+  ],
+  "actual_outputs": [
+   "E:\\option data\\straddle_research\\output\\straddle_build_meta.csv"
+  ]
+ }
+}

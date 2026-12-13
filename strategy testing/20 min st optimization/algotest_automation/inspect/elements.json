@@ -1,0 +1,709 @@
+[
+ {
+  "tag": "A",
+  "text": "AlgoTest",
+  "cls": "flex shrink-0 items-center gap-1.5 lg:gap-2",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Algo Trading\n\nIndicator Algo\n\nClickTrade",
+  "cls": "flex h-16 items-center justify-center gap-8  text-base  text-primaryBlack-750 focus:outline-none",
+  "type": "button",
+  "id": "headlessui-popover-button-_r_e_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Resources + Tools",
+  "cls": "flex h-16 items-center justify-center gap-8  text-base  text-primaryBlack-750 focus:outline-none",
+  "type": "button",
+  "id": "headlessui-popover-button-_r_g_"
+ },
+ {
+  "tag": "A",
+  "text": "Pricing",
+  "cls": " text-primaryBlack-750 hover:underline",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Partnership",
+  "cls": " text-primaryBlack-750 hover:underline",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Login",
+  "cls": "border border-secondaryBlue-500 text-secondaryBlue-500 hover:bg-secondaryBlue-500 hover:text-white f",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Sign Up",
+  "cls": "border border-secondaryBlue-500 bg-secondaryBlue-500 text-white hover:border-secondaryBlue-400 hover",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Backtest AI PoweredBacktest years of data in seconds with detailed reports.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Algo TradeDeploy algo strategies with one click with 60+ Brokers.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Forward TestTrade strategies virtually without risking capital.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Signals AINewBuild, backtest & execute with AI \u2014 Exclusive on AlgoTest",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "TradingView SignalsAutomate TradingView indicators, strategies & Pinescripts.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Chartink SignalsAutomate your Chartink screeners to take trades.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Strategy BuilderBuild, analyse and trade directly from the Option Chain.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "SimulatorSimulate your options trading idea with historical data.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "CoursesLearn algo trading with step-by-step lessons from industry experts.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "BlogsDiscover algo trading tips, platform updates, and market insights.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "DocsGet clear instructions on using the platform, from setup to execution.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "VideosMaster algo trading with simple video guides, demos & tutorials.",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "IVR/IVP",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "VRP Dashboard",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Earnings Calendar",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Margin Calculator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "CAS Trading Terminal",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Daily Trades Analysis",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Option Charts",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Heatmap",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Black Scholes",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Trade Variance Simulator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Trade Path Simulator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Bet Calculator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Trade Edge Simulator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Broker Speedtest",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Get 25 Free Backtests",
+  "cls": "flex h-fit w-full justify-center gap-2 rounded-full bg-branding-500 py-5 text-white md:mt-0 md:w-fit",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "All Products",
+  "cls": "rounded-full border bg-primaryBlack-0 px-4 py-2.5 text-sm tracking-heading md:px-5 md:py-3.5 md:text",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Algo Trading",
+  "cls": "rounded-full border bg-primaryBlack-0 px-4 py-2.5 text-sm tracking-heading md:px-5 md:py-3.5 md:text",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "ClickTrade",
+  "cls": "rounded-full border bg-primaryBlack-0 px-4 py-2.5 text-sm tracking-heading md:px-5 md:py-3.5 md:text",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Indicator Algo Trading",
+  "cls": "rounded-full border bg-primaryBlack-0 px-4 py-2.5 text-sm tracking-heading md:px-5 md:py-3.5 md:text",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Learn more",
+  "cls": "shrink-0 rounded-full bg-secondaryBlue-50 px-5 py-0.5 md:hidden",
+  "type": "button",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Start Broker Speedtest",
+  "cls": "z-5 flex w-fit flex-nowrap items-center gap-2.5 text-nowrap rounded-3xl bg-secondaryBlue-500 px-3 py",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "View all",
+  "cls": "mt-3 w-fit text-base font-medium text-secondaryBlue-500 hover:underline",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "1. What is Algo Trading or Algorithmic Trading?",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md:text-lg !font-mediu",
+  "type": "button",
+  "id": "headlessui-disclosure-button-_r_i_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "2. How does Algo Trading work?",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md:text-lg !font-mediu",
+  "type": "button",
+  "id": "headlessui-disclosure-button-_r_k_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "3. Is Algo Trading Profitable?",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md:text-lg !font-mediu",
+  "type": "button",
+  "id": "headlessui-disclosure-button-_r_m_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "4. Is Algo Trading legal in India?",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md:text-lg !font-mediu",
+  "type": "button",
+  "id": "headlessui-disclosure-button-_r_o_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "5. Does AlgoTest have an Option Simulator?",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md:text-lg !font-mediu",
+  "type": "button",
+  "id": "headlessui-disclosure-button-_r_q_"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Get Started for FREE",
+  "cls": "mt-4 flex h-fit w-fit items-center gap-2 rounded-full bg-primaryBlack-800 py-6 pl-16 pr-12 text-whit",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Paper Trading",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "F&O Margin Calculator",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "What is Algo Trading?",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Quantitative Trading",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Futures and Options",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Crypto Trading",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Finnifty",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "What is Options Trading?",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Options Chart",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Forex Trading in India",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Bank Nifty",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Nifty Midcap 100",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "AlgoTest vs Quantiply",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "NSE, BSE Trading Stock Market Holidays",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Nifty Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Sensex Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "FINNIFTY Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Midcap Nifty Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Bank Nifty Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "TCS Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "BANKEX Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "HDFC Bank Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Axis Bank Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "ONGC Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "ICICI Bank Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Titan Option Chain",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Virtual Coin Tosser",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Open Broker",
+  "cls": "font-medium text-primaryBlack-500 dark:text-primaryBlack-900",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "support@algotest.in",
+  "cls": "text-left text-xs text-white md:text-base",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Integration Partner",
+  "cls": "flex flex-col gap-0 text-left text-xs md:mt-auto md:text-sm",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Backtest",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Forward Test",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Live Trade",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "RA Algos",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "TradingView",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "ChartInk",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Pine Scripts",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "ClickTrade",
+  "cls": "text-base font-extrabold",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Simulator",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Strategy Builder",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Telegram",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Features",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Education",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Algo Trading Course",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Algo Trading Webinar",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Blog",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "AlgoTest Guide",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "About Us",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Terms & Conditions",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Privacy Policy",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Cancellation &\nRefund Policy",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "Careers",
+  "cls": "",
+  "type": "",
+  "id": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Log In",
+  "cls": "font-semibold leading-2 relative flex items-center justify-center gap-2 rounded px-3 py-3 text-cente",
+  "type": "submit",
+  "id": ""
+ },
+ {
+  "tag": "A",
+  "text": "\u00a9 2026",
+  "cls": "",
+  "type": "",
+  "id": ""
+ }
+]

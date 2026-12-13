@@ -1,0 +1,27 @@
+{
+  "combo": "tp70_sl100 + VIX 13-15 entry filter",
+  "period": "2024-01-01..2026-12-31",
+  "closed": 193,
+  "skipped_by_vix_filter": 148,
+  "net_pnl": 35922.25,
+  "win_rate": 0.6632124352331606,
+  "profit_factor": 1.1640836079688845,
+  "risk_reward": 0.5911362071716992,
+  "avg_winner": 1991.005859375,
+  "avg_loser": -3368.1,
+  "largest_loss": -13416.0,
+  "max_drawdown": -29919.5,
+  "sharpe_daily": 0.4765473752309425,
+  "yearly": {
+    "2024": -3860.9999999999873,
+    "2025": 15570.75,
+    "2026": 24212.5
+  },
+  "exit_reason_mix": {
+    "SHORT_TP": 101,
+    "SIGNAL": 45,
+    "SHORT_SL": 40,
+    "EXPIRY_DAY": 6,
+    "RETRY/SHORT_TP": 1
+  }
+}

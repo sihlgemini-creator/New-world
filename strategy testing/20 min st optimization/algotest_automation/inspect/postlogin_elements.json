@@ -1,0 +1,542 @@
+[
+ {
+  "tag": "BUTTON",
+  "text": "Backtest",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Algo Trade",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Signals",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Marketplace",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "ClickTrade",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Webinars",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "PR\n\nCredits:\n\n0",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "INPUT",
+  "text": "556",
+  "type": "range",
+  "testid": "simulator-timeline-slider"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Import/Export",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "<",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "SOD",
+  "type": "submit",
+  "testid": "manual-button-SOD"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1d",
+  "type": "submit",
+  "testid": "manual-button--1d"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1h",
+  "type": "submit",
+  "testid": "manual-button--1h"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-30m",
+  "type": "submit",
+  "testid": "manual-button--30m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-15m",
+  "type": "submit",
+  "testid": "manual-button--15m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-5m",
+  "type": "submit",
+  "testid": "manual-button--5m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1m",
+  "type": "submit",
+  "testid": "manual-button--1m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Tue\n03 Nov 26",
+  "type": "button",
+  "testid": "calendar-view-show-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "3",
+  "type": "submit",
+  "testid": "calendar-day-toggle-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "NOV",
+  "type": "submit",
+  "testid": "calendar-month-toggle-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "2026",
+  "type": "submit",
+  "testid": "calendar-year-toggle-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "1",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "2",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "3",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "4",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "5",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "6",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "7",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "8",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "9",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "10",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "11",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "12",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "13",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "14",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "15",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "16",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "17",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "18",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "19",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "20",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "21",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "22",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "23",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "24",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "25",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "26",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "27",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "28",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "29",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "30",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Confirm",
+  "type": "button",
+  "testid": "calendar-confirm-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Confirm",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "09:16",
+  "type": "button",
+  "testid": "time-popover-reveal-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1m",
+  "type": "submit",
+  "testid": "manual-button-+1m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+5m",
+  "type": "submit",
+  "testid": "manual-button-+5m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+15m",
+  "type": "submit",
+  "testid": "manual-button-+15m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+30m",
+  "type": "submit",
+  "testid": "manual-button-+30m"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1h",
+  "type": "submit",
+  "testid": "manual-button-+1h"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1d",
+  "type": "submit",
+  "testid": "manual-button-+1d"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "EOD",
+  "type": "submit",
+  "testid": "manual-button-EOD"
+ },
+ {
+  "tag": "BUTTON",
+  "text": ">",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Autoplay",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "1m/1s",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Option Chain",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Positions",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Add/Edit Alerts",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "FUT (23 Nov)\n\n23565.00",
+  "type": "button",
+  "testid": "future-selector-button"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Clear",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "03 NOV\n\n(0d)",
+  "type": "submit",
+  "testid": "expiry-button-0"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "09 NOV\n\n(6d)",
+  "type": "submit",
+  "testid": "expiry-button-1"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "17 NOV\n\n(14d)",
+  "type": "submit",
+  "testid": "expiry-button-2"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "23 NOV\n\n(20d)",
+  "type": "submit",
+  "testid": "expiry-button-3"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "01 DEC\n\n(28d)",
+  "type": "submit",
+  "testid": "expiry-button-4"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "29 DEC\n\n(56d)",
+  "type": "submit",
+  "testid": "expiry-button-5"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "25 JAN\n\n(83d)",
+  "type": "submit",
+  "testid": "expiry-button-6"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "30 MAR\n\n(147d)",
+  "type": "submit",
+  "testid": "expiry-button-7"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "29 JUN\n\n(238d)",
+  "type": "submit",
+  "testid": "expiry-button-8"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "28 DEC\n\n(420d)",
+  "type": "submit",
+  "testid": "expiry-button-9"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "27 JUN\n\n(602d)",
+  "type": "submit",
+  "testid": "expiry-button-10"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "26 DEC\n\n(784d)",
+  "type": "submit",
+  "testid": "expiry-button-11"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "24 DEC\n\n(1147d)",
+  "type": "submit",
+  "testid": "expiry-button-12"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Synthetic FUT 23554.07",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Go to ATM",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Manage Plan\nExpiry on: 17 Dec, 2026",
+  "type": "button",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Payoff",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Greeks",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Charts",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Activity",
+  "type": "submit",
+  "testid": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Help Center",
+  "type": "button",
+  "testid": ""
+ }
+]

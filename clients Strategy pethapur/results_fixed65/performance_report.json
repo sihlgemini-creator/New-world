@@ -1,0 +1,302 @@
+{
+  "scenario": "Fixed 65 Units per Lot Scenario",
+  "scenario_note": "Fixed 65 units per lot applied to every option leg, entry, exit, and P&L calculation; NOT historically accurate contract sizing.",
+  "cost_parameters": {
+    "brokerage_per_order": 0.0,
+    "stt_sell_pct": 0.0,
+    "exchange_txn_pct": 0.0,
+    "gst_pct": 0.0,
+    "sebi_per_crore": 0.0,
+    "stamp_duty_buy_pct": 0.0,
+    "slippage_pct": 0.0,
+    "lot_size_mode": "fixed65",
+    "fixed_lot_size": 65,
+    "note": "Configurable assumed rates (Zerodha-style approximation); not claimed to reproduce exact broker historical charges."
+  },
+  "total_structures": 490,
+  "closed_structures": 468,
+  "completed_structures": 468,
+  "pe_structures": 238,
+  "ce_structures": 252,
+  "winners": 275,
+  "winning_structures": 275,
+  "losers": 193,
+  "losing_structures": 193,
+  "win_rate": 0.5876068376068376,
+  "gross_profit": -67346.5,
+  "gross_realized_profit": -67346.5,
+  "net_profit": -67346.5,
+  "net_realized_profit": -67346.5,
+  "net_expectancy_per_structure": -143.90277777777777,
+  "profit_factor": 0.8984056322560402,
+  "avg_winner": 2165.6345454545453,
+  "avg_loser": -3434.6943005181347,
+  "largest_win": 6698.25,
+  "largest_loss": -27742.0,
+  "total_transaction_costs": 0.0,
+  "unresolved_structures": 22,
+  "unrealized_pnl_open": 7484.749999999999,
+  "max_consecutive_wins": 10,
+  "max_consecutive_losses": 7,
+  "by_direction": {
+    "count": {
+      "CE": 239,
+      "PE": 229
+    },
+    "sum": {
+      "CE": -68311.74999999999,
+      "PE": 965.249999999995
+    },
+    "mean": {
+      "CE": -285.82322175732213,
+      "PE": 4.215065502183384
+    }
+  },
+  "by_leg_type": {
+    "count": {
+      "hedge": 470,
+      "next_expiry": 488,
+      "short": 475
+    },
+    "sum": {
+      "hedge": -60492.25,
+      "next_expiry": -165681.75,
+      "short": 119359.5
+    }
+  },
+  "by_expiry_bucket": {
+    "count": {
+      "false": 945,
+      "true": 488
+    },
+    "sum": {
+      "false": 58867.25000000002,
+      "true": -165681.75
+    }
+  },
+  "monthly": {
+    "2022-02": -21856.25,
+    "2022-03": 12668.5,
+    "2022-04": -5391.75,
+    "2022-05": 13968.5,
+    "2022-06": -17026.75,
+    "2022-07": -454.99999999999477,
+    "2022-08": -13715.0,
+    "2022-09": 10783.5,
+    "2022-10": -17705.999999999996,
+    "2022-11": 2609.750000000001,
+    "2022-12": -6756.749999999997,
+    "2023-01": 1092.0000000000027,
+    "2023-02": 2483.000000000002,
+    "2023-03": 8944.0,
+    "2023-04": 4299.750000000003,
+    "2023-05": 750.7499999999995,
+    "2023-06": 17423.250000000004,
+    "2023-07": -11982.750000000004,
+    "2023-08": -9733.750000000002,
+    "2023-09": 968.5000000000014,
+    "2023-10": -4777.5,
+    "2023-11": -21391.500000000004,
+    "2023-12": 2596.7499999999986,
+    "2024-01": -5105.75,
+    "2024-02": -20458.750000000004,
+    "2024-03": 2947.7499999999995,
+    "2024-04": -14410.5,
+    "2024-05": -11999.0,
+    "2024-06": 8592.999999999998,
+    "2024-07": 2973.749999999998,
+    "2024-08": -3617.2499999999927,
+    "2024-09": -27751.749999999996,
+    "2024-10": 2976.999999999999,
+    "2024-11": -227.50000000000136,
+    "2024-12": 10162.75,
+    "2025-01": 9226.75,
+    "2025-02": -6.5000000000027285,
+    "2025-03": -5333.25,
+    "2025-04": 15057.25,
+    "2025-05": 3945.500000000001,
+    "2025-06": 3074.500000000003,
+    "2025-07": -10520.25,
+    "2025-08": -1033.4999999999964,
+    "2025-09": -2733.249999999997,
+    "2025-10": -10842.000000000004,
+    "2025-11": 6941.999999999999,
+    "2025-12": 922.9999999999995,
+    "2026-01": 10929.75,
+    "2026-02": 14309.75,
+    "2026-03": 14150.5,
+    "2026-04": -8398.000000000004,
+    "2026-05": 1920.7500000000036,
+    "2026-06": -1806.9999999999968,
+    "2026-07": 968.5
+  },
+  "yearly": {
+    "2022": -42877.24999999999,
+    "2023": -9327.499999999998,
+    "2024": -55916.25,
+    "2025": 8700.25,
+    "2026": 32074.250000000004
+  },
+  "open_at_end": [
+    {
+      "trade_id": 13,
+      "direction": "PE",
+      "entry_time": "2022-03-08 14:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -604.4999999999999
+    },
+    {
+      "trade_id": 19,
+      "direction": "PE",
+      "entry_time": "2022-03-28 13:15:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -669.4999999999999
+    },
+    {
+      "trade_id": 42,
+      "direction": "CE",
+      "entry_time": "2022-06-10 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": 6597.5
+    },
+    {
+      "trade_id": 66,
+      "direction": "CE",
+      "entry_time": "2022-08-25 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 451.7500000000004
+    },
+    {
+      "trade_id": 76,
+      "direction": "CE",
+      "entry_time": "2022-09-23 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -598.0
+    },
+    {
+      "trade_id": 80,
+      "direction": "CE",
+      "entry_time": "2022-10-07 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -598.0000000000001
+    },
+    {
+      "trade_id": 92,
+      "direction": "CE",
+      "entry_time": "2022-11-17 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 126.75000000000037
+    },
+    {
+      "trade_id": 129,
+      "direction": "PE",
+      "entry_time": "2023-03-29 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": -441.9999999999996
+    },
+    {
+      "trade_id": 146,
+      "direction": "CE",
+      "entry_time": "2023-06-01 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 545.9999999999997
+    },
+    {
+      "trade_id": 155,
+      "direction": "PE",
+      "entry_time": "2023-06-27 12:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 2723.5000000000005
+    },
+    {
+      "trade_id": 194,
+      "direction": "PE",
+      "entry_time": "2023-11-02 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -370.5
+    },
+    {
+      "trade_id": 200,
+      "direction": "CE",
+      "entry_time": "2023-11-16 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": -103.99999999999997
+    },
+    {
+      "trade_id": 202,
+      "direction": "PE",
+      "entry_time": "2023-11-23 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -286.0
+    },
+    {
+      "trade_id": 231,
+      "direction": "PE",
+      "entry_time": "2024-02-22 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 1498.2499999999998
+    },
+    {
+      "trade_id": 238,
+      "direction": "PE",
+      "entry_time": "2024-03-21 09:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": 5395.0
+    },
+    {
+      "trade_id": 240,
+      "direction": "CE",
+      "entry_time": "2024-03-28 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": -146.24999999999966
+    },
+    {
+      "trade_id": 254,
+      "direction": "PE",
+      "entry_time": "2024-05-16 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": 630.4999999999997
+    },
+    {
+      "trade_id": 269,
+      "direction": "CE",
+      "entry_time": "2024-07-19 13:45:00",
+      "n_legs_open": 1,
+      "unrealized_pnl": -607.75
+    },
+    {
+      "trade_id": 374,
+      "direction": "CE",
+      "entry_time": "2025-07-03 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": -58.50000000000014
+    },
+    {
+      "trade_id": 377,
+      "direction": "CE",
+      "entry_time": "2025-07-17 15:15:00",
+      "n_legs_open": 2,
+      "unrealized_pnl": -71.49999999999929
+    },
+    {
+      "trade_id": 488,
+      "direction": "CE",
+      "entry_time": "2026-06-25 14:45:00",
+      "n_legs_open": 3,
+      "unrealized_pnl": 370.50000000000045
+    },
+    {
+      "trade_id": 490,
+      "direction": "CE",
+      "entry_time": "2026-07-07 15:15:00",
+      "n_legs_open": 3,
+      "unrealized_pnl": -6298.500000000001
+    }
+  ],
+  "max_drawdown": -137081.75,
+  "sharpe_note": "Sharpe on complete daily net-P&L series (all trading days incl. zero-P&L days), annualized with sqrt(252); returns measured against notional capital; capital is a reporting assumption, not a verified margin model.",
+  "capital_assumption": 1000000.0,
+  "sharpe_daily": -0.3936254330957478,
+  "cagr": -0.015614812330595473,
+  "elapsed_days": 1617
+}

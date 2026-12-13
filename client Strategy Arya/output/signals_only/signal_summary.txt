@@ -1,0 +1,17 @@
+SIGNAL-ONLY RUN SUMMARY
+=======================
+signal rule:         CONTINUATION
+date range:          2019-01-01 .. 2026-10-09
+spot candles:        144251
+duplicate timestamps:       0
+invalid OHLC rows:          2
+rows missing EMA9/VWAP (skipped, not filled): 37432
+BUY_CE signals:         41855
+BUY_PE signals:         37339
+total signals:          79194
+signals w/o next-candle reference: 1006
+signals failing condition re-check: 0
+validation errors:   2
+validation warnings: 2
+
+No option data was loaded; no entries/exits/P&L were simulated.

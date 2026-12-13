@@ -1,0 +1,446 @@
+[
+ {
+  "tag": "BUTTON",
+  "text": "Algo Trading\n\nIndicator Algo\n\nClickTrade",
+  "type": "button",
+  "cls": "flex h-16 items-center justify-center gap-8  text-base  text-primaryBlack-750 fo"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Resources + Tools",
+  "type": "button",
+  "cls": "flex h-16 items-center justify-center gap-8  text-base  text-primaryBlack-750 fo"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Login",
+  "type": "submit",
+  "cls": "border border-secondaryBlue-500 text-secondaryBlue-500 hover:bg-secondaryBlue-50"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Sign Up",
+  "type": "submit",
+  "cls": "border border-secondaryBlue-500 bg-secondaryBlue-500 text-white hover:border-sec"
+ },
+ {
+  "tag": "INPUT",
+  "text": "556",
+  "type": "range",
+  "cls": "absolute top-4 z-5 !h-1.5 w-full cursor-pointer appearance-none bg-transparent t"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Import/Export",
+  "type": "button",
+  "cls": "flex items-center text-sm font-medium text-tertiaryBlue-500"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "<",
+  "type": "submit",
+  "cls": " flex h-6 w-full items-center justify-center gap-0.5 p-3 text-xs font-medium hov"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "SOD",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1d",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1h",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-30m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-15m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-5m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "-1m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Wed\n11 Nov 26",
+  "type": "button",
+  "cls": "flex h-full items-center justify-center gap-1.5 rounded-l-md border px-2 py-1 te"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "09:16",
+  "type": "button",
+  "cls": "flex h-full items-center justify-center gap-1.5 rounded-r-md border border-l-0 p"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+5m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+15m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+30m",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1h",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "+1d",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "EOD",
+  "type": "submit",
+  "cls": "flex h-6 w-full items-center justify-center p-3 text-xs font-medium hover:!font-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": ">",
+  "type": "submit",
+  "cls": " flex h-6 w-full items-center justify-center gap-0.5 p-3 text-xs font-medium hov"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Autoplay",
+  "type": "submit",
+  "cls": "flex items-center justify-center gap-1 rounded-full bg-secondaryBlue-500 px-2  p"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "1m/1s",
+  "type": "button",
+  "cls": "flex h-full items-center  gap-0.5  px-2 md:gap-1.5 "
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Option Chain",
+  "type": "submit",
+  "cls": "pb-1.5 text-sm font-normal border-b-2 border-secondaryBlue-400 font-semibold tex"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Positions",
+  "type": "submit",
+  "cls": "pb-1.5 text-sm font-normal"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Add/Edit Alerts",
+  "type": "submit",
+  "cls": "flex items-center gap-1 text-primaryBlack-500"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "FUT (23 Nov)\n\n25369.10",
+  "type": "button",
+  "cls": "flex w-full items-center  "
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Clear",
+  "type": "submit",
+  "cls": "px-2 py-2 text-xs font-medium text-red-500   !text-primaryBlack-500"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "",
+  "type": "submit",
+  "cls": "hidden text-primaryBlack-600 md:block"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "17 NOV\n\n(6d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "23 NOV\n\n(12d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "01 DEC\n\n(20d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "08 DEC\n\n(27d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "15 DEC\n\n(34d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "29 DEC\n\n(48d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "25 JAN\n\n(75d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "30 MAR\n\n(139d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "29 JUN\n\n(230d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "28 SEP\n\n(321d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "28 DEC\n\n(412d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "27 JUN\n\n(594d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "26 DEC\n\n(776d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "24 DEC\n\n(1139d)",
+  "type": "submit",
+  "cls": ""
+ },
+ {
+  "tag": "BUTTON",
+  "text": "",
+  "type": "submit",
+  "cls": "hidden text-primaryBlack-600 md:block"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "",
+  "type": "button",
+  "cls": "relative inline-flex items-center rounded-full bg-primaryBlack-600 h-3 w-6"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "",
+  "type": "button",
+  "cls": "flex items-center gap-1 p-1 py-1.5"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Synthetic FUT 25362.65",
+  "type": "submit",
+  "cls": "absolute z-[1] flex w-full items-center justify-center -bottom-3"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Go to ATM",
+  "type": "submit",
+  "cls": " absolute bottom-4 !z-10 flex w-full justify-end px-3  md:sticky md:bottom-0 md:"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Get Plan",
+  "type": "submit",
+  "cls": "flex h-full items-center gap-1 rounded-3xl bg-emerald-500 p-2 px-4 text-xs text-"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Payoff",
+  "type": "submit",
+  "cls": "px-4 py-1 text-primaryBlack-600 md:w-auto rounded bg-secondaryBlue-50 font-semib"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Greeks",
+  "type": "submit",
+  "cls": "px-4 py-1 text-primaryBlack-600 md:w-auto"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Charts",
+  "type": "submit",
+  "cls": "px-4 py-1 text-primaryBlack-600 md:w-auto"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Activity",
+  "type": "submit",
+  "cls": "px-4 py-1 text-primaryBlack-600 md:w-auto hidden md:block"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "View Demo",
+  "type": "submit",
+  "cls": "flex cursor-pointer items-center gap-1 rounded-md border border-secondaryBlue-50"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Get started",
+  "type": "submit",
+  "cls": "border border-secondaryBlue-500 bg-secondaryBlue-500 text-white hover:border-sec"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What does Nifty stand for?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Which are the Nifty 50 companies?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Which is the best stock to buy today?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What is Nifty 50 and how to buy?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What are the companies in NIFTY 50?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What is NIFTY 50 stocks?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "How to get NIFTY 50 stocks?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What is the NIFTY 50 best for?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "How to understand NSE option chain?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Is NSE option chain data real-time?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What is open interest in NSE option chain?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "What is expiry of options in NSE?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "How to read IV in option chain?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "How to read OI data?",
+  "type": "button",
+  "cls": "flex items-center justify-between pb-5  pt-3 text-left  text-base font-medium md"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Sign Up",
+  "type": "submit",
+  "cls": "border border-branding-500 bg-branding-500  text-white !bg-Algotest-button !bord"
+ },
+ {
+  "tag": "BUTTON",
+  "text": "Log In",
+  "type": "submit",
+  "cls": "font-semibold leading-2 relative flex items-center justify-center gap-2 rounded "
+ }
+]

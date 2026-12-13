@@ -1,0 +1,26 @@
+RSI Strategy 2 — Performance Summary
+=============================================
+Total trades:            1682
+Long trades:             841
+Short trades:            841
+Winning trades:          246
+Losing trades:           1436
+Win rate:                14.63%
+Gross profit:            20522.65
+Gross loss:              -89759.55
+Net profit:              -69236.90
+Avg profit per trade:    -41.16
+Avg winning trade:       83.43
+Avg losing trade:        -62.51
+Risk-reward ratio:       1.33
+Profit factor:           0.23
+Max drawdown:            69256.90
+Avg holding duration:    0 days 05:01:37.384066587
+Long-side performance:
+    trades=841, win_rate=14.1%, net_pnl=-35397.10
+Short-side performance:
+    trades=841, win_rate=15.1%, net_pnl=-33839.80
+
+Exit reasons:
+  RSI_EXIT_BELOW_50: 841
+  RSI_EXIT_ABOVE_50: 841

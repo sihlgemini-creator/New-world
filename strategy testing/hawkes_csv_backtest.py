@@ -416,7 +416,7 @@ class HawkesCSVBacktester:
             logger.critical(f"FATAL BACKTEST ERROR: {e}", exc_info=True)
 
 if __name__ == "__main__":
-    csv_file = r'E:\strategy testing\nifty_15m_2025_2026.csv'
+    csv_file = r'e:\strategy testing\NIFTY50_15m_2021_to_present.csv'
     backtester = HawkesCSVBacktester(
         csv_path=csv_file,
         symbol='NIFTY',

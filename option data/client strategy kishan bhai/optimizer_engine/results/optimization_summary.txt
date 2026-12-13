@@ -1,0 +1,114 @@
+DATA
+============================================================
+  1M: rows=259748 range=2024-01-01 09:15:00 .. 2026-10-21 15:29:00 invalid_ohlc=0
+  3M: rows=86593 range=2024-01-01 09:15:00 .. 2026-10-21 15:27:00 invalid_ohlc=0
+  5M: rows=51957 range=2024-01-01 09:15:00 .. 2026-10-21 15:25:00 invalid_ohlc=0
+  10M: rows=26326 range=2024-01-01 09:15:00 .. 2026-10-21 15:25:00 invalid_ohlc=0
+  15M: rows=17321 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  30M: rows=9008 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  45M: rows=6237 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  60M: rows=4852 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  90M: rows=3467 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  120M: rows=2773 range=2024-01-01 09:15:00 .. 2026-10-21 15:15:00 invalid_ohlc=0
+  240M: rows=1387 range=2024-01-01 09:15:00 .. 2026-10-21 13:15:00 invalid_ohlc=0
+  date range: 2024-01-01 09:15:00 .. 2026-10-21 15:29:00
+  costs: gross (all zero)
+
+METHOD
+============================================================
+  random search ONLY over the full parameter space (staged grid and Bayesian methods SKIPPED by user decision)
+  seed=42  n_configs_tested=3000
+  entry at next candle open after signal; SL/TP resolved on 1M bars, stop-first when both in one bar; time & EOD exits; GROSS P&L
+
+BASELINE
+============================================================
+  htf_tf = 60
+  entry_tf = 5
+  htf_rsi_length = 14
+  htf_rsi_ma_length = 14
+  htf_rsi_ma_method = EMA
+  entry_rsi_length = 14
+  entry_rsi_ma_length = 14
+  entry_rsi_ma_method = EMA
+  entry_rule = direction
+  allow_equal_htf_close = False
+  sl_pct = 0.5
+  tp_pct = 0.75
+  max_holding_min = 240
+  exit_eod = True
+  signals=692 trades=692
+  win_rate=47.832% expectancy=0.016%
+  realized_rr=1.239 planned_rr=1.500
+  profit_factor=1.136 gross_pnl=11.216%
+  maxDD=-6.055% sharpe=1.082
+
+OPTIMIZATION
+============================================================
+  configs tested: 3000
+  eligible (min_trades>=100, PF>=1.05, DD<=30.0%): 1422
+  pareto frontier size: 26
+
+BEST ELIGIBLE CONFIG
+============================================================
+  htf_tf = 240
+  entry_tf = 30
+  htf_rsi_length = 18
+  htf_rsi_ma_length = 12
+  htf_rsi_ma_method = SMA
+  entry_rsi_length = 10
+  entry_rsi_ma_length = 7
+  entry_rsi_ma_method = SMA
+  sl_pct = 0.5
+  tp_pct = 1.25
+  max_holding_min = 240
+  entry_rule = direction
+  exit_eod = True
+  trades=159.000 win_rate=54.088%
+  realized_rr=1.856 expectancy=0.091%
+  gross_pnl=14.505% maxDD=-1.986%
+
+BASELINE vs OPTIMIZED
+============================================================
+  win_rate:   47.832%  ->  54.088%
+  realized RR: 1.239  ->  1.856
+  expectancy: 0.016%  ->  0.091%
+  gross P&L:  11.216%  ->  14.505%
+  maxDD:      -6.055%  ->  -1.986%
+  profit factor: 1.136  ->  2.187
+
+WALK-FORWARD / OOS
+============================================================
+  OOS trades=52.000 win_rate=51.923% expectancy=0.047%
+  folds: 3
+
+NEIGHBORHOOD STABILITY
+============================================================
+  one-at-a-time perturbations around best config evaluated: 61
+  see robustness_report.xlsx / NeighborhoodStability sheet
+
+FORWARD MOVEMENT (baseline)
+============================================================
+       horizon   n  directional_accuracy  mean_fwd_ret_pct  median_fwd_ret_pct
+    fwd_5m_pct 689              0.487663          0.004914           -0.000191
+   fwd_10m_pct 592              0.491554          0.007162           -0.001225
+   fwd_15m_pct 591              0.514382          0.009783            0.002775
+   fwd_30m_pct 588              0.517007          0.012516            0.004898
+   fwd_45m_pct 583              0.511149          0.011890            0.004589
+   fwd_60m_pct 578              0.512111          0.005562            0.004495
+   fwd_90m_pct 504              0.509921         -0.000792            0.004337
+  fwd_120m_pct 499              0.509018          0.008157            0.002214
+   eod_ret_pct 692              0.485549          0.003201           -0.000096
+
+OUTPUTS
+============================================================
+  baseline_report.xlsx
+  checkpoint.csv
+  optimization_results.xlsx
+  pareto_frontier.csv
+  robustness_report.xlsx
+  signal_forward_movement.csv
+  top_20_strategies.ForwardMovement.csv
+  top_20_strategies.Top20.csv
+  top_20_strategies.xlsx
+  trade_ledger.csv
+  ~$top_20_strategies.xlsx

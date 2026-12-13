@@ -1,0 +1,16 @@
+ALGOTEST DELTA SIGNAL PROCESSING - SUMMARY (rebuilt from run log)
+============================================================
+Total signals processed:          1651
+Total BUY signals:                832
+Total SELL signals:               819
+Successfully processed:           1593
+Failed signals:                   56
+Unavailable historical chains:    2
+Average |SELL delta|:             0.3464
+Average |BUY delta|:              0.1471
+Average spread credit:            61.40
+Number of PE spreads (BUY sig):   800
+Number of CE spreads (SELL sig):  793
+
+Note: Historical_Spot and Lot_Size are not recoverable from the log and
+are left blank. Rebuilt from full_run_log.txt after the disk-full event.

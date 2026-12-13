@@ -1,0 +1,662 @@
+TradeX WebSocket
+Introduction
+📖 Documentation
+🔗 Connection
+✨ Features
+⚡ Subscription Actions
+🔢 Possible Values for x (Exchange)
+📌 Examples
+📥 Response Structures
+📏 Price Divider
+Structures
+💰 LTP Structure
+🏷️ Quote Structure
+📊 Full Quote Structure
+📉 Index Structure
+📩 General Message Structure
+🧿 Tokens for Indices
+API docs by Redocly
+TradeX WebSocket
+(
+v1
+)
+Download OpenAPI specification
+:
+Download
+📖 Documentation
+🔗 Connection
+The endpoint to establish a WebSocket connection is
+ws://baseurl?apitoken=eyJhbGciOiJI
+or
+wss://baseUrl?apitoken=eyJhbGciOiJI
+. The
+baseurl
+will be provided by the member. The
+port
+inside the
+baseurl
+should be specifically of
+ws
+or
+wss
+. You also have to pass a query parameter
+apitoken
+which is a JWT token.
+✨ Features
+Request messages are JSON objects with three parameters:
+a
+(action),
+x
+(exchange), and
+v
+(value). Values are mostly arrays and case-sensitive.
+⚡ Subscription Actions
+a
+x
+v
+Description
+ltp
+exchange
+[token]
+Subscribe for LTP
+quote
+exchange
+[token]
+Subscribe for Quotes
+full
+exchange
+[token]
+Subscribe for FULL prices
+index
+exchange
+[token]
+Subscribe for Index
+unsubscribe_prices
+""
+""
+Unsubscribe all Prices (LTP, Quote, Full)
+unsubscribe_index
+""
+""
+Unsubscribe all Indices
+unsubscribe_all
+""
+""
+Drop all subscriptions including index
+unsubscribe
+exchange
+[token]
+Unsubscribe
+ltp_x
+exchange
+[token]
+Subscribe for LTP after unsubscribing all prices
+quote_x
+exchange
+[token]
+Subscribe for Quotes after unsubscribing all prices
+full_x
+exchange
+[token]
+Subscribe for FULL prices after unsubscribing all prices
+index_x
+exchange
+[token]
+Subscribe for Index after unsubscribing all indices
+🔢 Possible Values for x (Exchange)
+x
+Description
+NseCm
+NSE Equities
+Bse
+BSE Equities
+NseFO
+NSE Futures & Options
+NseCD
+NSE Currency Derivatives
+NseCO
+NSE Commodities
+BseFO
+BSE Futures & Options
+BseCD
+BSE Currency Derivatives
+BseCO
+BSE Commodities
+MCX
+Multi Commodity Exchange
+Ncdex
+National Commodity & Derivatives Exchange
+📌 Examples
+a
+(action),
+x
+(exchange), and
+v
+(value)
+Set HDFC and ACC for NSE to receive LTP only
+{
+"a"
+:
+"ltp"
+,
+"x"
+:
+"NseCm"
+,
+"v"
+:
+[
+1330
+,
+22
+]
+}
+Set AXISBANK, COALINDIA, ICICIBANK, INFY for BSE to receive FULL prices
+{
+"a"
+:
+"full"
+,
+"x"
+:
+"Bse"
+,
+"v"
+:
+[
+532215
+,
+533278
+,
+532174
+,
+500209
+]
+}
+Unsubscribe RELIANCE, TCS for BSE to stop receiving any prices
+{
+"a"
+:
+"unsubscribe"
+,
+"x"
+:
+"Bse"
+,
+"v"
+:
+[
+500325
+,
+532540
+]
+}
+📥 Response Structures
+Quotes delivered via the WebSocket are always
+binary
+. These payloads must be read as
+bytes
+and then converted to the respective
+data structure
+.
+Prices are provided as
+int32
+and must be converted to
+decimal
+by:
+Dividing by
+10000
+for
+currencies
+.
+Dividing by
+100
+for
+others
+.
+A WebSocket payload consists of
+multiple structures
+packed together. You must start processing from the
+first two bytes (
+Tcode
+)
+and accordingly keep
+dequeuing structures
+depending on the
+Tcode
+till the end.
+📏 Price Divider
+Certain prices received in response as
+int32
+need to be divided as follows:
+Applicable to
+NseCO
+10,000
+LtpPack
+Ltp, Close
+NseCD, BseCD
+1,00,00,000
+QuotePack
+Ltp, Atp, Bid, Ask, Close, Open, High, Low
+Other
+100
+NseCD, BseCD
+10,000
+FullPack
+Open, High, Low, Ltp, Atp, Close, All Buy/Sell Prices
+IndexPack
+Open, High, Low, Close
+(All Exchange)
+10,000
+TradePack
+Price
+OrderPack
+Strike, Price, Trigger
+(All Exchange)
+100
+💰 LTP Structure
+Bytes
+Field
+Type
+Description
+0 to 2
+Tcode
+int16
+Transaction Code = 1
+2 to 4
+Exchange
+int16
+Exchange Codes (NseCm = 1, NseFO = 2, Bse = 4, BseFO = 8, NseCD = 16, MCX = 32, Ncdex = 64, BseCD = 128, NseCO = 512, BseCO = 2048)
+4 to 8
+Token
+int32
+Scrip Code
+8 to 12
+LTP
+int32
+Last Trade Price (use price divider)
+12 to 16
+Close
+int32
+Yesterday’s Close Price (use price divider)
+🏷️ Quote Structure
+Bytes
+Field
+Type
+Description
+0 to 2
+Tcode
+int16
+Transaction Code = 2
+2 to 4
+Exchange
+int16
+Exchange (NseCm = 1, NseFO = 2, Bse = 4, BseFO = 8, NseCD = 16, MCX = 32, Ncdex = 64, BseCD = 128, NseCO = 512, BseCO = 2048)
+4 to 8
+Token
+int32
+Scrip Code
+8 to 12
+LTP
+int32
+Last Trade Price (use price divider)
+12 to 16
+LTQ
+int32
+Last Trade Quantity
+16 to 20
+ATP
+int32
+Average Trade Price (use price divider)
+20 to 24
+Volume
+int32
+Volume
+24 to 28
+Bid
+int32
+Bid Price (use price divider)
+28 to 32
+Ask
+int32
+Ask Price (use price divider)
+32 to 36
+Bid Qty
+int32
+Bid Quantity
+36 to 40
+Ask Qty
+int32
+Ask Quantity
+40 to 44
+Open
+int32
+Today's Open Price (use price divider)
+44 to 48
+High
+int32
+Today's High Price (use price divider)
+48 to 52
+Low
+int32
+Today's Low Price (use price divider)
+52 to 56
+Close
+int32
+Yesterday's Close Price (use price divider)
+56 to 60
+LUT
+int32
+Last Update Time in seconds since 1 January 1980
+📊 Full Quote Structure
+Bytes
+Field
+Type
+Description
+0 to 2
+Tcode
+int16
+Transaction Code = 3
+2 to 4
+Exchange
+int16
+Exchange (NseCm = 1, NseFO = 2, Bse = 4, BseFO = 8, NseCD = 16, MCX = 32, Ncdex = 64, BseCD = 128, NseCO = 512, BseCO = 2048)
+4 to 8
+Token
+int32
+Scrip Code
+8 to 12
+LTP
+int32
+Last Trade Price (use price divider)
+12 to 20
+LTQ
+int64
+Last Trade Quantity
+20 to 24
+ATP
+int32
+Average Trade Price (use price divider)
+24 to 32
+Volume
+int64
+Volume
+32 to 40
+TotalBuyQty
+int64
+Total Buy Quantity
+40 to 48
+TotalSellQty
+int64
+Total Sell Quantity
+48 to 52
+Open
+int32
+Today's Open Price (use price divider)
+52 to 56
+High
+int32
+Today's High Price (use price divider)
+56 to 60
+Low
+int32
+Today's Low Price (use price divider)
+60 to 64
+Close
+int32
+Yesterday's Close Price (use price divider)
+64 to 68
+LTT
+int32
+Last Trade Time in seconds since 1 January 1980
+68 to 76
+OI
+int64
+Open Interest
+76 to 84
+HOI
+int64
+High Open Interest
+84 to 92
+LOI
+int64
+Low Open Interest
+92 to 96
+LUT
+int32
+Last Update Time in seconds since 1 January 1980
+96 to 176
+Buy Depths
+80 bytes
+5 Buy Depths (Qty, Price, No of Orders)
+176 to 256
+Sell Depths
+80 bytes
+5 Sell Depths (Qty, Price, No of Orders)
+Depth Structure
+Bytes
+Field
+Type
+Description
+0 to 8
+Qty
+int64
+Quantity
+8 to 12
+Price
+int32
+Price
+12 to 16
+Orders
+int32
+No of Orders
+📉 Index Structure
+Bytes
+Field
+Type
+Description
+0 to 2
+Tcode
+int16
+Transaction Code = 4
+2 to 4
+Exchange
+int16
+Exchange Codes (NseCm = 1, Bse = 4)
+4 to 8
+Token
+int32
+Scrip Code
+8 to 12
+Value
+int32
+The Index’s Current Value
+12 to 16
+Open
+int32
+Today’s Open Value
+16 to 20
+High
+int32
+Today’s High Value
+20 to 24
+Low
+int32
+Today’s Low Value
+24 to 28
+Close
+int32
+Yesterday’s Close Value
+28 to 32
+LUT
+int32
+Last Update Time in seconds since 1980
+📩 General Message Structure
+Bytes
+Field
+Type
+Description
+0 to 2
+Tcode
+Int16
+Transaction Code = 30
+2 to 12
+Client
+String
+Could be “ALL”
+12 to 14
+Message Type
+Int16
+Admin Forced Message = 1
+14 to 18
+Time
+Int32
+Time in seconds since 1st Jan 1980
+18 to 20
+Exchange
+Int16
+Exchange Enums
+20 to 22
+Tag
+Int16
+Not used presently
+22 to 534
+Message
+String
+The message to be displayed
+🧿 Tokens for Indices
+Index Name
+Exchange
+Token
+Nifty 50
+NseCm
+26000
+Nifty IT
+NseCm
+26008
+Nifty Bank
+NseCm
+26009
+Nifty Midcap 50
+NseCm
+26014
+Nifty Infra
+NseCm
+26019
+Nifty PSE
+NseCm
+26024
+Nifty Fin Service
+NseCm
+26037
+Nifty Mid Select
+NseCm
+26074
+SENSEX
+Bse
+-21000001
+BSE100
+Bse
+-21000002
+BSE200
+Bse
+-21000003
+BSE500
+Bse
+-21000004
+BSEPSU
+Bse
+-21000005
+TECK
+Bse
+-21000006
+BANKEX
+Bse
+-21000007
+MIDCAP
+Bse
+-21000008
+SMLCAP
+Bse
+-21000009
+BSEIPO
+Bse
+-21000010
+Nifty Next 50
+NseCm
+-24000003
+Nifty Midcap 100
+NseCm
+-24000005
+Nifty 500
+NseCm
+-24000006
+Nifty 100
+NseCm
+-24000007
+Nifty Energy
+NseCm
+-24000009
+Nifty FMCG
+NseCm
+-24000011
+Nifty MNC
+NseCm
+-24000013
+Nifty Pharma
+NseCm
+-24000014
+Nifty PSU Bank
+NseCm
+-24000016
+Nifty Serv Sector
+NseCm
+-24000017
+Nifty 200
+NseCm
+-24000018
+Nifty Small 100
+NseCm
+-24000019
+Nifty Auto
+NseCm
+-24000020
+Nifty Media
+NseCm
+-24000022
+Nifty Metal
+NseCm
+-24000023
+Nifty Realty
+NseCm
+-24000024
+Nifty Consumption
+NseCm
+-24000025
+Nifty Commodities
+NseCm
+-24000026
+Nifty Div Opps 50
+NseCm
+-24000027
+India VIX
+NseCm
+-24000028
+Bse Auto
+Bse
+-21000029
+Bse CD
+Bse
+-21000030
+Bse CG
+Bse
+-21000031
+Bse HC
+Bse
+-21000032
+Bse Metal
+Bse
+-21000033
+Bse Oil Gas
+Bse
+-21000034

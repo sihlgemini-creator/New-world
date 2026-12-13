@@ -1,0 +1,39 @@
+================================================================================
+CREDIT SPREAD PREMIUM DECAY ENTRY ENGINE: SUMMARY REPORT
+================================================================================
+Generated at: 2026-11-23 11:16:15
+Option Data Source: E:\option data
+Input Signals File: ALGOTEST_DELTA_SIGNAL_RESULTS.xlsx
+
+1. OVERALL EXECUTION METRICS:
+--------------------------------------------------------------------------------
+Total Signals Processed : 1,651
+Trade Executed          : 1,031 (62.45%)
+Signal Expired          : 517 (31.31%)
+Data Unavailable        : 47 (2.85%)
+Upstream Error          : 56 (3.39%)
+
+2. EXECUTION TIMING & PRICE METRICS (EXECUTED TRADES):
+--------------------------------------------------------------------------------
+Average Time to Trigger : 14.4 minutes
+Median Time to Trigger  : 9.0 minutes
+Average Initial Spread  : 64.02 pts
+Average Executed Spread : 60.02 pts
+Average Decay Realized  : 4.00 pts (Target: >= 3.0 pts)
+
+3. BREAKDOWN BY SIGNAL DIRECTION:
+--------------------------------------------------------------------------------
+BUY signals: Total=832, Executed=517 (62.1%), Expired=259 (31.1%)
+SELL signals: Total=819, Executed=514 (62.8%), Expired=258 (31.5%)
+
+4. BREAKDOWN BY YEAR:
+--------------------------------------------------------------------------------
+Year 2021: Total= 280 | Executed= 161 ( 57.5%) | Expired=  94 ( 33.6%) | Data NA=  4
+Year 2022: Total= 306 | Executed= 209 ( 68.3%) | Expired=  85 ( 27.8%) | Data NA=  2
+Year 2023: Total= 292 | Executed= 148 ( 50.7%) | Expired= 121 ( 41.4%) | Data NA=  2
+Year 2024: Total= 245 | Executed= 171 ( 69.8%) | Expired=  71 ( 29.0%) | Data NA=  3
+Year 2025: Total= 290 | Executed= 193 ( 66.6%) | Expired=  96 ( 33.1%) | Data NA=  0
+Year 2026: Total= 238 | Executed= 149 ( 62.6%) | Expired=  50 ( 21.0%) | Data NA= 36
+
+Total Run Time: 376.8s
+================================================================================

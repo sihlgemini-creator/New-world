@@ -1,0 +1,9 @@
+{
+  "strike_offset": -3,
+  "mode": "PTS",
+  "sl": 30,
+  "tp": 70,
+  "net_pnl_pts": 691.4000000000019,
+  "trades": 1326,
+  "win_rate": 0.358974358974359
+}

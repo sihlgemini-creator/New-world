@@ -1,0 +1,412 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>NIFTY ATM Straddle Final Research Report</title>
+<style>
+body{font-family:Segoe UI,Arial;max-width:1100px;margin:24px auto;color:#1e293b;line-height:1.55}
+h1{color:#0f172a} h2{color:#1d4ed8;border-bottom:2px solid #dbeafe;padding-bottom:4px}
+table.tbl{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0}
+.tbl th{background:#1e3a8a;color:#fff;padding:6px;text-align:left}
+.tbl td{border-bottom:1px solid #e2e8f0;padding:5px}
+.warn{background:#fef3c7;border-left:4px solid #f59e0b;padding:10px;margin:12px 0}
+.note{background:#eff6ff;border-left:4px solid #3b82f6;padding:10px;margin:12px 0}
+</style></head><body>
+<h1>NIFTY ATM Straddle Historical Behaviour - Final Research Report</h1>
+<p>Period: <b>2021-01-01 to 2026-11-16</b> |
+Trading days: <b>1455</b> | Validation: <b>308/308 checks passed</b> |
+2026 is a partial year.</p>
+
+<h2>1-2. Average and median intraday decay</h2>
+<ul>
+<li>Average maximum intraday decay: <b>24.8%</b></li>
+<li>Median maximum intraday decay: <b>17.8%</b></li>
+<li>Average closing decay (open-to-close): <b>13.9%</b></li>
+</ul>
+
+<h2>3. Probability of decay thresholds (intraday max)</h2>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Threshold %</th>
+      <th>N_Hit</th>
+      <th>N_Total</th>
+      <th>P_All_Days %</th>
+      <th>Avg Time To Hit</th>
+      <th>P_Before_Opposite_All_Days %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5</td>
+      <td>1384</td>
+      <td>1455</td>
+      <td>95.120275</td>
+      <td>09:38</td>
+      <td>44.261168</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>1172</td>
+      <td>1455</td>
+      <td>80.549828</td>
+      <td>10:52</td>
+      <td>55.532646</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>896</td>
+      <td>1455</td>
+      <td>61.580756</td>
+      <td>11:41</td>
+      <td>47.422680</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>620</td>
+      <td>1455</td>
+      <td>42.611684</td>
+      <td>12:03</td>
+      <td>33.676976</td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>431</td>
+      <td>1455</td>
+      <td>29.621993</td>
+      <td>12:05</td>
+      <td>23.161512</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>319</td>
+      <td>1455</td>
+      <td>21.924399</td>
+      <td>12:02</td>
+      <td>17.663230</td>
+    </tr>
+    <tr>
+      <td>40</td>
+      <td>226</td>
+      <td>1455</td>
+      <td>15.532646</td>
+      <td>12:34</td>
+      <td>13.127148</td>
+    </tr>
+    <tr>
+      <td>50</td>
+      <td>186</td>
+      <td>1455</td>
+      <td>12.783505</td>
+      <td>13:21</td>
+      <td>11.340206</td>
+    </tr>
+  </tbody>
+</table>
+<p>Closing decay (open-to-close): 5%: <b>57.9%</b>,
+10%: <b>46.1%</b>, 15%: <b>31.2%</b>,
+20%: <b>21.0%</b> of days.</p>
+
+<h2>4. How often does expansion occur before decay?</h2>
+<p>85.2% of days hit +5% expansion before any -5% decay.</p>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Threshold %</th>
+      <th>N_Hit</th>
+      <th>N_Total</th>
+      <th>P_All_Days %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>5</td>
+      <td>1240</td>
+      <td>1455</td>
+      <td>85.223368</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>925</td>
+      <td>1455</td>
+      <td>63.573883</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>719</td>
+      <td>1455</td>
+      <td>49.415808</td>
+    </tr>
+    <tr>
+      <td>20</td>
+      <td>563</td>
+      <td>1455</td>
+      <td>38.694158</td>
+    </tr>
+    <tr>
+      <td>25</td>
+      <td>460</td>
+      <td>1455</td>
+      <td>31.615120</td>
+    </tr>
+    <tr>
+      <td>30</td>
+      <td>384</td>
+      <td>1455</td>
+      <td>26.391753</td>
+    </tr>
+    <tr>
+      <td>40</td>
+      <td>279</td>
+      <td>1455</td>
+      <td>19.175258</td>
+    </tr>
+    <tr>
+      <td>50</td>
+      <td>216</td>
+      <td>1455</td>
+      <td>14.845361</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>5. When does maximum decay typically occur?</h2>
+<p>Median time of lowest straddle premium: <b>14:27</b> (close 15:30).</p>
+
+<h2>6. Expiry-day behaviour</h2>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Expiry Regime</th>
+      <th>Days</th>
+      <th>Avg_Opening</th>
+      <th>Avg_Max_Decay_Pct</th>
+      <th>Median_Max_Decay_Pct</th>
+      <th>Avg_Close_Decay_Pct</th>
+      <th>Avg_NIFTY_Range</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HOLIDAY_ADJUSTED</td>
+      <td>17</td>
+      <td>152.164706</td>
+      <td>50.485676</td>
+      <td>45.513784</td>
+      <td>31.122005</td>
+      <td>186.267647</td>
+    </tr>
+    <tr>
+      <td>MONTHLY</td>
+      <td>66</td>
+      <td>117.305303</td>
+      <td>51.437705</td>
+      <td>55.226262</td>
+      <td>27.645427</td>
+      <td>195.011742</td>
+    </tr>
+    <tr>
+      <td>THURSDAY</td>
+      <td>179</td>
+      <td>109.891341</td>
+      <td>53.569272</td>
+      <td>54.495159</td>
+      <td>30.563842</td>
+      <td>181.009777</td>
+    </tr>
+    <tr>
+      <td>TUESDAY</td>
+      <td>46</td>
+      <td>140.746739</td>
+      <td>54.953546</td>
+      <td>55.668858</td>
+      <td>33.868711</td>
+      <td>213.162500</td>
+    </tr>
+  </tbody>
+</table>
+<div class="note">Monthly expiry average max decay (51.4%, N=66) does NOT exceed weekly average (54.3%) in this sample - no claim made.</div>
+
+<h2>7. Thursday vs Tuesday expiry regime</h2>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Regime</th>
+      <th>Days</th>
+      <th>Avg_Max_Decay_Pct</th>
+      <th>Avg_Close_Decay_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Thursday-era</td>
+      <td>17</td>
+      <td>50.485676</td>
+      <td>31.122005</td>
+    </tr>
+    <tr>
+      <td>Thursday-era</td>
+      <td>179</td>
+      <td>53.569272</td>
+      <td>30.563842</td>
+    </tr>
+    <tr>
+      <td>Tuesday-era</td>
+      <td>46</td>
+      <td>54.953546</td>
+      <td>33.868711</td>
+    </tr>
+  </tbody>
+</table>
+<div class="warn">Tuesday regime sample covers only Sep-2025 onward - low sample, observation only.</div>
+
+<h2>8. Which opening premium bucket decays most?</h2>
+<p><b>[80.0, 100.0)</b> (avg max decay 50.8%, P(20% decay)=82%).</p>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Bucket</th>
+      <th>Days</th>
+      <th>Avg Opening Premium</th>
+      <th>Avg Max Decay %</th>
+      <th>P(10% decay)</th>
+      <th>P(20% decay)</th>
+      <th>Avg NIFTY Range</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[60.0, 80.0)</td>
+      <td>44</td>
+      <td>72.432955</td>
+      <td>46.185801</td>
+      <td>97.727273</td>
+      <td>84.090909</td>
+      <td>128.880682</td>
+    </tr>
+    <tr>
+      <td>[80.0, 100.0)</td>
+      <td>82</td>
+      <td>91.415854</td>
+      <td>50.813229</td>
+      <td>96.341463</td>
+      <td>81.707317</td>
+      <td>148.137195</td>
+    </tr>
+    <tr>
+      <td>[100.0, 120.0)</td>
+      <td>114</td>
+      <td>109.682895</td>
+      <td>46.369654</td>
+      <td>92.982456</td>
+      <td>79.824561</td>
+      <td>174.603289</td>
+    </tr>
+    <tr>
+      <td>[120.0, 140.0)</td>
+      <td>108</td>
+      <td>130.467593</td>
+      <td>33.941506</td>
+      <td>90.740741</td>
+      <td>57.407407</td>
+      <td>166.975926</td>
+    </tr>
+    <tr>
+      <td>[140.0, 160.0)</td>
+      <td>120</td>
+      <td>150.271667</td>
+      <td>28.840008</td>
+      <td>95.000000</td>
+      <td>56.666667</td>
+      <td>149.819167</td>
+    </tr>
+    <tr>
+      <td>[160.0, 180.0)</td>
+      <td>113</td>
+      <td>170.337611</td>
+      <td>21.207495</td>
+      <td>76.106195</td>
+      <td>42.477876</td>
+      <td>154.423894</td>
+    </tr>
+    <tr>
+      <td>[180.0, 200.0)</td>
+      <td>133</td>
+      <td>190.497368</td>
+      <td>19.533215</td>
+      <td>83.458647</td>
+      <td>38.345865</td>
+      <td>156.923308</td>
+    </tr>
+    <tr>
+      <td>[200.0, inf)</td>
+      <td>739</td>
+      <td>291.575846</td>
+      <td>16.886249</td>
+      <td>72.124493</td>
+      <td>26.387009</td>
+      <td>218.486062</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>9. Which regimes carry the greatest expansion risk?</h2>
+<table class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Directional Class</th>
+      <th>Days</th>
+      <th>Avg_Max_Expansion_Pct</th>
+      <th>P10_Expansion</th>
+      <th>Avg_Max_Decay_Pct</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HIGH-VOL WHIPSAW</td>
+      <td>122</td>
+      <td>34.982765</td>
+      <td>75.409836</td>
+      <td>26.734920</td>
+    </tr>
+    <tr>
+      <td>LOW-VOL COMPRESSION</td>
+      <td>324</td>
+      <td>10.804626</td>
+      <td>33.950617</td>
+      <td>30.641506</td>
+    </tr>
+    <tr>
+      <td>SIDEWAYS</td>
+      <td>600</td>
+      <td>18.807787</td>
+      <td>60.000000</td>
+      <td>26.814791</td>
+    </tr>
+    <tr>
+      <td>STRONG BEARISH</td>
+      <td>202</td>
+      <td>66.214613</td>
+      <td>91.584158</td>
+      <td>17.023646</td>
+    </tr>
+    <tr>
+      <td>STRONG BULLISH</td>
+      <td>207</td>
+      <td>43.885283</td>
+      <td>85.990338</td>
+      <td>16.471140</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>10. How much does underlying movement explain straddle behaviour?</h2>
+<ul>
+<li>corr(NIFTY range, max decay %): <b>-0.147</b></li>
+<li>corr(NIFTY range, max expansion %): <b>0.475</b></li>
+<li>corr(|open-close| %, max decay %): <b>-0.248</b></li>
+<li>corr(directional efficiency, max decay %): <b>-0.262</b></li>
+</ul>
+<div class="note">Observations, not causal conclusions. Sample sizes shown in every table.</div>
+
+<h2>Methodology & validation</h2>
+<p>See the Methodology sheet of the Excel workbook and validation_log.csv.
+Synthetic parity spot used for 2021-2023 (flagged). 2026 partial year.</p>
+</body></html>

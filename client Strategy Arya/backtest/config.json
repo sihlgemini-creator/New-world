@@ -1,0 +1,23 @@
+{
+  "spot_parquet": "spot_5m.parquet",
+  "option_data_root": "E:/option data",
+  "output_dir": "output",
+  "start_date": "2019-01-01",
+  "end_date": "2026-10-09",
+  "square_off_time": "15:15",
+  "square_off_fallback": "LAST_TICK_BEFORE_1530",
+  "expiry_rule": "NEAREST_EXPIRY_GTE_TRADE_DATE",
+  "last_entry_time": "15:00",
+  "slippage_points": 1.0,
+  "costs": {
+    "brokerage_per_order": 20.0,
+    "stt_pct": 0.001,
+    "exchange_txn_pct": 0.0005,
+    "gst_pct": 0.18,
+    "stamp_duty_pct_buy": 0.0003
+  },
+  "lot_sizes": [
+    { "from": "2019-01-01", "to": "2024-11-20", "lot": 75 },
+    { "from": "2024-11-21", "to": "2026-12-31", "lot": 25 }
+  ]
+}

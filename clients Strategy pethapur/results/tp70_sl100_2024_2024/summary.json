@@ -1,0 +1,45 @@
+{
+  "combo": "short_tp70_sl100",
+  "period": "2024-01-01..2024-06-30",
+  "tp_sl_leg": "short",
+  "leg_tp_pct": 0.7,
+  "leg_sl_pct": 1.0,
+  "structures": 57,
+  "closed": 54,
+  "gross_pnl": -14108.249999999993,
+  "net_pnl": -14108.249999999993,
+  "net_expectancy": -261.26388888888874,
+  "winners": 35,
+  "losers": 19,
+  "win_rate": 0.6481481481481481,
+  "accuracy_pct": 0.6481481481481481,
+  "profit_factor": 0.8228307893233205,
+  "avg_winner": 1872.0928571428572,
+  "avg_loser": -4191.131578947368,
+  "risk_reward": 0.44667957134694547,
+  "largest_win": 5294.25,
+  "largest_loss": -12740.0,
+  "max_consec_wins": 7,
+  "max_consec_losses": 2,
+  "max_drawdown": -28463.5,
+  "sharpe_daily": -0.6913069993883298,
+  "cagr": -0.028557387581059968,
+  "monthly": {
+    "2024-01": -3704.999999999998,
+    "2024-02": 4663.749999999998,
+    "2024-03": 8264.75,
+    "2024-04": -8033.999999999998,
+    "2024-05": -16263.0,
+    "2024-06": 965.2500000000023
+  },
+  "yearly": {
+    "2024": -14108.249999999993
+  },
+  "exit_reason_mix": {
+    "SHORT_TP": 29,
+    "SHORT_SL": 11,
+    "SIGNAL": 10,
+    "EXPIRY_DAY": 3,
+    "RETRY/SHORT_TP": 1
+  }
+}

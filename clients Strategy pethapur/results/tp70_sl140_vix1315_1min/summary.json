@@ -1,0 +1,27 @@
+{
+  "combo": "tp70_sl140_vix1315_TRUE_1min_data_monitoring",
+  "cache": "data_cache_1min",
+  "monitor_minutes": 1,
+  "closed": 193,
+  "skipped_by_vix": 148,
+  "net_pnl": 42529.49999999999,
+  "win_rate": 0.6735751295336787,
+  "profit_factor": 1.2014749580452957,
+  "risk_reward": 0.582253248898874,
+  "avg_winner": 1950.925,
+  "avg_loser": -3350.6468253968255,
+  "largest_loss": -9623.25,
+  "max_drawdown": -32665.75,
+  "sharpe_daily": 0.6478281322636174,
+  "yearly": {
+    "2024": -10786.749999999998,
+    "2025": 29597.75,
+    "2026": 23718.5
+  },
+  "exit_mix": {
+    "SHORT_TP": 112,
+    "SIGNAL": 46,
+    "SHORT_SL": 31,
+    "EXPIRY_DAY": 4
+  }
+}
