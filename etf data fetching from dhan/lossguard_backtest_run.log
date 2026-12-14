@@ -1,0 +1,384 @@
+
+==========================================================================================
+PORTFOLIO ALLOCATION — TEST SUITE
+==========================================================================================
+
+[TEST 1] Empty -> 1 -> 2 -> 3 -> 4 -> 5 position allocation
+  n=1: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=2: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=3: target=INR 33,333.33 expected=INR 33,333  [PASS ✓]
+  n=4: target=INR 25,000.00 expected=INR 25,000  [PASS ✓]
+  n=5: target=INR 20,000.00 expected=INR 20,000  [PASS ✓]
+
+[TEST 2] A,B,C -> A exits -> D enters Slot 1
+  D assigned to Slot 1  [PASS ✓]
+
+[TEST 3] A,B,C -> A+B exit -> D->Slot1, E->Slot2
+  D->Slot 1, E->Slot 2  [PASS ✓]
+
+[TEST 4] A,B,C,D -> A exits -> E enters Slot1 -> count=4
+  E->Slot 1, total active=4  [PASS ✓]
+
+[TEST 5] A,B,C,D -> A+B exit -> E->Slot1, F->Slot2 -> count=4
+  E->Slot 1, F->Slot 2, active=4  [PASS ✓]
+
+[TEST 6] 5 positions -> F signal rejected
+  Free slots=[], capacity=0  [PASS ✓] -> F is rejected
+
+[TEST 7] A,B (2 pos) -> C,D,E new signals -> final 5 @ 20%
+  final_n=5, alloc=20.00%  [PASS ✓]
+
+[TEST 8] A,B,C,D (4 pos) -> E,F new -> only E accepted
+  Accepted=['E'], Rejected=['F']  [PASS ✓]
+
+[TEST 9] A,B,C -> A+B exit -> D,E,F signals -> D,E accepted, F rejected -> 3 pos @ 33.33%
+  Accepted=['D', 'E', 'F'], Rejected=[], final=4, alloc=25.00%  [PASS ✓]
+
+[TEST 10] Same-day: A exits -> D enters Slot 1
+  D->Slot 1  [PASS ✓]
+
+[TEST 11] A,B,C,D -> A+C exit -> E,F,G -> E->1, F->3, G rejected -> 4 pos
+  Assigned=[('E', 1), ('F', 3), ('G', 5)], Rejected=[], final=5  [PASS ✓]
+
+[TEST 12] Partial sell then full exit — no double-counted P&L
+  Partial PnL=INR 340.00, Exit PnL=INR 3320.00, Total=INR 3660.00
+  Expected=INR 3660.00  [PASS ✓]
+
+==========================================================================================
+TEST SUITE COMPLETE
+==========================================================================================
+
+2026-09-10 14:33:39,037 | INFO    | LAYER 1: Generating Chartink signals …
+2026-09-10 14:33:40,770 | INFO    | Signal generation complete. Rows evaluated: 6683 | Signals: 370
+2026-09-10 14:33:40,770 | INFO    |   Signals generated for 5 ETFs.
+2026-09-10 14:33:40,770 | INFO    | LAYER 2: Running Portfolio Engine …
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-02-12  |  Execution: 10:00 AM
+  Signal Date:         2024-02-09
+  New Signals:         MID150BEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 100,000.00  |  Cash: INR 100,000.00
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=272 @ 183.32 | Cost=49,863.04 | Alloc=49.9% | Cash->50,136.96
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-03-11  |  Execution: 10:00 AM
+  Signal Date:         2024-03-07
+  New Signals:         GOLDBEES
+  Active before entry: [(1, 'MID150BEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 100,402.56  |  Cash: INR 50,136.96
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 2 | Qty=891 @ 56.06 | Cost=49,949.46 | Alloc=49.7% | Cash->187.50
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=272 | Exit=176.88 | PnL=-1751.68 | Cash->48,298.86
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-01  |  Execution: 10:00 AM
+  Signal Date:         2024-03-28
+  New Signals:         NIFTYBEES
+  Active before entry: [(2, 'GOLDBEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 100,226.34  |  Cash: INR 48,298.86
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  ENTRY_SKIPPED | NIFTYBEES | Need INR 49,820.00 | Cash INR 48,298.86 | Full entry only — SKIPPED
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-15  |  Execution: 10:00 AM
+  Signal Date:         2024-04-12
+  New Signals:         JUNIORBEES
+  Active before entry: [(2, 'GOLDBEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 102,970.62  |  Cash: INR 48,298.86
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  ENTRY_SKIPPED | JUNIORBEES | Need INR 49,706.25 | Cash INR 48,298.86 | Full entry only — SKIPPED
+  FULL_EXIT | GOLDBEES | Slot 2 | Qty=891 | Exit=60.91 | PnL=+4321.35 | Cash->102,569.67
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-05-27  |  Execution: 10:00 AM
+  Signal Date:         2024-05-24
+  New Signals:         MID150BEES, JUNIORBEES
+  Active before entry: []
+  Final Position Count:2
+  Portfolio Equity:    INR 102,569.67  |  Cash: INR 102,569.67
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=249 @ 200.69 | Cost=49,971.81 | Alloc=48.7% | Cash->52,597.86
+  NEW_ENTRY | JUNIORBEES | Slot 2 | Qty=68 @ 731.55 | Cost=49,745.40 | Alloc=48.5% | Cash->2,852.46
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-06-03  |  Execution: 10:00 AM
+  Signal Date:         2024-05-31
+  New Signals:         NIFTYBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'JUNIORBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 104,153.31  |  Cash: INR 2,852.46
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PROTECTED | MID150BEES | Slot 1 | Unrealized=+1.47% (<= +2.0%) | NO reduction for new entry
+  PROTECTED | JUNIORBEES | Slot 2 | Unrealized=+1.70% (<= +2.0%) | NO reduction for new entry
+  ENTRY_SKIPPED | NIFTYBEES | Need INR 33,165.90 | Cash INR 2,852.46 | Full entry only — SKIPPED
+  FULL_EXIT | JUNIORBEES | Slot 2 | Qty=68 | Exit=766.65 | PnL=+2386.80 | Cash->54,984.66
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=249 | Exit=216.09 | PnL=+3834.60 | Cash->108,791.07
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-09-09  |  Execution: 10:00 AM
+  Signal Date:         2024-09-06
+  New Signals:         MID150BEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 108,791.07  |  Cash: INR 108,791.07
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=225 @ 221.90 | Cost=49,927.50 | Alloc=45.9% | Cash->58,863.57
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-09-16  |  Execution: 10:00 AM
+  Signal Date:         2024-09-13
+  New Signals:         GOLDBEES, SILVERBEES
+  Active before entry: [(1, 'MID150BEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 110,314.32  |  Cash: INR 58,863.57
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=79 @ 228.67 | Remaining=146 | PnL=+534.83 | Cash->76,928.50
+  NEW_ENTRY | GOLDBEES | Slot 2 | Qty=537 @ 62.01 | Cost=33,299.37 | Alloc=30.2% | Cash->43,629.13
+  NEW_ENTRY | SILVERBEES | Slot 3 | Qty=388 @ 85.90 | Cost=33,329.20 | Alloc=30.2% | Cash->10,299.93
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=146 | Exit=221.68 | PnL=-32.12 | Cash->42,665.21
+  FULL_EXIT | SILVERBEES | Slot 3 | Qty=388 | Exit=88.31 | PnL=+935.08 | Cash->76,929.49
+  FULL_EXIT | GOLDBEES | Slot 2 | Qty=537 | Exit=62.83 | PnL=+440.34 | Cash->110,669.20
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-12-16  |  Execution: 10:00 AM
+  Signal Date:         2024-12-13
+  New Signals:         NIFTYBEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 110,669.20  |  Cash: INR 110,669.20
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | NIFTYBEES | Slot 1 | Qty=181 @ 275.95 | Cost=49,946.95 | Alloc=45.1% | Cash->60,722.25
+  FULL_EXIT | NIFTYBEES | Slot 1 | Qty=181 | Exit=265.49 | PnL=-1893.26 | Cash->108,775.94
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-01-13  |  Execution: 10:00 AM
+  Signal Date:         2025-01-10
+  New Signals:         GOLDBEES, SILVERBEES
+  Active before entry: []
+  Final Position Count:2
+  Portfolio Equity:    INR 108,775.94  |  Cash: INR 108,775.94
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 1 | Qty=755 @ 66.20 | Cost=49,981.00 | Alloc=45.9% | Cash->58,794.94
+  NEW_ENTRY | SILVERBEES | Slot 2 | Qty=570 @ 87.67 | Cost=49,971.90 | Alloc=45.9% | Cash->8,823.04
+  FULL_EXIT | SILVERBEES | Slot 2 | Qty=570 | Exit=91.00 | PnL=+1898.10 | Cash->60,693.04
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-04-07  |  Execution: 10:00 AM
+  Signal Date:         2025-04-04
+  New Signals:         MID150BEES
+  Active before entry: [(1, 'GOLDBEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 116,185.54  |  Cash: INR 60,693.04
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 2 | Qty=272 @ 183.53 | Cost=49,920.16 | Alloc=43.0% | Cash->10,772.88
+  FULL_EXIT | GOLDBEES | Slot 1 | Qty=755 | Exit=77.92 | PnL=+8848.60 | Cash->69,602.48
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-05-19  |  Execution: 10:00 AM
+  Signal Date:         2025-05-16
+  New Signals:         JUNIORBEES
+  Active before entry: [(2, 'MID150BEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 128,202.16  |  Cash: INR 69,602.48
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | JUNIORBEES | Slot 1 | Qty=69 @ 721.21 | Cost=49,763.49 | Alloc=38.8% | Cash->19,838.99
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-05-26  |  Execution: 10:00 AM
+  Signal Date:         2025-05-23
+  New Signals:         GOLDBEES
+  Active before entry: [(2, 'MID150BEES'), (1, 'JUNIORBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 128,601.86  |  Cash: INR 19,838.99
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PARTIAL_SELL | MID150BEES | Slot 2 | Sold=118 @ 216.60 | Remaining=154 | PnL=+3902.26 | Cash->45,397.79
+  PROTECTED | JUNIORBEES | Slot 1 | Unrealized=+0.17% (<= +2.0%) | NO reduction for new entry
+  NEW_ENTRY | GOLDBEES | Slot 3 | Qty=417 @ 79.93 | Cost=33,330.81 | Alloc=25.9% | Cash->12,066.98
+  FULL_EXIT | GOLDBEES | Slot 3 | Qty=417 | Exit=79.79 | PnL=-58.38 | Cash->45,339.41
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-06-09  |  Execution: 10:00 AM
+  Signal Date:         2025-06-06
+  New Signals:         NIFTYBEES, SILVERBEES
+  Active before entry: [(2, 'MID150BEES'), (1, 'JUNIORBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 130,405.84  |  Cash: INR 45,339.41
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PARTIAL_SELL | MID150BEES | Slot 2 | Sold=42 @ 224.84 | Remaining=112 | PnL=+1735.02 | Cash->54,782.69
+  PROTECTED | JUNIORBEES | Slot 1 | Unrealized=+1.36% (<= +2.0%) | NO reduction for new entry
+  NEW_ENTRY | NIFTYBEES | Slot 3 | Qty=88 @ 281.33 | Cost=24,757.04 | Alloc=19.0% | Cash->30,025.65
+  NEW_ENTRY | SILVERBEES | Slot 4 | Qty=244 @ 102.20 | Cost=24,936.80 | Alloc=19.1% | Cash->5,088.85
+  FULL_EXIT | NIFTYBEES | Slot 3 | Qty=88 | Exit=277.38 | PnL=-347.60 | Cash->29,498.29
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-06-16  |  Execution: 10:00 AM
+  Signal Date:         2025-06-13
+  New Signals:         GOLDBEES
+  Active before entry: [(2, 'MID150BEES'), (1, 'JUNIORBEES'), (4, 'SILVERBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 128,405.75  |  Cash: INR 29,498.29
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PROTECTED | JUNIORBEES | Slot 1 | Unrealized=-1.16% (<= +2.0%) | NO reduction for new entry
+  PROTECTED | SILVERBEES | Slot 4 | Unrealized=+1.17% (<= +2.0%) | NO reduction for new entry
+  NEW_ENTRY | GOLDBEES | Slot 3 | Qty=299 @ 83.46 | Cost=24,954.54 | Alloc=19.4% | Cash->4,543.75
+  FULL_EXIT | JUNIORBEES | Slot 1 | Qty=69 | Exit=710.88 | PnL=-712.77 | Cash->53,594.47
+  FULL_EXIT | GOLDBEES | Slot 3 | Qty=299 | Exit=79.63 | PnL=-1145.17 | Cash->77,403.84
+  FULL_EXIT | MID150BEES | Slot 2 | Qty=112 | Exit=222.59 | PnL=+4374.72 | Cash->102,333.92
+  FULL_EXIT | SILVERBEES | Slot 4 | Qty=244 | Exit=107.27 | PnL=+1237.08 | Cash->128,507.80
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-08-04  |  Execution: 10:00 AM
+  Signal Date:         2025-08-01
+  New Signals:         GOLDBEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 128,507.80  |  Cash: INR 128,507.80
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 1 | Qty=601 @ 83.09 | Cost=49,937.09 | Alloc=38.9% | Cash->78,570.71
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-09-01  |  Execution: 10:00 AM
+  Signal Date:         2025-08-29
+  New Signals:         SILVERBEES
+  Active before entry: [(1, 'GOLDBEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 130,791.60  |  Cash: INR 78,570.71
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | SILVERBEES | Slot 2 | Qty=421 @ 118.55 | Cost=49,909.55 | Alloc=38.2% | Cash->28,661.16
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-10-06  |  Execution: 10:00 AM
+  Signal Date:         2025-10-03
+  New Signals:         MID150BEES
+  Active before entry: [(1, 'GOLDBEES'), (2, 'SILVERBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 148,061.38  |  Cash: INR 28,661.16
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PARTIAL_SELL | GOLDBEES | Slot 1 | Sold=263 @ 98.68 | Remaining=338 | PnL=+4100.17 | Cash->54,614.00
+  PARTIAL_SELL | SILVERBEES | Slot 2 | Sold=187 @ 142.74 | Remaining=234 | PnL=+4523.53 | Cash->81,306.38
+  NEW_ENTRY | MID150BEES | Slot 3 | Qty=151 @ 220.15 | Cost=33,242.65 | Alloc=22.5% | Cash->48,063.73
+  FULL_EXIT | SILVERBEES | Slot 2 | Qty=234 | Exit=138.95 | PnL=+4773.60 | Cash->80,578.03
+  FULL_EXIT | GOLDBEES | Slot 1 | Qty=338 | Exit=101.17 | PnL=+6111.04 | Cash->114,773.49
+  FULL_EXIT | MID150BEES | Slot 3 | Qty=151 | Exit=226.83 | PnL=+1008.68 | Cash->149,024.82
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-12-15  |  Execution: 10:00 AM
+  Signal Date:         2025-12-12
+  New Signals:         GOLDBEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 149,024.82  |  Cash: INR 149,024.82
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 1 | Qty=453 @ 110.35 | Cost=49,988.55 | Alloc=33.5% | Cash->99,036.27
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-12-29  |  Execution: 10:00 AM
+  Signal Date:         2025-12-26
+  New Signals:         SILVERBEES
+  Active before entry: [(1, 'GOLDBEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 151,031.61  |  Cash: INR 99,036.27
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | SILVERBEES | Slot 2 | Qty=211 @ 236.38 | Cost=49,876.18 | Alloc=33.0% | Cash->49,160.09
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2026-01-05  |  Execution: 10:00 AM
+  Signal Date:         2026-01-02
+  New Signals:         JUNIORBEES
+  Active before entry: [(1, 'GOLDBEES'), (2, 'SILVERBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 147,365.06  |  Cash: INR 49,160.09
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PROTECTED | GOLDBEES | Slot 1 | Unrealized=+1.81% (<= +2.0%) | NO reduction for new entry
+  PROTECTED | SILVERBEES | Slot 2 | Unrealized=-5.14% (<= +2.0%) | NO reduction for new entry
+  NEW_ENTRY | JUNIORBEES | Slot 3 | Qty=44 @ 755.97 | Cost=33,262.68 | Alloc=22.6% | Cash->15,897.41
+  FULL_EXIT | JUNIORBEES | Slot 3 | Qty=44 | Exit=732.78 | PnL=-1020.36 | Cash->48,139.73
+2026-09-10 14:33:43,489 | WARNING | DRAWDOWN CIRCUIT BREAKER: peak=173879.40, current=148629.66, drawdown=25249.74
+  FULL_EXIT | GOLDBEES | Slot 1 | Qty=453 | Exit=118.13 | PnL=+3524.34 | Cash->101,652.62
+  FULL_EXIT | SILVERBEES | Slot 2 | Qty=211 | Exit=222.64 | PnL=-2899.14 | Cash->148,629.66
+2026-09-10 14:33:43,507 | INFO    | Saved Loss-Guard Trades CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_trades.csv
+2026-09-10 14:33:43,523 | INFO    | Saved Loss-Guard Allocation Events CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_allocation_events.csv
+2026-09-10 14:33:44,773 | INFO    | Master Excel saved -> E:\etf data fetching from dhan\sma_etf_scan_results\sma_etf_index_50pct_lossguard_trades.xlsx
+
+==========================================================================================
+FINAL BACKTEST PERFORMANCE SUMMARY
+==========================================================================================
+                             Metric            Value
+                    Initial Capital   INR 100,000.00
+    Base Allocation Capital (Fixed)   INR 100,000.00
+      Use Dynamic Equity Allocation            False
+             Final Portfolio Equity   INR 148,629.66
+                   Total Return (%)          +48.63%
+                       Cash Balance   INR 148,629.66
+          Realized P&L (All Trades)    INR 48,629.66
+             Total Completed Trades               22
+                               Wins               14
+                             Losses                8
+                       Win Rate (%)            63.6%
+                  Total New Entries               22
+                   Total Full Exits               22
+      Total Partial Rebalance Sells                5
+              Open Positions at End                0
+      Max Concurrent Positions Seen                4
+              Total Slot Rejections                0
+          Total Allocation Breaches               40
+          Total Accounting Breaches                0
+      Total Data/Execution Breaches                0
+     Drawdown Circuit Breaker Halts                1
+       Max Portfolio Drawdown Limit       INR 25,000
+             Max Allocation per ETF       INR 50,000
+     Reduction Min Profit Threshold +2.0% unrealized
+   Positions Protected (Loss-Guard)                8
+Entries Skipped (Insufficient Cash)                3
+              Total Quantity Bought             7406
+                Total Quantity Sold             6717
+==========================================================================================
+

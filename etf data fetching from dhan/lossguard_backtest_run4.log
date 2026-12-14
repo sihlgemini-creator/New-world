@@ -1,0 +1,451 @@
+
+==========================================================================================
+PORTFOLIO ALLOCATION — TEST SUITE
+==========================================================================================
+
+[TEST 1] Empty -> 1 -> 2 -> 3 -> 4 -> 5 position allocation
+  n=1: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=2: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=3: target=INR 33,333.33 expected=INR 33,333  [PASS ✓]
+  n=4: target=INR 25,000.00 expected=INR 25,000  [PASS ✓]
+  n=5: target=INR 20,000.00 expected=INR 20,000  [PASS ✓]
+
+[TEST 2] A,B,C -> A exits -> D enters Slot 1
+  D assigned to Slot 1  [PASS ✓]
+
+[TEST 3] A,B,C -> A+B exit -> D->Slot1, E->Slot2
+  D->Slot 1, E->Slot 2  [PASS ✓]
+
+[TEST 4] A,B,C,D -> A exits -> E enters Slot1 -> count=4
+  E->Slot 1, total active=4  [PASS ✓]
+
+[TEST 5] A,B,C,D -> A+B exit -> E->Slot1, F->Slot2 -> count=4
+  E->Slot 1, F->Slot 2, active=4  [PASS ✓]
+
+[TEST 6] 5 positions -> F signal rejected
+  Free slots=[], capacity=0  [PASS ✓] -> F is rejected
+
+[TEST 7] A,B (2 pos) -> C,D,E new signals -> final 5 @ 20%
+  final_n=5, alloc=20.00%  [PASS ✓]
+
+[TEST 8] A,B,C,D (4 pos) -> E,F new -> only E accepted
+  Accepted=['E'], Rejected=['F']  [PASS ✓]
+
+[TEST 9] A,B,C -> A+B exit -> D,E,F signals -> D,E accepted, F rejected -> 3 pos @ 33.33%
+  Accepted=['D', 'E', 'F'], Rejected=[], final=4, alloc=25.00%  [PASS ✓]
+
+[TEST 10] Same-day: A exits -> D enters Slot 1
+  D->Slot 1  [PASS ✓]
+
+[TEST 11] A,B,C,D -> A+C exit -> E,F,G -> E->1, F->3, G rejected -> 4 pos
+  Assigned=[('E', 1), ('F', 3), ('G', 5)], Rejected=[], final=5  [PASS ✓]
+
+[TEST 12] Partial sell then full exit — no double-counted P&L
+  Partial PnL=INR 340.00, Exit PnL=INR 3320.00, Total=INR 3660.00
+  Expected=INR 3660.00  [PASS ✓]
+
+==========================================================================================
+TEST SUITE COMPLETE
+==========================================================================================
+
+2026-09-10 16:19:35,521 | INFO    | LAYER 1: Generating Chartink signals …
+2026-09-10 16:19:37,337 | INFO    | Signal generation complete. Rows evaluated: 6683 | Signals: 370
+2026-09-10 16:19:37,337 | INFO    |   Signals generated for 5 ETFs.
+2026-09-10 16:19:37,337 | INFO    | LAYER 2: Running Portfolio Engine …
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-02-12  |  Execution: 10:00 AM
+  Signal Date:         2024-02-09
+  New Signals:         MID150BEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 100,000.00  |  Cash: INR 100,000.00
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=272 @ 183.32 | Cost=49,863.04 | Alloc=49.9% | Cash->50,136.96
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-03-11  |  Execution: 10:00 AM
+  Signal Date:         2024-03-07
+  New Signals:         GOLDBEES
+  Active before entry: [(1, 'MID150BEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 100,402.56  |  Cash: INR 50,136.96
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 2 | Qty=891 @ 56.06 | Cost=49,949.46 | Alloc=49.7% | Cash->187.50
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.51% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+0.37% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-01  |  Execution: 10:00 AM
+  Signal Date:         2024-03-28
+  New Signals:         NIFTYBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 102,160.26  |  Cash: INR 187.50
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PROTECTED | MID150BEES | Slot 1 | Unrealized=+0.37% (<= +2.0%) | NO reduction for new entry
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=319 @ 58.28 | Remaining=572 | PnL=+708.18 | Cash->18,778.82
+  ENTRY_SKIPPED | NIFTYBEES | Need INR 33,130.30 | Cash INR 18,778.82 | Full entry only — SKIPPED
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-15  |  Execution: 10:00 AM
+  Signal Date:         2024-04-12
+  New Signals:         JUNIORBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 104,944.74  |  Cash: INR 18,778.82
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=94 @ 187.75 | Remaining=178 | PnL=+416.42 | Cash->36,427.32
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=28 @ 61.36 | Remaining=544 | PnL=+148.40 | Cash->38,145.40
+  NEW_ENTRY | JUNIORBEES | Slot 3 | Qty=50 @ 662.75 | Cost=33,137.50 | Alloc=31.6% | Cash->5,007.90
+  HELD | GOLDBEES | Slot 2 | Unrealized=+8.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+8.12% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-06-03  |  Execution: 10:00 AM
+  Signal Date:         2024-05-31
+  New Signals:         NIFTYBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES'), (3, 'JUNIORBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 111,429.44  |  Cash: INR 5,007.90
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=55 @ 203.65 | Remaining=123 | PnL=+1118.15 | Cash->16,208.65
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=131 @ 60.61 | Remaining=413 | PnL=+596.05 | Cash->24,148.56
+  PARTIAL_SELL | JUNIORBEES | Slot 3 | Sold=16 @ 744.00 | Remaining=34 | PnL=+1300.00 | Cash->36,052.56
+  NEW_ENTRY | NIFTYBEES | Slot 4 | Qty=97 @ 257.10 | Cost=24,938.70 | Alloc=22.4% | Cash->11,113.86
+  HELD | GOLDBEES | Slot 2 | Unrealized=+7.30% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+8.28% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+8.06% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | JUNIORBEES | Slot 3 | Qty=34 | Exit=766.65 | PnL=+3532.60 | Cash->37,179.96
+  HELD | GOLDBEES | Slot 2 | Unrealized=+6.90% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+5.73% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=123 | Exit=216.09 | PnL=+4030.71 | Cash->63,759.03
+  HELD | GOLDBEES | Slot 2 | Unrealized=+4.83% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.14% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+7.51% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-09-09  |  Execution: 10:00 AM
+  Signal Date:         2024-09-06
+  New Signals:         MID150BEES
+  Active before entry: [(2, 'GOLDBEES'), (4, 'NIFTYBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 115,557.34  |  Cash: INR 63,759.03
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=150 @ 221.90 | Cost=33,285.00 | Alloc=28.8% | Cash->30,474.03
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-09-16  |  Execution: 10:00 AM
+  Signal Date:         2024-09-13
+  New Signals:         SILVERBEES
+  Active before entry: [(2, 'GOLDBEES'), (4, 'NIFTYBEES'), (1, 'MID150BEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 117,891.92  |  Cash: INR 30,474.03
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=9 @ 62.01 | Remaining=404 | PnL=+53.55 | Cash->31,032.12
+  PARTIAL_SELL | NIFTYBEES | Slot 4 | Sold=8 @ 283.58 | Remaining=89 | PnL=+211.84 | Cash->33,300.76
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=40 @ 228.67 | Remaining=110 | PnL=+270.80 | Cash->42,447.56
+  NEW_ENTRY | SILVERBEES | Slot 3 | Qty=291 @ 85.90 | Cost=24,996.90 | Alloc=21.2% | Cash->17,450.66
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.00% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-0.10% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.06% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+1.85% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+7.43% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+0.43% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.59% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-4.45% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+4.71% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.59% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.12% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.52% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+2.81% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+12.08% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-7.30% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+0.95% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.31% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.66% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+1.43% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+13.54% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+4.96% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=-0.05% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+14.11% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+2.18% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+1.11% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 2 | Unrealized=+14.00% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+3.26% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-2.79% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=-1.15% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+3.29% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-2.45% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=-0.85% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+4.02% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=-0.45% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.10% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-7.44% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.16% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-6.73% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.15% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-10.61% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.30% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-9.24% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-8.93% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.68% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-15.62% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.51% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-14.64% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-3.75% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-18.58% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+5.94% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.21% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-14.92% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.75% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-16.27% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=-0.20% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+7.18% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+8.31% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 3 | Unrealized=+5.52% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | GOLDBEES | Slot 2 | Qty=404 | Exit=77.92 | PnL=+8831.44 | Cash->48,930.34
+  HELD | SILVERBEES | Slot 3 | Unrealized=+7.51% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-05-19  |  Execution: 10:00 AM
+  Signal Date:         2025-05-16
+  New Signals:         JUNIORBEES
+  Active before entry: [(4, 'NIFTYBEES'), (1, 'MID150BEES'), (3, 'SILVERBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 124,426.15  |  Cash: INR 48,930.34
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PARTIAL_SELL | SILVERBEES | Slot 3 | Sold=20 @ 92.35 | Remaining=271 | PnL=+129.00 | Cash->50,777.34
+  NEW_ENTRY | JUNIORBEES | Slot 2 | Qty=34 @ 721.21 | Cost=24,521.14 | Alloc=19.7% | Cash->26,256.20
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-05-26  |  Execution: 10:00 AM
+  Signal Date:         2025-05-23
+  New Signals:         GOLDBEES
+  Active before entry: [(4, 'NIFTYBEES'), (1, 'MID150BEES'), (3, 'SILVERBEES'), (2, 'JUNIORBEES')]
+  Final Position Count:5
+  Portfolio Equity:    INR 125,295.27  |  Cash: INR 26,256.20
+  Target Alloc:        20.00%  (INR 20,000.00 per position)
+  PARTIAL_SELL | NIFTYBEES | Slot 4 | Sold=17 @ 280.75 | Remaining=72 | PnL=+402.05 | Cash->31,028.95
+  PROTECTED | MID150BEES | Slot 1 | Unrealized=-2.39% (<= +2.0%) | NO reduction for new entry
+  PARTIAL_SELL | SILVERBEES | Slot 3 | Sold=59 @ 94.70 | Remaining=212 | PnL=+519.20 | Cash->36,616.25
+  PROTECTED | JUNIORBEES | Slot 2 | Unrealized=+0.17% (<= +2.0%) | NO reduction for new entry
+  NEW_ENTRY | GOLDBEES | Slot 5 | Qty=250 @ 79.93 | Cost=19,982.50 | Alloc=15.9% | Cash->16,633.75
+  HELD | GOLDBEES | Slot 5 | Unrealized=-0.18% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+7.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-1.43% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 5 | Unrealized=-0.38% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 5 | Unrealized=+0.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 5 | Unrealized=+2.24% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.75% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+8.87% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+0.31% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+0.03% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+8.01% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.95% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | SILVERBEES | Slot 3 | Qty=212 | Exit=107.27 | PnL=+4530.44 | Cash->39,374.99
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-1.28% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+7.16% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.20% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-2.25% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.75% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-0.96% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+0.78% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+7.92% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-2.47% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-1.19% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-09-01  |  Execution: 10:00 AM
+  Signal Date:         2025-08-29
+  New Signals:         SILVERBEES
+  Active before entry: [(4, 'NIFTYBEES'), (1, 'MID150BEES'), (2, 'JUNIORBEES'), (5, 'GOLDBEES')]
+  Final Position Count:5
+  Portfolio Equity:    INR 129,112.01  |  Cash: INR 39,374.99
+  Target Alloc:        20.00%  (INR 20,000.00 per position)
+  PROTECTED | MID150BEES | Slot 1 | Unrealized=-2.47% (<= +2.0%) | NO reduction for new entry
+  PROTECTED | JUNIORBEES | Slot 2 | Unrealized=-1.19% (<= +2.0%) | NO reduction for new entry
+  PARTIAL_SELL | GOLDBEES | Slot 5 | Sold=19 @ 86.89 | Remaining=231 | PnL=+132.24 | Cash->41,025.90
+  NEW_ENTRY | SILVERBEES | Slot 3 | Qty=168 @ 118.55 | Cost=19,916.40 | Alloc=15.4% | Cash->21,109.50
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.17% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+8.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.96% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+0.96% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.49% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | SILVERBEES | Slot 3 | Qty=168 | Exit=138.95 | PnL=+3427.20 | Cash->44,453.10
+  FULL_EXIT | GOLDBEES | Slot 5 | Qty=231 | Exit=101.17 | PnL=+4906.44 | Cash->67,823.37
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+2.31% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+3.42% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+1.86% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+2.22% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+1.77% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-12-15  |  Execution: 10:00 AM
+  Signal Date:         2025-12-12
+  New Signals:         GOLDBEES
+  Active before entry: [(4, 'NIFTYBEES'), (1, 'MID150BEES'), (2, 'JUNIORBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 138,873.85  |  Cash: INR 67,823.37
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 3 | Qty=226 @ 110.35 | Cost=24,939.10 | Alloc=18.0% | Cash->42,884.27
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+14.82% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+3.39% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+2.38% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+3.11% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2025-12-29  |  Execution: 10:00 AM
+  Signal Date:         2025-12-26
+  New Signals:         SILVERBEES
+  Active before entry: [(4, 'NIFTYBEES'), (1, 'MID150BEES'), (2, 'JUNIORBEES'), (3, 'GOLDBEES')]
+  Final Position Count:5
+  Portfolio Equity:    INR 140,450.27  |  Cash: INR 42,884.27
+  Target Alloc:        20.00%  (INR 20,000.00 per position)
+  PARTIAL_SELL | NIFTYBEES | Slot 4 | Sold=4 @ 294.47 | Remaining=68 | PnL=+149.48 | Cash->44,062.15
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=22 @ 228.80 | Remaining=88 | PnL=+151.80 | Cash->49,095.75
+  PARTIAL_SELL | JUNIORBEES | Slot 2 | Sold=7 @ 742.82 | Remaining=27 | PnL=+151.27 | Cash->54,295.49
+  PARTIAL_SELL | GOLDBEES | Slot 3 | Sold=51 @ 114.78 | Remaining=175 | PnL=+225.93 | Cash->60,149.27
+  NEW_ENTRY | SILVERBEES | Slot 5 | Qty=84 @ 236.38 | Cost=19,855.92 | Alloc=14.1% | Cash->40,293.35
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+12.56% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+1.39% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+1.60% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+12.53% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+1.74% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+10.62% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.92% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-0.64% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-2.03% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-0.87% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+2.83% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+12.17% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-5.04% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+6.83% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+9.93% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+14.09% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+4.90% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-4.04% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-2.07% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+3.49% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+2.14% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-5.90% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-3.42% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.49% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-8.49% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-7.36% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+3.14% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-14.24% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.18% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-8.02% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-7.58% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+7.27% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-9.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.59% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-7.88% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=-7.36% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+9.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-7.63% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+11.88% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-5.18% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+12.93% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+13.19% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-1.48% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+2.82% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.38% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+4.02% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+2.46% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+3.13% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-3.01% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+5.46% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+5.32% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+12.33% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+0.52% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+8.69% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-5.88% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+5.73% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-11.57% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+8.69% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-6.76% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+5.72% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-12.95% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+5.66% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-12.01% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+6.03% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+6.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 2 | Unrealized=+8.44% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+7.38% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-9.99% (not in profit) | Exit signal IGNORED — position carried
+  HELD | GOLDBEES | Slot 3 | Unrealized=+6.37% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-12.09% (not in profit) | Exit signal IGNORED — position carried
+  FULL_EXIT | NIFTYBEES | Slot 4 | Qty=68 | Exit=278.18 | PnL=+1433.44 | Cash->59,209.59
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=88 | Exit=242.42 | PnL=+1805.76 | Cash->80,542.55
+  FULL_EXIT | JUNIORBEES | Slot 2 | Qty=27 | Exit=805.89 | PnL=+2286.36 | Cash->102,301.58
+  FULL_EXIT | GOLDBEES | Slot 3 | Qty=175 | Exit=126.10 | PnL=+2756.25 | Cash->124,369.08
+  FULL_EXIT | SILVERBEES | Slot 5 | Qty=84 | Exit=223.25 | PnL=-1102.92 | Cash->143,122.08
+2026-09-10 16:19:42,703 | INFO    | Saved Loss-Guard Trades CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_trades.csv
+2026-09-10 16:19:42,722 | INFO    | Saved Loss-Guard Allocation Events CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_allocation_events.csv
+2026-09-10 16:19:44,153 | INFO    | Master Excel saved -> E:\etf data fetching from dhan\sma_etf_scan_results\sma_etf_index_50pct_lossguard_trades.xlsx
+
+==========================================================================================
+FINAL BACKTEST PERFORMANCE SUMMARY
+==========================================================================================
+                             Metric            Value
+                    Initial Capital   INR 100,000.00
+    Base Allocation Capital (Fixed)   INR 100,000.00
+      Use Dynamic Equity Allocation            False
+             Final Portfolio Equity   INR 143,122.08
+                   Total Return (%)          +43.12%
+                       Cash Balance   INR 143,122.08
+          Realized P&L (All Trades)    INR 43,122.08
+             Total Completed Trades               11
+                               Wins               10
+                             Losses                1
+                       Win Rate (%)            90.9%
+                  Total New Entries               11
+                   Total Full Exits               11
+      Total Partial Rebalance Sells               17
+              Open Positions at End                0
+      Max Concurrent Positions Seen                5
+              Total Slot Rejections                0
+          Total Allocation Breaches               35
+          Total Accounting Breaches                0
+      Total Data/Execution Breaches                0
+     Drawdown Circuit Breaker Halts                0
+       Max Portfolio Drawdown Limit       INR 25,000
+             Max Allocation per ETF       INR 50,000
+     Reduction Min Profit Threshold +2.0% unrealized
+   Positions Protected (Loss-Guard)                5
+Entries Skipped (Insufficient Cash)                1
+  Exits Held (Loss-Guard Exit Rule)              180
+       Exits Held (Aged-Trade Rule)                0
+              Total Quantity Bought             2513
+                Total Quantity Sold             1614
+==========================================================================================
+

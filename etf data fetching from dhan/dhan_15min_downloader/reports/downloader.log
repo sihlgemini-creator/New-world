@@ -1,0 +1,24 @@
+2026-11-07 12:36:52,060 | INFO    | ==================================================================
+2026-11-07 12:36:52,060 | INFO    | Dhan NIFTY 50 15-min downloader | IDX_I | 2026-01-01 -> 2026-11-07
+2026-11-07 12:36:52,060 | INFO    | ==================================================================
+2026-11-07 12:36:52,080 | INFO    | Downloading 2026-01-01 -> 2026-11-07 in 4 chunk(s) of up to 89 days
+2026-11-07 12:36:52,081 | INFO    | Chunk 1/4: 2026-01-01 -> 2026-03-30
+2026-11-07 12:36:53,008 | INFO    | Chunk 1/4: fetched 1514 candles
+2026-11-07 12:36:54,211 | INFO    | Chunk 2/4: 2026-03-31 -> 2026-06-27
+2026-11-07 12:36:54,327 | INFO    | Chunk 2/4: fetched 1469 candles
+2026-11-07 12:36:55,540 | INFO    | Chunk 3/4: 2026-06-28 -> 2026-09-24
+2026-11-07 12:36:55,677 | INFO    | Chunk 3/4: fetched 1581 candles
+2026-11-07 12:36:56,889 | INFO    | Chunk 4/4: 2026-09-25 -> 2026-11-07
+2026-11-07 12:36:56,984 | INFO    | Chunk 4/4: fetched 725 candles
+2026-11-07 12:36:58,958 | INFO    | Saved 5289 candles -> E:\etf data fetching from dhan\dhan_15min_downloader\data\dhan_nifty_15min_ohlc_2026.csv and E:\etf data fetching from dhan\dhan_15min_downloader\data\dhan_nifty_15min_ohlc_2026.parquet
+2026-11-07 12:36:59,176 | INFO    | Validation report written to E:\etf data fetching from dhan\dhan_15min_downloader\reports\data_validation_report.txt
+2026-11-07 12:41:55,502 | INFO    | ==================================================================
+2026-11-07 12:41:55,502 | INFO    | Dhan NIFTY 50 15-min downloader | IDX_I | 2026-01-01 -> 2026-11-07
+2026-11-07 12:41:55,502 | INFO    | ==================================================================
+2026-11-07 12:41:55,644 | INFO    | Loaded 5289 existing candles from E:\etf data fetching from dhan\dhan_15min_downloader\data\dhan_nifty_15min_ohlc_2026.parquet
+2026-11-07 12:41:55,651 | INFO    | Existing data up to 2026-11-06 15:15:00 — incremental fetch from 2026-10-31 (overlap: last 2 trading days)
+2026-11-07 12:41:55,651 | INFO    | Downloading 2026-10-31 -> 2026-11-07 in 1 chunk(s) of up to 89 days
+2026-11-07 12:41:55,651 | INFO    | Chunk 1/1: 2026-10-31 -> 2026-11-07
+2026-11-07 12:41:56,719 | INFO    | Chunk 1/1: fetched 125 candles
+2026-11-07 12:41:58,001 | INFO    | Saved 5289 candles -> E:\etf data fetching from dhan\dhan_15min_downloader\data\dhan_nifty_15min_ohlc_2026.csv and E:\etf data fetching from dhan\dhan_15min_downloader\data\dhan_nifty_15min_ohlc_2026.parquet
+2026-11-07 12:41:58,253 | INFO    | Validation report written to E:\etf data fetching from dhan\dhan_15min_downloader\reports\data_validation_report.txt

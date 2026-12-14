@@ -1,0 +1,338 @@
+
+==========================================================================================
+PORTFOLIO ALLOCATION — TEST SUITE
+==========================================================================================
+
+[TEST 1] Empty -> 1 -> 2 -> 3 -> 4 -> 5 position allocation
+  n=1: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=2: target=INR 50,000.00 expected=INR 50,000  [PASS ✓]
+  n=3: target=INR 33,333.33 expected=INR 33,333  [PASS ✓]
+  n=4: target=INR 25,000.00 expected=INR 25,000  [PASS ✓]
+  n=5: target=INR 20,000.00 expected=INR 20,000  [PASS ✓]
+
+[TEST 2] A,B,C -> A exits -> D enters Slot 1
+  D assigned to Slot 1  [PASS ✓]
+
+[TEST 3] A,B,C -> A+B exit -> D->Slot1, E->Slot2
+  D->Slot 1, E->Slot 2  [PASS ✓]
+
+[TEST 4] A,B,C,D -> A exits -> E enters Slot1 -> count=4
+  E->Slot 1, total active=4  [PASS ✓]
+
+[TEST 5] A,B,C,D -> A+B exit -> E->Slot1, F->Slot2 -> count=4
+  E->Slot 1, F->Slot 2, active=4  [PASS ✓]
+
+[TEST 6] 5 positions -> F signal rejected
+  Free slots=[], capacity=0  [PASS ✓] -> F is rejected
+
+[TEST 7] A,B (2 pos) -> C,D,E new signals -> final 5 @ 20%
+  final_n=5, alloc=20.00%  [PASS ✓]
+
+[TEST 8] A,B,C,D (4 pos) -> E,F new -> only E accepted
+  Accepted=['E'], Rejected=['F']  [PASS ✓]
+
+[TEST 9] A,B,C -> A+B exit -> D,E,F signals -> D,E accepted, F rejected -> 3 pos @ 33.33%
+  Accepted=['D', 'E', 'F'], Rejected=[], final=4, alloc=25.00%  [PASS ✓]
+
+[TEST 10] Same-day: A exits -> D enters Slot 1
+  D->Slot 1  [PASS ✓]
+
+[TEST 11] A,B,C,D -> A+C exit -> E,F,G -> E->1, F->3, G rejected -> 4 pos
+  Assigned=[('E', 1), ('F', 3), ('G', 5)], Rejected=[], final=5  [PASS ✓]
+
+[TEST 12] Partial sell then full exit — no double-counted P&L
+  Partial PnL=INR 340.00, Exit PnL=INR 3320.00, Total=INR 3660.00
+  Expected=INR 3660.00  [PASS ✓]
+
+==========================================================================================
+TEST SUITE COMPLETE
+==========================================================================================
+
+2026-09-10 15:04:58,629 | INFO    | LAYER 1: Generating Chartink signals …
+2026-09-10 15:05:01,197 | INFO    | Signal generation complete. Rows evaluated: 6683 | Signals: 370
+2026-09-10 15:05:01,197 | INFO    |   Signals generated for 5 ETFs.
+2026-09-10 15:05:01,197 | INFO    | LAYER 2: Running Portfolio Engine …
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-02-12  |  Execution: 10:00 AM
+  Signal Date:         2024-02-09
+  New Signals:         MID150BEES
+  Active before entry: []
+  Final Position Count:1
+  Portfolio Equity:    INR 100,000.00  |  Cash: INR 100,000.00
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | MID150BEES | Slot 1 | Qty=272 @ 183.32 | Cost=49,863.04 | Alloc=49.9% | Cash->50,136.96
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-03-11  |  Execution: 10:00 AM
+  Signal Date:         2024-03-07
+  New Signals:         GOLDBEES
+  Active before entry: [(1, 'MID150BEES')]
+  Final Position Count:2
+  Portfolio Equity:    INR 100,402.56  |  Cash: INR 50,136.96
+  Target Alloc:        50.00%  (INR 50,000.00 per position)
+  NEW_ENTRY | GOLDBEES | Slot 2 | Qty=891 @ 56.06 | Cost=49,949.46 | Alloc=49.7% | Cash->187.50
+  HELD | MID150BEES | Slot 1 | Unrealized=-3.51% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.65% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+0.37% (not in profit) | Exit signal IGNORED — position carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-01  |  Execution: 10:00 AM
+  Signal Date:         2024-03-28
+  New Signals:         NIFTYBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 102,160.26  |  Cash: INR 187.50
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PROTECTED | MID150BEES | Slot 1 | Unrealized=+0.37% (<= +2.0%) | NO reduction for new entry
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=319 @ 58.28 | Remaining=572 | PnL=+708.18 | Cash->18,778.82
+  ENTRY_SKIPPED | NIFTYBEES | Need INR 33,130.30 | Cash INR 18,778.82 | Full entry only — SKIPPED
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-04-15  |  Execution: 10:00 AM
+  Signal Date:         2024-04-12
+  New Signals:         JUNIORBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES')]
+  Final Position Count:3
+  Portfolio Equity:    INR 104,944.74  |  Cash: INR 18,778.82
+  Target Alloc:        33.33%  (INR 33,333.33 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=94 @ 187.75 | Remaining=178 | PnL=+416.42 | Cash->36,427.32
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=28 @ 61.36 | Remaining=544 | PnL=+148.40 | Cash->38,145.40
+  NEW_ENTRY | JUNIORBEES | Slot 3 | Qty=50 @ 662.75 | Cost=33,137.50 | Alloc=31.6% | Cash->5,007.90
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 81d (> 10) | Unrealized=+8.65% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 88d (> 10) | Unrealized=+8.12% | Exit IGNORED — aged trade carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-06-03  |  Execution: 10:00 AM
+  Signal Date:         2024-05-31
+  New Signals:         NIFTYBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES'), (3, 'JUNIORBEES')]
+  Final Position Count:4
+  Portfolio Equity:    INR 111,429.44  |  Cash: INR 5,007.90
+  Target Alloc:        25.00%  (INR 25,000.00 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=55 @ 203.65 | Remaining=123 | PnL=+1118.15 | Cash->16,208.65
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=131 @ 60.61 | Remaining=413 | PnL=+596.05 | Cash->24,148.56
+  PARTIAL_SELL | JUNIORBEES | Slot 3 | Sold=16 @ 744.00 | Remaining=34 | PnL=+1300.00 | Cash->36,052.56
+  NEW_ENTRY | NIFTYBEES | Slot 4 | Qty=97 @ 257.10 | Cost=24,938.70 | Alloc=22.4% | Cash->11,113.86
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 95d (> 10) | Unrealized=+7.30% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 103d (> 10) | Unrealized=+8.28% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 116d (> 10) | Unrealized=+8.06% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 101d (> 10) | Unrealized=+15.68% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 144d (> 10) | Unrealized=+6.90% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 151d (> 10) | Unrealized=+5.73% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 185d (> 10) | Unrealized=+17.88% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 158d (> 10) | Unrealized=+4.83% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 122d (> 10) | Unrealized=+15.88% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 73d (> 10) | Unrealized=+5.14% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 192d (> 10) | Unrealized=+19.87% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 165d (> 10) | Unrealized=+7.51% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 129d (> 10) | Unrealized=+18.01% | Exit IGNORED — aged trade carried
+
+============================================================
+PORTFOLIO ALLOCATION EVENT
+============================================================
+  Date:                2024-09-16  |  Execution: 10:00 AM
+  Signal Date:         2024-09-13
+  New Signals:         SILVERBEES
+  Active before entry: [(1, 'MID150BEES'), (2, 'GOLDBEES'), (3, 'JUNIORBEES'), (4, 'NIFTYBEES')]
+  Final Position Count:5
+  Portfolio Equity:    INR 119,753.50  |  Cash: INR 11,113.86
+  Target Alloc:        20.00%  (INR 20,000.00 per position)
+  PARTIAL_SELL | MID150BEES | Slot 1 | Sold=35 @ 228.67 | Remaining=88 | PnL=+1587.25 | Cash->19,117.31
+  PARTIAL_SELL | GOLDBEES | Slot 2 | Sold=90 @ 62.01 | Remaining=323 | PnL=+535.50 | Cash->24,698.21
+  PARTIAL_SELL | JUNIORBEES | Slot 3 | Sold=9 @ 805.76 | Remaining=25 | PnL=+1287.09 | Cash->31,950.05
+  PARTIAL_SELL | NIFTYBEES | Slot 4 | Sold=26 @ 283.58 | Remaining=71 | PnL=+688.48 | Cash->39,323.13
+  NEW_ENTRY | SILVERBEES | Slot 5 | Qty=232 @ 85.90 | Cost=19,928.80 | Alloc=16.6% | Cash->19,394.33
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 241d (> 10) | Unrealized=+20.93% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 178d (> 10) | Unrealized=+19.49% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 129d (> 10) | Unrealized=+9.00% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 248d (> 10) | Unrealized=+23.29% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 185d (> 10) | Unrealized=+21.69% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 136d (> 10) | Unrealized=+9.06% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 255d (> 10) | Unrealized=+21.56% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 192d (> 10) | Unrealized=+18.82% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 143d (> 10) | Unrealized=+7.43% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 262d (> 10) | Unrealized=+15.66% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 199d (> 10) | Unrealized=+12.18% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 150d (> 10) | Unrealized=+5.59% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 269d (> 10) | Unrealized=+16.70% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 206d (> 10) | Unrealized=+12.19% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 157d (> 10) | Unrealized=+4.71% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 276d (> 10) | Unrealized=+16.79% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 213d (> 10) | Unrealized=+12.49% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 164d (> 10) | Unrealized=+5.12% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 59d (> 10) | Unrealized=+2.81% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 283d (> 10) | Unrealized=+12.21% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 256d (> 10) | Unrealized=+12.08% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 220d (> 10) | Unrealized=+8.34% | Exit IGNORED — aged trade carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.89% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+0.95% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 290d (> 10) | Unrealized=+16.61% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 227d (> 10) | Unrealized=+11.81% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 178d (> 10) | Unrealized=+5.31% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+1.43% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 270d (> 10) | Unrealized=+13.54% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 185d (> 10) | Unrealized=+4.96% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-0.05% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 277d (> 10) | Unrealized=+14.11% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 87d (> 10) | Unrealized=+2.18% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=+1.11% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 318d (> 10) | Unrealized=+17.66% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 291d (> 10) | Unrealized=+14.00% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 255d (> 10) | Unrealized=+10.78% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 206d (> 10) | Unrealized=+3.26% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-1.15% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 325d (> 10) | Unrealized=+18.08% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 262d (> 10) | Unrealized=+10.47% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 213d (> 10) | Unrealized=+3.29% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-0.85% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 269d (> 10) | Unrealized=+10.16% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 220d (> 10) | Unrealized=+4.02% | Exit IGNORED — aged trade carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-0.45% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 339d (> 10) | Unrealized=+12.03% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=+1.98% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.10% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 346d (> 10) | Unrealized=+12.90% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 283d (> 10) | Unrealized=+4.65% | Exit IGNORED — aged trade carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.16% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 353d (> 10) | Unrealized=+8.20% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-0.83% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.15% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 360d (> 10) | Unrealized=+9.86% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=+0.78% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=+1.30% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 367d (> 10) | Unrealized=+10.24% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=+1.63% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 374d (> 10) | Unrealized=+2.14% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-4.74% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-0.68% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 381d (> 10) | Unrealized=+3.33% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-3.31% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.51% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=-1.45% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-8.62% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-3.75% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 171d (> 10) | Unrealized=+5.94% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 395d (> 10) | Unrealized=+2.98% | Exit IGNORED — aged trade carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-2.95% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.21% (not in profit) | Exit signal IGNORED — position carried
+  HELD | MID150BEES | Slot 1 | Unrealized=+1.35% (not in profit) | Exit signal IGNORED — position carried
+  HELD | JUNIORBEES | Slot 3 | Unrealized=-4.02% (not in profit) | Exit signal IGNORED — position carried
+  HELD | NIFTYBEES | Slot 4 | Unrealized=-1.75% (not in profit) | Exit signal IGNORED — position carried
+  HELD | SILVERBEES | Slot 5 | Unrealized=-0.20% (not in profit) | Exit signal IGNORED — position carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 214d (> 10) | Unrealized=+7.18% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 220d (> 10) | Unrealized=+8.31% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 234d (> 10) | Unrealized=+5.52% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 395d (> 10) | Unrealized=+4.22% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 438d (> 10) | Unrealized=+38.99% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 248d (> 10) | Unrealized=+7.51% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 452d (> 10) | Unrealized=+42.33% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 381d (> 10) | Unrealized=+7.89% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 437d (> 10) | Unrealized=+7.26% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 480d (> 10) | Unrealized=+42.04% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 487d (> 10) | Unrealized=+43.51% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 494d (> 10) | Unrealized=+45.77% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 416d (> 10) | Unrealized=+9.75% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 535d (> 10) | Unrealized=+21.42% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 472d (> 10) | Unrealized=+8.85% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 423d (> 10) | Unrealized=+8.87% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 542d (> 10) | Unrealized=+18.68% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 479d (> 10) | Unrealized=+7.43% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 430d (> 10) | Unrealized=+8.01% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 325d (> 10) | Unrealized=+24.88% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 549d (> 10) | Unrealized=+17.17% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 486d (> 10) | Unrealized=+6.37% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 437d (> 10) | Unrealized=+7.16% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 556d (> 10) | Unrealized=+19.88% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 493d (> 10) | Unrealized=+9.66% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 444d (> 10) | Unrealized=+9.75% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 570d (> 10) | Unrealized=+18.06% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 507d (> 10) | Unrealized=+7.53% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 458d (> 10) | Unrealized=+7.92% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 577d (> 10) | Unrealized=+19.63% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 598d (> 10) | Unrealized=+18.67% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 535d (> 10) | Unrealized=+9.86% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 486d (> 10) | Unrealized=+8.89% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 493d (> 10) | Unrealized=+9.49% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 409d (> 10) | Unrealized=+61.76% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 416d (> 10) | Unrealized=+66.22% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 613d (> 10) | Unrealized=+80.47% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 423d (> 10) | Unrealized=+67.19% | Exit IGNORED — aged trade carried
+  AGE_HELD | GOLDBEES | Slot 2 | Signal age 627d (> 10) | Unrealized=+81.61% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 591d (> 10) | Unrealized=+11.33% | Exit IGNORED — aged trade carried
+  AGE_HELD | SILVERBEES | Slot 5 | Signal age 437d (> 10) | Unrealized=+70.59% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 598d (> 10) | Unrealized=+12.55% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 605d (> 10) | Unrealized=+10.84% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 675d (> 10) | Unrealized=+23.73% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 612d (> 10) | Unrealized=+10.75% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 682d (> 10) | Unrealized=+25.15% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 619d (> 10) | Unrealized=+11.41% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 570d (> 10) | Unrealized=+14.82% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 689d (> 10) | Unrealized=+24.81% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 703d (> 10) | Unrealized=+22.73% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 640d (> 10) | Unrealized=+10.57% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 591d (> 10) | Unrealized=+12.56% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 710d (> 10) | Unrealized=+23.15% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 598d (> 10) | Unrealized=+12.53% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 718d (> 10) | Unrealized=+18.72% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 655d (> 10) | Unrealized=+8.13% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 606d (> 10) | Unrealized=+10.62% | Exit IGNORED — aged trade carried
+  AGE_HELD | MID150BEES | Slot 1 | Signal age 724d (> 10) | Unrealized=+18.58% | Exit IGNORED — aged trade carried
+  AGE_HELD | JUNIORBEES | Slot 3 | Signal age 661d (> 10) | Unrealized=+7.88% | Exit IGNORED — aged trade carried
+  AGE_HELD | NIFTYBEES | Slot 4 | Signal age 612d (> 10) | Unrealized=+9.65% | Exit IGNORED — aged trade carried
+2026-09-10 15:05:06,737 | WARNING | DRAWDOWN CIRCUIT BREAKER: peak=191951.78, current=166222.73, drawdown=25729.05
+  FULL_EXIT | MID150BEES | Slot 1 | Qty=88 | Exit=217.39 | PnL=+2998.16 | Cash->38,524.65
+  FULL_EXIT | GOLDBEES | Slot 2 | Qty=323 | Exit=118.13 | PnL=+20048.61 | Cash->76,680.64
+  FULL_EXIT | JUNIORBEES | Slot 3 | Qty=25 | Exit=714.96 | PnL=+1305.25 | Cash->94,554.64
+  FULL_EXIT | NIFTYBEES | Slot 4 | Qty=71 | Exit=281.91 | PnL=+1761.51 | Cash->114,570.25
+  FULL_EXIT | SILVERBEES | Slot 5 | Qty=232 | Exit=222.64 | PnL=+31723.68 | Cash->166,222.73
+2026-09-10 15:05:06,779 | INFO    | Saved Loss-Guard Trades CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_trades.csv
+2026-09-10 15:05:06,792 | INFO    | Saved Loss-Guard Allocation Events CSV to -> e:\etf data fetching from dhan\weekly_sma_30_testing\index_basket_weekly_sma30_lossguard_allocation_events.csv
+2026-09-10 15:05:08,364 | INFO    | Master Excel saved -> E:\etf data fetching from dhan\sma_etf_scan_results\sma_etf_index_50pct_lossguard_trades.xlsx
+
+==========================================================================================
+FINAL BACKTEST PERFORMANCE SUMMARY
+==========================================================================================
+                             Metric            Value
+                    Initial Capital   INR 100,000.00
+    Base Allocation Capital (Fixed)   INR 100,000.00
+      Use Dynamic Equity Allocation            False
+             Final Portfolio Equity   INR 166,222.73
+                   Total Return (%)          +66.22%
+                       Cash Balance   INR 166,222.73
+          Realized P&L (All Trades)    INR 66,222.73
+             Total Completed Trades                5
+                               Wins                5
+                             Losses                0
+                       Win Rate (%)           100.0%
+                  Total New Entries                5
+                   Total Full Exits                5
+      Total Partial Rebalance Sells               10
+              Open Positions at End                0
+      Max Concurrent Positions Seen                5
+              Total Slot Rejections                0
+          Total Allocation Breaches               16
+          Total Accounting Breaches                0
+      Total Data/Execution Breaches                0
+     Drawdown Circuit Breaker Halts                1
+       Max Portfolio Drawdown Limit       INR 25,000
+             Max Allocation per ETF       INR 50,000
+     Reduction Min Profit Threshold +2.0% unrealized
+   Positions Protected (Loss-Guard)                1
+Entries Skipped (Insufficient Cash)                1
+  Exits Held (Loss-Guard Exit Rule)               32
+       Exits Held (Aged-Trade Rule)              123
+              Total Quantity Bought             1542
+                Total Quantity Sold              739
+==========================================================================================
+

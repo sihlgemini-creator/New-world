@@ -1,0 +1,47 @@
+[2026-11-13 18:20:54] [INFO] ======================================================================
+[2026-11-13 18:20:54] [INFO] DHAN HISTORICAL 5-MIN DATA FETCHER - EXECUTION LOG
+[2026-11-13 18:20:54] [INFO] ======================================================================
+[2026-11-13 18:20:54] [INFO] Instrument        : NIFTY 50 (ID: 13, IDX_I, INDEX)
+[2026-11-13 18:20:54] [INFO] Interval          : 5-minute
+[2026-11-13 18:20:54] [INFO] Date Range        : 2025-10-01 to 2026-11-13
+[2026-11-13 18:20:54] [INFO] Session Filter    : Normal NSE Market Hours (09:15 - 15:25 IST)
+[2026-11-13 18:20:54] [INFO] Output CSV        : E:\etf data fetching from dhan\nifty_5min_data\nifty_5min_ohlc_2025_till_date.csv
+[2026-11-13 18:20:54] [INFO] Output Parquet    : E:\etf data fetching from dhan\nifty_5min_data\nifty_5min_ohlc_2025_till_date.parquet
+[2026-11-13 18:20:54] [INFO] ----------------------------------------------------------------------
+[2026-11-13 18:20:54] [INFO] Total Chunks Planned: 5 (85 days per chunk, Dhan API limit 90 days)
+[2026-11-13 18:20:54] [INFO] [Chunk 1/5] Fetching date range: 2025-10-01 -> 2025-12-24
+[2026-11-13 18:20:54] [INFO]   >> POST https://api.dhan.co/v2/charts/intraday | fromDate=2025-10-01 toDate=2025-12-25
+[2026-11-13 18:20:55] [INFO]   >> Response: 200 OK
+[2026-11-13 18:20:55] [INFO] [Chunk 1/5] Received 4,296 candles in 0.94s
+[2026-11-13 18:20:56] [INFO] [Chunk 2/5] Fetching date range: 2025-12-25 -> 2026-03-19
+[2026-11-13 18:20:56] [INFO]   >> POST https://api.dhan.co/v2/charts/intraday | fromDate=2025-12-25 toDate=2026-03-20
+[2026-11-13 18:20:57] [INFO]   >> Response: 200 OK
+[2026-11-13 18:20:57] [INFO] [Chunk 2/5] Received 4,438 candles in 0.19s
+[2026-11-13 18:20:58] [INFO] [Chunk 3/5] Fetching date range: 2026-03-20 -> 2026-06-12
+[2026-11-13 18:20:58] [INFO]   >> POST https://api.dhan.co/v2/charts/intraday | fromDate=2026-03-20 toDate=2026-06-13
+[2026-11-13 18:20:58] [INFO]   >> Response: 200 OK
+[2026-11-13 18:20:58] [INFO] [Chunk 3/5] Received 4,143 candles in 0.19s
+[2026-11-13 18:20:59] [INFO] [Chunk 4/5] Fetching date range: 2026-06-13 -> 2026-09-05
+[2026-11-13 18:20:59] [INFO]   >> POST https://api.dhan.co/v2/charts/intraday | fromDate=2026-06-13 toDate=2026-09-06
+[2026-11-13 18:20:59] [INFO]   >> Response: 200 OK
+[2026-11-13 18:20:59] [INFO] [Chunk 4/5] Received 4,437 candles in 0.17s
+[2026-11-13 18:21:00] [INFO] [Chunk 5/5] Fetching date range: 2026-09-06 -> 2026-11-13
+[2026-11-13 18:21:00] [INFO]   >> POST https://api.dhan.co/v2/charts/intraday | fromDate=2026-09-06 toDate=2026-11-14
+[2026-11-13 18:21:00] [INFO]   >> Response: 200 OK
+[2026-11-13 18:21:00] [INFO] [Chunk 5/5] Received 3,465 candles in 0.17s
+[2026-11-13 18:21:01] [INFO] ----------------------------------------------------------------------
+[2026-11-13 18:21:01] [INFO] Processing, validating and filtering dataset...
+[2026-11-13 18:21:01] [INFO] Deduplication: 20,779 raw -> 20,704 unique candles (75 duplicates dropped)
+[2026-11-13 18:21:01] [INFO] Market session filter (09:15-15:25 IST): 20,651 candles retained (5 off-market post-close settlement ticks removed)
+[2026-11-13 18:21:02] [INFO] Saved CSV dataset to: E:\etf data fetching from dhan\nifty_5min_data\nifty_5min_ohlc_2025_till_date.csv
+[2026-11-13 18:21:02] [INFO] Saved Parquet dataset to: E:\etf data fetching from dhan\nifty_5min_data\nifty_5min_ohlc_2025_till_date.parquet
+[2026-11-13 18:21:02] [INFO] ======================================================================
+[2026-11-13 18:21:02] [INFO] EXECUTION SUMMARY
+[2026-11-13 18:21:02] [INFO] ======================================================================
+[2026-11-13 18:21:02] [INFO] Total 5-min Candles : 20,651
+[2026-11-13 18:21:02] [INFO] First Candle Time   : 2025-10-01 09:15:00
+[2026-11-13 18:21:02] [INFO] Last Candle Time    : 2026-11-13 15:25:00
+[2026-11-13 18:21:02] [INFO] Trading Days        : 277 days
+[2026-11-13 18:21:02] [INFO] Non-Zero Volume     : 17,564 candles
+[2026-11-13 18:21:02] [INFO] ======================================================================
+[2026-11-13 18:21:02] [INFO] PROCESS COMPLETED SUCCESSFULLY.

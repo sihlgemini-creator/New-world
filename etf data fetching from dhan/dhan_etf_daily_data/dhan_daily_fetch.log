@@ -1,0 +1,959 @@
+2026-08-13 15:02:50,243 | INFO     | Loaded 254 unique target symbols from etf_symbols.txt
+2026-08-13 15:02:50,244 | INFO     | Downloading Dhan security master CSV from https://images.dhan.co/api-data/api-scrip-master.csv
+2026-08-13 15:03:00,563 | INFO     | Wrote 250 symbol mappings to dhan_etf_daily_data\dhan_etf_security_map.json
+2026-08-13 15:03:00,573 | WARNING  | 4 symbols were not found in the NSE_EQ master; see dhan_etf_daily_data\missing_symbols.txt
+2026-08-13 15:25:48,193 | INFO     | Loaded 254 unique target symbols from etf_symbols.txt
+2026-08-13 15:25:48,193 | INFO     | Downloading Dhan security master CSV from https://images.dhan.co/api-data/api-scrip-master.csv
+2026-08-13 15:25:55,524 | INFO     | Wrote 250 symbol mappings to dhan_etf_daily_data\dhan_etf_security_map.json
+2026-08-13 15:25:55,527 | WARNING  | 4 symbols were not found in the NSE_EQ master; see dhan_etf_daily_data\missing_symbols.txt
+2026-08-13 15:26:19,365 | ERROR    | DHAN_CLIENT_ID and DHAN_ACCESS_TOKEN environment variables are required.
+2026-08-13 15:34:27,522 | ERROR    | DHAN_CLIENT_ID and DHAN_ACCESS_TOKEN environment variables are required.
+2026-08-13 15:37:29,983 | INFO     | ============================================================
+2026-08-13 15:37:29,984 | INFO     | Dhan ETF daily fetcher starting
+2026-08-13 15:37:29,984 | INFO     | Symbols requested: 254 | Mapped: 250
+2026-08-13 15:37:29,984 | INFO     | Date range: 2021-01-01 to 2026-08-13
+2026-08-13 15:37:29,985 | INFO     | Output directory: F:\etf data fetching from dhan\dhan_etf_daily_data
+2026-08-13 15:37:29,986 | INFO     | Already done: 0
+2026-08-13 15:37:29,986 | INFO     | ============================================================
+2026-08-13 15:37:29,986 | INFO     | [1/254] Fetching EVINDIA
+2026-08-13 15:37:31,238 | WARNING  | EVINDIA: data starts after requested range (2024-07-16)
+2026-08-13 15:37:31,238 | WARNING  | EVINDIA: data ends before requested range (2026-08-12)
+2026-08-13 15:37:31,238 | INFO     | EVINDIA: 952 missing business days in requested range
+2026-08-13 15:37:31,697 | INFO     | [2/254] Fetching GROWWEV
+2026-08-13 15:37:31,796 | WARNING  | GROWWEV: data starts after requested range (2024-08-22)
+2026-08-13 15:37:31,797 | WARNING  | GROWWEV: data ends before requested range (2026-08-12)
+2026-08-13 15:37:31,797 | INFO     | GROWWEV: 977 missing business days in requested range
+2026-08-13 15:37:32,266 | INFO     | [3/254] Fetching NEXT30ADD
+2026-08-13 15:37:32,367 | WARNING  | NEXT30ADD: data starts after requested range (2025-02-05)
+2026-08-13 15:37:32,367 | WARNING  | NEXT30ADD: data ends before requested range (2026-08-12)
+2026-08-13 15:37:32,367 | INFO     | NEXT30ADD: 1092 missing business days in requested range
+2026-08-13 15:37:32,805 | INFO     | [4/254] Fetching EVIETF
+2026-08-13 15:37:32,903 | WARNING  | EVIETF: data starts after requested range (2025-04-15)
+2026-08-13 15:37:32,903 | WARNING  | EVIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:32,903 | INFO     | EVIETF: 1136 missing business days in requested range
+2026-08-13 15:37:33,385 | INFO     | [5/254] Fetching SBINEQWETF
+2026-08-13 15:37:33,479 | WARNING  | SBINEQWETF: data starts after requested range (2024-07-23)
+2026-08-13 15:37:33,479 | WARNING  | SBINEQWETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:33,479 | INFO     | SBINEQWETF: 956 missing business days in requested range
+2026-08-13 15:37:33,930 | INFO     | [6/254] Fetching SNXT30BEES
+2026-08-13 15:37:34,018 | WARNING  | SNXT30BEES: data starts after requested range (2025-06-13)
+2026-08-13 15:37:34,018 | WARNING  | SNXT30BEES: data ends before requested range (2026-08-12)
+2026-08-13 15:37:34,019 | INFO     | SNXT30BEES: 1177 missing business days in requested range
+2026-08-13 15:37:34,450 | INFO     | [7/254] Fetching CHEMICAL
+2026-08-13 15:37:34,538 | WARNING  | CHEMICAL: data starts after requested range (2025-11-19)
+2026-08-13 15:37:34,538 | WARNING  | CHEMICAL: data ends before requested range (2026-08-12)
+2026-08-13 15:37:34,538 | INFO     | CHEMICAL: 1285 missing business days in requested range
+2026-08-13 15:37:35,025 | INFO     | [8/254] Fetching GROWWRAIL
+2026-08-13 15:37:35,147 | WARNING  | GROWWRAIL: data starts after requested range (2025-02-07)
+2026-08-13 15:37:35,148 | WARNING  | GROWWRAIL: data ends before requested range (2026-08-12)
+2026-08-13 15:37:35,148 | INFO     | GROWWRAIL: 1094 missing business days in requested range
+2026-08-13 15:37:35,635 | INFO     | [9/254] Fetching PSUBANK
+2026-08-13 15:37:35,766 | WARNING  | PSUBANK: data ends before requested range (2026-08-12)
+2026-08-13 15:37:35,767 | INFO     | PSUBANK: 80 missing business days in requested range
+2026-08-13 15:37:36,173 | INFO     | [10/254] Fetching PSUBNKBEES
+2026-08-13 15:37:36,340 | WARNING  | PSUBNKBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:37:36,340 | INFO     | PSUBNKBEES: 80 missing business days in requested range
+2026-08-13 15:37:36,803 | INFO     | [11/254] Fetching PSUBNKIETF
+2026-08-13 15:37:36,914 | WARNING  | PSUBNKIETF: data starts after requested range (2023-03-21)
+2026-08-13 15:37:36,914 | WARNING  | PSUBNKIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:36,914 | INFO     | PSUBNKIETF: 630 missing business days in requested range
+2026-08-13 15:37:37,344 | INFO     | [12/254] Fetching BANKPSU
+2026-08-13 15:37:37,443 | WARNING  | BANKPSU: data starts after requested range (2024-10-08)
+2026-08-13 15:37:37,443 | WARNING  | BANKPSU: data ends before requested range (2026-08-12)
+2026-08-13 15:37:37,443 | INFO     | BANKPSU: 1009 missing business days in requested range
+2026-08-13 15:37:37,851 | INFO     | [13/254] Fetching SBIBPB
+2026-08-13 15:37:37,940 | WARNING  | SBIBPB: data starts after requested range (2025-03-27)
+2026-08-13 15:37:37,940 | WARNING  | SBIBPB: data ends before requested range (2026-08-12)
+2026-08-13 15:37:37,940 | INFO     | SBIBPB: 1126 missing business days in requested range
+2026-08-13 15:37:38,425 | INFO     | [14/254] Fetching CPSEETF
+2026-08-13 15:37:38,554 | WARNING  | CPSEETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:38,554 | INFO     | CPSEETF: 80 missing business days in requested range
+2026-08-13 15:37:39,009 | INFO     | [15/254] Fetching FMCGIETF
+2026-08-13 15:37:39,131 | WARNING  | FMCGIETF: data starts after requested range (2021-08-10)
+2026-08-13 15:37:39,131 | WARNING  | FMCGIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:39,131 | INFO     | FMCGIETF: 229 missing business days in requested range
+2026-08-13 15:37:39,571 | INFO     | [16/254] Fetching OILIETF
+2026-08-13 15:37:39,668 | WARNING  | OILIETF: data starts after requested range (2024-07-24)
+2026-08-13 15:37:39,669 | WARNING  | OILIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:39,669 | INFO     | OILIETF: 957 missing business days in requested range
+2026-08-13 15:37:40,161 | INFO     | [17/254] Fetching MOINFRA
+2026-08-13 15:37:40,257 | WARNING  | MOINFRA: data starts after requested range (2025-05-21)
+2026-08-13 15:37:40,257 | WARNING  | MOINFRA: data ends before requested range (2026-08-12)
+2026-08-13 15:37:40,258 | INFO     | MOINFRA: 1160 missing business days in requested range
+2026-08-13 15:37:40,669 | INFO     | [18/254] Fetching GROWWPOWER
+2026-08-13 15:37:40,770 | WARNING  | GROWWPOWER: data starts after requested range (2025-08-07)
+2026-08-13 15:37:40,770 | WARNING  | GROWWPOWER: data ends before requested range (2026-08-12)
+2026-08-13 15:37:40,771 | INFO     | GROWWPOWER: 1216 missing business days in requested range
+2026-08-13 15:37:41,223 | INFO     | [19/254] Fetching MOENERGY
+2026-08-13 15:37:41,453 | WARNING  | MOENERGY: data starts after requested range (2025-10-16)
+2026-08-13 15:37:41,454 | WARNING  | MOENERGY: data ends before requested range (2026-08-12)
+2026-08-13 15:37:41,455 | INFO     | MOENERGY: 1263 missing business days in requested range
+2026-08-13 15:37:41,900 | INFO     | [20/254] Fetching MOREALTY
+2026-08-13 15:37:42,013 | WARNING  | MOREALTY: data starts after requested range (2024-03-21)
+2026-08-13 15:37:42,014 | WARNING  | MOREALTY: data ends before requested range (2026-08-12)
+2026-08-13 15:37:42,014 | INFO     | MOREALTY: 876 missing business days in requested range
+2026-08-13 15:37:42,423 | INFO     | [21/254] Fetching MODEFENCE
+2026-08-13 15:37:42,541 | WARNING  | MODEFENCE: data starts after requested range (2024-08-27)
+2026-08-13 15:37:42,541 | WARNING  | MODEFENCE: data ends before requested range (2026-08-12)
+2026-08-13 15:37:42,541 | INFO     | MODEFENCE: 980 missing business days in requested range
+2026-08-13 15:37:43,010 | INFO     | [22/254] Fetching GROWWDEFNC
+2026-08-13 15:37:43,119 | WARNING  | GROWWDEFNC: data starts after requested range (2024-10-11)
+2026-08-13 15:37:43,121 | WARNING  | GROWWDEFNC: data ends before requested range (2026-08-12)
+2026-08-13 15:37:43,121 | INFO     | GROWWDEFNC: 1012 missing business days in requested range
+2026-08-13 15:37:43,597 | INFO     | [23/254] Fetching CONSUMER
+2026-08-13 15:37:43,697 | WARNING  | CONSUMER: data starts after requested range (2025-01-01)
+2026-08-13 15:37:43,698 | WARNING  | CONSUMER: data ends before requested range (2026-08-12)
+2026-08-13 15:37:43,698 | INFO     | CONSUMER: 1067 missing business days in requested range
+2026-08-13 15:37:44,121 | INFO     | [24/254] Fetching GROWWRLTY
+2026-08-13 15:37:44,212 | WARNING  | GROWWRLTY: data starts after requested range (2025-10-09)
+2026-08-13 15:37:44,213 | WARNING  | GROWWRLTY: data ends before requested range (2026-08-12)
+2026-08-13 15:37:44,213 | INFO     | GROWWRLTY: 1258 missing business days in requested range
+2026-08-13 15:37:44,680 | WARNING  | [25/254] AXISHCETF not in security map; skipping
+2026-08-13 15:37:44,680 | INFO     | [26/254] Fetching HEALTHIETF
+2026-08-13 15:37:44,803 | WARNING  | HEALTHIETF: data starts after requested range (2021-05-25)
+2026-08-13 15:37:44,803 | WARNING  | HEALTHIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:44,803 | INFO     | HEALTHIETF: 175 missing business days in requested range
+2026-08-13 15:37:45,244 | INFO     | [27/254] Fetching HEALTHY
+2026-08-13 15:37:45,357 | WARNING  | HEALTHY: data starts after requested range (2021-10-28)
+2026-08-13 15:37:45,357 | WARNING  | HEALTHY: data ends before requested range (2026-08-12)
+2026-08-13 15:37:45,358 | INFO     | HEALTHY: 283 missing business days in requested range
+2026-08-13 15:37:45,767 | INFO     | [28/254] Fetching HEALTHADD
+2026-08-13 15:37:45,864 | WARNING  | HEALTHADD: data starts after requested range (2024-02-07)
+2026-08-13 15:37:45,864 | WARNING  | HEALTHADD: data ends before requested range (2026-08-12)
+2026-08-13 15:37:45,864 | INFO     | HEALTHADD: 847 missing business days in requested range
+2026-08-13 15:37:46,314 | INFO     | [29/254] Fetching MOHEALTH
+2026-08-13 15:37:46,421 | WARNING  | MOHEALTH: data starts after requested range (2022-08-04)
+2026-08-13 15:37:46,422 | WARNING  | MOHEALTH: data ends before requested range (2026-08-12)
+2026-08-13 15:37:46,422 | INFO     | MOHEALTH: 475 missing business days in requested range
+2026-08-13 15:37:46,868 | INFO     | [30/254] Fetching ITBEES
+2026-08-13 15:37:46,990 | WARNING  | ITBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:37:46,991 | INFO     | ITBEES: 80 missing business days in requested range
+2026-08-13 15:37:47,417 | INFO     | [31/254] Fetching ITIETF
+2026-08-13 15:37:47,546 | WARNING  | ITIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:47,547 | INFO     | ITIETF: 80 missing business days in requested range
+2026-08-13 15:37:47,954 | INFO     | [32/254] Fetching SBIETFIT
+2026-08-13 15:37:48,077 | WARNING  | SBIETFIT: data ends before requested range (2026-08-12)
+2026-08-13 15:37:48,077 | INFO     | SBIETFIT: 80 missing business days in requested range
+2026-08-13 15:37:48,482 | INFO     | [33/254] Fetching IT
+2026-08-13 15:37:48,601 | WARNING  | IT: data starts after requested range (2021-03-05)
+2026-08-13 15:37:48,602 | WARNING  | IT: data ends before requested range (2026-08-12)
+2026-08-13 15:37:48,602 | INFO     | IT: 124 missing business days in requested range
+2026-08-13 15:37:49,014 | INFO     | [34/254] Fetching HDFCNIFIT
+2026-08-13 15:37:49,172 | WARNING  | HDFCNIFIT: data starts after requested range (2022-11-22)
+2026-08-13 15:37:49,172 | WARNING  | HDFCNIFIT: data ends before requested range (2026-08-12)
+2026-08-13 15:37:49,172 | INFO     | HDFCNIFIT: 547 missing business days in requested range
+2026-08-13 15:37:49,644 | INFO     | [35/254] Fetching ITBETA
+2026-08-13 15:37:49,747 | WARNING  | ITBETA: data starts after requested range (2024-02-01)
+2026-08-13 15:37:49,747 | WARNING  | ITBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:37:49,747 | INFO     | ITBETA: 842 missing business days in requested range
+2026-08-13 15:37:50,184 | INFO     | [36/254] Fetching ITADD
+2026-08-13 15:37:50,293 | WARNING  | ITADD: data starts after requested range (2024-02-14)
+2026-08-13 15:37:50,294 | WARNING  | ITADD: data ends before requested range (2026-08-12)
+2026-08-13 15:37:50,294 | INFO     | ITADD: 851 missing business days in requested range
+2026-08-13 15:37:50,761 | INFO     | [37/254] Fetching ICICIB22
+2026-08-13 15:37:50,893 | WARNING  | ICICIB22: data ends before requested range (2026-08-12)
+2026-08-13 15:37:50,893 | INFO     | ICICIB22: 80 missing business days in requested range
+2026-08-13 15:37:51,341 | INFO     | [38/254] Fetching ABSLPSE
+2026-08-13 15:37:51,454 | WARNING  | ABSLPSE: data starts after requested range (2024-05-24)
+2026-08-13 15:37:51,454 | WARNING  | ABSLPSE: data ends before requested range (2026-08-12)
+2026-08-13 15:37:51,455 | INFO     | ABSLPSE: 916 missing business days in requested range
+2026-08-13 15:37:51,864 | INFO     | [39/254] Fetching MOPSE
+2026-08-13 15:37:51,952 | WARNING  | MOPSE: data starts after requested range (2025-06-05)
+2026-08-13 15:37:51,953 | WARNING  | MOPSE: data ends before requested range (2026-08-12)
+2026-08-13 15:37:51,953 | INFO     | MOPSE: 1174 missing business days in requested range
+2026-08-13 15:37:52,393 | INFO     | [40/254] Fetching NPBET
+2026-08-13 15:37:52,517 | WARNING  | NPBET: data ends before requested range (2026-08-12)
+2026-08-13 15:37:52,517 | INFO     | NPBET: 80 missing business days in requested range
+2026-08-13 15:37:52,971 | INFO     | [41/254] Fetching SBIETFPB
+2026-08-13 15:37:53,244 | WARNING  | SBIETFPB: data ends before requested range (2026-08-12)
+2026-08-13 15:37:53,245 | INFO     | SBIETFPB: 80 missing business days in requested range
+2026-08-13 15:37:53,688 | INFO     | [42/254] Fetching PVTBANKADD
+2026-08-13 15:37:53,793 | WARNING  | PVTBANKADD: data starts after requested range (2024-02-14)
+2026-08-13 15:37:53,793 | WARNING  | PVTBANKADD: data ends before requested range (2026-08-12)
+2026-08-13 15:37:53,793 | INFO     | PVTBANKADD: 851 missing business days in requested range
+2026-08-13 15:37:54,208 | INFO     | [43/254] Fetching NEXT50BETA
+2026-08-13 15:37:54,322 | WARNING  | NEXT50BETA: data ends before requested range (2026-08-12)
+2026-08-13 15:37:54,323 | INFO     | NEXT50BETA: 80 missing business days in requested range
+2026-08-13 15:37:54,804 | INFO     | [44/254] Fetching BANKBETA
+2026-08-13 15:37:54,946 | WARNING  | BANKBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:37:54,946 | INFO     | BANKBETA: 80 missing business days in requested range
+2026-08-13 15:37:55,432 | INFO     | [45/254] Fetching BNKETFAXIS
+2026-08-13 15:37:55,562 | WARNING  | BNKETFAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:37:55,562 | INFO     | BNKETFAXIS: 81 missing business days in requested range
+2026-08-13 15:37:56,015 | INFO     | [46/254] Fetching HDFCPVTBAN
+2026-08-13 15:37:56,127 | WARNING  | HDFCPVTBAN: data starts after requested range (2022-11-22)
+2026-08-13 15:37:56,128 | WARNING  | HDFCPVTBAN: data ends before requested range (2026-08-12)
+2026-08-13 15:37:56,128 | INFO     | HDFCPVTBAN: 549 missing business days in requested range
+2026-08-13 15:37:56,630 | INFO     | [47/254] Fetching BANKADD
+2026-08-13 15:37:56,725 | WARNING  | BANKADD: data starts after requested range (2024-02-14)
+2026-08-13 15:37:56,725 | WARNING  | BANKADD: data ends before requested range (2026-08-12)
+2026-08-13 15:37:56,727 | INFO     | BANKADD: 851 missing business days in requested range
+2026-08-13 15:37:57,141 | INFO     | [48/254] Fetching BANKETF
+2026-08-13 15:37:57,238 | WARNING  | BANKETF: data starts after requested range (2023-07-27)
+2026-08-13 15:37:57,238 | WARNING  | BANKETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:57,238 | INFO     | BANKETF: 716 missing business days in requested range
+2026-08-13 15:37:57,695 | INFO     | [49/254] Fetching BBNPNBETF
+2026-08-13 15:37:57,796 | WARNING  | BBNPNBETF: data starts after requested range (2024-06-24)
+2026-08-13 15:37:57,796 | WARNING  | BBNPNBETF: data ends before requested range (2026-08-12)
+2026-08-13 15:37:57,797 | INFO     | BBNPNBETF: 936 missing business days in requested range
+2026-08-13 15:37:58,282 | INFO     | [50/254] Fetching EBANKNIFTY
+2026-08-13 15:37:58,395 | WARNING  | EBANKNIFTY: data starts after requested range (2024-09-16)
+2026-08-13 15:37:58,395 | WARNING  | EBANKNIFTY: data ends before requested range (2026-08-12)
+2026-08-13 15:37:58,395 | INFO     | EBANKNIFTY: 994 missing business days in requested range
+2026-08-13 15:37:58,870 | INFO     | [51/254] Fetching MOCAPITAL
+2026-08-13 15:37:58,972 | WARNING  | MOCAPITAL: data starts after requested range (2025-03-13)
+2026-08-13 15:37:58,972 | WARNING  | MOCAPITAL: data ends before requested range (2026-08-12)
+2026-08-13 15:37:58,972 | INFO     | MOCAPITAL: 1117 missing business days in requested range
+2026-08-13 15:37:59,467 | INFO     | [52/254] Fetching MANUFGBEES
+2026-08-13 15:37:59,564 | WARNING  | MANUFGBEES: data starts after requested range (2025-08-29)
+2026-08-13 15:37:59,564 | WARNING  | MANUFGBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:37:59,564 | INFO     | MANUFGBEES: 1230 missing business days in requested range
+2026-08-13 15:37:59,982 | INFO     | [53/254] Fetching GROWWCAPM
+2026-08-13 15:38:00,067 | WARNING  | GROWWCAPM: data starts after requested range (2025-12-04)
+2026-08-13 15:38:00,067 | WARNING  | GROWWCAPM: data ends before requested range (2026-08-12)
+2026-08-13 15:38:00,067 | INFO     | GROWWCAPM: 1296 missing business days in requested range
+2026-08-13 15:38:00,552 | INFO     | [54/254] Fetching INFRABEES
+2026-08-13 15:38:00,688 | WARNING  | INFRABEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:00,688 | INFO     | INFRABEES: 80 missing business days in requested range
+2026-08-13 15:38:01,192 | INFO     | [55/254] Fetching INFRAIETF
+2026-08-13 15:38:01,308 | WARNING  | INFRAIETF: data starts after requested range (2022-08-23)
+2026-08-13 15:38:01,308 | WARNING  | INFRAIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:01,309 | INFO     | INFRAIETF: 486 missing business days in requested range
+2026-08-13 15:38:01,751 | INFO     | [56/254] Fetching BSE500IETF
+2026-08-13 15:38:01,929 | WARNING  | BSE500IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:01,929 | INFO     | BSE500IETF: 80 missing business days in requested range
+2026-08-13 15:38:02,364 | INFO     | [57/254] Fetching MONIFTY500
+2026-08-13 15:38:02,491 | WARNING  | MONIFTY500: data starts after requested range (2023-10-06)
+2026-08-13 15:38:02,491 | WARNING  | MONIFTY500: data ends before requested range (2026-08-12)
+2026-08-13 15:38:02,491 | INFO     | MONIFTY500: 764 missing business days in requested range
+2026-08-13 15:38:02,990 | INFO     | [58/254] Fetching TOP100CASE
+2026-08-13 15:38:03,108 | WARNING  | TOP100CASE: data starts after requested range (2024-06-19)
+2026-08-13 15:38:03,109 | WARNING  | TOP100CASE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:03,109 | INFO     | TOP100CASE: 933 missing business days in requested range
+2026-08-13 15:38:03,554 | INFO     | [59/254] Fetching HDFCSENSEX
+2026-08-13 15:38:03,677 | WARNING  | HDFCSENSEX: data ends before requested range (2026-08-12)
+2026-08-13 15:38:03,679 | INFO     | HDFCSENSEX: 80 missing business days in requested range
+2026-08-13 15:38:04,162 | INFO     | [60/254] Fetching BSLSENETFG
+2026-08-13 15:38:04,284 | WARNING  | BSLSENETFG: data starts after requested range (2021-10-06)
+2026-08-13 15:38:04,285 | WARNING  | BSLSENETFG: data ends before requested range (2026-08-12)
+2026-08-13 15:38:04,285 | INFO     | BSLSENETFG: 268 missing business days in requested range
+2026-08-13 15:38:04,697 | INFO     | [61/254] Fetching IVZINNIFTY
+2026-08-13 15:38:04,811 | WARNING  | IVZINNIFTY: data ends before requested range (2026-08-12)
+2026-08-13 15:38:04,811 | INFO     | IVZINNIFTY: 276 missing business days in requested range
+2026-08-13 15:38:05,271 | INFO     | [62/254] Fetching AUTOBEES
+2026-08-13 15:38:05,383 | WARNING  | AUTOBEES: data starts after requested range (2022-01-25)
+2026-08-13 15:38:05,383 | WARNING  | AUTOBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:05,384 | INFO     | AUTOBEES: 344 missing business days in requested range
+2026-08-13 15:38:05,803 | INFO     | [63/254] Fetching SENSEXAXIS
+2026-08-13 15:38:05,919 | WARNING  | SENSEXAXIS: data starts after requested range (2023-03-29)
+2026-08-13 15:38:05,919 | WARNING  | SENSEXAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:38:05,919 | INFO     | SENSEXAXIS: 636 missing business days in requested range
+2026-08-13 15:38:06,416 | INFO     | [64/254] Fetching SENSEXADD
+2026-08-13 15:38:06,527 | WARNING  | SENSEXADD: data starts after requested range (2024-02-14)
+2026-08-13 15:38:06,527 | WARNING  | SENSEXADD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:06,527 | INFO     | SENSEXADD: 851 missing business days in requested range
+2026-08-13 15:38:07,007 | INFO     | [65/254] Fetching SENSEXETF
+2026-08-13 15:38:07,141 | WARNING  | SENSEXETF: data starts after requested range (2023-10-06)
+2026-08-13 15:38:07,141 | WARNING  | SENSEXETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:07,142 | INFO     | SENSEXETF: 765 missing business days in requested range
+2026-08-13 15:38:07,640 | INFO     | [66/254] Fetching ELM250
+2026-08-13 15:38:07,733 | WARNING  | ELM250: data starts after requested range (2025-09-09)
+2026-08-13 15:38:07,733 | WARNING  | ELM250: data ends before requested range (2026-08-12)
+2026-08-13 15:38:07,734 | INFO     | ELM250: 1237 missing business days in requested range
+2026-08-13 15:38:08,153 | INFO     | [67/254] Fetching SML100CASE
+2026-08-13 15:38:08,244 | WARNING  | SML100CASE: data starts after requested range (2025-09-12)
+2026-08-13 15:38:08,245 | WARNING  | SML100CASE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:08,245 | INFO     | SML100CASE: 1240 missing business days in requested range
+2026-08-13 15:38:08,720 | INFO     | [68/254] Fetching ESENSEX
+2026-08-13 15:38:08,809 | WARNING  | ESENSEX: data starts after requested range (2025-11-28)
+2026-08-13 15:38:08,809 | WARNING  | ESENSEX: data ends before requested range (2026-08-12)
+2026-08-13 15:38:08,809 | INFO     | ESENSEX: 1293 missing business days in requested range
+2026-08-13 15:38:09,290 | INFO     | [69/254] Fetching TOP20
+2026-08-13 15:38:09,377 | WARNING  | TOP20: data starts after requested range (2025-12-19)
+2026-08-13 15:38:09,377 | WARNING  | TOP20: data ends before requested range (2026-08-12)
+2026-08-13 15:38:09,377 | INFO     | TOP20: 1307 missing business days in requested range
+2026-08-13 15:38:09,856 | INFO     | [70/254] Fetching CONSUMBEES
+2026-08-13 15:38:09,979 | WARNING  | CONSUMBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:09,979 | INFO     | CONSUMBEES: 80 missing business days in requested range
+2026-08-13 15:38:10,444 | INFO     | [71/254] Fetching PHARMABEES
+2026-08-13 15:38:10,580 | WARNING  | PHARMABEES: data starts after requested range (2021-07-07)
+2026-08-13 15:38:10,580 | WARNING  | PHARMABEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:10,580 | INFO     | PHARMABEES: 206 missing business days in requested range
+2026-08-13 15:38:11,034 | INFO     | [72/254] Fetching CONSUMAXIS
+2026-08-13 15:38:11,146 | WARNING  | CONSUMAXIS: data starts after requested range (2021-09-23)
+2026-08-13 15:38:11,146 | WARNING  | CONSUMAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:38:11,146 | INFO     | CONSUMAXIS: 259 missing business days in requested range
+2026-08-13 15:38:11,582 | INFO     | [73/254] Fetching CONSUMIETF
+2026-08-13 15:38:11,705 | WARNING  | CONSUMIETF: data starts after requested range (2021-11-02)
+2026-08-13 15:38:11,705 | WARNING  | CONSUMIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:11,706 | INFO     | CONSUMIETF: 286 missing business days in requested range
+2026-08-13 15:38:12,173 | INFO     | [74/254] Fetching SBIETFCON
+2026-08-13 15:38:12,296 | WARNING  | SBIETFCON: data starts after requested range (2021-07-29)
+2026-08-13 15:38:12,296 | WARNING  | SBIETFCON: data ends before requested range (2026-08-12)
+2026-08-13 15:38:12,296 | INFO     | SBIETFCON: 221 missing business days in requested range
+2026-08-13 15:38:12,717 | INFO     | [75/254] Fetching CONS
+2026-08-13 15:38:12,824 | WARNING  | CONS: data starts after requested range (2022-08-04)
+2026-08-13 15:38:12,827 | WARNING  | CONS: data ends before requested range (2026-08-12)
+2026-08-13 15:38:12,827 | INFO     | CONS: 489 missing business days in requested range
+2026-08-13 15:38:13,299 | INFO     | [76/254] Fetching SILVERIETF
+2026-08-13 15:38:13,439 | WARNING  | SILVERIETF: data starts after requested range (2022-01-31)
+2026-08-13 15:38:13,439 | WARNING  | SILVERIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:13,439 | INFO     | SILVERIETF: 347 missing business days in requested range
+2026-08-13 15:38:13,855 | INFO     | [77/254] Fetching SILVER
+2026-08-13 15:38:13,979 | WARNING  | SILVER: data starts after requested range (2022-02-04)
+2026-08-13 15:38:13,979 | WARNING  | SILVER: data ends before requested range (2026-08-12)
+2026-08-13 15:38:13,979 | INFO     | SILVER: 351 missing business days in requested range
+2026-08-13 15:38:14,438 | INFO     | [78/254] Fetching SILVERBEES
+2026-08-13 15:38:14,550 | WARNING  | SILVERBEES: data starts after requested range (2022-02-07)
+2026-08-13 15:38:14,550 | WARNING  | SILVERBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:14,550 | INFO     | SILVERBEES: 352 missing business days in requested range
+2026-08-13 15:38:15,000 | INFO     | [79/254] Fetching HDFCSILVER
+2026-08-13 15:38:15,104 | WARNING  | HDFCSILVER: data starts after requested range (2022-09-07)
+2026-08-13 15:38:15,104 | WARNING  | HDFCSILVER: data ends before requested range (2026-08-12)
+2026-08-13 15:38:15,104 | INFO     | HDFCSILVER: 496 missing business days in requested range
+2026-08-13 15:38:15,510 | INFO     | [80/254] Fetching SILVERAXIS
+2026-08-13 15:38:15,639 | WARNING  | SILVERAXIS: data starts after requested range (2022-09-27)
+2026-08-13 15:38:15,640 | WARNING  | SILVERAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:38:15,640 | INFO     | SILVERAXIS: 510 missing business days in requested range
+2026-08-13 15:38:16,065 | INFO     | [81/254] Fetching SILVER1
+2026-08-13 15:38:16,163 | WARNING  | SILVER1: data starts after requested range (2022-12-14)
+2026-08-13 15:38:16,164 | WARNING  | SILVER1: data ends before requested range (2026-08-12)
+2026-08-13 15:38:16,164 | INFO     | SILVER1: 565 missing business days in requested range
+2026-08-13 15:38:16,623 | INFO     | [82/254] Fetching SILVERBETA
+2026-08-13 15:38:16,737 | WARNING  | SILVERBETA: data starts after requested range (2023-04-20)
+2026-08-13 15:38:16,737 | WARNING  | SILVERBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:38:16,738 | INFO     | SILVERBETA: 648 missing business days in requested range
+2026-08-13 15:38:17,202 | INFO     | [83/254] Fetching SILVERAG
+2026-08-13 15:38:17,345 | WARNING  | SILVERAG: data starts after requested range (2023-09-01)
+2026-08-13 15:38:17,345 | WARNING  | SILVERAG: data ends before requested range (2026-08-12)
+2026-08-13 15:38:17,346 | INFO     | SILVERAG: 741 missing business days in requested range
+2026-08-13 15:38:17,783 | INFO     | [84/254] Fetching ESILVER
+2026-08-13 15:38:17,884 | WARNING  | ESILVER: data starts after requested range (2023-11-24)
+2026-08-13 15:38:17,885 | WARNING  | ESILVER: data ends before requested range (2026-08-12)
+2026-08-13 15:38:17,886 | INFO     | ESILVER: 797 missing business days in requested range
+2026-08-13 15:38:18,349 | INFO     | [85/254] Fetching TATSILV
+2026-08-13 15:38:18,451 | WARNING  | TATSILV: data starts after requested range (2024-01-17)
+2026-08-13 15:38:18,452 | WARNING  | TATSILV: data ends before requested range (2026-08-12)
+2026-08-13 15:38:18,452 | INFO     | TATSILV: 833 missing business days in requested range
+2026-08-13 15:38:18,920 | INFO     | [86/254] Fetching SILVERADD
+2026-08-13 15:38:19,038 | WARNING  | SILVERADD: data starts after requested range (2024-02-14)
+2026-08-13 15:38:19,038 | WARNING  | SILVERADD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:19,038 | INFO     | SILVERADD: 851 missing business days in requested range
+2026-08-13 15:38:19,503 | INFO     | [87/254] Fetching SBISILVER
+2026-08-13 15:38:19,600 | WARNING  | SBISILVER: data starts after requested range (2024-07-08)
+2026-08-13 15:38:19,600 | WARNING  | SBISILVER: data ends before requested range (2026-08-12)
+2026-08-13 15:38:19,600 | INFO     | SBISILVER: 946 missing business days in requested range
+2026-08-13 15:38:20,090 | INFO     | [88/254] Fetching SILVERCASE
+2026-08-13 15:38:20,201 | WARNING  | SILVERCASE: data starts after requested range (2025-03-26)
+2026-08-13 15:38:20,201 | WARNING  | SILVERCASE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:20,201 | INFO     | SILVERCASE: 1125 missing business days in requested range
+2026-08-13 15:38:20,697 | INFO     | [89/254] Fetching SILVER360
+2026-08-13 15:38:20,792 | WARNING  | SILVER360: data starts after requested range (2025-04-04)
+2026-08-13 15:38:20,792 | WARNING  | SILVER360: data ends before requested range (2026-08-12)
+2026-08-13 15:38:20,792 | INFO     | SILVER360: 1131 missing business days in requested range
+2026-08-13 15:38:21,288 | INFO     | [90/254] Fetching MOSILVER
+2026-08-13 15:38:21,376 | WARNING  | MOSILVER: data starts after requested range (2025-08-14)
+2026-08-13 15:38:21,376 | WARNING  | MOSILVER: data ends before requested range (2026-08-12)
+2026-08-13 15:38:21,376 | INFO     | MOSILVER: 1222 missing business days in requested range
+2026-08-13 15:38:21,831 | INFO     | [91/254] Fetching SILVERBND
+2026-08-13 15:38:21,917 | WARNING  | SILVERBND: data starts after requested range (2025-12-12)
+2026-08-13 15:38:21,918 | WARNING  | SILVERBND: data ends before requested range (2026-08-12)
+2026-08-13 15:38:21,918 | INFO     | SILVERBND: 1302 missing business days in requested range
+2026-08-13 15:38:22,358 | INFO     | [92/254] Fetching NEXT50ADD
+2026-08-13 15:38:22,464 | WARNING  | NEXT50ADD: data starts after requested range (2026-01-09)
+2026-08-13 15:38:22,464 | WARNING  | NEXT50ADD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:22,464 | INFO     | NEXT50ADD: 1321 missing business days in requested range
+2026-08-13 15:38:22,911 | INFO     | [93/254] Fetching MAFANG
+2026-08-13 15:38:23,027 | WARNING  | MAFANG: data starts after requested range (2021-05-14)
+2026-08-13 15:38:23,027 | WARNING  | MAFANG: data ends before requested range (2026-08-12)
+2026-08-13 15:38:23,027 | INFO     | MAFANG: 168 missing business days in requested range
+2026-08-13 15:38:23,499 | INFO     | [94/254] Fetching LIQUIDIETF
+2026-08-13 15:38:23,599 | WARNING  | LIQUIDIETF: data starts after requested range (2023-12-04)
+2026-08-13 15:38:23,600 | WARNING  | LIQUIDIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:23,600 | INFO     | LIQUIDIETF: 803 missing business days in requested range
+2026-08-13 15:38:24,080 | INFO     | [95/254] Fetching MON100
+2026-08-13 15:38:24,217 | WARNING  | MON100: data ends before requested range (2026-08-12)
+2026-08-13 15:38:24,217 | INFO     | MON100: 82 missing business days in requested range
+2026-08-13 15:38:24,662 | INFO     | [96/254] Fetching MONQ50
+2026-08-13 15:38:24,784 | WARNING  | MONQ50: data starts after requested range (2021-12-29)
+2026-08-13 15:38:24,785 | WARNING  | MONQ50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:24,785 | INFO     | MONQ50: 325 missing business days in requested range
+2026-08-13 15:38:25,246 | INFO     | [97/254] Fetching METALIETF
+2026-08-13 15:38:25,352 | WARNING  | METALIETF: data starts after requested range (2024-08-21)
+2026-08-13 15:38:25,352 | WARNING  | METALIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:25,352 | INFO     | METALIETF: 976 missing business days in requested range
+2026-08-13 15:38:25,846 | INFO     | [98/254] Fetching METAL
+2026-08-13 15:38:25,939 | WARNING  | METAL: data starts after requested range (2024-10-09)
+2026-08-13 15:38:25,940 | WARNING  | METAL: data ends before requested range (2026-08-12)
+2026-08-13 15:38:25,940 | INFO     | METAL: 1010 missing business days in requested range
+2026-08-13 15:38:26,363 | INFO     | [99/254] Fetching GROWWMETAL
+2026-08-13 15:38:26,445 | WARNING  | GROWWMETAL: data starts after requested range (2025-12-23)
+2026-08-13 15:38:26,446 | WARNING  | GROWWMETAL: data ends before requested range (2026-08-12)
+2026-08-13 15:38:26,446 | INFO     | GROWWMETAL: 1309 missing business days in requested range
+2026-08-13 15:38:26,870 | INFO     | [100/254] Fetching MOGSEC
+2026-08-13 15:38:26,995 | WARNING  | MOGSEC: data ends before requested range (2026-08-12)
+2026-08-13 15:38:26,995 | INFO     | MOGSEC: 83 missing business days in requested range
+2026-08-13 15:38:27,433 | INFO     | [101/254] Fetching SMALLCAP
+2026-08-13 15:38:27,525 | WARNING  | SMALLCAP: data starts after requested range (2024-02-29)
+2026-08-13 15:38:27,525 | WARNING  | SMALLCAP: data ends before requested range (2026-08-12)
+2026-08-13 15:38:27,526 | INFO     | SMALLCAP: 862 missing business days in requested range
+2026-08-13 15:38:27,951 | INFO     | [102/254] Fetching MIDSMALL
+2026-08-13 15:38:28,046 | WARNING  | MIDSMALL: data starts after requested range (2024-05-28)
+2026-08-13 15:38:28,046 | WARNING  | MIDSMALL: data ends before requested range (2026-08-12)
+2026-08-13 15:38:28,046 | INFO     | MIDSMALL: 918 missing business days in requested range
+2026-08-13 15:38:28,549 | INFO     | [103/254] Fetching MIDSELIETF
+2026-08-13 15:38:28,670 | WARNING  | MIDSELIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:28,670 | INFO     | MIDSELIETF: 80 missing business days in requested range
+2026-08-13 15:38:29,106 | INFO     | [104/254] Fetching EMULTIMQ
+2026-08-13 15:38:29,207 | WARNING  | EMULTIMQ: data starts after requested range (2024-11-07)
+2026-08-13 15:38:29,208 | WARNING  | EMULTIMQ: data ends before requested range (2026-08-12)
+2026-08-13 15:38:29,208 | INFO     | EMULTIMQ: 1031 missing business days in requested range
+2026-08-13 15:38:29,666 | INFO     | [105/254] Fetching SELECTIPO
+2026-08-13 15:38:29,789 | WARNING  | SELECTIPO: data starts after requested range (2025-03-17)
+2026-08-13 15:38:29,789 | WARNING  | SELECTIPO: data ends before requested range (2026-08-12)
+2026-08-13 15:38:29,789 | INFO     | SELECTIPO: 1118 missing business days in requested range
+2026-08-13 15:38:30,205 | INFO     | [106/254] Fetching GROWWNET
+2026-08-13 15:38:30,305 | WARNING  | GROWWNET: data starts after requested range (2025-07-03)
+2026-08-13 15:38:30,306 | WARNING  | GROWWNET: data ends before requested range (2026-08-12)
+2026-08-13 15:38:30,306 | INFO     | GROWWNET: 1191 missing business days in requested range
+2026-08-13 15:38:30,744 | INFO     | [107/254] Fetching INTERNET
+2026-08-13 15:38:30,829 | WARNING  | INTERNET: data starts after requested range (2025-07-08)
+2026-08-13 15:38:30,829 | WARNING  | INTERNET: data ends before requested range (2026-08-12)
+2026-08-13 15:38:30,829 | INFO     | INTERNET: 1194 missing business days in requested range
+2026-08-13 15:38:31,331 | INFO     | [108/254] Fetching AONETMMQ50
+2026-08-13 15:38:31,427 | WARNING  | AONETMMQ50: data starts after requested range (2025-11-28)
+2026-08-13 15:38:31,427 | WARNING  | AONETMMQ50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:31,427 | INFO     | AONETMMQ50: 1292 missing business days in requested range
+2026-08-13 15:38:31,898 | INFO     | [109/254] Fetching DIVIDEND
+2026-08-13 15:38:31,986 | WARNING  | DIVIDEND: data starts after requested range (2025-12-19)
+2026-08-13 15:38:31,986 | WARNING  | DIVIDEND: data ends before requested range (2026-08-12)
+2026-08-13 15:38:31,986 | INFO     | DIVIDEND: 1307 missing business days in requested range
+2026-08-13 15:38:32,491 | INFO     | [110/254] Fetching JUNIORBEES
+2026-08-13 15:38:32,609 | WARNING  | JUNIORBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:32,609 | INFO     | JUNIORBEES: 80 missing business days in requested range
+2026-08-13 15:38:33,063 | INFO     | [111/254] Fetching ABSLNN50ET
+2026-08-13 15:38:33,197 | WARNING  | ABSLNN50ET: data ends before requested range (2026-08-12)
+2026-08-13 15:38:33,197 | INFO     | ABSLNN50ET: 80 missing business days in requested range
+2026-08-13 15:38:33,619 | INFO     | [112/254] Fetching SNXT50BETA
+2026-08-13 15:38:33,733 | WARNING  | SNXT50BETA: data ends before requested range (2026-08-12)
+2026-08-13 15:38:33,734 | INFO     | SNXT50BETA: 80 missing business days in requested range
+2026-08-13 15:38:34,154 | WARNING  | [113/254] NIFTY100EQLWGT not in security map; skipping
+2026-08-13 15:38:34,154 | INFO     | [114/254] Fetching AUTOIETF
+2026-08-13 15:38:34,347 | WARNING  | AUTOIETF: data starts after requested range (2022-01-18)
+2026-08-13 15:38:34,349 | WARNING  | AUTOIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:34,349 | INFO     | AUTOIETF: 339 missing business days in requested range
+2026-08-13 15:38:34,786 | INFO     | [115/254] Fetching HDFCNEXT50
+2026-08-13 15:38:34,909 | WARNING  | HDFCNEXT50: data starts after requested range (2022-08-11)
+2026-08-13 15:38:34,909 | WARNING  | HDFCNEXT50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:34,910 | INFO     | HDFCNEXT50: 480 missing business days in requested range
+2026-08-13 15:38:35,376 | INFO     | [116/254] Fetching MULTICAP
+2026-08-13 15:38:35,474 | WARNING  | MULTICAP: data starts after requested range (2024-09-05)
+2026-08-13 15:38:35,474 | WARNING  | MULTICAP: data ends before requested range (2026-08-12)
+2026-08-13 15:38:35,474 | INFO     | MULTICAP: 987 missing business days in requested range
+2026-08-13 15:38:35,900 | INFO     | [117/254] Fetching ECAPINSURE
+2026-08-13 15:38:35,992 | WARNING  | ECAPINSURE: data starts after requested range (2025-01-06)
+2026-08-13 15:38:35,992 | WARNING  | ECAPINSURE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:35,993 | INFO     | ECAPINSURE: 1070 missing business days in requested range
+2026-08-13 15:38:36,459 | INFO     | [118/254] Fetching EQUAL200
+2026-08-13 15:38:36,550 | WARNING  | EQUAL200: data starts after requested range (2025-03-17)
+2026-08-13 15:38:36,550 | WARNING  | EQUAL200: data ends before requested range (2026-08-12)
+2026-08-13 15:38:36,550 | INFO     | EQUAL200: 1118 missing business days in requested range
+2026-08-13 15:38:37,003 | INFO     | [119/254] Fetching MONEXT50
+2026-08-13 15:38:37,095 | WARNING  | MONEXT50: data starts after requested range (2025-05-14)
+2026-08-13 15:38:37,095 | WARNING  | MONEXT50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:37,095 | INFO     | MONEXT50: 1155 missing business days in requested range
+2026-08-13 15:38:37,579 | INFO     | [120/254] Fetching GROWWNXT50
+2026-08-13 15:38:37,685 | WARNING  | GROWWNXT50: data starts after requested range (2025-08-26)
+2026-08-13 15:38:37,686 | WARNING  | GROWWNXT50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:37,686 | INFO     | GROWWNXT50: 1228 missing business days in requested range
+2026-08-13 15:38:38,148 | INFO     | [121/254] Fetching NIF100IETF
+2026-08-13 15:38:38,267 | WARNING  | NIF100IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:38,267 | INFO     | NIF100IETF: 80 missing business days in requested range
+2026-08-13 15:38:38,716 | INFO     | [122/254] Fetching NIF100BEES
+2026-08-13 15:38:38,834 | WARNING  | NIF100BEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:38,834 | INFO     | NIF100BEES: 80 missing business days in requested range
+2026-08-13 15:38:39,323 | INFO     | [123/254] Fetching SENSEXBETA
+2026-08-13 15:38:39,438 | WARNING  | SENSEXBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:38:39,438 | INFO     | SENSEXBETA: 80 missing business days in requested range
+2026-08-13 15:38:39,875 | INFO     | [124/254] Fetching LICNETFN50
+2026-08-13 15:38:40,005 | WARNING  | LICNETFN50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:40,005 | INFO     | LICNETFN50: 80 missing business days in requested range
+2026-08-13 15:38:40,464 | INFO     | [125/254] Fetching LICNETFSEN
+2026-08-13 15:38:40,590 | WARNING  | LICNETFSEN: data ends before requested range (2026-08-12)
+2026-08-13 15:38:40,590 | INFO     | LICNETFSEN: 105 missing business days in requested range
+2026-08-13 15:38:41,091 | INFO     | [126/254] Fetching LICNFNHGP
+2026-08-13 15:38:41,213 | WARNING  | LICNFNHGP: data ends before requested range (2026-08-12)
+2026-08-13 15:38:41,214 | INFO     | LICNFNHGP: 82 missing business days in requested range
+2026-08-13 15:38:41,688 | INFO     | [127/254] Fetching SENSEXIETF
+2026-08-13 15:38:41,808 | WARNING  | SENSEXIETF: data starts after requested range (2023-12-05)
+2026-08-13 15:38:41,808 | WARNING  | SENSEXIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:41,808 | INFO     | SENSEXIETF: 810 missing business days in requested range
+2026-08-13 15:38:42,256 | INFO     | [128/254] Fetching SHARIABEES
+2026-08-13 15:38:42,382 | WARNING  | SHARIABEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:42,382 | INFO     | SHARIABEES: 80 missing business days in requested range
+2026-08-13 15:38:42,834 | INFO     | [129/254] Fetching NIFTYBEES
+2026-08-13 15:38:42,949 | WARNING  | NIFTYBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:42,949 | INFO     | NIFTYBEES: 80 missing business days in requested range
+2026-08-13 15:38:43,381 | INFO     | [130/254] Fetching SETFNIF50
+2026-08-13 15:38:43,496 | WARNING  | SETFNIF50: data ends before requested range (2026-08-12)
+2026-08-13 15:38:43,496 | INFO     | SETFNIF50: 80 missing business days in requested range
+2026-08-13 15:38:43,961 | INFO     | [131/254] Fetching IDFNIFTYET
+2026-08-13 15:38:44,086 | WARNING  | IDFNIFTYET: data ends before requested range (2026-08-12)
+2026-08-13 15:38:44,086 | INFO     | IDFNIFTYET: 81 missing business days in requested range
+2026-08-13 15:38:44,505 | WARNING  | [132/254] AXISNIFTY not in security map; skipping
+2026-08-13 15:38:44,506 | INFO     | [133/254] Fetching QNIFTY
+2026-08-13 15:38:44,637 | WARNING  | QNIFTY: data ends before requested range (2026-08-12)
+2026-08-13 15:38:44,637 | INFO     | QNIFTY: 84 missing business days in requested range
+2026-08-13 15:38:45,082 | INFO     | [134/254] Fetching BSLNIFTY
+2026-08-13 15:38:45,207 | WARNING  | BSLNIFTY: data ends before requested range (2026-08-12)
+2026-08-13 15:38:45,207 | INFO     | BSLNIFTY: 80 missing business days in requested range
+2026-08-13 15:38:45,620 | INFO     | [135/254] Fetching NETF
+2026-08-13 15:38:45,737 | WARNING  | NETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:45,737 | INFO     | NETF: 81 missing business days in requested range
+2026-08-13 15:38:46,215 | INFO     | [136/254] Fetching PVTBANIETF
+2026-08-13 15:38:46,334 | WARNING  | PVTBANIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:46,334 | INFO     | PVTBANIETF: 80 missing business days in requested range
+2026-08-13 15:38:46,813 | INFO     | [137/254] Fetching ABSLBANETF
+2026-08-13 15:38:46,956 | WARNING  | ABSLBANETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:46,956 | INFO     | ABSLBANETF: 80 missing business days in requested range
+2026-08-13 15:38:47,401 | INFO     | [138/254] Fetching ESG
+2026-08-13 15:38:47,508 | WARNING  | ESG: data starts after requested range (2023-09-01)
+2026-08-13 15:38:47,508 | WARNING  | ESG: data ends before requested range (2026-08-12)
+2026-08-13 15:38:47,508 | INFO     | ESG: 741 missing business days in requested range
+2026-08-13 15:38:47,994 | INFO     | [139/254] Fetching BFSI
+2026-08-13 15:38:48,124 | WARNING  | BFSI: data starts after requested range (2021-08-05)
+2026-08-13 15:38:48,124 | WARNING  | BFSI: data ends before requested range (2026-08-12)
+2026-08-13 15:38:48,124 | INFO     | BFSI: 226 missing business days in requested range
+2026-08-13 15:38:48,536 | INFO     | [140/254] Fetching HDFCGROWTH
+2026-08-13 15:38:48,636 | WARNING  | HDFCGROWTH: data starts after requested range (2022-09-29)
+2026-08-13 15:38:48,636 | WARNING  | HDFCGROWTH: data ends before requested range (2026-08-12)
+2026-08-13 15:38:48,636 | INFO     | HDFCGROWTH: 512 missing business days in requested range
+2026-08-13 15:38:49,070 | INFO     | [141/254] Fetching HDFCBSE500
+2026-08-13 15:38:49,169 | WARNING  | HDFCBSE500: data starts after requested range (2023-02-21)
+2026-08-13 15:38:49,169 | WARNING  | HDFCBSE500: data ends before requested range (2026-08-12)
+2026-08-13 15:38:49,169 | INFO     | HDFCBSE500: 611 missing business days in requested range
+2026-08-13 15:38:49,643 | INFO     | [142/254] Fetching HDFCNIFTY
+2026-08-13 15:38:49,761 | WARNING  | HDFCNIFTY: data ends before requested range (2026-08-12)
+2026-08-13 15:38:49,761 | INFO     | HDFCNIFTY: 655 missing business days in requested range
+2026-08-13 15:38:50,203 | INFO     | [143/254] Fetching NIFTYETF
+2026-08-13 15:38:50,314 | WARNING  | NIFTYETF: data starts after requested range (2023-09-01)
+2026-08-13 15:38:50,314 | WARNING  | NIFTYETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:50,314 | INFO     | NIFTYETF: 741 missing business days in requested range
+2026-08-13 15:38:50,728 | INFO     | [144/254] Fetching NIFTYIETF
+2026-08-13 15:38:50,852 | WARNING  | NIFTYIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:50,852 | INFO     | NIFTYIETF: 80 missing business days in requested range
+2026-08-13 15:38:51,294 | INFO     | [145/254] Fetching NIFTYBETF
+2026-08-13 15:38:51,399 | WARNING  | NIFTYBETF: data starts after requested range (2024-01-29)
+2026-08-13 15:38:51,400 | WARNING  | NIFTYBETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:51,401 | INFO     | NIFTYBETF: 839 missing business days in requested range
+2026-08-13 15:38:51,806 | INFO     | [146/254] Fetching NIFTYCASE
+2026-08-13 15:38:51,894 | WARNING  | NIFTYCASE: data starts after requested range (2025-10-20)
+2026-08-13 15:38:51,894 | WARNING  | NIFTYCASE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:51,895 | INFO     | NIFTYCASE: 1265 missing business days in requested range
+2026-08-13 15:38:52,387 | INFO     | [147/254] Fetching ABSLMSCIN
+2026-08-13 15:38:52,476 | WARNING  | ABSLMSCIN: data starts after requested range (2026-02-20)
+2026-08-13 15:38:52,476 | WARNING  | ABSLMSCIN: data ends before requested range (2026-08-12)
+2026-08-13 15:38:52,476 | INFO     | ABSLMSCIN: 1350 missing business days in requested range
+2026-08-13 15:38:52,891 | INFO     | [148/254] Fetching MOTOUR
+2026-08-13 15:38:52,985 | WARNING  | MOTOUR: data starts after requested range (2025-06-12)
+2026-08-13 15:38:52,985 | WARNING  | MOTOUR: data ends before requested range (2026-08-12)
+2026-08-13 15:38:52,986 | INFO     | MOTOUR: 1176 missing business days in requested range
+2026-08-13 15:38:53,472 | INFO     | [149/254] Fetching MONIFTY100
+2026-08-13 15:38:53,561 | WARNING  | MONIFTY100: data starts after requested range (2025-10-16)
+2026-08-13 15:38:53,562 | WARNING  | MONIFTY100: data ends before requested range (2026-08-12)
+2026-08-13 15:38:53,562 | INFO     | MONIFTY100: 1263 missing business days in requested range
+2026-08-13 15:38:53,983 | INFO     | [150/254] Fetching MOSERVICE
+2026-08-13 15:38:54,069 | WARNING  | MOSERVICE: data starts after requested range (2025-11-28)
+2026-08-13 15:38:54,069 | WARNING  | MOSERVICE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:54,069 | INFO     | MOSERVICE: 1292 missing business days in requested range
+2026-08-13 15:38:54,527 | INFO     | [151/254] Fetching TOP15IETF
+2026-08-13 15:38:54,612 | WARNING  | TOP15IETF: data starts after requested range (2025-07-02)
+2026-08-13 15:38:54,612 | WARNING  | TOP15IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:54,612 | INFO     | TOP15IETF: 1190 missing business days in requested range
+2026-08-13 15:38:55,063 | INFO     | [152/254] Fetching HEALTHCARE
+2026-08-13 15:38:55,179 | WARNING  | HEALTHCARE: data starts after requested range (2026-02-16)
+2026-08-13 15:38:55,179 | WARNING  | HEALTHCARE: data ends before requested range (2026-08-12)
+2026-08-13 15:38:55,179 | INFO     | HEALTHCARE: 1345 missing business days in requested range
+2026-08-13 15:38:55,596 | INFO     | [153/254] Fetching SETFGOLD
+2026-08-13 15:38:55,738 | WARNING  | SETFGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:55,739 | INFO     | SETFGOLD: 80 missing business days in requested range
+2026-08-13 15:38:56,218 | INFO     | [154/254] Fetching GOLDETF
+2026-08-13 15:38:56,329 | WARNING  | GOLDETF: data starts after requested range (2023-09-01)
+2026-08-13 15:38:56,329 | WARNING  | GOLDETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:56,329 | INFO     | GOLDETF: 741 missing business days in requested range
+2026-08-13 15:38:56,787 | INFO     | [155/254] Fetching UNIONGOLD
+2026-08-13 15:38:56,880 | WARNING  | UNIONGOLD: data starts after requested range (2025-02-21)
+2026-08-13 15:38:56,880 | WARNING  | UNIONGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:56,880 | INFO     | UNIONGOLD: 1104 missing business days in requested range
+2026-08-13 15:38:57,372 | INFO     | [156/254] Fetching AONEGOLD
+2026-08-13 15:38:57,487 | WARNING  | AONEGOLD: data starts after requested range (2025-09-10)
+2026-08-13 15:38:57,487 | WARNING  | AONEGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:38:57,487 | INFO     | AONEGOLD: 1238 missing business days in requested range
+2026-08-13 15:38:57,966 | INFO     | [157/254] Fetching GOLDBEES
+2026-08-13 15:38:58,090 | WARNING  | GOLDBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:38:58,090 | INFO     | GOLDBEES: 80 missing business days in requested range
+2026-08-13 15:38:58,497 | INFO     | [158/254] Fetching GOLDBETA
+2026-08-13 15:38:58,614 | WARNING  | GOLDBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:38:58,614 | INFO     | GOLDBETA: 80 missing business days in requested range
+2026-08-13 15:38:59,046 | INFO     | [159/254] Fetching BSLGOLDETF
+2026-08-13 15:38:59,172 | WARNING  | BSLGOLDETF: data ends before requested range (2026-08-12)
+2026-08-13 15:38:59,172 | INFO     | BSLGOLDETF: 80 missing business days in requested range
+2026-08-13 15:38:59,655 | INFO     | [160/254] Fetching GOLD1
+2026-08-13 15:38:59,756 | WARNING  | GOLD1: data ends before requested range (2026-08-12)
+2026-08-13 15:38:59,756 | INFO     | GOLD1: 753 missing business days in requested range
+2026-08-13 15:39:00,178 | INFO     | [161/254] Fetching QGOLDHALF
+2026-08-13 15:39:00,444 | WARNING  | QGOLDHALF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:00,444 | INFO     | QGOLDHALF: 80 missing business days in requested range
+2026-08-13 15:39:00,933 | INFO     | [162/254] Fetching GOLDAXIS
+2026-08-13 15:39:01,055 | WARNING  | GOLDAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:39:01,055 | INFO     | GOLDAXIS: 80 missing business days in requested range
+2026-08-13 15:39:01,478 | INFO     | [163/254] Fetching HDFCGOLD
+2026-08-13 15:39:01,612 | WARNING  | HDFCGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:01,613 | INFO     | HDFCGOLD: 80 missing business days in requested range
+2026-08-13 15:39:02,105 | INFO     | [164/254] Fetching GOLDIETF
+2026-08-13 15:39:02,239 | WARNING  | GOLDIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:02,239 | INFO     | GOLDIETF: 80 missing business days in requested range
+2026-08-13 15:39:02,692 | INFO     | [165/254] Fetching IVZINGOLD
+2026-08-13 15:39:02,833 | WARNING  | IVZINGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:02,834 | INFO     | IVZINGOLD: 85 missing business days in requested range
+2026-08-13 15:39:03,277 | INFO     | [166/254] Fetching GOLDADD
+2026-08-13 15:39:03,391 | WARNING  | GOLDADD: data starts after requested range (2024-02-14)
+2026-08-13 15:39:03,391 | WARNING  | GOLDADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:03,391 | INFO     | GOLDADD: 851 missing business days in requested range
+2026-08-13 15:39:03,864 | INFO     | [167/254] Fetching EGOLD
+2026-08-13 15:39:03,965 | WARNING  | EGOLD: data starts after requested range (2023-11-10)
+2026-08-13 15:39:03,965 | WARNING  | EGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:03,966 | INFO     | EGOLD: 788 missing business days in requested range
+2026-08-13 15:39:04,455 | INFO     | [168/254] Fetching BBNPPGOLD
+2026-08-13 15:39:04,559 | WARNING  | BBNPPGOLD: data starts after requested range (2023-12-19)
+2026-08-13 15:39:04,561 | WARNING  | BBNPPGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:04,562 | INFO     | BBNPPGOLD: 815 missing business days in requested range
+2026-08-13 15:39:05,058 | INFO     | [169/254] Fetching GOLDCASE
+2026-08-13 15:39:05,163 | WARNING  | GOLDCASE: data starts after requested range (2024-03-01)
+2026-08-13 15:39:05,163 | WARNING  | GOLDCASE: data ends before requested range (2026-08-12)
+2026-08-13 15:39:05,163 | INFO     | GOLDCASE: 863 missing business days in requested range
+2026-08-13 15:39:05,583 | INFO     | [170/254] Fetching GROWWGOLD
+2026-08-13 15:39:05,673 | WARNING  | GROWWGOLD: data starts after requested range (2024-10-24)
+2026-08-13 15:39:05,674 | WARNING  | GROWWGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:05,674 | INFO     | GROWWGOLD: 1021 missing business days in requested range
+2026-08-13 15:39:06,167 | INFO     | [171/254] Fetching GOLD360
+2026-08-13 15:39:06,257 | WARNING  | GOLD360: data starts after requested range (2025-03-17)
+2026-08-13 15:39:06,257 | WARNING  | GOLD360: data ends before requested range (2026-08-12)
+2026-08-13 15:39:06,257 | INFO     | GOLD360: 1118 missing business days in requested range
+2026-08-13 15:39:06,689 | INFO     | [172/254] Fetching MOGOLD
+2026-08-13 15:39:06,773 | WARNING  | MOGOLD: data starts after requested range (2025-07-31)
+2026-08-13 15:39:06,774 | WARNING  | MOGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:06,774 | INFO     | MOGOLD: 1211 missing business days in requested range
+2026-08-13 15:39:07,258 | INFO     | [173/254] Fetching CHOICEGOLD
+2026-08-13 15:39:07,343 | WARNING  | CHOICEGOLD: data starts after requested range (2025-11-10)
+2026-08-13 15:39:07,343 | WARNING  | CHOICEGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:07,344 | INFO     | CHOICEGOLD: 1278 missing business days in requested range
+2026-08-13 15:39:07,798 | INFO     | [174/254] Fetching GOLDBND
+2026-08-13 15:39:07,885 | WARNING  | GOLDBND: data starts after requested range (2025-12-12)
+2026-08-13 15:39:07,887 | WARNING  | GOLDBND: data ends before requested range (2026-08-12)
+2026-08-13 15:39:07,887 | INFO     | GOLDBND: 1302 missing business days in requested range
+2026-08-13 15:39:08,348 | INFO     | [175/254] Fetching TWCGOLDETF
+2026-08-13 15:39:08,433 | WARNING  | TWCGOLDETF: data starts after requested range (2026-01-02)
+2026-08-13 15:39:08,433 | WARNING  | TWCGOLDETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:08,433 | INFO     | TWCGOLDETF: 1316 missing business days in requested range
+2026-08-13 15:39:08,871 | INFO     | [176/254] Fetching LICMFGOLD
+2026-08-13 15:39:08,994 | WARNING  | LICMFGOLD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:08,994 | INFO     | LICMFGOLD: 80 missing business days in requested range
+2026-08-13 15:39:09,408 | INFO     | [177/254] Fetching PSUBANKADD
+2026-08-13 15:39:09,510 | WARNING  | PSUBANKADD: data starts after requested range (2024-02-14)
+2026-08-13 15:39:09,510 | WARNING  | PSUBANKADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:09,511 | INFO     | PSUBANKADD: 851 missing business days in requested range
+2026-08-13 15:39:10,006 | INFO     | [178/254] Fetching HDFCPSUBK
+2026-08-13 15:39:10,118 | WARNING  | HDFCPSUBK: data starts after requested range (2024-02-07)
+2026-08-13 15:39:10,118 | WARNING  | HDFCPSUBK: data ends before requested range (2026-08-12)
+2026-08-13 15:39:10,118 | INFO     | HDFCPSUBK: 846 missing business days in requested range
+2026-08-13 15:39:10,609 | INFO     | [179/254] Fetching BANKNIFTY1
+2026-08-13 15:39:10,752 | WARNING  | BANKNIFTY1: data ends before requested range (2026-08-12)
+2026-08-13 15:39:10,752 | INFO     | BANKNIFTY1: 80 missing business days in requested range
+2026-08-13 15:39:11,237 | INFO     | [180/254] Fetching SETFNN50
+2026-08-13 15:39:11,363 | WARNING  | SETFNN50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:11,364 | INFO     | SETFNN50: 80 missing business days in requested range
+2026-08-13 15:39:11,771 | INFO     | [181/254] Fetching NEXT50IETF
+2026-08-13 15:39:11,895 | WARNING  | NEXT50IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:11,895 | INFO     | NEXT50IETF: 80 missing business days in requested range
+2026-08-13 15:39:12,304 | INFO     | [182/254] Fetching NEXT50
+2026-08-13 15:39:12,407 | WARNING  | NEXT50: data starts after requested range (2023-09-01)
+2026-08-13 15:39:12,407 | WARNING  | NEXT50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:12,407 | INFO     | NEXT50: 741 missing business days in requested range
+2026-08-13 15:39:12,841 | INFO     | [183/254] Fetching TNIDETF
+2026-08-13 15:39:12,975 | WARNING  | TNIDETF: data starts after requested range (2022-04-08)
+2026-08-13 15:39:12,975 | WARNING  | TNIDETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:12,975 | INFO     | TNIDETF: 394 missing business days in requested range
+2026-08-13 15:39:13,432 | INFO     | [184/254] Fetching FINIETF
+2026-08-13 15:39:13,538 | WARNING  | FINIETF: data starts after requested range (2022-11-30)
+2026-08-13 15:39:13,538 | WARNING  | FINIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:13,538 | INFO     | FINIETF: 553 missing business days in requested range
+2026-08-13 15:39:13,994 | INFO     | [185/254] Fetching COMMOIETF
+2026-08-13 15:39:14,103 | WARNING  | COMMOIETF: data starts after requested range (2022-12-21)
+2026-08-13 15:39:14,103 | WARNING  | COMMOIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:14,103 | INFO     | COMMOIETF: 569 missing business days in requested range
+2026-08-13 15:39:14,514 | INFO     | [186/254] Fetching FLEXIADD
+2026-08-13 15:39:14,596 | WARNING  | FLEXIADD: data starts after requested range (2025-10-16)
+2026-08-13 15:39:14,597 | WARNING  | FLEXIADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:14,597 | INFO     | FLEXIADD: 1263 missing business days in requested range
+2026-08-13 15:39:15,071 | INFO     | [187/254] Fetching GROWWSC250
+2026-08-13 15:39:15,159 | WARNING  | GROWWSC250: data starts after requested range (2025-10-30)
+2026-08-13 15:39:15,159 | WARNING  | GROWWSC250: data ends before requested range (2026-08-12)
+2026-08-13 15:39:15,159 | INFO     | GROWWSC250: 1272 missing business days in requested range
+2026-08-13 15:39:15,616 | INFO     | [188/254] Fetching GROWWMC150
+2026-08-13 15:39:15,709 | WARNING  | GROWWMC150: data starts after requested range (2025-11-17)
+2026-08-13 15:39:15,709 | WARNING  | GROWWMC150: data ends before requested range (2026-08-12)
+2026-08-13 15:39:15,709 | INFO     | GROWWMC150: 1283 missing business days in requested range
+2026-08-13 15:39:16,179 | INFO     | [189/254] Fetching MID150
+2026-08-13 15:39:16,282 | WARNING  | MID150: data starts after requested range (2025-03-28)
+2026-08-13 15:39:16,282 | WARNING  | MID150: data ends before requested range (2026-08-12)
+2026-08-13 15:39:16,282 | INFO     | MID150: 1127 missing business days in requested range
+2026-08-13 15:39:16,701 | INFO     | [190/254] Fetching MID150BEES
+2026-08-13 15:39:16,839 | WARNING  | MID150BEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:16,839 | INFO     | MID150BEES: 80 missing business days in requested range
+2026-08-13 15:39:17,300 | INFO     | [191/254] Fetching MID150CASE
+2026-08-13 15:39:17,396 | WARNING  | MID150CASE: data starts after requested range (2024-06-19)
+2026-08-13 15:39:17,396 | WARNING  | MID150CASE: data ends before requested range (2026-08-12)
+2026-08-13 15:39:17,396 | INFO     | MID150CASE: 933 missing business days in requested range
+2026-08-13 15:39:17,875 | INFO     | [192/254] Fetching MIDCAP
+2026-08-13 15:39:18,003 | WARNING  | MIDCAP: data starts after requested range (2022-02-04)
+2026-08-13 15:39:18,003 | WARNING  | MIDCAP: data ends before requested range (2026-08-12)
+2026-08-13 15:39:18,004 | INFO     | MIDCAP: 351 missing business days in requested range
+2026-08-13 15:39:18,417 | INFO     | [193/254] Fetching MIDCAPBETA
+2026-08-13 15:39:18,521 | WARNING  | MIDCAPBETA: data starts after requested range (2023-09-20)
+2026-08-13 15:39:18,522 | WARNING  | MIDCAPBETA: data ends before requested range (2026-08-12)
+2026-08-13 15:39:18,522 | INFO     | MIDCAPBETA: 754 missing business days in requested range
+2026-08-13 15:39:19,005 | INFO     | [194/254] Fetching MIDCAPETF
+2026-08-13 15:39:19,107 | WARNING  | MIDCAPETF: data starts after requested range (2023-09-01)
+2026-08-13 15:39:19,108 | WARNING  | MIDCAPETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:19,108 | INFO     | MIDCAPETF: 741 missing business days in requested range
+2026-08-13 15:39:19,585 | INFO     | [195/254] Fetching MIDCAPIETF
+2026-08-13 15:39:19,714 | WARNING  | MIDCAPIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:19,715 | INFO     | MIDCAPIETF: 80 missing business days in requested range
+2026-08-13 15:39:20,173 | INFO     | [196/254] Fetching MOSMALL250
+2026-08-13 15:39:20,271 | WARNING  | MOSMALL250: data starts after requested range (2024-03-21)
+2026-08-13 15:39:20,271 | WARNING  | MOSMALL250: data ends before requested range (2026-08-12)
+2026-08-13 15:39:20,271 | INFO     | MOSMALL250: 876 missing business days in requested range
+2026-08-13 15:39:20,705 | INFO     | [197/254] Fetching SMALLADD
+2026-08-13 15:39:20,833 | WARNING  | SMALLADD: data starts after requested range (2025-12-18)
+2026-08-13 15:39:20,833 | WARNING  | SMALLADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:20,834 | INFO     | SMALLADD: 1306 missing business days in requested range
+2026-08-13 15:39:21,276 | INFO     | [198/254] Fetching MOM100
+2026-08-13 15:39:21,401 | WARNING  | MOM100: data ends before requested range (2026-08-12)
+2026-08-13 15:39:21,401 | INFO     | MOM100: 83 missing business days in requested range
+2026-08-13 15:39:21,903 | INFO     | [199/254] Fetching MOM30IETF
+2026-08-13 15:39:22,002 | WARNING  | MOM30IETF: data starts after requested range (2023-12-06)
+2026-08-13 15:39:22,002 | WARNING  | MOM30IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:22,003 | INFO     | MOM30IETF: 804 missing business days in requested range
+2026-08-13 15:39:22,493 | INFO     | [200/254] Fetching MOM50
+2026-08-13 15:39:22,614 | WARNING  | MOM50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:22,614 | INFO     | MOM50: 83 missing business days in requested range
+2026-08-13 15:39:23,093 | INFO     | [201/254] Fetching MOMENTUM
+2026-08-13 15:39:23,205 | WARNING  | MOMENTUM: data starts after requested range (2022-08-19)
+2026-08-13 15:39:23,205 | WARNING  | MOMENTUM: data ends before requested range (2026-08-12)
+2026-08-13 15:39:23,206 | INFO     | MOMENTUM: 484 missing business days in requested range
+2026-08-13 15:39:23,659 | INFO     | [202/254] Fetching MOMENTUM30
+2026-08-13 15:39:23,750 | WARNING  | MOMENTUM30: data starts after requested range (2025-10-17)
+2026-08-13 15:39:23,751 | WARNING  | MOMENTUM30: data ends before requested range (2026-08-12)
+2026-08-13 15:39:23,751 | INFO     | MOMENTUM30: 1264 missing business days in requested range
+2026-08-13 15:39:24,181 | INFO     | [203/254] Fetching MOMENTUM50
+2026-08-13 15:39:24,279 | WARNING  | MOMENTUM50: data starts after requested range (2024-09-30)
+2026-08-13 15:39:24,280 | WARNING  | MOMENTUM50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:24,280 | INFO     | MOMENTUM50: 1004 missing business days in requested range
+2026-08-13 15:39:24,758 | INFO     | [204/254] Fetching MOMIDMTM
+2026-08-13 15:39:24,845 | WARNING  | MOMIDMTM: data starts after requested range (2025-07-03)
+2026-08-13 15:39:24,845 | WARNING  | MOMIDMTM: data ends before requested range (2026-08-12)
+2026-08-13 15:39:24,845 | INFO     | MOMIDMTM: 1191 missing business days in requested range
+2026-08-13 15:39:25,293 | INFO     | [205/254] Fetching MOMOMENTUM
+2026-08-13 15:39:25,409 | WARNING  | MOMOMENTUM: data starts after requested range (2022-02-17)
+2026-08-13 15:39:25,409 | WARNING  | MOMOMENTUM: data ends before requested range (2026-08-12)
+2026-08-13 15:39:25,409 | INFO     | MOMOMENTUM: 360 missing business days in requested range
+2026-08-13 15:39:25,911 | INFO     | [206/254] Fetching HDFCMOMENT
+2026-08-13 15:39:26,024 | WARNING  | HDFCMOMENT: data starts after requested range (2022-10-17)
+2026-08-13 15:39:26,024 | WARNING  | HDFCMOMENT: data ends before requested range (2026-08-12)
+2026-08-13 15:39:26,024 | INFO     | HDFCMOMENT: 525 missing business days in requested range
+2026-08-13 15:39:26,514 | INFO     | [207/254] Fetching GROWWMOM50
+2026-08-13 15:39:26,608 | WARNING  | GROWWMOM50: data starts after requested range (2025-04-24)
+2026-08-13 15:39:26,608 | WARNING  | GROWWMOM50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:26,608 | INFO     | GROWWMOM50: 1142 missing business days in requested range
+2026-08-13 15:39:27,096 | INFO     | [208/254] Fetching ALPHA
+2026-08-13 15:39:27,211 | WARNING  | ALPHA: data starts after requested range (2021-12-29)
+2026-08-13 15:39:27,211 | WARNING  | ALPHA: data ends before requested range (2026-08-12)
+2026-08-13 15:39:27,211 | INFO     | ALPHA: 325 missing business days in requested range
+2026-08-13 15:39:27,618 | INFO     | [209/254] Fetching ALPHAETF
+2026-08-13 15:39:27,734 | WARNING  | ALPHAETF: data starts after requested range (2023-10-27)
+2026-08-13 15:39:27,736 | WARNING  | ALPHAETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:27,776 | INFO     | ALPHAETF: 778 missing business days in requested range
+2026-08-13 15:39:28,291 | INFO     | [210/254] Fetching MOALPHA50
+2026-08-13 15:39:28,393 | WARNING  | MOALPHA50: data starts after requested range (2025-07-10)
+2026-08-13 15:39:28,393 | WARNING  | MOALPHA50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:28,394 | INFO     | MOALPHA50: 1196 missing business days in requested range
+2026-08-13 15:39:28,835 | INFO     | [211/254] Fetching ALPL30IETF
+2026-08-13 15:39:28,952 | WARNING  | ALPL30IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:28,952 | INFO     | ALPL30IETF: 80 missing business days in requested range
+2026-08-13 15:39:29,375 | INFO     | [212/254] Fetching LOWVOL
+2026-08-13 15:39:29,484 | WARNING  | LOWVOL: data starts after requested range (2023-09-01)
+2026-08-13 15:39:29,484 | WARNING  | LOWVOL: data ends before requested range (2026-08-12)
+2026-08-13 15:39:29,484 | INFO     | LOWVOL: 750 missing business days in requested range
+2026-08-13 15:39:29,945 | INFO     | [213/254] Fetching LOWVOL1
+2026-08-13 15:39:30,052 | WARNING  | LOWVOL1: data starts after requested range (2024-03-18)
+2026-08-13 15:39:30,052 | WARNING  | LOWVOL1: data ends before requested range (2026-08-12)
+2026-08-13 15:39:30,053 | INFO     | LOWVOL1: 873 missing business days in requested range
+2026-08-13 15:39:30,470 | INFO     | [214/254] Fetching LOWVOLIETF
+2026-08-13 15:39:30,586 | WARNING  | LOWVOLIETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:30,586 | INFO     | LOWVOLIETF: 80 missing business days in requested range
+2026-08-13 15:39:31,081 | INFO     | [215/254] Fetching HDFCLOWVOL
+2026-08-13 15:39:31,211 | WARNING  | HDFCLOWVOL: data starts after requested range (2022-10-17)
+2026-08-13 15:39:31,211 | WARNING  | HDFCLOWVOL: data ends before requested range (2026-08-12)
+2026-08-13 15:39:31,211 | INFO     | HDFCLOWVOL: 533 missing business days in requested range
+2026-08-13 15:39:31,670 | INFO     | [216/254] Fetching GROWWLOVOL
+2026-08-13 15:39:31,757 | WARNING  | GROWWLOVOL: data starts after requested range (2025-06-17)
+2026-08-13 15:39:31,757 | WARNING  | GROWWLOVOL: data ends before requested range (2026-08-12)
+2026-08-13 15:39:31,758 | INFO     | GROWWLOVOL: 1179 missing business days in requested range
+2026-08-13 15:39:32,178 | INFO     | [217/254] Fetching MOLOWVOL
+2026-08-13 15:39:32,303 | WARNING  | MOLOWVOL: data starts after requested range (2022-03-30)
+2026-08-13 15:39:32,303 | WARNING  | MOLOWVOL: data ends before requested range (2026-08-12)
+2026-08-13 15:39:32,303 | INFO     | MOLOWVOL: 388 missing business days in requested range
+2026-08-13 15:39:32,731 | INFO     | [218/254] Fetching NV20
+2026-08-13 15:39:32,884 | WARNING  | NV20: data ends before requested range (2026-08-12)
+2026-08-13 15:39:32,884 | INFO     | NV20: 80 missing business days in requested range
+2026-08-13 15:39:33,309 | INFO     | [219/254] Fetching NV20BEES
+2026-08-13 15:39:33,437 | WARNING  | NV20BEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:33,437 | INFO     | NV20BEES: 80 missing business days in requested range
+2026-08-13 15:39:33,926 | INFO     | [220/254] Fetching NV20IETF
+2026-08-13 15:39:34,046 | WARNING  | NV20IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:34,046 | INFO     | NV20IETF: 80 missing business days in requested range
+2026-08-13 15:39:34,548 | INFO     | [221/254] Fetching HDFCVALUE
+2026-08-13 15:39:34,664 | WARNING  | HDFCVALUE: data starts after requested range (2022-09-29)
+2026-08-13 15:39:34,664 | WARNING  | HDFCVALUE: data ends before requested range (2026-08-12)
+2026-08-13 15:39:34,664 | INFO     | HDFCVALUE: 513 missing business days in requested range
+2026-08-13 15:39:35,132 | INFO     | [222/254] Fetching MOVALUE
+2026-08-13 15:39:35,262 | WARNING  | MOVALUE: data starts after requested range (2022-08-26)
+2026-08-13 15:39:35,262 | WARNING  | MOVALUE: data ends before requested range (2026-08-12)
+2026-08-13 15:39:35,262 | INFO     | MOVALUE: 493 missing business days in requested range
+2026-08-13 15:39:35,749 | INFO     | [223/254] Fetching VALUEAXIS
+2026-08-13 15:39:35,841 | WARNING  | VALUEAXIS: data starts after requested range (2025-03-20)
+2026-08-13 15:39:35,842 | WARNING  | VALUEAXIS: data ends before requested range (2026-08-12)
+2026-08-13 15:39:35,842 | INFO     | VALUEAXIS: 1121 missing business days in requested range
+2026-08-13 15:39:36,249 | INFO     | [224/254] Fetching QUALITY30
+2026-08-13 15:39:36,334 | WARNING  | QUALITY30: data starts after requested range (2025-07-18)
+2026-08-13 15:39:36,334 | WARNING  | QUALITY30: data ends before requested range (2026-08-12)
+2026-08-13 15:39:36,334 | INFO     | QUALITY30: 1202 missing business days in requested range
+2026-08-13 15:39:36,783 | INFO     | [225/254] Fetching QUAL30IETF
+2026-08-13 15:39:36,888 | WARNING  | QUAL30IETF: data starts after requested range (2023-08-10)
+2026-08-13 15:39:36,888 | WARNING  | QUAL30IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:36,888 | INFO     | QUAL30IETF: 727 missing business days in requested range
+2026-08-13 15:39:37,374 | INFO     | [226/254] Fetching NIFTYQLITY
+2026-08-13 15:39:37,483 | WARNING  | NIFTYQLITY: data starts after requested range (2022-08-19)
+2026-08-13 15:39:37,483 | WARNING  | NIFTYQLITY: data ends before requested range (2026-08-12)
+2026-08-13 15:39:37,483 | INFO     | NIFTYQLITY: 485 missing business days in requested range
+2026-08-13 15:39:37,939 | INFO     | [227/254] Fetching SBIETFQLTY
+2026-08-13 15:39:38,066 | WARNING  | SBIETFQLTY: data ends before requested range (2026-08-12)
+2026-08-13 15:39:38,088 | INFO     | SBIETFQLTY: 80 missing business days in requested range
+2026-08-13 15:39:38,509 | INFO     | [228/254] Fetching MOQUALITY
+2026-08-13 15:39:38,649 | WARNING  | MOQUALITY: data starts after requested range (2022-08-26)
+2026-08-13 15:39:38,649 | WARNING  | MOQUALITY: data ends before requested range (2026-08-12)
+2026-08-13 15:39:38,650 | INFO     | MOQUALITY: 534 missing business days in requested range
+2026-08-13 15:39:39,063 | INFO     | [229/254] Fetching HDFCSML250
+2026-08-13 15:39:39,179 | WARNING  | HDFCSML250: data starts after requested range (2023-02-21)
+2026-08-13 15:39:39,179 | WARNING  | HDFCSML250: data ends before requested range (2026-08-12)
+2026-08-13 15:39:39,179 | INFO     | HDFCSML250: 611 missing business days in requested range
+2026-08-13 15:39:39,608 | INFO     | [230/254] Fetching HDFCMID150
+2026-08-13 15:39:39,716 | WARNING  | HDFCMID150: data starts after requested range (2023-02-21)
+2026-08-13 15:39:39,717 | WARNING  | HDFCMID150: data ends before requested range (2026-08-12)
+2026-08-13 15:39:39,717 | INFO     | HDFCMID150: 611 missing business days in requested range
+2026-08-13 15:39:40,194 | INFO     | [231/254] Fetching LICNMID100
+2026-08-13 15:39:40,307 | WARNING  | LICNMID100: data starts after requested range (2024-02-19)
+2026-08-13 15:39:40,307 | WARNING  | LICNMID100: data ends before requested range (2026-08-12)
+2026-08-13 15:39:40,307 | INFO     | LICNMID100: 854 missing business days in requested range
+2026-08-13 15:39:40,721 | INFO     | [232/254] Fetching MAHKTECH
+2026-08-13 15:39:40,880 | WARNING  | MAHKTECH: data starts after requested range (2021-12-10)
+2026-08-13 15:39:40,880 | WARNING  | MAHKTECH: data ends before requested range (2026-08-12)
+2026-08-13 15:39:40,880 | INFO     | MAHKTECH: 312 missing business days in requested range
+2026-08-13 15:39:41,375 | INFO     | [233/254] Fetching HNGSNGBEES
+2026-08-13 15:39:41,493 | WARNING  | HNGSNGBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:41,494 | INFO     | HNGSNGBEES: 80 missing business days in requested range
+2026-08-13 15:39:41,921 | INFO     | [234/254] Fetching MASPTOP50
+2026-08-13 15:39:42,034 | WARNING  | MASPTOP50: data starts after requested range (2021-09-24)
+2026-08-13 15:39:42,034 | WARNING  | MASPTOP50: data ends before requested range (2026-08-12)
+2026-08-13 15:39:42,034 | INFO     | MASPTOP50: 260 missing business days in requested range
+2026-08-13 15:39:42,463 | INFO     | [235/254] Fetching MSCIINDIA
+2026-08-13 15:39:42,563 | WARNING  | MSCIINDIA: data starts after requested range (2025-02-27)
+2026-08-13 15:39:42,564 | WARNING  | MSCIINDIA: data ends before requested range (2026-08-12)
+2026-08-13 15:39:42,564 | INFO     | MSCIINDIA: 1107 missing business days in requested range
+2026-08-13 15:39:43,032 | INFO     | [236/254] Fetching MSCIADD
+2026-08-13 15:39:43,128 | WARNING  | MSCIADD: data starts after requested range (2025-12-01)
+2026-08-13 15:39:43,128 | WARNING  | MSCIADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:43,129 | INFO     | MSCIADD: 1295 missing business days in requested range
+2026-08-13 15:39:43,599 | INFO     | [237/254] Fetching EBBETF0430
+2026-08-13 15:39:43,719 | WARNING  | EBBETF0430: data ends before requested range (2026-08-12)
+2026-08-13 15:39:43,719 | INFO     | EBBETF0430: 80 missing business days in requested range
+2026-08-13 15:39:44,146 | INFO     | [238/254] Fetching BBETF0432
+2026-08-13 15:39:44,264 | WARNING  | BBETF0432: data starts after requested range (2021-12-17)
+2026-08-13 15:39:44,264 | WARNING  | BBETF0432: data ends before requested range (2026-08-12)
+2026-08-13 15:39:44,264 | INFO     | BBETF0432: 317 missing business days in requested range
+2026-08-13 15:39:44,699 | INFO     | [239/254] Fetching GILT10BETA
+2026-08-13 15:39:44,814 | WARNING  | GILT10BETA: data starts after requested range (2024-02-05)
+2026-08-13 15:39:44,814 | WARNING  | GILT10BETA: data ends before requested range (2026-08-12)
+2026-08-13 15:39:44,814 | INFO     | GILT10BETA: 848 missing business days in requested range
+2026-08-13 15:39:45,264 | INFO     | [240/254] Fetching GILT5YBEES
+2026-08-13 15:39:45,384 | WARNING  | GILT5YBEES: data starts after requested range (2021-04-08)
+2026-08-13 15:39:45,384 | WARNING  | GILT5YBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:45,385 | INFO     | GILT5YBEES: 149 missing business days in requested range
+2026-08-13 15:39:45,835 | INFO     | [241/254] Fetching SETF10GILT
+2026-08-13 15:39:45,953 | WARNING  | SETF10GILT: data ends before requested range (2026-08-12)
+2026-08-13 15:39:45,953 | INFO     | SETF10GILT: 84 missing business days in requested range
+2026-08-13 15:39:46,394 | INFO     | [242/254] Fetching GSEC10ABSL
+2026-08-13 15:39:46,506 | WARNING  | GSEC10ABSL: data starts after requested range (2024-08-19)
+2026-08-13 15:39:46,507 | WARNING  | GSEC10ABSL: data ends before requested range (2026-08-10)
+2026-08-13 15:39:46,507 | INFO     | GSEC10ABSL: 1123 missing business days in requested range
+2026-08-13 15:39:47,000 | INFO     | [243/254] Fetching GSEC10IETF
+2026-08-13 15:39:47,098 | WARNING  | GSEC10IETF: data starts after requested range (2023-12-18)
+2026-08-13 15:39:47,099 | WARNING  | GSEC10IETF: data ends before requested range (2026-08-12)
+2026-08-13 15:39:47,100 | INFO     | GSEC10IETF: 859 missing business days in requested range
+2026-08-13 15:39:47,603 | INFO     | [244/254] Fetching GSEC10YEAR
+2026-08-13 15:39:47,710 | WARNING  | GSEC10YEAR: data starts after requested range (2023-09-04)
+2026-08-13 15:39:47,710 | WARNING  | GSEC10YEAR: data ends before requested range (2026-08-12)
+2026-08-13 15:39:47,711 | INFO     | GSEC10YEAR: 755 missing business days in requested range
+2026-08-13 15:39:48,126 | INFO     | [245/254] Fetching LTGILTBEES
+2026-08-13 15:39:48,238 | WARNING  | LTGILTBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:48,238 | INFO     | LTGILTBEES: 80 missing business days in requested range
+2026-08-13 15:39:48,676 | INFO     | [246/254] Fetching LTGILTCASE
+2026-08-13 15:39:48,764 | WARNING  | LTGILTCASE: data starts after requested range (2025-08-20)
+2026-08-13 15:39:48,764 | WARNING  | LTGILTCASE: data ends before requested range (2026-08-12)
+2026-08-13 15:39:48,765 | INFO     | LTGILTCASE: 1224 missing business days in requested range
+2026-08-13 15:39:49,242 | INFO     | [247/254] Fetching LICNETFGSC
+2026-08-13 15:39:49,377 | WARNING  | LICNETFGSC: data ends before requested range (2026-08-12)
+2026-08-13 15:39:49,379 | INFO     | LICNETFGSC: 80 missing business days in requested range
+2026-08-13 15:39:49,849 | INFO     | [248/254] Fetching LIQUID
+2026-08-13 15:39:49,949 | WARNING  | LIQUID: data starts after requested range (2023-07-31)
+2026-08-13 15:39:49,949 | WARNING  | LIQUID: data ends before requested range (2026-08-12)
+2026-08-13 15:39:49,950 | INFO     | LIQUID: 718 missing business days in requested range
+2026-08-13 15:39:50,400 | INFO     | [249/254] Fetching LIQUIDSBI
+2026-08-13 15:39:50,501 | WARNING  | LIQUIDSBI: data starts after requested range (2023-11-02)
+2026-08-13 15:39:50,501 | WARNING  | LIQUIDSBI: data ends before requested range (2026-08-12)
+2026-08-13 15:39:50,501 | INFO     | LIQUIDSBI: 783 missing business days in requested range
+2026-08-13 15:39:50,907 | INFO     | [250/254] Fetching ABSLLIQUID
+2026-08-13 15:39:51,018 | WARNING  | ABSLLIQUID: data starts after requested range (2023-03-16)
+2026-08-13 15:39:51,018 | WARNING  | ABSLLIQUID: data ends before requested range (2026-08-12)
+2026-08-13 15:39:51,019 | INFO     | ABSLLIQUID: 646 missing business days in requested range
+2026-08-13 15:39:51,428 | INFO     | [251/254] Fetching ABGSEC
+2026-08-13 15:39:51,523 | WARNING  | ABGSEC: data starts after requested range (2024-07-10)
+2026-08-13 15:39:51,523 | WARNING  | ABGSEC: data ends before requested range (2026-08-12)
+2026-08-13 15:39:51,523 | INFO     | ABGSEC: 978 missing business days in requested range
+2026-08-13 15:39:51,954 | WARNING  | [252/254] NIFTYDIVOPPS50 not in security map; skipping
+2026-08-13 15:39:51,954 | INFO     | [253/254] Fetching DIVOPPBEES
+2026-08-13 15:39:52,079 | WARNING  | DIVOPPBEES: data ends before requested range (2026-08-12)
+2026-08-13 15:39:52,079 | INFO     | DIVOPPBEES: 80 missing business days in requested range
+2026-08-13 15:39:52,522 | INFO     | [254/254] Fetching TOP10ADD
+2026-08-13 15:39:52,624 | WARNING  | TOP10ADD: data starts after requested range (2024-09-11)
+2026-08-13 15:39:52,624 | WARNING  | TOP10ADD: data ends before requested range (2026-08-12)
+2026-08-13 15:39:52,624 | INFO     | TOP10ADD: 991 missing business days in requested range
+2026-08-13 15:39:53,063 | INFO     | Saved validation summary to dhan_etf_daily_data\validation_summary.json
+2026-08-13 15:39:53,064 | INFO     | Building combined panel from 250 symbols
+2026-08-13 15:39:56,404 | INFO     | Saved combined panel: dhan_etf_daily_data\etf_daily_panel.parquet
+2026-08-13 15:39:56,404 | INFO     | Combined panel shape: (1391, 251)
+2026-08-13 15:39:56,405 | INFO     | ============================================================
+2026-08-13 15:39:56,405 | INFO     | Fetch run complete
+2026-08-13 15:39:56,405 | INFO     | Done: 250 | Failed: 0 | Skipped: 4
+2026-08-13 15:39:56,405 | INFO     | ============================================================
