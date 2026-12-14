@@ -1,0 +1,49 @@
+2026/08/27-09:46:25.834 56c4 Reusing MANIFEST E:\algotest_delta_selector\playwright_user_data\Default\Session Storage/MANIFEST-000001
+2026/08/27-09:46:25.836 56c4 Recovering log #1035
+2026/08/27-09:46:25.909 56c4 Level-0 table #1039: started
+2026/08/27-09:46:25.984 56c4 Level-0 table #1039: 16291 bytes OK
+2026/08/27-09:46:25.985 56c4 Recovering log #1038
+2026/08/27-09:46:25.987 56c4 Reusing old log E:\algotest_delta_selector\playwright_user_data\Default\Session Storage/001038.log 
+2026/08/27-09:46:26.075 56c4 Delete type=0 #1035
+2026/08/27-09:48:26.097 50d8 Level-0 table #1041: started
+2026/08/27-09:48:26.159 50d8 Level-0 table #1041: 33081 bytes OK
+2026/08/27-09:48:26.201 50d8 Delete type=0 #1038
+2026/08/27-09:49:26.094 50d8 Level-0 table #1043: started
+2026/08/27-09:49:26.140 50d8 Level-0 table #1043: 38366 bytes OK
+2026/08/27-09:49:26.168 50d8 Delete type=0 #1040
+2026/08/27-09:51:10.588 50d8 Level-0 table #1045: started
+2026/08/27-09:51:10.634 50d8 Level-0 table #1045: 49101 bytes OK
+2026/08/27-09:51:10.663 50d8 Delete type=0 #1042
+2026/08/27-09:51:10.666 56c4 Compacting 4@0 + 1@1 files
+2026/08/27-09:51:10.774 56c4 Generated table #1046@0: 46 keys, 142698 bytes
+2026/08/27-09:51:10.775 56c4 Compacted 4@0 + 1@1 files => 142698 bytes
+2026/08/27-09:51:10.803 56c4 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/08/27-09:51:10.803 56c4 Delete type=2 #1037
+2026/08/27-09:51:10.803 56c4 Delete type=2 #1039
+2026/08/27-09:51:10.804 56c4 Delete type=2 #1041
+2026/08/27-09:51:10.804 56c4 Delete type=2 #1043
+2026/08/27-09:51:10.804 56c4 Delete type=2 #1045
+2026/08/27-09:54:49.985 50d8 Level-0 table #1048: started
+2026/08/27-09:54:50.029 50d8 Level-0 table #1048: 83568 bytes OK
+2026/08/27-09:54:50.059 50d8 Delete type=0 #1044
+2026/08/27-10:12:29.332 50d8 Level-0 table #1050: started
+2026/08/27-10:12:29.376 50d8 Level-0 table #1050: 116903 bytes OK
+2026/08/27-10:12:29.413 50d8 Delete type=0 #1047
+2026/08/27-10:12:35.208 50d8 Level-0 table #1052: started
+2026/08/27-10:12:35.254 50d8 Level-0 table #1052: 122336 bytes OK
+2026/08/27-10:12:35.298 50d8 Delete type=0 #1049
+2026/08/27-10:12:48.429 50d8 Level-0 table #1054: started
+2026/08/27-10:12:48.472 50d8 Level-0 table #1054: 124236 bytes OK
+2026/08/27-10:12:48.502 50d8 Delete type=0 #1051
+2026/08/27-10:12:48.505 56c4 Compacting 4@0 + 1@1 files
+2026/08/27-10:12:48.577 56c4 Generated table #1055@0: 49 keys, 217877 bytes
+2026/08/27-10:12:48.577 56c4 Compacted 4@0 + 1@1 files => 217877 bytes
+2026/08/27-10:12:48.612 56c4 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/08/27-10:12:48.613 56c4 Delete type=2 #1046
+2026/08/27-10:12:48.613 56c4 Delete type=2 #1048
+2026/08/27-10:12:48.613 56c4 Delete type=2 #1050
+2026/08/27-10:12:48.613 56c4 Delete type=2 #1052
+2026/08/27-10:12:48.613 56c4 Delete type=2 #1054
+2026/08/27-10:16:24.496 50d8 Level-0 table #1057: started
+2026/08/27-10:16:24.541 50d8 Level-0 table #1057: 128272 bytes OK
+2026/08/27-10:16:24.591 50d8 Delete type=0 #1053

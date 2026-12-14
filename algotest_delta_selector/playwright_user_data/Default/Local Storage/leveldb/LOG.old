@@ -1,0 +1,7 @@
+2026/08/26-18:31:32.250 3e3c Reusing MANIFEST E:\algotest_delta_selector\playwright_user_data\Default\Local Storage\leveldb/MANIFEST-000001
+2026/08/26-18:31:32.262 3e3c Recovering log #28
+2026/08/26-18:31:32.262 3e3c Level-0 table #30: started
+2026/08/26-18:31:32.367 3e3c Level-0 table #30: 9929 bytes OK
+2026/08/26-18:31:32.377 3e3c Recovering log #30
+2026/08/26-18:31:32.380 3e3c Reusing old log E:\algotest_delta_selector\playwright_user_data\Default\Local Storage\leveldb/000030.log 
+2026/08/26-18:31:32.448 3e3c Delete type=0 #28

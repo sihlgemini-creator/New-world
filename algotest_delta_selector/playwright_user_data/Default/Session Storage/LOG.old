@@ -1,0 +1,16 @@
+2026/08/26-18:31:33.196 330c Reusing MANIFEST E:\algotest_delta_selector\playwright_user_data\Default\Session Storage/MANIFEST-000001
+2026/08/26-18:31:33.198 330c Recovering log #1033
+2026/08/26-18:31:33.199 330c Level-0 table #1036: started
+2026/08/26-18:31:33.248 330c Level-0 table #1036: 22231 bytes OK
+2026/08/26-18:31:33.250 330c Recovering log #1035
+2026/08/26-18:31:33.256 330c Reusing old log E:\algotest_delta_selector\playwright_user_data\Default\Session Storage/001035.log 
+2026/08/26-18:31:33.285 330c Delete type=0 #1033
+2026/08/26-18:31:33.288 5d78 Compacting 4@0 + 1@1 files
+2026/08/26-18:31:33.397 5d78 Generated table #1037@0: 48 keys, 109371 bytes
+2026/08/26-18:31:33.397 5d78 Compacted 4@0 + 1@1 files => 109371 bytes
+2026/08/26-18:31:33.546 5d78 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/08/26-18:31:33.547 5d78 Delete type=2 #1028
+2026/08/26-18:31:33.547 5d78 Delete type=2 #1030
+2026/08/26-18:31:33.547 5d78 Delete type=2 #1032
+2026/08/26-18:31:33.547 5d78 Delete type=2 #1034
+2026/08/26-18:31:33.547 5d78 Delete type=2 #1036
