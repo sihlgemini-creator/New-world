@@ -1,0 +1,23 @@
+2026-10-24 21:00:27 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:00:27 | INFO     | MainThread     | LiveCoordinator |       5 LAKH ETF AUTOMATION PIPELINE (RANK 37615 PRODUCTION ARCHITECTURE)       
+2026-10-24 21:00:27 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:00:27 | INFO     | MainThread     | LiveCoordinator | [*] Starting ETF Live Automation Pipeline...
+2026-10-24 21:00:27 | INFO     | ResampleWorker | LiveCoordinator | [*] Resample Worker Thread started.
+2026-10-24 21:00:27 | INFO     | MainThread     | LiveCoordinator | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-24 21:00:30 | INFO     | MainThread     | LiveCoordinator | [+] Pipeline health check: Operational & Stable.
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator |       5 LAKH ETF AUTOMATION PIPELINE (RANK 37615 PRODUCTION ARCHITECTURE)       
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator | [*] Starting ETF Live Automation Pipeline...
+2026-10-24 21:00:56 | INFO     | ResampleWorker | LiveCoordinator | [*] Resample Worker Thread started.
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-24 21:00:56 | INFO     | MainThread     | LiveCoordinator | [+] All 5 Lakh ETF Automation sub-systems running in background threads!
+2026-10-24 21:00:58 | INFO     | MainThread     | LiveCoordinator | [+] Pipeline health check: Operational & Stable.
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator |       5 LAKH ETF AUTOMATION PIPELINE (RANK 37615 PRODUCTION ARCHITECTURE)       
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator | ================================================================================
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator | [*] Starting ETF Live Automation Pipeline...
+2026-10-24 21:05:03 | INFO     | ResampleWorker | LiveCoordinator | [*] Resample Worker Thread started.
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-24 21:05:03 | INFO     | MainThread     | LiveCoordinator | [+] All 5 Lakh ETF Automation sub-systems running in background threads!
+2026-10-24 21:05:05 | INFO     | MainThread     | LiveCoordinator | [+] Pipeline health check: Operational & Stable.

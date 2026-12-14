@@ -1,0 +1,358 @@
+2026-10-26 10:28:58 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 10:28:58 | INFO     | MainThread     | LiveCoordinatorFyers |    5 LAKH ETF AUTOMATION PIPELINE (FYERS API ENGINE - RANK 37615 ARCHITECTURE)   
+2026-10-26 10:28:58 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 10:28:58 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Starting Fyers ETF Live Automation Pipeline...
+2026-10-26 10:28:58 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Resample Worker Thread started.
+2026-10-26 10:28:59 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-26 10:28:59 | INFO     | MainThread     | LiveCoordinatorFyers | [+] All 5 Lakh ETF Automation sub-systems running via Fyers API in background threads!
+2026-10-26 10:58:42 | INFO     | MainThread     | LiveCoordinatorFyers | [-] Stopping Fyers ETF Live Coordinator...
+2026-10-26 10:59:02 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 10:59:02 | INFO     | MainThread     | LiveCoordinatorFyers |    5 LAKH ETF AUTOMATION PIPELINE (FYERS API ENGINE - RANK 37615 ARCHITECTURE)   
+2026-10-26 10:59:02 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 10:59:02 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Starting Fyers ETF Live Automation Pipeline...
+2026-10-26 10:59:02 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Resample Worker Thread started.
+2026-10-26 10:59:03 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-26 10:59:03 | INFO     | MainThread     | LiveCoordinatorFyers | [+] All 5 Lakh ETF Automation sub-systems running via Fyers API in background threads!
+2026-10-26 11:00:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:00:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:01:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:01:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:02:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:02:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:03:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:03:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:04:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:04:00 | ERROR    | ResampleWorker | LiveCoordinatorFyers | [!] Error in Resample Worker: can't compare offset-naive and offset-aware datetimes
+2026-10-26 11:04:41 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 11:04:41 | INFO     | MainThread     | LiveCoordinatorFyers |    5 LAKH ETF AUTOMATION PIPELINE (FYERS API ENGINE - RANK 37615 ARCHITECTURE)   
+2026-10-26 11:04:41 | INFO     | MainThread     | LiveCoordinatorFyers | ================================================================================
+2026-10-26 11:04:42 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Starting Fyers ETF Live Automation Pipeline...
+2026-10-26 11:04:42 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Resample Worker Thread started.
+2026-10-26 11:04:42 | INFO     | MainThread     | LiveCoordinatorFyers | [*] Running initial baseline strategy evaluation on historical 4H dataset...
+2026-10-26 11:04:42 | INFO     | MainThread     | LiveCoordinatorFyers | [+] All 5 Lakh ETF Automation sub-systems running via Fyers API in background threads!
+2026-10-26 11:05:42 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:05:42 | NIFTYBEES: LTP=258.15 (Ticks=87) | GOLDBEES: LTP=116.01 (Ticks=38) | 1M Q=0
+2026-10-26 11:06:42 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:06:42 | NIFTYBEES: LTP=258.05 (Ticks=66) | GOLDBEES: LTP=116.00 (Ticks=40) | 1M Q=0
+2026-10-26 11:07:42 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:07:42 | NIFTYBEES: LTP=258.16 (Ticks=26) | GOLDBEES: LTP=116.02 (Ticks=64) | 1M Q=0
+2026-10-26 11:08:42 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:08:42 | NIFTYBEES: LTP=258.39 (Ticks=76) | GOLDBEES: LTP=116.00 (Ticks=100) | 1M Q=0
+2026-10-26 11:09:42 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:09:42 | NIFTYBEES: LTP=258.37 (Ticks=78) | GOLDBEES: LTP=115.98 (Ticks=46) | 1M Q=0
+2026-10-26 11:10:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:10:43 | NIFTYBEES: LTP=258.17 (Ticks=79) | GOLDBEES: LTP=115.95 (Ticks=90) | 1M Q=0
+2026-10-26 11:11:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:11:43 | NIFTYBEES: LTP=258.14 (Ticks=80) | GOLDBEES: LTP=115.85 (Ticks=39) | 1M Q=0
+2026-10-26 11:12:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:12:43 | NIFTYBEES: LTP=258.07 (Ticks=81) | GOLDBEES: LTP=115.91 (Ticks=41) | 1M Q=0
+2026-10-26 11:13:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:13:43 | NIFTYBEES: LTP=258.18 (Ticks=62) | GOLDBEES: LTP=115.90 (Ticks=45) | 1M Q=0
+2026-10-26 11:14:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:14:43 | NIFTYBEES: LTP=258.00 (Ticks=60) | GOLDBEES: LTP=115.89 (Ticks=40) | 1M Q=0
+2026-10-26 11:15:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:15:43 | NIFTYBEES: LTP=257.84 (Ticks=81) | GOLDBEES: LTP=115.94 (Ticks=44) | 1M Q=0
+2026-10-26 11:16:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:16:43 | NIFTYBEES: LTP=257.79 (Ticks=77) | GOLDBEES: LTP=115.92 (Ticks=34) | 1M Q=0
+2026-10-26 11:17:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:17:43 | NIFTYBEES: LTP=258.07 (Ticks=81) | GOLDBEES: LTP=115.96 (Ticks=40) | 1M Q=0
+2026-10-26 11:18:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:18:43 | NIFTYBEES: LTP=258.18 (Ticks=69) | GOLDBEES: LTP=116.00 (Ticks=39) | 1M Q=0
+2026-10-26 11:19:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:19:43 | NIFTYBEES: LTP=258.17 (Ticks=28) | GOLDBEES: LTP=115.99 (Ticks=69) | 1M Q=0
+2026-10-26 11:20:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:20:43 | NIFTYBEES: LTP=258.35 (Ticks=29) | GOLDBEES: LTP=115.98 (Ticks=37) | 1M Q=0
+2026-10-26 11:21:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:21:43 | NIFTYBEES: LTP=258.17 (Ticks=78) | GOLDBEES: LTP=115.94 (Ticks=36) | 1M Q=0
+2026-10-26 11:22:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:22:43 | NIFTYBEES: LTP=258.11 (Ticks=81) | GOLDBEES: LTP=115.95 (Ticks=38) | 1M Q=0
+2026-10-26 11:23:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:23:43 | NIFTYBEES: LTP=258.28 (Ticks=86) | GOLDBEES: LTP=115.95 (Ticks=35) | 1M Q=0
+2026-10-26 11:24:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:24:43 | NIFTYBEES: LTP=258.27 (Ticks=80) | GOLDBEES: LTP=115.95 (Ticks=36) | 1M Q=0
+2026-10-26 11:25:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:25:43 | NIFTYBEES: LTP=258.17 (Ticks=80) | GOLDBEES: LTP=115.94 (Ticks=39) | 1M Q=0
+2026-10-26 11:26:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:26:43 | NIFTYBEES: LTP=257.79 (Ticks=56) | GOLDBEES: LTP=115.93 (Ticks=37) | 1M Q=0
+2026-10-26 11:27:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:27:43 | NIFTYBEES: LTP=258.07 (Ticks=74) | GOLDBEES: LTP=115.95 (Ticks=42) | 1M Q=0
+2026-10-26 11:28:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:28:43 | NIFTYBEES: LTP=257.91 (Ticks=86) | GOLDBEES: LTP=115.95 (Ticks=44) | 1M Q=0
+2026-10-26 11:29:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:29:43 | NIFTYBEES: LTP=257.93 (Ticks=50) | GOLDBEES: LTP=115.95 (Ticks=45) | 1M Q=0
+2026-10-26 11:30:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:30:43 | NIFTYBEES: LTP=257.95 (Ticks=89) | GOLDBEES: LTP=115.96 (Ticks=40) | 1M Q=0
+2026-10-26 11:31:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:31:43 | NIFTYBEES: LTP=258.00 (Ticks=78) | GOLDBEES: LTP=115.98 (Ticks=87) | 1M Q=0
+2026-10-26 11:32:43 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:32:43 | NIFTYBEES: LTP=257.86 (Ticks=33) | GOLDBEES: LTP=115.93 (Ticks=40) | 1M Q=0
+2026-10-26 11:33:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:33:44 | NIFTYBEES: LTP=257.72 (Ticks=33) | GOLDBEES: LTP=115.93 (Ticks=39) | 1M Q=0
+2026-10-26 11:34:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:34:44 | NIFTYBEES: LTP=257.43 (Ticks=26) | GOLDBEES: LTP=115.93 (Ticks=90) | 1M Q=0
+2026-10-26 11:35:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:35:44 | NIFTYBEES: LTP=257.48 (Ticks=88) | GOLDBEES: LTP=115.95 (Ticks=80) | 1M Q=0
+2026-10-26 11:36:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:36:44 | NIFTYBEES: LTP=257.62 (Ticks=91) | GOLDBEES: LTP=115.98 (Ticks=35) | 1M Q=0
+2026-10-26 11:37:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:37:44 | NIFTYBEES: LTP=257.58 (Ticks=66) | GOLDBEES: LTP=115.95 (Ticks=30) | 1M Q=0
+2026-10-26 11:38:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:38:44 | NIFTYBEES: LTP=257.61 (Ticks=62) | GOLDBEES: LTP=115.92 (Ticks=43) | 1M Q=0
+2026-10-26 11:39:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:39:44 | NIFTYBEES: LTP=257.53 (Ticks=57) | GOLDBEES: LTP=115.92 (Ticks=38) | 1M Q=0
+2026-10-26 11:40:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:40:44 | NIFTYBEES: LTP=257.63 (Ticks=27) | GOLDBEES: LTP=115.96 (Ticks=33) | 1M Q=0
+2026-10-26 11:41:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:41:44 | NIFTYBEES: LTP=257.65 (Ticks=89) | GOLDBEES: LTP=115.93 (Ticks=29) | 1M Q=0
+2026-10-26 11:42:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:42:44 | NIFTYBEES: LTP=257.68 (Ticks=83) | GOLDBEES: LTP=115.90 (Ticks=79) | 1M Q=0
+2026-10-26 11:43:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:43:44 | NIFTYBEES: LTP=257.62 (Ticks=72) | GOLDBEES: LTP=115.90 (Ticks=71) | 1M Q=0
+2026-10-26 11:44:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:44:44 | NIFTYBEES: LTP=257.76 (Ticks=30) | GOLDBEES: LTP=115.90 (Ticks=77) | 1M Q=0
+2026-10-26 11:45:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:45:44 | NIFTYBEES: LTP=257.65 (Ticks=26) | GOLDBEES: LTP=115.88 (Ticks=39) | 1M Q=0
+2026-10-26 11:46:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:46:44 | NIFTYBEES: LTP=257.87 (Ticks=83) | GOLDBEES: LTP=115.88 (Ticks=31) | 1M Q=0
+2026-10-26 11:47:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:47:44 | NIFTYBEES: LTP=257.75 (Ticks=70) | GOLDBEES: LTP=115.81 (Ticks=60) | 1M Q=0
+2026-10-26 11:48:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:48:44 | NIFTYBEES: LTP=257.70 (Ticks=65) | GOLDBEES: LTP=115.80 (Ticks=65) | 1M Q=0
+2026-10-26 11:49:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:49:44 | NIFTYBEES: LTP=257.64 (Ticks=29) | GOLDBEES: LTP=115.80 (Ticks=68) | 1M Q=0
+2026-10-26 11:50:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:50:44 | NIFTYBEES: LTP=257.64 (Ticks=29) | GOLDBEES: LTP=115.77 (Ticks=29) | 1M Q=0
+2026-10-26 11:51:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:51:44 | NIFTYBEES: LTP=257.78 (Ticks=60) | GOLDBEES: LTP=115.80 (Ticks=29) | 1M Q=0
+2026-10-26 11:52:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:52:44 | NIFTYBEES: LTP=257.75 (Ticks=70) | GOLDBEES: LTP=115.80 (Ticks=28) | 1M Q=0
+2026-10-26 11:53:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:53:44 | NIFTYBEES: LTP=257.86 (Ticks=57) | GOLDBEES: LTP=115.80 (Ticks=41) | 1M Q=0
+2026-10-26 11:54:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:54:44 | NIFTYBEES: LTP=257.91 (Ticks=60) | GOLDBEES: LTP=115.80 (Ticks=33) | 1M Q=0
+2026-10-26 11:55:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:55:44 | NIFTYBEES: LTP=257.81 (Ticks=59) | GOLDBEES: LTP=115.78 (Ticks=38) | 1M Q=0
+2026-10-26 11:56:44 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:56:44 | NIFTYBEES: LTP=257.83 (Ticks=78) | GOLDBEES: LTP=115.76 (Ticks=36) | 1M Q=0
+2026-10-26 11:57:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:57:45 | NIFTYBEES: LTP=257.76 (Ticks=23) | GOLDBEES: LTP=115.78 (Ticks=32) | 1M Q=0
+2026-10-26 11:58:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:58:45 | NIFTYBEES: LTP=257.89 (Ticks=57) | GOLDBEES: LTP=115.77 (Ticks=33) | 1M Q=0
+2026-10-26 11:59:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 11:59:45 | NIFTYBEES: LTP=258.16 (Ticks=82) | GOLDBEES: LTP=115.76 (Ticks=30) | 1M Q=0
+2026-10-26 12:00:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:00:45 | NIFTYBEES: LTP=258.35 (Ticks=81) | GOLDBEES: LTP=115.77 (Ticks=25) | 1M Q=0
+2026-10-26 12:01:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:01:45 | NIFTYBEES: LTP=258.13 (Ticks=80) | GOLDBEES: LTP=115.75 (Ticks=25) | 1M Q=0
+2026-10-26 12:02:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:02:45 | NIFTYBEES: LTP=258.39 (Ticks=71) | GOLDBEES: LTP=115.73 (Ticks=34) | 1M Q=0
+2026-10-26 12:03:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:03:45 | NIFTYBEES: LTP=258.50 (Ticks=58) | GOLDBEES: LTP=115.73 (Ticks=26) | 1M Q=0
+2026-10-26 12:04:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:04:45 | NIFTYBEES: LTP=258.33 (Ticks=74) | GOLDBEES: LTP=115.73 (Ticks=36) | 1M Q=0
+2026-10-26 12:05:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:05:45 | NIFTYBEES: LTP=258.17 (Ticks=72) | GOLDBEES: LTP=115.74 (Ticks=37) | 1M Q=0
+2026-10-26 12:06:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:06:45 | NIFTYBEES: LTP=258.15 (Ticks=72) | GOLDBEES: LTP=115.74 (Ticks=33) | 1M Q=0
+2026-10-26 12:07:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:07:45 | NIFTYBEES: LTP=257.96 (Ticks=79) | GOLDBEES: LTP=115.75 (Ticks=32) | 1M Q=0
+2026-10-26 12:08:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:08:45 | NIFTYBEES: LTP=258.21 (Ticks=75) | GOLDBEES: LTP=115.74 (Ticks=37) | 1M Q=0
+2026-10-26 12:09:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:09:45 | NIFTYBEES: LTP=258.15 (Ticks=75) | GOLDBEES: LTP=115.75 (Ticks=35) | 1M Q=0
+2026-10-26 12:10:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:10:45 | NIFTYBEES: LTP=258.06 (Ticks=75) | GOLDBEES: LTP=115.75 (Ticks=40) | 1M Q=0
+2026-10-26 12:11:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:11:45 | NIFTYBEES: LTP=258.10 (Ticks=36) | GOLDBEES: LTP=115.77 (Ticks=46) | 1M Q=0
+2026-10-26 12:12:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:12:45 | NIFTYBEES: LTP=258.35 (Ticks=81) | GOLDBEES: LTP=115.77 (Ticks=29) | 1M Q=0
+2026-10-26 12:13:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:13:45 | NIFTYBEES: LTP=258.22 (Ticks=81) | GOLDBEES: LTP=115.80 (Ticks=33) | 1M Q=0
+2026-10-26 12:14:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:14:45 | NIFTYBEES: LTP=258.10 (Ticks=80) | GOLDBEES: LTP=115.77 (Ticks=31) | 1M Q=0
+2026-10-26 12:15:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:15:45 | NIFTYBEES: LTP=258.17 (Ticks=28) | GOLDBEES: LTP=115.79 (Ticks=36) | 1M Q=0
+2026-10-26 12:16:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:16:45 | NIFTYBEES: LTP=258.16 (Ticks=84) | GOLDBEES: LTP=115.80 (Ticks=38) | 1M Q=0
+2026-10-26 12:17:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:17:45 | NIFTYBEES: LTP=258.23 (Ticks=35) | GOLDBEES: LTP=115.82 (Ticks=32) | 1M Q=0
+2026-10-26 12:18:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:18:45 | NIFTYBEES: LTP=258.07 (Ticks=84) | GOLDBEES: LTP=115.80 (Ticks=44) | 1M Q=0
+2026-10-26 12:19:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:19:45 | NIFTYBEES: LTP=258.08 (Ticks=66) | GOLDBEES: LTP=115.77 (Ticks=35) | 1M Q=0
+2026-10-26 12:20:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:20:45 | NIFTYBEES: LTP=258.01 (Ticks=36) | GOLDBEES: LTP=115.78 (Ticks=38) | 1M Q=0
+2026-10-26 12:21:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:21:45 | NIFTYBEES: LTP=258.00 (Ticks=53) | GOLDBEES: LTP=115.80 (Ticks=45) | 1M Q=0
+2026-10-26 12:22:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:22:45 | NIFTYBEES: LTP=258.00 (Ticks=59) | GOLDBEES: LTP=115.81 (Ticks=38) | 1M Q=0
+2026-10-26 12:23:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:23:45 | NIFTYBEES: LTP=258.19 (Ticks=82) | GOLDBEES: LTP=115.82 (Ticks=38) | 1M Q=0
+2026-10-26 12:24:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:24:45 | NIFTYBEES: LTP=258.19 (Ticks=80) | GOLDBEES: LTP=115.79 (Ticks=41) | 1M Q=0
+2026-10-26 12:25:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:25:45 | NIFTYBEES: LTP=258.14 (Ticks=86) | GOLDBEES: LTP=115.79 (Ticks=44) | 1M Q=0
+2026-10-26 12:26:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:26:45 | NIFTYBEES: LTP=258.13 (Ticks=74) | GOLDBEES: LTP=115.76 (Ticks=38) | 1M Q=0
+2026-10-26 12:27:45 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:27:45 | NIFTYBEES: LTP=258.10 (Ticks=73) | GOLDBEES: LTP=115.75 (Ticks=76) | 1M Q=0
+2026-10-26 12:28:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:28:46 | NIFTYBEES: LTP=258.28 (Ticks=86) | GOLDBEES: LTP=115.77 (Ticks=38) | 1M Q=0
+2026-10-26 12:29:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:29:46 | NIFTYBEES: LTP=258.38 (Ticks=84) | GOLDBEES: LTP=115.73 (Ticks=37) | 1M Q=0
+2026-10-26 12:30:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:30:46 | NIFTYBEES: LTP=258.40 (Ticks=78) | GOLDBEES: LTP=115.76 (Ticks=38) | 1M Q=0
+2026-10-26 12:31:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:31:46 | NIFTYBEES: LTP=258.50 (Ticks=83) | GOLDBEES: LTP=115.78 (Ticks=38) | 1M Q=0
+2026-10-26 12:32:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:32:46 | NIFTYBEES: LTP=258.50 (Ticks=82) | GOLDBEES: LTP=115.78 (Ticks=93) | 1M Q=0
+2026-10-26 12:33:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:33:46 | NIFTYBEES: LTP=258.42 (Ticks=87) | GOLDBEES: LTP=115.77 (Ticks=73) | 1M Q=0
+2026-10-26 12:34:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:34:46 | NIFTYBEES: LTP=258.47 (Ticks=82) | GOLDBEES: LTP=115.81 (Ticks=89) | 1M Q=0
+2026-10-26 12:35:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:35:46 | NIFTYBEES: LTP=258.47 (Ticks=95) | GOLDBEES: LTP=115.83 (Ticks=93) | 1M Q=0
+2026-10-26 12:36:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:36:46 | NIFTYBEES: LTP=258.42 (Ticks=84) | GOLDBEES: LTP=115.85 (Ticks=37) | 1M Q=0
+2026-10-26 12:37:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:37:46 | NIFTYBEES: LTP=258.34 (Ticks=95) | GOLDBEES: LTP=115.83 (Ticks=31) | 1M Q=0
+2026-10-26 12:38:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:38:46 | NIFTYBEES: LTP=258.25 (Ticks=85) | GOLDBEES: LTP=115.82 (Ticks=32) | 1M Q=0
+2026-10-26 12:39:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:39:46 | NIFTYBEES: LTP=258.15 (Ticks=74) | GOLDBEES: LTP=115.82 (Ticks=34) | 1M Q=0
+2026-10-26 12:40:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:40:46 | NIFTYBEES: LTP=258.18 (Ticks=74) | GOLDBEES: LTP=115.79 (Ticks=39) | 1M Q=0
+2026-10-26 12:41:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:41:46 | NIFTYBEES: LTP=258.08 (Ticks=85) | GOLDBEES: LTP=115.80 (Ticks=36) | 1M Q=0
+2026-10-26 12:42:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:42:46 | NIFTYBEES: LTP=258.06 (Ticks=85) | GOLDBEES: LTP=115.79 (Ticks=38) | 1M Q=0
+2026-10-26 12:43:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:43:46 | NIFTYBEES: LTP=257.98 (Ticks=89) | GOLDBEES: LTP=115.77 (Ticks=34) | 1M Q=0
+2026-10-26 12:44:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:44:46 | NIFTYBEES: LTP=257.87 (Ticks=83) | GOLDBEES: LTP=115.74 (Ticks=41) | 1M Q=0
+2026-10-26 12:45:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:45:46 | NIFTYBEES: LTP=257.91 (Ticks=90) | GOLDBEES: LTP=115.67 (Ticks=41) | 1M Q=0
+2026-10-26 12:46:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:46:46 | NIFTYBEES: LTP=257.82 (Ticks=81) | GOLDBEES: LTP=115.70 (Ticks=39) | 1M Q=0
+2026-10-26 12:47:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:47:46 | NIFTYBEES: LTP=257.88 (Ticks=81) | GOLDBEES: LTP=115.72 (Ticks=43) | 1M Q=0
+2026-10-26 12:48:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:48:46 | NIFTYBEES: LTP=257.92 (Ticks=87) | GOLDBEES: LTP=115.72 (Ticks=37) | 1M Q=0
+2026-10-26 12:49:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:49:46 | NIFTYBEES: LTP=257.90 (Ticks=76) | GOLDBEES: LTP=115.70 (Ticks=35) | 1M Q=0
+2026-10-26 12:50:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:50:46 | NIFTYBEES: LTP=257.89 (Ticks=80) | GOLDBEES: LTP=115.78 (Ticks=41) | 1M Q=0
+2026-10-26 12:51:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:51:46 | NIFTYBEES: LTP=257.89 (Ticks=77) | GOLDBEES: LTP=115.78 (Ticks=31) | 1M Q=0
+2026-10-26 12:52:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:52:46 | NIFTYBEES: LTP=257.80 (Ticks=83) | GOLDBEES: LTP=115.77 (Ticks=34) | 1M Q=0
+2026-10-26 12:53:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:53:46 | NIFTYBEES: LTP=257.90 (Ticks=76) | GOLDBEES: LTP=115.75 (Ticks=32) | 1M Q=0
+2026-10-26 12:54:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:54:46 | NIFTYBEES: LTP=257.90 (Ticks=84) | GOLDBEES: LTP=115.76 (Ticks=37) | 1M Q=0
+2026-10-26 12:55:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:55:46 | NIFTYBEES: LTP=257.84 (Ticks=78) | GOLDBEES: LTP=115.78 (Ticks=34) | 1M Q=0
+2026-10-26 12:56:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:56:46 | NIFTYBEES: LTP=257.87 (Ticks=65) | GOLDBEES: LTP=115.78 (Ticks=37) | 1M Q=0
+2026-10-26 12:57:46 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:57:46 | NIFTYBEES: LTP=257.98 (Ticks=66) | GOLDBEES: LTP=115.83 (Ticks=25) | 1M Q=0
+2026-10-26 12:58:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:58:47 | NIFTYBEES: LTP=257.99 (Ticks=77) | GOLDBEES: LTP=115.81 (Ticks=36) | 1M Q=0
+2026-10-26 12:59:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 12:59:47 | NIFTYBEES: LTP=258.00 (Ticks=85) | GOLDBEES: LTP=115.79 (Ticks=25) | 1M Q=0
+2026-10-26 13:00:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:00:47 | NIFTYBEES: LTP=258.13 (Ticks=84) | GOLDBEES: LTP=115.82 (Ticks=34) | 1M Q=0
+2026-10-26 13:01:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:01:47 | NIFTYBEES: LTP=258.29 (Ticks=71) | GOLDBEES: LTP=115.82 (Ticks=40) | 1M Q=0
+2026-10-26 13:02:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:02:47 | NIFTYBEES: LTP=258.39 (Ticks=86) | GOLDBEES: LTP=115.85 (Ticks=31) | 1M Q=0
+2026-10-26 13:03:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:03:47 | NIFTYBEES: LTP=258.31 (Ticks=74) | GOLDBEES: LTP=115.85 (Ticks=30) | 1M Q=0
+2026-10-26 13:04:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:04:47 | NIFTYBEES: LTP=258.20 (Ticks=76) | GOLDBEES: LTP=115.84 (Ticks=33) | 1M Q=0
+2026-10-26 13:05:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:05:47 | NIFTYBEES: LTP=258.06 (Ticks=80) | GOLDBEES: LTP=115.84 (Ticks=42) | 1M Q=0
+2026-10-26 13:06:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:06:47 | NIFTYBEES: LTP=258.09 (Ticks=82) | GOLDBEES: LTP=115.84 (Ticks=32) | 1M Q=0
+2026-10-26 13:07:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:07:47 | NIFTYBEES: LTP=258.07 (Ticks=77) | GOLDBEES: LTP=115.84 (Ticks=23) | 1M Q=0
+2026-10-26 13:08:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:08:47 | NIFTYBEES: LTP=258.06 (Ticks=80) | GOLDBEES: LTP=115.83 (Ticks=29) | 1M Q=0
+2026-10-26 13:09:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:09:47 | NIFTYBEES: LTP=258.22 (Ticks=76) | GOLDBEES: LTP=115.84 (Ticks=31) | 1M Q=0
+2026-10-26 13:10:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:10:47 | NIFTYBEES: LTP=258.24 (Ticks=79) | GOLDBEES: LTP=115.83 (Ticks=28) | 1M Q=0
+2026-10-26 13:11:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:11:47 | NIFTYBEES: LTP=258.27 (Ticks=77) | GOLDBEES: LTP=115.81 (Ticks=29) | 1M Q=0
+2026-10-26 13:12:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:12:47 | NIFTYBEES: LTP=258.29 (Ticks=87) | GOLDBEES: LTP=115.80 (Ticks=32) | 1M Q=0
+2026-10-26 13:13:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:13:47 | NIFTYBEES: LTP=258.33 (Ticks=84) | GOLDBEES: LTP=115.79 (Ticks=76) | 1M Q=0
+2026-10-26 13:14:47 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:14:47 | NIFTYBEES: LTP=258.22 (Ticks=69) | GOLDBEES: LTP=115.79 (Ticks=35) | 1M Q=0
+2026-10-26 13:15:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 13:15:01 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 13:15:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:15:48 | NIFTYBEES: LTP=258.38 (Ticks=79) | GOLDBEES: LTP=115.81 (Ticks=36) | 1M Q=0
+2026-10-26 13:16:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:16:48 | NIFTYBEES: LTP=258.35 (Ticks=80) | GOLDBEES: LTP=115.83 (Ticks=67) | 1M Q=0
+2026-10-26 13:17:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:17:48 | NIFTYBEES: LTP=258.32 (Ticks=76) | GOLDBEES: LTP=115.83 (Ticks=82) | 1M Q=0
+2026-10-26 13:18:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:18:48 | NIFTYBEES: LTP=258.39 (Ticks=39) | GOLDBEES: LTP=115.82 (Ticks=72) | 1M Q=0
+2026-10-26 13:19:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:19:48 | NIFTYBEES: LTP=258.58 (Ticks=36) | GOLDBEES: LTP=115.83 (Ticks=77) | 1M Q=0
+2026-10-26 13:20:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:20:48 | NIFTYBEES: LTP=258.70 (Ticks=92) | GOLDBEES: LTP=115.83 (Ticks=35) | 1M Q=0
+2026-10-26 13:21:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:21:48 | NIFTYBEES: LTP=258.80 (Ticks=95) | GOLDBEES: LTP=115.84 (Ticks=31) | 1M Q=0
+2026-10-26 13:22:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:22:48 | NIFTYBEES: LTP=258.60 (Ticks=73) | GOLDBEES: LTP=115.77 (Ticks=88) | 1M Q=0
+2026-10-26 13:23:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:23:48 | NIFTYBEES: LTP=258.72 (Ticks=74) | GOLDBEES: LTP=115.79 (Ticks=36) | 1M Q=0
+2026-10-26 13:24:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:24:48 | NIFTYBEES: LTP=258.75 (Ticks=81) | GOLDBEES: LTP=115.79 (Ticks=48) | 1M Q=0
+2026-10-26 13:25:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:25:48 | NIFTYBEES: LTP=258.83 (Ticks=62) | GOLDBEES: LTP=115.80 (Ticks=39) | 1M Q=0
+2026-10-26 13:26:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:26:48 | NIFTYBEES: LTP=258.82 (Ticks=94) | GOLDBEES: LTP=115.88 (Ticks=37) | 1M Q=0
+2026-10-26 13:27:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:27:48 | NIFTYBEES: LTP=258.80 (Ticks=77) | GOLDBEES: LTP=115.89 (Ticks=42) | 1M Q=0
+2026-10-26 13:28:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:28:48 | NIFTYBEES: LTP=258.75 (Ticks=80) | GOLDBEES: LTP=115.90 (Ticks=42) | 1M Q=0
+2026-10-26 13:29:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:29:48 | NIFTYBEES: LTP=258.72 (Ticks=81) | GOLDBEES: LTP=115.94 (Ticks=39) | 1M Q=0
+2026-10-26 13:30:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:30:48 | NIFTYBEES: LTP=258.72 (Ticks=80) | GOLDBEES: LTP=115.97 (Ticks=40) | 1M Q=0
+2026-10-26 13:31:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:31:48 | NIFTYBEES: LTP=258.78 (Ticks=92) | GOLDBEES: LTP=116.00 (Ticks=44) | 1M Q=0
+2026-10-26 13:32:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:32:48 | NIFTYBEES: LTP=258.75 (Ticks=82) | GOLDBEES: LTP=116.00 (Ticks=43) | 1M Q=0
+2026-10-26 13:33:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:33:48 | NIFTYBEES: LTP=258.59 (Ticks=87) | GOLDBEES: LTP=116.00 (Ticks=40) | 1M Q=0
+2026-10-26 13:34:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:34:48 | NIFTYBEES: LTP=258.80 (Ticks=79) | GOLDBEES: LTP=116.00 (Ticks=42) | 1M Q=0
+2026-10-26 13:35:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:35:48 | NIFTYBEES: LTP=258.74 (Ticks=83) | GOLDBEES: LTP=116.01 (Ticks=38) | 1M Q=0
+2026-10-26 13:36:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:36:48 | NIFTYBEES: LTP=258.80 (Ticks=88) | GOLDBEES: LTP=116.07 (Ticks=36) | 1M Q=0
+2026-10-26 13:37:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:37:48 | NIFTYBEES: LTP=258.96 (Ticks=78) | GOLDBEES: LTP=116.09 (Ticks=39) | 1M Q=0
+2026-10-26 13:38:48 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:38:48 | NIFTYBEES: LTP=258.74 (Ticks=79) | GOLDBEES: LTP=116.09 (Ticks=37) | 1M Q=0
+2026-10-26 13:39:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:39:49 | NIFTYBEES: LTP=258.90 (Ticks=72) | GOLDBEES: LTP=116.09 (Ticks=38) | 1M Q=0
+2026-10-26 13:40:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:40:49 | NIFTYBEES: LTP=258.89 (Ticks=89) | GOLDBEES: LTP=116.04 (Ticks=37) | 1M Q=0
+2026-10-26 13:41:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:41:49 | NIFTYBEES: LTP=258.77 (Ticks=82) | GOLDBEES: LTP=116.02 (Ticks=38) | 1M Q=0
+2026-10-26 13:42:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:42:49 | NIFTYBEES: LTP=258.71 (Ticks=84) | GOLDBEES: LTP=116.04 (Ticks=30) | 1M Q=0
+2026-10-26 13:43:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:43:49 | NIFTYBEES: LTP=258.62 (Ticks=87) | GOLDBEES: LTP=116.03 (Ticks=65) | 1M Q=0
+2026-10-26 13:44:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:44:49 | NIFTYBEES: LTP=258.74 (Ticks=87) | GOLDBEES: LTP=116.05 (Ticks=44) | 1M Q=0
+2026-10-26 13:45:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:45:49 | NIFTYBEES: LTP=258.85 (Ticks=86) | GOLDBEES: LTP=116.10 (Ticks=31) | 1M Q=0
+2026-10-26 13:46:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:46:49 | NIFTYBEES: LTP=258.85 (Ticks=77) | GOLDBEES: LTP=116.06 (Ticks=38) | 1M Q=0
+2026-10-26 13:47:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:47:49 | NIFTYBEES: LTP=258.96 (Ticks=75) | GOLDBEES: LTP=116.15 (Ticks=37) | 1M Q=0
+2026-10-26 13:48:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:48:49 | NIFTYBEES: LTP=258.92 (Ticks=30) | GOLDBEES: LTP=116.11 (Ticks=38) | 1M Q=0
+2026-10-26 13:49:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:49:49 | NIFTYBEES: LTP=258.71 (Ticks=26) | GOLDBEES: LTP=116.10 (Ticks=35) | 1M Q=0
+2026-10-26 13:50:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:50:49 | NIFTYBEES: LTP=258.66 (Ticks=89) | GOLDBEES: LTP=116.10 (Ticks=34) | 1M Q=0
+2026-10-26 13:51:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:51:49 | NIFTYBEES: LTP=258.78 (Ticks=86) | GOLDBEES: LTP=116.13 (Ticks=36) | 1M Q=0
+2026-10-26 13:52:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:52:49 | NIFTYBEES: LTP=258.82 (Ticks=65) | GOLDBEES: LTP=116.12 (Ticks=63) | 1M Q=0
+2026-10-26 13:53:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:53:49 | NIFTYBEES: LTP=258.86 (Ticks=80) | GOLDBEES: LTP=116.14 (Ticks=35) | 1M Q=0
+2026-10-26 13:54:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:54:49 | NIFTYBEES: LTP=258.77 (Ticks=81) | GOLDBEES: LTP=116.18 (Ticks=33) | 1M Q=0
+2026-10-26 13:55:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:55:49 | NIFTYBEES: LTP=258.71 (Ticks=95) | GOLDBEES: LTP=116.14 (Ticks=34) | 1M Q=0
+2026-10-26 13:56:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:56:49 | NIFTYBEES: LTP=258.62 (Ticks=80) | GOLDBEES: LTP=116.13 (Ticks=31) | 1M Q=0
+2026-10-26 13:57:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:57:49 | NIFTYBEES: LTP=258.68 (Ticks=93) | GOLDBEES: LTP=116.14 (Ticks=77) | 1M Q=0
+2026-10-26 13:58:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:58:49 | NIFTYBEES: LTP=258.67 (Ticks=92) | GOLDBEES: LTP=116.11 (Ticks=87) | 1M Q=0
+2026-10-26 13:59:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 13:59:49 | NIFTYBEES: LTP=258.55 (Ticks=84) | GOLDBEES: LTP=116.10 (Ticks=87) | 1M Q=0
+2026-10-26 14:00:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:00:49 | NIFTYBEES: LTP=258.69 (Ticks=85) | GOLDBEES: LTP=116.10 (Ticks=36) | 1M Q=0
+2026-10-26 14:01:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:01:49 | NIFTYBEES: LTP=258.61 (Ticks=94) | GOLDBEES: LTP=116.09 (Ticks=38) | 1M Q=0
+2026-10-26 14:02:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:02:49 | NIFTYBEES: LTP=258.70 (Ticks=95) | GOLDBEES: LTP=116.10 (Ticks=46) | 1M Q=0
+2026-10-26 14:03:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:03:49 | NIFTYBEES: LTP=258.84 (Ticks=88) | GOLDBEES: LTP=116.10 (Ticks=37) | 1M Q=0
+2026-10-26 14:04:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:04:49 | NIFTYBEES: LTP=258.92 (Ticks=94) | GOLDBEES: LTP=116.10 (Ticks=38) | 1M Q=0
+2026-10-26 14:05:49 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:05:49 | NIFTYBEES: LTP=258.90 (Ticks=96) | GOLDBEES: LTP=116.11 (Ticks=34) | 1M Q=0
+2026-10-26 14:06:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:06:50 | NIFTYBEES: LTP=258.90 (Ticks=74) | GOLDBEES: LTP=116.14 (Ticks=37) | 1M Q=0
+2026-10-26 14:07:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:07:50 | NIFTYBEES: LTP=258.90 (Ticks=33) | GOLDBEES: LTP=116.16 (Ticks=36) | 1M Q=0
+2026-10-26 14:08:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:08:50 | NIFTYBEES: LTP=259.08 (Ticks=37) | GOLDBEES: LTP=116.15 (Ticks=30) | 1M Q=0
+2026-10-26 14:09:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:09:50 | NIFTYBEES: LTP=259.34 (Ticks=92) | GOLDBEES: LTP=116.15 (Ticks=70) | 1M Q=0
+2026-10-26 14:10:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:10:50 | NIFTYBEES: LTP=259.26 (Ticks=94) | GOLDBEES: LTP=116.15 (Ticks=37) | 1M Q=0
+2026-10-26 14:11:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:11:50 | NIFTYBEES: LTP=259.23 (Ticks=103) | GOLDBEES: LTP=116.17 (Ticks=36) | 1M Q=0
+2026-10-26 14:12:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:12:50 | NIFTYBEES: LTP=259.26 (Ticks=84) | GOLDBEES: LTP=116.17 (Ticks=34) | 1M Q=0
+2026-10-26 14:13:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:13:50 | NIFTYBEES: LTP=259.30 (Ticks=36) | GOLDBEES: LTP=116.15 (Ticks=39) | 1M Q=0
+2026-10-26 14:14:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:14:50 | NIFTYBEES: LTP=259.36 (Ticks=100) | GOLDBEES: LTP=116.12 (Ticks=32) | 1M Q=0
+2026-10-26 14:15:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:15:50 | NIFTYBEES: LTP=259.31 (Ticks=102) | GOLDBEES: LTP=116.11 (Ticks=33) | 1M Q=0
+2026-10-26 14:16:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:16:50 | NIFTYBEES: LTP=259.16 (Ticks=60) | GOLDBEES: LTP=116.11 (Ticks=32) | 1M Q=0
+2026-10-26 14:17:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:17:50 | NIFTYBEES: LTP=259.09 (Ticks=83) | GOLDBEES: LTP=116.15 (Ticks=35) | 1M Q=0
+2026-10-26 14:18:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:18:50 | NIFTYBEES: LTP=259.08 (Ticks=89) | GOLDBEES: LTP=116.17 (Ticks=37) | 1M Q=0
+2026-10-26 14:19:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:19:50 | NIFTYBEES: LTP=259.06 (Ticks=28) | GOLDBEES: LTP=116.17 (Ticks=72) | 1M Q=0
+2026-10-26 14:20:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:20:50 | NIFTYBEES: LTP=259.03 (Ticks=67) | GOLDBEES: LTP=116.18 (Ticks=36) | 1M Q=0
+2026-10-26 14:21:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:21:50 | NIFTYBEES: LTP=259.10 (Ticks=38) | GOLDBEES: LTP=116.22 (Ticks=33) | 1M Q=0
+2026-10-26 14:22:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:22:50 | NIFTYBEES: LTP=259.15 (Ticks=36) | GOLDBEES: LTP=116.22 (Ticks=39) | 1M Q=0
+2026-10-26 14:23:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:23:50 | NIFTYBEES: LTP=259.08 (Ticks=35) | GOLDBEES: LTP=116.23 (Ticks=35) | 1M Q=0
+2026-10-26 14:24:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:24:50 | NIFTYBEES: LTP=259.05 (Ticks=32) | GOLDBEES: LTP=116.29 (Ticks=40) | 1M Q=0
+2026-10-26 14:25:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:25:50 | NIFTYBEES: LTP=259.15 (Ticks=27) | GOLDBEES: LTP=116.27 (Ticks=34) | 1M Q=0
+2026-10-26 14:26:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:26:50 | NIFTYBEES: LTP=259.01 (Ticks=29) | GOLDBEES: LTP=116.21 (Ticks=30) | 1M Q=0
+2026-10-26 14:27:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:27:50 | NIFTYBEES: LTP=259.10 (Ticks=77) | GOLDBEES: LTP=116.23 (Ticks=26) | 1M Q=0
+2026-10-26 14:28:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:28:50 | NIFTYBEES: LTP=259.03 (Ticks=72) | GOLDBEES: LTP=116.18 (Ticks=28) | 1M Q=0
+2026-10-26 14:29:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:29:50 | NIFTYBEES: LTP=259.10 (Ticks=83) | GOLDBEES: LTP=116.16 (Ticks=34) | 1M Q=0
+2026-10-26 14:30:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:30:50 | NIFTYBEES: LTP=259.10 (Ticks=28) | GOLDBEES: LTP=116.18 (Ticks=91) | 1M Q=0
+2026-10-26 14:31:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:31:50 | NIFTYBEES: LTP=259.21 (Ticks=67) | GOLDBEES: LTP=116.16 (Ticks=79) | 1M Q=0
+2026-10-26 14:32:50 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:32:50 | NIFTYBEES: LTP=259.23 (Ticks=86) | GOLDBEES: LTP=116.18 (Ticks=30) | 1M Q=0
+2026-10-26 14:33:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:33:51 | NIFTYBEES: LTP=259.31 (Ticks=31) | GOLDBEES: LTP=116.14 (Ticks=33) | 1M Q=0
+2026-10-26 14:34:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:34:51 | NIFTYBEES: LTP=259.28 (Ticks=31) | GOLDBEES: LTP=116.14 (Ticks=94) | 1M Q=0
+2026-10-26 14:35:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:35:51 | NIFTYBEES: LTP=259.30 (Ticks=56) | GOLDBEES: LTP=116.14 (Ticks=69) | 1M Q=0
+2026-10-26 14:36:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:36:51 | NIFTYBEES: LTP=259.21 (Ticks=24) | GOLDBEES: LTP=116.15 (Ticks=65) | 1M Q=0
+2026-10-26 14:37:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:37:51 | NIFTYBEES: LTP=259.06 (Ticks=30) | GOLDBEES: LTP=116.15 (Ticks=31) | 1M Q=0
+2026-10-26 14:38:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:38:51 | NIFTYBEES: LTP=259.10 (Ticks=25) | GOLDBEES: LTP=116.15 (Ticks=98) | 1M Q=0
+2026-10-26 14:39:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:39:51 | NIFTYBEES: LTP=259.20 (Ticks=24) | GOLDBEES: LTP=116.13 (Ticks=92) | 1M Q=0
+2026-10-26 14:40:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:40:51 | NIFTYBEES: LTP=259.25 (Ticks=25) | GOLDBEES: LTP=116.12 (Ticks=84) | 1M Q=0
+2026-10-26 14:41:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:41:51 | NIFTYBEES: LTP=259.20 (Ticks=28) | GOLDBEES: LTP=116.12 (Ticks=30) | 1M Q=0
+2026-10-26 14:42:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:42:51 | NIFTYBEES: LTP=259.30 (Ticks=19) | GOLDBEES: LTP=116.12 (Ticks=78) | 1M Q=0
+2026-10-26 14:43:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:43:51 | NIFTYBEES: LTP=259.25 (Ticks=23) | GOLDBEES: LTP=116.10 (Ticks=89) | 1M Q=0
+2026-10-26 14:44:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:44:51 | NIFTYBEES: LTP=259.20 (Ticks=26) | GOLDBEES: LTP=116.08 (Ticks=87) | 1M Q=0
+2026-10-26 14:45:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:45:51 | NIFTYBEES: LTP=259.23 (Ticks=21) | GOLDBEES: LTP=116.08 (Ticks=65) | 1M Q=0
+2026-10-26 14:46:51 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:46:51 | NIFTYBEES: LTP=259.29 (Ticks=27) | GOLDBEES: LTP=116.08 (Ticks=30) | 1M Q=0
+2026-10-26 14:47:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:47:52 | NIFTYBEES: LTP=259.39 (Ticks=28) | GOLDBEES: LTP=116.08 (Ticks=33) | 1M Q=0
+2026-10-26 14:48:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:48:52 | NIFTYBEES: LTP=259.39 (Ticks=32) | GOLDBEES: LTP=116.06 (Ticks=32) | 1M Q=0
+2026-10-26 14:49:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:49:52 | NIFTYBEES: LTP=259.39 (Ticks=27) | GOLDBEES: LTP=116.05 (Ticks=29) | 1M Q=0
+2026-10-26 14:50:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:50:52 | NIFTYBEES: LTP=259.33 (Ticks=21) | GOLDBEES: LTP=116.06 (Ticks=27) | 1M Q=0
+2026-10-26 14:51:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:51:52 | NIFTYBEES: LTP=259.32 (Ticks=28) | GOLDBEES: LTP=116.07 (Ticks=32) | 1M Q=0
+2026-10-26 14:52:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:52:52 | NIFTYBEES: LTP=259.34 (Ticks=18) | GOLDBEES: LTP=116.07 (Ticks=28) | 1M Q=0
+2026-10-26 14:53:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:53:52 | NIFTYBEES: LTP=259.33 (Ticks=23) | GOLDBEES: LTP=116.07 (Ticks=81) | 1M Q=0
+2026-10-26 14:54:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:54:52 | NIFTYBEES: LTP=259.35 (Ticks=27) | GOLDBEES: LTP=116.09 (Ticks=69) | 1M Q=0
+2026-10-26 14:55:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:55:52 | NIFTYBEES: LTP=259.36 (Ticks=24) | GOLDBEES: LTP=116.10 (Ticks=28) | 1M Q=0
+2026-10-26 14:56:52 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:56:52 | NIFTYBEES: LTP=259.37 (Ticks=24) | GOLDBEES: LTP=116.14 (Ticks=34) | 1M Q=0
+2026-10-26 14:57:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:57:53 | NIFTYBEES: LTP=259.40 (Ticks=21) | GOLDBEES: LTP=116.13 (Ticks=35) | 1M Q=0
+2026-10-26 14:58:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:58:53 | NIFTYBEES: LTP=259.40 (Ticks=28) | GOLDBEES: LTP=116.14 (Ticks=100) | 1M Q=0
+2026-10-26 14:59:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 14:59:53 | NIFTYBEES: LTP=259.39 (Ticks=23) | GOLDBEES: LTP=116.14 (Ticks=107) | 1M Q=0
+2026-10-26 15:00:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:00:53 | NIFTYBEES: LTP=259.24 (Ticks=22) | GOLDBEES: LTP=116.16 (Ticks=120) | 1M Q=0
+2026-10-26 15:01:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:01:53 | NIFTYBEES: LTP=259.26 (Ticks=68) | GOLDBEES: LTP=116.17 (Ticks=115) | 1M Q=0
+2026-10-26 15:02:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:02:53 | NIFTYBEES: LTP=259.32 (Ticks=98) | GOLDBEES: LTP=116.15 (Ticks=81) | 1M Q=0
+2026-10-26 15:03:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:03:53 | NIFTYBEES: LTP=259.25 (Ticks=26) | GOLDBEES: LTP=116.18 (Ticks=28) | 1M Q=0
+2026-10-26 15:04:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:04:53 | NIFTYBEES: LTP=259.22 (Ticks=23) | GOLDBEES: LTP=116.15 (Ticks=27) | 1M Q=0
+2026-10-26 15:05:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:05:53 | NIFTYBEES: LTP=259.20 (Ticks=25) | GOLDBEES: LTP=116.17 (Ticks=24) | 1M Q=0
+2026-10-26 15:06:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:06:53 | NIFTYBEES: LTP=259.29 (Ticks=26) | GOLDBEES: LTP=116.18 (Ticks=26) | 1M Q=0
+2026-10-26 15:07:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:07:53 | NIFTYBEES: LTP=259.21 (Ticks=24) | GOLDBEES: LTP=116.17 (Ticks=31) | 1M Q=0
+2026-10-26 15:08:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:08:53 | NIFTYBEES: LTP=259.35 (Ticks=26) | GOLDBEES: LTP=116.14 (Ticks=94) | 1M Q=0
+2026-10-26 15:09:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:09:53 | NIFTYBEES: LTP=259.40 (Ticks=27) | GOLDBEES: LTP=116.15 (Ticks=70) | 1M Q=0
+2026-10-26 15:10:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:10:53 | NIFTYBEES: LTP=259.25 (Ticks=21) | GOLDBEES: LTP=116.15 (Ticks=24) | 1M Q=0
+2026-10-26 15:11:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:11:53 | NIFTYBEES: LTP=259.38 (Ticks=24) | GOLDBEES: LTP=116.16 (Ticks=27) | 1M Q=0
+2026-10-26 15:12:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:12:53 | NIFTYBEES: LTP=259.34 (Ticks=22) | GOLDBEES: LTP=116.16 (Ticks=25) | 1M Q=0
+2026-10-26 15:13:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:13:53 | NIFTYBEES: LTP=259.30 (Ticks=19) | GOLDBEES: LTP=116.15 (Ticks=23) | 1M Q=0
+2026-10-26 15:14:53 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:14:53 | NIFTYBEES: LTP=259.45 (Ticks=26) | GOLDBEES: LTP=116.19 (Ticks=30) | 1M Q=0
+2026-10-26 15:15:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:15:54 | NIFTYBEES: LTP=259.45 (Ticks=32) | GOLDBEES: LTP=116.19 (Ticks=85) | 1M Q=0
+2026-10-26 15:16:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:16:54 | NIFTYBEES: LTP=259.43 (Ticks=76) | GOLDBEES: LTP=116.20 (Ticks=45) | 1M Q=0
+2026-10-26 15:17:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:17:54 | NIFTYBEES: LTP=259.40 (Ticks=48) | GOLDBEES: LTP=116.18 (Ticks=39) | 1M Q=0
+2026-10-26 15:18:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:18:54 | NIFTYBEES: LTP=259.50 (Ticks=37) | GOLDBEES: LTP=116.14 (Ticks=45) | 1M Q=0
+2026-10-26 15:19:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:19:54 | NIFTYBEES: LTP=259.40 (Ticks=35) | GOLDBEES: LTP=116.11 (Ticks=44) | 1M Q=0
+2026-10-26 15:20:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:20:54 | NIFTYBEES: LTP=259.50 (Ticks=30) | GOLDBEES: LTP=116.13 (Ticks=30) | 1M Q=0
+2026-10-26 15:21:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:21:54 | NIFTYBEES: LTP=259.50 (Ticks=34) | GOLDBEES: LTP=116.13 (Ticks=33) | 1M Q=0
+2026-10-26 15:22:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:22:54 | NIFTYBEES: LTP=259.50 (Ticks=28) | GOLDBEES: LTP=116.13 (Ticks=36) | 1M Q=0
+2026-10-26 15:23:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:23:54 | NIFTYBEES: LTP=259.55 (Ticks=27) | GOLDBEES: LTP=116.09 (Ticks=39) | 1M Q=0
+2026-10-26 15:24:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:24:54 | NIFTYBEES: LTP=259.54 (Ticks=25) | GOLDBEES: LTP=116.08 (Ticks=106) | 1M Q=0
+2026-10-26 15:25:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:25:54 | NIFTYBEES: LTP=259.54 (Ticks=23) | GOLDBEES: LTP=116.05 (Ticks=112) | 1M Q=0
+2026-10-26 15:26:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:26:54 | NIFTYBEES: LTP=259.75 (Ticks=26) | GOLDBEES: LTP=116.06 (Ticks=80) | 1M Q=0
+2026-10-26 15:27:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:27:54 | NIFTYBEES: LTP=259.60 (Ticks=27) | GOLDBEES: LTP=116.05 (Ticks=28) | 1M Q=0
+2026-10-26 15:28:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:28:54 | NIFTYBEES: LTP=259.60 (Ticks=25) | GOLDBEES: LTP=116.04 (Ticks=34) | 1M Q=0
+2026-10-26 15:29:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:29:54 | NIFTYBEES: LTP=259.50 (Ticks=35) | GOLDBEES: LTP=116.10 (Ticks=109) | 1M Q=0
+2026-10-26 15:30:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:30:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:30:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:30:54 | NIFTYBEES: LTP=259.40 (Ticks=2) | GOLDBEES: LTP=116.10 (Ticks=2) | 1M Q=0
+2026-10-26 15:31:17 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:31:17 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:31:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:31:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:32:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:32:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:33:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:33:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:34:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:34:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:35:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:35:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:36:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:36:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:37:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:37:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:38:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:38:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:39:54 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:39:54 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:40:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:40:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:41:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:41:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:42:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:42:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:43:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:43:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:44:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:44:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:45:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:45:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:46:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:46:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:47:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:47:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:48:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:48:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:49:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:49:55 | NIFTYBEES: LTP=259.40 (Ticks=1) | GOLDBEES: LTP=116.13 (Ticks=1) | 1M Q=0
+2026-10-26 15:50:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:50:04 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:50:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:50:55 | NIFTYBEES: LTP=259.40 (Ticks=7) | GOLDBEES: LTP=116.13 (Ticks=7) | 1M Q=0
+2026-10-26 15:51:01 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:51:09 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:51:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:51:55 | NIFTYBEES: LTP=259.40 (Ticks=2) | GOLDBEES: LTP=116.13 (Ticks=9) | 1M Q=0
+2026-10-26 15:52:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:52:20 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:52:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:52:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=13) | 1M Q=0
+2026-10-26 15:53:10 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:53:34 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:53:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:53:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=2) | 1M Q=0
+2026-10-26 15:54:15 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:54:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:54:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=4) | 1M Q=0
+2026-10-26 15:55:02 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:55:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:55:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=17) | 1M Q=0
+2026-10-26 15:56:00 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:56:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:56:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=6) | 1M Q=0
+2026-10-26 15:57:02 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:57:36 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:57:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:57:55 | NIFTYBEES: LTP=259.40 (Ticks=2) | GOLDBEES: LTP=116.13 (Ticks=4) | 1M Q=0
+2026-10-26 15:58:22 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:58:32 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for NIFTYBEES
+2026-10-26 15:58:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:58:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 15:59:05 | INFO     | ResampleWorker | LiveCoordinatorFyers | [*] Higher Timeframe Event: 4H Closed for GOLDBEES
+2026-10-26 15:59:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 15:59:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=4) | 1M Q=0
+2026-10-26 16:00:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:00:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:01:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:01:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:02:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:02:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:03:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:03:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:04:55 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:04:55 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:05:56 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:05:56 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:06:56 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:06:56 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:07:56 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:07:56 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
+2026-10-26 16:08:56 | INFO     | MainThread     | LiveCoordinatorFyers | [HEARTBEAT] 16:08:56 | NIFTYBEES: LTP=259.40 (Ticks=3) | GOLDBEES: LTP=116.13 (Ticks=5) | 1M Q=0
