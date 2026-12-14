@@ -1,0 +1,3 @@
+{
+  "tests/test_signal_generator.py::TestAlignment::test_exact_close_time_alignment_uses_hourly": true
+}
