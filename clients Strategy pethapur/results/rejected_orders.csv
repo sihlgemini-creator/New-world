@@ -1,0 +1,12 @@
+time,kind,reason,category,signal,trade_id
+2024-01-04 10:45:00,CONFIRM_GREEN,leg short: no PE exp=2024-01-04 within 15.0 of target 50.0 (best dev=16.099999999999994),SKIPPED_STRUCTURE,,
+2024-08-08 15:15:00,CONFIRM_RED,leg short: no CE exp=2024-08-08 within 15.0 of target 50.0 (best dev=23.349999999999994),SKIPPED_STRUCTURE,,
+2025-01-23 10:45:00,CONFIRM_GREEN,leg short: no PE exp=2025-01-23 within 15.0 of target 50.0 (best dev=16.1),SKIPPED_STRUCTURE,,
+2025-03-17 09:45:00,CONFIRM_GREEN,"need 2 expiries, found 0",SKIPPED_STRUCTURE,,
+2025-08-07 15:15:00,CONFIRM_GREEN,leg short: no PE exp=2025-08-07 within 15.0 of target 50.0 (best dev=15.75),SKIPPED_STRUCTURE,,
+2026-04-28 15:15:00,CONFIRM_RED,leg short: no CE exp=2026-04-28 within 15.0 of target 50.0 (best dev=20.8),SKIPPED_STRUCTURE,,
+2024-02-26 12:15:00,,prior structure unresolved (missing exit quotes),SKIPPED_REVERSE,CONFIRM_RED,21.0
+2024-04-04 13:45:00,,prior structure unresolved (missing exit quotes),SKIPPED_REVERSE,CONFIRM_GREEN,30.0
+2024-06-06 09:45:00,,prior structure unresolved (missing exit quotes),SKIPPED_REVERSE,CONFIRM_GREEN,47.0
+2025-07-08 15:15:00,,prior structure unresolved (missing exit quotes),SKIPPED_REVERSE,CONFIRM_GREEN,164.0
+2025-07-21 15:15:00,,prior structure unresolved (missing exit quotes),SKIPPED_REVERSE,CONFIRM_GREEN,167.0

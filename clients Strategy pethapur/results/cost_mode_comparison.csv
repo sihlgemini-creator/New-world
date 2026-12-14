@@ -1,0 +1,14 @@
+Metric,Zero-Cost Mode,Realistic-Cost Mode
+Cost Mode,zero_cost,realistic_cost
+Slippage Applied,0.0%,0.5% adverse per leg
+Brokerage & Taxes Applied,Rs 0.00,Zerodha (Rs 20 + STT 0.0625% + Txn 0.053% + GST 18%)
+Total Completed Structures,97,97
+Gross Realized P&L (Rs),"Rs -42,877.25","Rs -56,265.06"
+Total Transaction Costs (Rs),Rs 0.00,"Rs 16,233.15"
+Net Realized P&L (Rs),"Rs -42,877.25","Rs -72,498.20"
+Win Rate (%),60.82%,58.76%
+Profit Factor,0.74,0.59
+Max Drawdown (Rs),"Rs -55,542.50","Rs -83,893.79"
+Daily Sharpe Ratio,-0.96,-1.57
+CAGR (%),-4.73%,-7.99%
+Trade vs Leg Reconciliation,Exact (Diff = Rs 0.00),Exact (Diff = Rs 0.00)
