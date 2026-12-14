@@ -1,0 +1,3 @@
+{
+  "backend/app/tests/test_price_ladder.py::test_risk_limit_blocks_new_sell_without_discarding_state": true
+}

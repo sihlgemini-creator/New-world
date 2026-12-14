@@ -1,0 +1,81 @@
+{"ts": "2026-10-22T14:02:43+0530", "action": "STOCK_ADDED", "symbol": "RELIANCE"}
+{"ts": "2026-10-22T14:18:19+0530", "action": "STOCK_ADDED", "symbol": "TCS"}
+{"ts": "2026-10-22T14:19:09+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-22T14:19:11+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-22T14:19:11+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-22T14:19:11+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-22T14:19:11+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-22T14:19:12+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-22T14:19:12+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-22T14:19:12+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-22T14:24:31+0530", "action": "STOCK_DELETED", "symbol": "TCS"}
+{"ts": "2026-10-22T15:10:27+0530", "action": "STOCK_DELETED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:03:10+0530", "action": "STOCK_ADDED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:11+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:17:12+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:17:23+0530", "action": "STOCK_DELETED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:24+0530", "action": "STOCK_ADDED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:24+0530", "action": "STOCK_ADDED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-28T20:17:24+0530", "action": "STOCK_ADDED", "symbol": "TCS"}
+{"ts": "2026-10-28T20:17:24+0530", "action": "STOCK_ADDED", "symbol": "INFY"}
+{"ts": "2026-10-28T20:17:24+0530", "action": "STOCK_ADDED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-28T20:17:31+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:31+0530", "action": "STOCK_UPDATED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-28T20:17:31+0530", "action": "STOCK_UPDATED", "symbol": "TCS"}
+{"ts": "2026-10-28T20:17:31+0530", "action": "STOCK_UPDATED", "symbol": "INFY"}
+{"ts": "2026-10-28T20:17:31+0530", "action": "STOCK_UPDATED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-28T20:17:37+0530", "action": "STOCK_DELETED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:37+0530", "action": "STOCK_DELETED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-28T20:17:37+0530", "action": "STOCK_DELETED", "symbol": "TCS"}
+{"ts": "2026-10-28T20:17:37+0530", "action": "STOCK_DELETED", "symbol": "INFY"}
+{"ts": "2026-10-28T20:17:38+0530", "action": "STOCK_DELETED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-28T20:17:40+0530", "action": "STOCK_ADDED", "symbol": "RELIANCE"}
+{"ts": "2026-10-28T20:17:40+0530", "action": "STOCK_ADDED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-28T20:17:40+0530", "action": "STOCK_ADDED", "symbol": "TCS"}
+{"ts": "2026-10-28T20:17:40+0530", "action": "STOCK_ADDED", "symbol": "INFY"}
+{"ts": "2026-10-28T20:17:40+0530", "action": "STOCK_ADDED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-28T20:19:13+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:19:18+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:19:28+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:24:45+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:39:54+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:44:57+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-28T20:45:39+0530", "action": "TRADING_PAUSE", "running": true, "paused": true, "emergency_stopped": false}
+{"ts": "2026-10-28T20:45:43+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-29T09:23:19+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-29T09:30:34+0530", "action": "STOCK_ADDED", "symbol": "PUNJAB NATIONAL BANK"}
+{"ts": "2026-10-29T09:32:06+0530", "action": "STOCK_UPDATED", "symbol": "PUNJAB NATIONAL BANK"}
+{"ts": "2026-10-29T11:49:25+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-29T12:09:28+0530", "action": "STOCK_ADDED", "symbol": "HUDCO"}
+{"ts": "2026-10-29T12:10:45+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "TCS"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "INFY"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "PUNJAB NATIONAL BANK"}
+{"ts": "2026-10-29T12:10:56+0530", "action": "STOCK_UPDATED", "symbol": "HUDCO"}
+{"ts": "2026-10-29T12:11:00+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-29T12:12:56+0530", "action": "STOCK_ADDED", "symbol": "SBI"}
+{"ts": "2026-10-29T12:13:27+0530", "action": "STOCK_UPDATED", "symbol": "SBI"}
+{"ts": "2026-10-29T12:13:43+0530", "action": "STOCK_UPDATED", "symbol": "HUDCO"}
+{"ts": "2026-10-29T12:14:39+0530", "action": "STOCK_DELETED", "symbol": "HDFCBANK"}
+{"ts": "2026-10-29T12:14:39+0530", "action": "STOCK_DELETED", "symbol": "TCS"}
+{"ts": "2026-10-29T12:14:40+0530", "action": "STOCK_DELETED", "symbol": "INFY"}
+{"ts": "2026-10-29T12:14:40+0530", "action": "STOCK_DELETED", "symbol": "ICICIBANK"}
+{"ts": "2026-10-29T12:14:41+0530", "action": "STOCK_DELETED", "symbol": "PUNJAB NATIONAL BANK"}
+{"ts": "2026-10-29T12:14:41+0530", "action": "STOCK_DELETED", "symbol": "HUDCO"}
+{"ts": "2026-10-29T12:14:42+0530", "action": "STOCK_DELETED", "symbol": "SBI"}
+{"ts": "2026-10-29T12:19:46+0530", "action": "STOCK_ADDED", "symbol": "PNB"}
+{"ts": "2026-10-29T12:21:45+0530", "action": "STOCK_UPDATED", "symbol": "PNB"}
+{"ts": "2026-10-29T20:58:25+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-29T20:58:27+0530", "action": "EMERGENCY_STOP", "running": false, "paused": false, "emergency_stopped": true}
+{"ts": "2026-10-29T20:59:54+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:54+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:54+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:55+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:55+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:55+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-29T20:59:55+0530", "action": "STOCK_UPDATED", "symbol": "RELIANCE"}
+{"ts": "2026-10-30T09:37:21+0530", "action": "TRADING_START", "running": true, "paused": false, "emergency_stopped": false}
+{"ts": "2026-10-30T14:28:04+0530", "action": "STOCK_DELETED", "symbol": "PNB"}
